@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-28T16:26:14Z",
+  "generated_at": "2026-11-28T18:52:48Z",
   "topics": {
     "ai": {
       "title": "الذكاء الاصطناعي",
@@ -659,8 +659,9 @@
           "language": "en",
           "official": true,
           "topic": "cars",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "هوندا تعرض قوتها في مجال التنقل والتكنولوجيا في معرض إيكما 2026",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         },
         {
           "title": "Notice Regarding the Status of Share Repurchase",
@@ -671,8 +672,9 @@
           "language": "en",
           "official": true,
           "topic": "cars",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "إشعار بشأن حالة إعادة شراء الأسهم",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         },
         {
           "title": "Subaru Corporation Announces Organizational Changes(Effective November 1, 2026)",
@@ -683,8 +685,9 @@
           "language": "en",
           "official": true,
           "topic": "cars",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "تعلن شركة سوبارو عن تغييرات تنظيمية (اعتبارًا من 1 نوفمبر 2026)",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         },
         {
           "title": "Porsche Engineering and Porsche Digital combine their expertise",
@@ -695,8 +698,9 @@
           "language": "en",
           "official": true,
           "topic": "cars",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "تجمع بورش للهندسة وبورش الرقمية خبراتهما معًا",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         },
         {
           "title": "HONDA SHOWCASES MULTIPLE MOBILITY INNOVATIONS AT JAPAN MOBILITY SHOW BIZWEEK AND CEATEC 2026",
@@ -707,8 +711,9 @@
           "language": "en",
           "official": true,
           "topic": "cars",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "هوندا تعرض العديد من ابتكارات التنقل في معرض اليابان للتنقل BIZWEEK وCEATEC 2026",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         }
       ]
     }
