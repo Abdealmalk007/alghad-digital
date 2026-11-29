@@ -1,39 +1,184 @@
 {
   "version": 1,
-  "generated_at": "2026-11-28T18:52:44Z",
+  "generated_at": "2026-11-29T04:29:34Z",
   "articles": [
     {
-      "title": "Why your tablet speakers sound muffled (and how to fix them)",
-      "url": "https://www.engadget.com/2326018/tablet-speaker-muffled-sound-fix/",
+      "title": "اللوحة الخلفية لـ Kindle 2026 تنفصل عند نزع الغطاء: السبب والحل",
+      "url": "https://3arrafni.com/tech-news/kindle-2026-back-panel-pops-off",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-11-29T03:41:24Z",
+      "category": "أخبار التقنية",
+      "title_ar": "اللوحة الخلفية لـ Kindle 2026 تنفصل عند نزع الغطاء: السبب والحل",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "جيلبريك PS5 Pro يشغل GTA 6 بدقة 4K وبمعدل 120 إطار في الثانية",
+      "url": "https://www.tech-wd.com/wd/2026/11/29/%d8%ac%d9%8a%d9%84%d8%a8%d8%b1%d9%8a%d9%83-ps5-pro-%d9%8a%d8%b4%d8%ba%d9%84-gta-6-%d8%a8%d8%af%d9%82%d8%a9-4k-%d9%88%d8%a8%d9%85%d8%b9%d8%af%d9%84-120-%d8%a5%d8%b7%d8%a7%d8%b1-%d9%81%d9%8a-%d8%a7/",
+      "source": "techwd",
+      "source_name": "عالم التقنية",
+      "published_at": "2026-11-29T03:28:13Z",
+      "category": "أخبار التقنية",
+      "title_ar": "جيلبريك PS5 Pro يشغل GTA 6 بدقة 4K وبمعدل 120 إطار في الثانية",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "شاحن Ugreen 100W بثلاثة منافذ وكابل بطول 2.69 قدم يظهر في الولايات المتحدة",
+      "url": "https://www.tech-wd.com/wd/2026/11/29/%d8%b4%d8%a7%d8%ad%d9%86-ugreen-100w-%d8%a8%d8%ab%d9%84%d8%a7%d8%ab%d8%a9-%d9%85%d9%86%d8%a7%d9%81%d8%b0-%d9%88%d9%83%d8%a7%d8%a8%d9%84-%d8%a8%d8%b7%d9%88%d9%84-2-69-%d9%82%d8%af%d9%85-%d9%8a%d8%b8/",
+      "source": "techwd",
+      "source_name": "عالم التقنية",
+      "published_at": "2026-11-29T03:23:35Z",
+      "category": "أخبار التقنية",
+      "title_ar": "شاحن Ugreen 100W بثلاثة منافذ وكابل بطول 2.69 قدم يظهر في الولايات المتحدة",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "إطلاق هاتف HMD Rise في الهند بسعر 105 دولار وبطارية 5000mAh",
+      "url": "https://www.tech-wd.com/wd/2026/11/29/%d8%a5%d8%b7%d9%84%d8%a7%d9%82-%d9%87%d8%a7%d8%aa%d9%81-hmd-rise-%d9%81%d9%8a-%d8%a7%d9%84%d9%87%d9%86%d8%af-%d8%a8%d8%b3%d8%b9%d8%b1-105-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%88%d8%a8%d8%b7%d8%a7%d8%b1/",
+      "source": "techwd",
+      "source_name": "عالم التقنية",
+      "published_at": "2026-11-29T03:19:15Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "إطلاق هاتف HMD Rise في الهند بسعر 105 دولار وبطارية 5000mAh",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Lenovo تطلق لابتوب IdeaPad Vibe 14AHP12 بشاشة 120Hz وفتحتي SSD وسبعة ألوان",
+      "url": "https://www.tech-wd.com/wd/2026/11/29/lenovo-%d8%aa%d8%b7%d9%84%d9%82-%d9%84%d8%a7%d8%a8%d8%aa%d9%88%d8%a8-ideapad-vibe-14ahp12-%d8%a8%d8%b4%d8%a7%d8%b4%d8%a9-120hz-%d9%88%d9%81%d8%aa%d8%ad%d8%aa%d9%8a-ssd-%d9%88%d8%b3%d8%a8%d8%b9%d8%a9/",
+      "source": "techwd",
+      "source_name": "عالم التقنية",
+      "published_at": "2026-11-29T03:16:16Z",
+      "category": "أخبار التقنية",
+      "title_ar": "Lenovo تطلق لابتوب IdeaPad Vibe 14AHP12 بشاشة 120Hz وفتحتي SSD وسبعة ألوان",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Zotac تعرض Zbox Edge M1658 وM1678 بمعالجات Panther Lake وذاكرة تصل إلى 96GB",
+      "url": "https://www.tech-wd.com/wd/2026/11/29/zotac-%d8%aa%d8%b9%d8%b1%d8%b6-zbox-edge-m1658-%d9%88m1678-%d8%a8%d9%85%d8%b9%d8%a7%d9%84%d8%ac%d8%a7%d8%aa-panther-lake-%d9%88%d8%b0%d8%a7%d9%83%d8%b1%d8%a9-%d8%aa%d8%b5%d9%84-%d8%a5%d9%84%d9%89-96gb/",
+      "source": "techwd",
+      "source_name": "عالم التقنية",
+      "published_at": "2026-11-29T03:13:24Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "Zotac تعرض Zbox Edge M1658 وM1678 بمعالجات Panther Lake وذاكرة تصل إلى 96GB",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "تحديث ColorOS 17 لهاتفي OnePlus 15 و15R يضيف فتح الكمبيوتر تلقائياً",
+      "url": "https://3arrafni.com/tech-news/oneplus-15-coloros-17-auto-pc-unlock",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-11-29T02:46:24Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "تحديث ColorOS 17 لهاتفي OnePlus 15 و15R يضيف فتح الكمبيوتر تلقائياً",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "بيانات جديدة من الأقمار الصناعية تُظهر مدى سرعة غرق بعض المدن منها الإسكندرية",
+      "url": "https://www.bbc.com/arabic/articles/crz6q98llq0do?at_medium=RSS&at_campaign=rss",
+      "source": "bbc",
+      "source_name": "BBC عربي",
+      "published_at": "2026-11-29T02:01:38Z",
+      "category": "أخبار التقنية",
+      "title_ar": "بيانات جديدة من الأقمار الصناعية تُظهر مدى سرعة غرق بعض المدن منها الإسكندرية",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "5 charging mistakes that could ruin your phone's battery life",
+      "url": "https://www.engadget.com/2326074/charging-mistakes-ruin-phone-battery-life/",
       "source": "engadget",
       "source_name": "Engadget",
-      "published_at": "2026-11-28T18:30:00Z",
+      "published_at": "2026-11-29T01:30:00Z",
       "category": "أخبار التقنية",
-      "title_ar": "لماذا يبدو صوت مكبرات صوت جهازك اللوحي مكتومًا (وكيفية إصلاحها)",
+      "title_ar": "5 أخطاء في الشحن قد تدمر عمر بطارية هاتفك",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
     {
-      "title": "How do scammers get your email address in the first place?",
-      "url": "https://www.engadget.com/2317549/how-scammers-get-your-email-address/",
+      "title": "The pros and cons of using mechanical vs. membrane keyboards",
+      "url": "https://www.engadget.com/2326073/mechanical-vs-membrane-keyboards-pros-cons/",
       "source": "engadget",
       "source_name": "Engadget",
-      "published_at": "2026-11-28T18:15:00Z",
+      "published_at": "2026-11-29T01:00:00Z",
       "category": "أخبار التقنية",
-      "title_ar": "كيف يحصل المحتالون على عنوان بريدك الإلكتروني في المقام الأول؟",
+      "title_ar": "إيجابيات وسلبيات استخدام لوحات المفاتيح الميكانيكية مقابل لوحات المفاتيح الغشائية",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
     {
-      "title": "The Reason NVIDIA's First GPU Was So Iconic",
-      "url": "https://www.engadget.com/2326013/nvidia-first-gpu-reason-iconic/",
+      "title": "How long is a new smart TV actually supposed to last?",
+      "url": "https://www.engadget.com/2326070/how-long-new-smart-tv-last-lifespan/",
       "source": "engadget",
       "source_name": "Engadget",
-      "published_at": "2026-11-28T18:00:00Z",
+      "published_at": "2026-11-29T00:45:00Z",
       "category": "أخبار التقنية",
-      "title_ar": "السبب في أن وحدة معالجة الرسومات الأولى من إنفيديا كانت أيقونية للغاية",
+      "title_ar": "ما المدة التي من المفترض أن يدومها تلفزيون ذكي جديد في الواقع؟",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Your iPhone's camera can do a lot more than take pictures",
+      "url": "https://www.engadget.com/2326062/iphone-camera-can-do-more-than-take-pictures/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-11-28T23:30:00Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "يمكن لكاميرا جهازك الآيفون أن تفعل أكثر بكثير من التقاط الصور",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Common reasons your Apple AirTag will randomly beep",
+      "url": "https://www.engadget.com/2326061/apple-airtag-random-beeping-common-reasons/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-11-28T23:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "الأسباب الشائعة التي تجعل جهاز Apple AirTag يصدر صوتًا عشوائيًا",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Iran reportedly used Starlink in military operations against U.S.",
+      "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-11-28T22:28:01Z",
+      "category": "أخبار التقنية",
+      "title_ar": "أفادت التقارير أن إيران استخدمت ستارلينك في عمليات عسكرية ضد الولايات المتحدة",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-11-28T20:45:00Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "تنفي أنثروبيك أن كلود \"مدرب على تخريب العمل\"",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-11-28T18:54:58Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تختبر سامسونج ميزةً تغير زاوية الصور التي التقطتها بالفعل",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "ستارلينك.. إنترنت من السماء لا يستغني عن الأرض",
+      "url": "https://www.aljazeera.net/tech/2026/11/29/%d8%b3%d8%aa%d8%a7%d8%b1%d9%84%d9%8a%d9%86%d9%83-%d8%a5%d9%86%d8%aa%d8%b1%d9%86%d8%aa-%d9%85%d9%86-%d8%a7%d9%84%d8%b3%d9%85%d8%a7%d8%a1-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d8%a3%d8%b1%d8%b6?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-11-28T18:23:54Z",
+      "category": "البرامج والإنترنت",
+      "title_ar": "ستارلينك.. إنترنت من السماء لا يستغني عن الأرض",
+      "translation_status": "original_ar"
     },
     {
       "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
@@ -47,58 +192,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "Apple Passwords vs. Google Password Manager: How are they different?",
-      "url": "https://www.engadget.com/2326006/apple-passwords-vs-google-password-manager-differences/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-11-28T17:45:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "كلمات مرور Apple مقابل مدير كلمات مرور Google: ما أوجه الاختلاف بينهما؟",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "How to access the hidden developer menu on your Apple TV",
-      "url": "https://www.engadget.com/2326005/how-to-access-apple-tv-hidden-developer-menu/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-11-28T17:30:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "كيفية الوصول إلى قائمة المطور المخفية على جهاز Apple TV الخاص بك",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "مشاريع مراكز البيانات في الخليج تتجاوز 93 مليار دولار والتحدي في الطاقة والتبريد",
-      "url": "https://www.tech-wd.com/wd/2026/11/28/%d9%85%d8%b4%d8%a7%d8%b1%d9%8a%d8%b9-%d9%85%d8%b1%d8%a7%d9%83%d8%b2-%d8%a7%d9%84%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-%d9%81%d9%8a-%d8%a7%d9%84%d8%ae%d9%84%d9%8a%d8%ac-%d8%aa%d8%aa%d8%ac%d8%a7%d9%88/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-11-28T17:19:48Z",
-      "category": "أخبار التقنية",
-      "title_ar": "مشاريع مراكز البيانات في الخليج تتجاوز 93 مليار دولار والتحدي في الطاقة والتبريد",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "مؤسس بينانس ينتقد تقصير الإدارة في الأمن السيبراني قبل اختراق بقيمة 6.3 مليارات دولار",
-      "url": "https://aitnews.com/2026/11/28/%d9%85%d8%a4%d8%b3%d8%b3-%d8%a8%d9%8a%d9%86%d8%a7%d9%86%d8%b3-%d9%8a%d9%86%d8%aa%d9%82%d8%af-%d8%aa%d9%82%d8%b5%d9%8a%d8%b1-%d8%a7%d9%84%d8%a5%d8%af%d8%a7%d8%b1%d8%a9/",
-      "source": "aitnews",
-      "source_name": "البوابة التقنية",
-      "published_at": "2026-11-28T17:18:47Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "مؤسس بينانس ينتقد تقصير الإدارة في الأمن السيبراني قبل اختراق بقيمة 6.3 مليارات دولار",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "أكاديميون يدعون الدول الإفريقية إلى الاستثمار في الذكاء الاصطناعي المحلي لتحقيق النمو الاقتصادي",
-      "url": "https://www.tech-wd.com/wd/2026/11/28/%d8%a3%d9%83%d8%a7%d8%af%d9%8a%d9%85%d9%8a%d9%88%d9%86-%d9%8a%d8%af%d8%b9%d9%88%d9%86-%d8%a7%d9%84%d8%af%d9%88%d9%84-%d8%a7%d9%84%d8%a5%d9%81%d8%b1%d9%8a%d9%82%d9%8a%d8%a9-%d8%a5%d9%84%d9%89-%d8%a7/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-11-28T17:15:14Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "أكاديميون يدعون الدول الإفريقية إلى الاستثمار في الذكاء الاصطناعي المحلي لتحقيق النمو الاقتصادي",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "You can get a Pixel 11 Pro for what flagship phones used to cost",
       "url": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale",
       "source": "theverge",
@@ -110,26 +203,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "بينانس تستعيد عمليات السحب على جميع الشبكات بعد أكبر اختراق في تاريخ العملات المشفرة",
-      "url": "https://www.tech-wd.com/wd/2026/11/28/%d8%a8%d9%8a%d9%86%d8%a7%d9%86%d8%b3-%d8%aa%d8%b3%d8%aa%d8%b9%d9%8a%d8%af-%d8%b9%d9%85%d9%84%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d8%b3%d8%ad%d8%a8-%d8%b9%d9%84%d9%89-%d8%ac%d9%85%d9%8a%d8%b9-%d8%a7%d9%84/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-11-28T17:09:41Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "بينانس تستعيد عمليات السحب على جميع الشبكات بعد أكبر اختراق في تاريخ العملات المشفرة",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "الحوسبة الكمومية تحتاج خمس سنوات على الأقل قبل أن تتفوق على الحواسيب الفائقة",
-      "url": "https://www.tech-wd.com/wd/2026/11/28/%d8%a7%d9%84%d8%ad%d9%88%d8%b3%d8%a8%d8%a9-%d8%a7%d9%84%d9%83%d9%85%d9%88%d9%85%d9%8a%d8%a9-%d8%aa%d8%ad%d8%aa%d8%a7%d8%ac-%d8%ae%d9%85%d8%b3-%d8%b3%d9%86%d9%88%d8%a7%d8%aa-%d8%b9%d9%84%d9%89-%d8%a7/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-11-28T17:02:36Z",
-      "category": "أخبار التقنية",
-      "title_ar": "الحوسبة الكمومية تحتاج خمس سنوات على الأقل قبل أن تتفوق على الحواسيب الفائقة",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "This new sports app is designed specifically for women’s sports",
       "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
       "source": "techcrunch",
@@ -139,26 +212,6 @@
       "title_ar": "تم تصميم تطبيق الرياضة الجديد هذا خصيصًا للرياضات النسائية",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
-    },
-    {
-      "title": "شركة SAP تدرس إلغاء 10 آلاف وظيفة على الأقل ضمن إعادة هيكلة تركز على الذكاء الاصطناعي",
-      "url": "https://www.tech-wd.com/wd/2026/11/28/%d8%b4%d8%b1%d9%83%d8%a9-sap-%d8%aa%d8%af%d8%b1%d8%b3-%d8%a5%d9%84%d8%ba%d8%a7%d8%a1-10-%d8%a2%d9%84%d8%a7%d9%81-%d9%88%d8%b8%d9%8a%d9%81%d8%a9-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%a3%d9%82%d9%84-%d8%b6/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-11-28T16:39:05Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "شركة SAP تدرس إلغاء 10 آلاف وظيفة على الأقل ضمن إعادة هيكلة تركز على الذكاء الاصطناعي",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "تيليجرام تحذر مستخدمي آيفون من مخاطر الاختراق وتدعوهم إلى تحديث هواتفهم",
-      "url": "https://aitnews.com/2026/11/28/%d8%aa%d9%8a%d9%84%d9%8a%d8%ac%d8%b1%d8%a7%d9%85-%d8%aa%d8%ad%d8%b0%d9%8a%d8%b1-%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-%d8%a2%d9%8a%d9%81%d9%88%d9%86/",
-      "source": "aitnews",
-      "source_name": "البوابة التقنية",
-      "published_at": "2026-11-28T16:20:35Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "تيليجرام تحذر مستخدمي آيفون من مخاطر الاختراق وتدعوهم إلى تحديث هواتفهم",
-      "translation_status": "original_ar"
     },
     {
       "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
@@ -194,37 +247,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "جوجل تدرس تقليص البيانات المنشورة عن مطوري أندرويد وسط مخاوف على خصوصيتهم",
-      "url": "https://aitnews.com/2026/11/28/%d8%ac%d9%88%d8%ac%d9%84-%d8%a8%d9%84%d8%a7%d9%8a-%d8%ae%d8%b5%d9%88%d8%b5%d9%8a%d8%a9-%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%b7%d9%88%d8%b1%d9%8a%d9%86/",
-      "source": "aitnews",
-      "source_name": "البوابة التقنية",
-      "published_at": "2026-11-28T13:45:43Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "جوجل تدرس تقليص البيانات المنشورة عن مطوري أندرويد وسط مخاوف على خصوصيتهم",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "سبيس إكس ترصد 44 مليار دولار لمعالجات إنفيديا.. ما القصة؟",
-      "url": "https://www.aljazeera.net/tech/2026/11/28/%d8%b3%d8%a8%d9%8a%d8%b3-%d8%a5%d9%83%d8%b3-%d8%aa%d8%b1%d8%b5%d8%af-44-%d9%85%d9%84%d9%8a%d8%a7%d8%b1-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%84%d9%85%d8%b9%d8%a7%d9%84%d8%ac%d8%a7%d8%aa?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-11-28T13:35:32Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "سبيس إكس ترصد 44 مليار دولار لمعالجات إنفيديا.. ما القصة؟",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Here’s how to make that new Black Friday TV look its best",
-      "url": "https://www.theverge.com/tech/1042700/change-these-tv-settings",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-11-28T13:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "إليك كيفية جعل تلفاز الجمعة البيضاء الجديد يبدو في أفضل حالاته",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
       "title": "بينكيو توفر سبورة CP05 الذكية في الشرق الأوسط بمقاسين مختلفين",
       "url": "https://arabhardware.net/post-55250",
       "source": "hardware",
@@ -244,16 +266,6 @@
       "title_ar": "مراجعة جهاز كيندل بيبروايت 2026: عادت أزرار قلب الصفحات، مقابل سعر",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
-    },
-    {
-      "title": "أنثروبيك تنفي تدريب «كلود» على التخريب وتقرّ بمشكلة الحذر المفرط",
-      "url": "https://aitnews.com/2026/11/28/%d8%a3%d9%86%d8%ab%d8%b1%d9%88%d8%a8%d9%8a%d9%83-%d9%83%d9%84%d9%88%d8%af-%d8%a7%d9%84%d8%ad%d8%b0%d8%b1-%d8%a7%d9%84%d9%85%d9%81%d8%b1%d8%b7/",
-      "source": "aitnews",
-      "source_name": "البوابة التقنية",
-      "published_at": "2026-11-28T10:14:01Z",
-      "category": "أخبار التقنية",
-      "title_ar": "أنثروبيك تنفي تدريب «كلود» على التخريب وتقرّ بمشكلة الحذر المفرط",
-      "translation_status": "original_ar"
     },
     {
       "title": "الكويت ترسم ملامح الحكومة المتصلة في NEXUS 2026.. الذكاء الاصطناعي والأمن السيبراني في المقدمة",
@@ -296,36 +308,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "أبوظبي تطلق TAMM Marketplace لبيع السيارات المستعملة ببيانات حكومية",
-      "url": "https://3arrafni.com/tech-news/tamm-marketplace-used-cars-abu-dhabi",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-11-28T02:29:31Z",
-      "category": "أخبار التقنية",
-      "title_ar": "أبوظبي تطلق TAMM Marketplace لبيع السيارات المستعملة ببيانات حكومية",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "ASUS قد تعيد أجهزة Windows 11 الاقتصادية إلى ذاكرة 8GB",
-      "url": "https://3arrafni.com/tech-news/asus-windows-11-8gb-ram-laptops",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-11-28T01:34:31Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "ASUS قد تعيد أجهزة Windows 11 الاقتصادية إلى ذاكرة 8GB",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "تايدال تحظر الموسيقى المولّدة بالكامل بالذكاء الاصطناعي وتعتزم إزالة ملايين المقاطع",
-      "url": "https://aitnews.com/2026/11/28/%d8%aa%d8%a7%d9%8a%d8%af%d8%a7%d9%84-%d8%ad%d8%b8%d8%b1-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%8a%d9%82%d9%89-%d8%a7%d9%84%d9%85%d9%88%d9%84%d8%af%d8%a9/",
-      "source": "aitnews",
-      "source_name": "البوابة التقنية",
-      "published_at": "2026-11-27T22:37:01Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "تايدال تحظر الموسيقى المولّدة بالكامل بالذكاء الاصطناعي وتعتزم إزالة ملايين المقاطع",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "Android’s DIY widgets are a bit of vibe-coding fun",
       "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
       "source": "theverge",
@@ -333,6 +315,27 @@
       "published_at": "2026-11-27T14:00:00Z",
       "category": "الهواتف والأجهزة",
       "title_ar": "تُعدّ الأدوات المصغّرة التي يمكنك تخصيصها بنفسك في نظام التشغيل أندرويد بمثابة متعة في مجال برمجة الأجواء",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "قطر تقود المداولات العربية في مؤتمر ITU بالدوحة.. حماية الأطفال ومكافحة انتحال الهوية على الطاولة",
+      "url": "https://technologyarabia.com/archives/18170/qatar-itu-pp26-arab-group-telecom-policy-child-online-safety-2026/",
+      "source": "technologyarabia",
+      "source_name": "مجلة التقنية العربية",
+      "published_at": "2026-11-27T12:40:41Z",
+      "category": "أخبار التقنية",
+      "title_ar": "قطر تقود المداولات العربية في مؤتمر ITU بالدوحة.. حماية الأطفال ومكافحة انتحال الهوية على الطاولة",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Intel faced a choice: Give Trump 10% or face the consequences",
+      "url": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/",
+      "source": "arstechnica",
+      "source_name": "Ars Technica",
+      "published_at": "2026-11-27T12:05:01Z",
+      "category": "أخبار التقنية",
+      "title_ar": "واجهت إنتل خيارًا: إما منح ترامب 10% أو مواجهة العواقب",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
@@ -386,7 +389,7 @@
       "id": "aitnews",
       "name": "البوابة التقنية",
       "url": "https://aitnews.com/",
-      "active": true
+      "active": false
     },
     {
       "id": "techwd",
