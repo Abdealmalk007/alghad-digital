@@ -1,50 +1,123 @@
 {
   "version": 1,
-  "generated_at": "2026-11-29T14:12:19Z",
+  "generated_at": "2026-11-29T16:32:17Z",
   "articles": [
     {
-      "title": "Monitoring your car's performance with CarPlay is easier than you think",
-      "url": "https://www.engadget.com/2326083/how-to-monitor-car-performance-with-carplay/",
+      "title": "The overlooked Samsung One UI setting that cleans up your screenshots",
+      "url": "https://www.engadget.com/2326367/overlooked-samsung-one-ui-setting-cleans-up-screenshots/",
       "source": "engadget",
       "source_name": "Engadget",
-      "published_at": "2026-11-29T14:00:00Z",
+      "published_at": "2026-11-29T16:15:00Z",
       "category": "أخبار التقنية",
-      "title_ar": "مراقبة أداء سيارتك باستخدام CarPlay أسهل مما تعتقد",
+      "title_ar": "إعداد Samsung One UI الذي يتم تجاهله والذي ينظف لقطات الشاشة الخاصة بك",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
     {
-      "title": "Is it cheaper to build or buy a gaming PC? Here's what you should know",
-      "url": "https://www.engadget.com/2326082/gaming-pc-cheaper-to-build-or-buy/",
+      "title": "How to block spam texts on iPhone and Android",
+      "url": "https://www.engadget.com/2326322/block-spam-texts-on-iphone-and-android/",
       "source": "engadget",
       "source_name": "Engadget",
-      "published_at": "2026-11-29T13:45:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "هل من الأرخص تجميع كمبيوتر للألعاب أم شرائه؟ إليك ما يجب أن تعرفه",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "What you should check if Gmail isn't working on your Android phone",
-      "url": "https://www.engadget.com/2326079/gmail-not-working-on-android-what-check/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-11-29T13:30:00Z",
+      "published_at": "2026-11-29T16:00:00Z",
       "category": "الهواتف والأجهزة",
-      "title_ar": "ما يجب عليك التحقق منه إذا كان Gmail لا يعمل على هاتفك الذي يعمل بنظام التشغيل Android",
+      "title_ar": "كيفية حظر الرسائل النصية غير المرغوب فيها على أجهزة iPhone وAndroid",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
     {
-      "title": "9 ways to get Spotify Premium for free (or much cheaper)",
-      "url": "https://www.engadget.com/2324756/ways-get-spotify-premium-free-cheap/",
+      "title": "How to disable the suggestions in Messages feature for iPhone",
+      "url": "https://www.engadget.com/2326106/disable-suggestions-in-messages-feature-iphone/",
       "source": "engadget",
       "source_name": "Engadget",
-      "published_at": "2026-11-29T13:15:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "9 طرق للحصول على سبوتيفاي بريميوم مجانًا (أو بسعر أرخص بكثير)",
+      "published_at": "2026-11-29T15:45:00Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "كيفية تعطيل الاقتراحات في ميزة \"الرسائل\" لجهاز iPhone",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
+    },
+    {
+      "title": "تشيلي تطلب تغريم Apple 80 مليون دولار وفتح iPhone لمتاجر بديلة",
+      "url": "https://3arrafni.com/tech-news/apple-chile-app-store-case",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-11-29T15:36:24Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "تشيلي تطلب تغريم Apple 80 مليون دولار وفتح iPhone لمتاجر بديلة",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-11-29T15:36:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "روكيت، المنافس الهندي لـ Lovable وReplit، يغلق أبوابه",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "The best gadgets to gift the readers in your life this holiday season",
+      "url": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-11-29T15:04:15Z",
+      "category": "أخبار التقنية",
+      "title_ar": "أفضل الأدوات لإهدائها للقراء في حياتك في موسم الأعياد هذا",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "اختراق pCloud Pass يكشف عناوين بريد إلكتروني ويثير محاولات تسجيل دخول",
+      "url": "https://3arrafni.com/tech-news/pcloud-pass-hack-email-exposure-login-attempts",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-11-29T14:41:24Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "اختراق pCloud Pass يكشف عناوين بريد إلكتروني ويثير محاولات تسجيل دخول",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Want to return your iPhone Duo? Here's what you should know",
+      "url": "https://www.engadget.com/2326087/iphone-duo-return-policy-what-to-know/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-11-29T14:30:00Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "هل ترغب في إرجاع جهاز iPhone Duo الخاص بك؟ إليك ما يجب أن تعرفه",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "6 downsides of switching from Microsoft to Google",
+      "url": "https://www.engadget.com/2326084/downsides-switching-from-microsoft-to-google/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-11-29T14:15:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "6 سلبيات للتحول من Microsoft إلى Google",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "شركات الأمن السيبراني تحذر من مخاطر الذكاء الاصطناعي الأمنية",
+      "url": "https://arabhardware.net/post-55253",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-11-29T14:07:09Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "شركات الأمن السيبراني تحذر من مخاطر الذكاء الاصطناعي الأمنية",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "بدء التحديث العالمي لـ HyperOS 4 لهاتف Xiaomi 17 Ultra",
+      "url": "https://3arrafni.com/tech-news/hyperos-4-global-update-xiaomi-17-ultra",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-11-29T13:46:24Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "بدء التحديث العالمي لـ HyperOS 4 لهاتف Xiaomi 17 Ultra",
+      "translation_status": "original_ar"
     },
     {
       "title": "The AO3 outage that threw the fanfic world into chaos",
@@ -108,6 +181,16 @@
       "translation_status": "original_ar"
     },
     {
+      "title": "هل يثبت وكلاء الذكاء الاصطناعي أنفسهم في موسم التخفيضات؟",
+      "url": "https://www.aljazeera.net/tech/2026/11/29/%d9%87%d9%84-%d9%8a%d8%ab%d8%a8%d8%aa-%d9%88%d9%83%d9%84%d8%a7%d8%a1-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%a3%d9%86%d9%81%d8%b3%d9%87%d9%85?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-11-29T12:35:04Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "هل يثبت وكلاء الذكاء الاصطناعي أنفسهم في موسم التخفيضات؟",
+      "translation_status": "original_ar"
+    },
+    {
       "title": "مانيج إنجن تستعرض إمكانات الأتمتة الذكية وحوكمة الذكاء الاصطناعي والأمن المتكامل للمؤسسات في مختلف أنحاء الشرق الأوسط",
       "url": "https://technologyarabia.com/archives/18199/%d9%85%d8%a7%d9%86%d9%8a%d8%ac-%d8%a5%d9%86%d8%ac%d9%86-%d8%aa%d8%b3%d8%aa%d8%b9%d8%b1%d8%b6-%d8%a5%d9%85%d9%83%d8%a7%d9%86%d8%a7%d8%aa-%d8%a7%d9%84%d8%a3%d8%aa%d9%85%d8%aa%d8%a9-%d8%a7%d9%84%d8%b0/",
       "source": "technologyarabia",
@@ -138,16 +221,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "Microsoft تؤكد قرب دعم إخفاء شريط مهام Windows 11 تلقائياً جانبياً",
-      "url": "https://3arrafni.com/tech-news/windows-11-side-taskbar-auto-hide",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-11-29T11:01:24Z",
-      "category": "البرامج والإنترنت",
-      "title_ar": "Microsoft تؤكد قرب دعم إخفاء شريط مهام Windows 11 تلقائياً جانبياً",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "المنامة تتشارك المركز الأول عالمياً في الخدمات الإلكترونية المحلية.. والبحرين في المرتبة 14 للحكومة الرقمية",
       "url": "https://technologyarabia.com/archives/18179/bahrain-manama-un-egovernment-survey-2026-losi-rank/",
       "source": "technologyarabia",
@@ -175,36 +248,6 @@
       "published_at": "2026-11-29T10:32:25Z",
       "category": "الذكاء الاصطناعي",
       "title_ar": "ما الذي يجوز لموظفيك إدخاله في أداة ذكاء اصطناعي؟ قاعدة من صفحة واحدة",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Tesla تسعى للاستحواذ على أصول EMAG الألمانية لدعم روبوتات Optimus",
-      "url": "https://3arrafni.com/tech-news/tesla-emag-deal-optimus-robots",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-11-29T10:06:24Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "Tesla تسعى للاستحواذ على أصول EMAG الألمانية لدعم روبوتات Optimus",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "\"اقتلوه حتى ينام\".. استنجدت بلاعبي الإنترنت للتغلب على زوجها",
-      "url": "https://www.aljazeera.net/misc/2026/11/29/%d8%a7%d9%82%d8%aa%d9%84%d9%88%d9%87-%d8%ad%d8%aa%d9%89-%d9%8a%d9%86%d8%a7%d9%85-%d8%a7%d8%b3%d8%aa%d9%86%d8%ac%d8%af%d8%aa-%d8%a8%d9%84%d8%a7%d8%b9%d8%a8%d9%8a?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-11-29T10:01:28Z",
-      "category": "البرامج والإنترنت",
-      "title_ar": "\"اقتلوه حتى ينام\".. استنجدت بلاعبي الإنترنت للتغلب على زوجها",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "سقطت ضحيتها وزيرة أسترالية.. كيف تحمي نفسك من هجمات واتساب الاحتيالية؟",
-      "url": "https://www.aljazeera.net/tech/2026/11/29/%d8%b3%d9%82%d8%b7%d8%aa-%d8%b6%d8%ad%d9%8a%d8%aa%d9%87%d8%a7-%d9%88%d8%b2%d9%8a%d8%b1%d8%a9-%d8%a3%d8%b3%d8%aa%d8%b1%d8%a7%d9%84%d9%8a%d8%a9-%d9%83%d9%8a%d9%81-%d8%aa%d8%ad%d9%85%d9%8a?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-11-29T09:46:01Z",
-      "category": "أخبار التقنية",
-      "title_ar": "سقطت ضحيتها وزيرة أسترالية.. كيف تحمي نفسك من هجمات واتساب الاحتيالية؟",
       "translation_status": "original_ar"
     },
     {
@@ -248,26 +291,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "Lenovo تثبّت ChatGPT مسبقاً على أجهزة Windows 11 مع رصيد 100 دولار",
-      "url": "https://3arrafni.com/tech-news/lenovo-chatgpt-preinstalled-windows-11-credit",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-11-29T09:11:24Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "Lenovo تثبّت ChatGPT مسبقاً على أجهزة Windows 11 مع رصيد 100 دولار",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "إنترنت بلا بشر.. ماذا يبقى من الويب حين يتصفحه الآليون؟",
-      "url": "https://www.aljazeera.net/tech/2026/11/29/%d8%a5%d9%86%d8%aa%d8%b1%d9%86%d8%aa-%d8%a8%d9%84%d8%a7-%d8%a8%d8%b4%d8%b1-%d9%85%d8%a7%d8%b0%d8%a7-%d9%8a%d8%a8%d9%82%d9%89-%d9%85%d9%86-%d8%a7%d9%84%d9%88%d9%8a%d8%a8-%d8%ad%d9%8a%d9%86?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-11-29T09:02:22Z",
-      "category": "البرامج والإنترنت",
-      "title_ar": "إنترنت بلا بشر.. ماذا يبقى من الويب حين يتصفحه الآليون؟",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "بيانات أقمار صناعية تُظهر مدى سرعة غرق بعض المدن منها الإسكندرية",
       "url": "https://www.bbc.com/arabic/articles/crz6q98llq0do?at_medium=RSS&at_campaign=rss",
       "source": "bbc",
@@ -276,28 +299,6 @@
       "category": "أخبار التقنية",
       "title_ar": "بيانات أقمار صناعية تُظهر مدى سرعة غرق بعض المدن منها الإسكندرية",
       "translation_status": "original_ar"
-    },
-    {
-      "title": "Your iPhone's camera can do a lot more than take pictures",
-      "url": "https://www.engadget.com/2326062/iphone-camera-can-do-more-than-take-pictures/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-11-28T23:30:00Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "يمكن لكاميرا جهازك الآيفون أن تفعل أكثر بكثير من التقاط الصور",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Iran reportedly used Starlink in military operations against U.S.",
-      "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-11-28T22:28:01Z",
-      "category": "أخبار التقنية",
-      "title_ar": "أفادت التقارير أن إيران استخدمت ستارلينك في عمليات عسكرية ضد الولايات المتحدة",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
     },
     {
       "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
@@ -382,7 +383,7 @@
       "id": "aitnews",
       "name": "البوابة التقنية",
       "url": "https://aitnews.com/",
-      "active": false
+      "active": true
     },
     {
       "id": "techwd",
