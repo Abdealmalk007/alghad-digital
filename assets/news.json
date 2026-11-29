@@ -1,7 +1,40 @@
 {
   "version": 1,
-  "generated_at": "2026-11-29T13:38:28Z",
+  "generated_at": "2026-11-29T14:12:19Z",
   "articles": [
+    {
+      "title": "Monitoring your car's performance with CarPlay is easier than you think",
+      "url": "https://www.engadget.com/2326083/how-to-monitor-car-performance-with-carplay/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-11-29T14:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "مراقبة أداء سيارتك باستخدام CarPlay أسهل مما تعتقد",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Is it cheaper to build or buy a gaming PC? Here's what you should know",
+      "url": "https://www.engadget.com/2326082/gaming-pc-cheaper-to-build-or-buy/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-11-29T13:45:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "هل من الأرخص تجميع كمبيوتر للألعاب أم شرائه؟ إليك ما يجب أن تعرفه",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "What you should check if Gmail isn't working on your Android phone",
+      "url": "https://www.engadget.com/2326079/gmail-not-working-on-android-what-check/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-11-29T13:30:00Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "ما يجب عليك التحقق منه إذا كان Gmail لا يعمل على هاتفك الذي يعمل بنظام التشغيل Android",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
     {
       "title": "9 ways to get Spotify Premium for free (or much cheaper)",
       "url": "https://www.engadget.com/2324756/ways-get-spotify-premium-free-cheap/",
@@ -10,17 +43,6 @@
       "published_at": "2026-11-29T13:15:00Z",
       "category": "أخبار التقنية",
       "title_ar": "9 طرق للحصول على سبوتيفاي بريميوم مجانًا (أو بسعر أرخص بكثير)",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "How to free up space in your Microsoft OneDrive storage",
-      "url": "https://www.engadget.com/2326076/how-to-free-space-microsoft-onedrive-storage/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-11-29T13:15:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "كيفية توفير مساحة في مساحة تخزين Microsoft OneDrive الخاصة بك",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
@@ -246,16 +268,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "آبل تفرض سقفا يوميا على ذكاء آيفون وتقيد استخدام سيري",
-      "url": "https://www.aljazeera.net/tech/2026/11/29/%d8%a2%d8%a8%d9%84-%d8%aa%d9%81%d8%b1%d8%b6-%d8%b3%d9%82%d9%81%d8%a7-%d9%8a%d9%88%d9%85%d9%8a%d8%a7-%d8%b9%d9%84%d9%89-%d8%b0%d9%83%d8%a7%d8%a1-%d8%a2%d9%8a%d9%81%d9%88%d9%86?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-11-29T08:50:41Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "آبل تفرض سقفا يوميا على ذكاء آيفون وتقيد استخدام سيري",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "بيانات أقمار صناعية تُظهر مدى سرعة غرق بعض المدن منها الإسكندرية",
       "url": "https://www.bbc.com/arabic/articles/crz6q98llq0do?at_medium=RSS&at_campaign=rss",
       "source": "bbc",
@@ -264,17 +276,6 @@
       "category": "أخبار التقنية",
       "title_ar": "بيانات أقمار صناعية تُظهر مدى سرعة غرق بعض المدن منها الإسكندرية",
       "translation_status": "original_ar"
-    },
-    {
-      "title": "5 charging mistakes that could ruin your phone's battery life",
-      "url": "https://www.engadget.com/2326074/charging-mistakes-ruin-phone-battery-life/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-11-29T01:30:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "5 أخطاء في الشحن قد تدمر عمر بطارية هاتفك",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
     },
     {
       "title": "Your iPhone's camera can do a lot more than take pictures",
@@ -288,13 +289,13 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "Common reasons your Apple AirTag will randomly beep",
-      "url": "https://www.engadget.com/2326061/apple-airtag-random-beeping-common-reasons/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-11-28T23:00:00Z",
+      "title": "Iran reportedly used Starlink in military operations against U.S.",
+      "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-11-28T22:28:01Z",
       "category": "أخبار التقنية",
-      "title_ar": "الأسباب الشائعة التي تجعل جهاز Apple AirTag يصدر صوتًا عشوائيًا",
+      "title_ar": "أفادت التقارير أن إيران استخدمت ستارلينك في عمليات عسكرية ضد الولايات المتحدة",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
@@ -381,7 +382,7 @@
       "id": "aitnews",
       "name": "البوابة التقنية",
       "url": "https://aitnews.com/",
-      "active": true
+      "active": false
     },
     {
       "id": "techwd",
