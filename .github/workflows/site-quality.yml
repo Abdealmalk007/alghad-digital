@@ -18,6 +18,7 @@ jobs:
         with:
           node-version: '22'
       - run: python tests/test_v83.py
+      - run: python tests/test_social_links.py
       - name: Browser interaction and contrast
         run: |
           export CHROME_PATH="$(command -v google-chrome || command -v chromium)"

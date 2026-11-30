@@ -1,0 +1,8 @@
+/* Persistent bilingual social navigation. */
+.alghad-social{width:min(1360px,calc(100% - 32px));margin:24px auto;padding:20px;border:1px solid var(--quality-link,#65E8D5);border-radius:16px;background:var(--quality-panel,#14243D);color:var(--quality-text,#F1F6FF);box-sizing:border-box;text-align:start}
+.alghad-social h2{font-size:18px;line-height:1.5;margin:0 0 12px}
+.alghad-social-links{display:flex;flex-wrap:wrap;gap:10px}
+.alghad-social-links a{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:8px 14px;border:1px solid currentColor;border-radius:10px;color:var(--quality-link,#65E8D5);background:var(--quality-tile,#1A2B46);font-size:15px;font-weight:600;text-decoration:none}
+.alghad-social-links a:hover{background:var(--quality-panel,#14243D);text-decoration:underline}
+.alghad-social-links a:focus-visible{outline:3px solid var(--quality-focus,#F9C76A);outline-offset:3px}
+.alghad-social-links svg{flex:none}

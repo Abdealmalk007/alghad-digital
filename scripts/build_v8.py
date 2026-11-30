@@ -55,11 +55,12 @@ def tiles(en):
  return '<!-- V8_PORTAL_BEGIN --><div class="v8-portal"><div class="v8-portal-kicker">ALGHAD DIGITAL / TECHNOLOGY HUB</div><h2>'+('Explore the technology hub' if en else 'استكشف عالم التقنية')+'</h2><p>'+('Free software, apps and tools by platform and specialty.' if en else 'برامج وتطبيقات وأدوات مجانية حسب النظام والتخصص.')+'</p><button type="button" class="v8-search-button v8-portal-search">'+('Search software, tools and news…' if en else 'ابحث عن برنامج أو تطبيق أو خبر…')+' <span aria-hidden="true">⌕</span></button><div class="v8-tiles">'+''.join(cards)+'</div><div class="v8-portal-footer"><a href="'+path('software/',en)+'">'+('Explore all software' if en else 'استكشف مكتبة البرامج كاملة')+' ↗</a><span>'+str(len(catalog))+' '+('apps & distributions' if en else 'برنامجًا وتوزيعة')+'</span></div></div><!-- V8_PORTAL_END -->'
 def apply(s,route):
  en=route.startswith('/en/')
+ s=re.sub(r'<!-- SOCIAL_LINKS_BEGIN -->.*?<!-- SOCIAL_LINKS_END -->','',s,flags=re.S)
  s=re.sub(r'<!-- V8_(ASSETS|NAV|PORTAL|HOME)_BEGIN -->.*?<!-- V8_\1_END -->','',s,flags=re.S)
  if '</header>' not in s:return s
  s=re.sub(r'(/assets/site-search\.js\?v=)[0-9.]+',r'\g<1>8.1',s)
  s=re.sub(r'<article class="hub-card" data-id="([a-z0-9-]+)"',r'<article class="hub-card" id="app-\1" data-id="\1"',s)
- asset='<!-- V8_ASSETS_BEGIN --><link rel="stylesheet" href="/assets/v8.css?v=8.3.0"><link rel="stylesheet" href="/assets/v8-quality.css?v=8.3.0"><script defer src="/assets/v8.js?v=8.3.0"></script>'
+ asset='<!-- V8_ASSETS_BEGIN --><link rel="stylesheet" href="/assets/v8.css?v=8.3.0"><link rel="stylesheet" href="/assets/v8-quality.css?v=8.3.0"><link rel="stylesheet" href="/assets/social-links.css?v=1"><script defer src="/assets/v8.js?v=8.3.0"></script>'
  if '/software/' in route and '/assets/site-search.js?' not in s:asset+='<link rel="stylesheet" href="/assets/site-search.css?v=1"><script defer src="/assets/site-search.js?v=8.1"></script>'
  asset+='<!-- V8_ASSETS_END -->'
  s=s.replace('</head>',asset+'</head>',1)
@@ -90,6 +91,11 @@ def apply(s,route):
   news=re.search(r'<section\b[^>]*\bid="news"[^>]*>',s)
   if news:s=s[:news.start()]+block+s[news.start():]
   elif '</main>' in s:s=s.replace('</main>',block+'</main>',1)
+ from social_links import render as render_social
+ social=render_social(en)
+ footer=re.search(r'<footer\b',s)
+ if footer:s=s[:footer.start()]+social+s[footer.start():]
+ else:s=s.replace('</body>',social+'</body>',1)
  return s
 def main():
  urls=[]
