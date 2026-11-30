@@ -66,7 +66,8 @@ TOOLS={
  "fileconverter":"Convert common file formats through a simple Windows interface.",
  "vlc":"Open-source media player supporting many audio and video formats.",
  "fdm":"Download manager with queueing and browser integration.",
- "powertoys":"Microsoft productivity utilities for Windows."
+ "powertoys":"Microsoft productivity utilities for Windows.",
+ "concat":"Free, open-source CapCut alternative with multi-track editing, auto-captions, background removal, text-to-speech and up to 4K export. No watermark, account or subscription; processing is local. Beta; Windows installer may be unsigned."
 }
 TOPICS={
  "ai-news":("Artificial Intelligence News","AI","ai","Official AI announcements, research and model releases."),
@@ -420,11 +421,11 @@ def render_tools(tools:dict)->None:
         image=tool.get("image","")
         if not re.fullmatch(r"assets/tools/[a-z0-9-]+\.svg",image):continue
         entries.append(f'<article class="en-product-card"><img src="/{esc(image)}?v=vendor-1" alt="Official app icon: {esc(tool['name'])}" width="960" height="540" loading="lazy" decoding="async"><h3>{esc(tool["name"])}</h3><p>{esc(desc)}</p>{external(url,"Official website","en-inline-link")}</article>')
-    assert len(entries)==8
+    assert len(entries)==len(tools["items"])
     body=hero("FREE WINDOWS UTILITIES","Useful free Windows software","A curated directory with links to the official publishers. Authentic app icons identify their respective software; all trademarks and logo rights belong to their publishers.")
     body+='<div class="en-grid vendor-tool-grid">'+''.join(entries)+'</div>'
     page("/free-windows-tools/","Free Windows Utilities & Official Downloads | Alghad Digital",
-         "Eight useful Windows applications with official website links: Everything, Ventoy, Rufus, VLC, PowerToys and more.",body)
+         "Useful free Windows applications with official website links: Concat, Everything, Ventoy, Rufus, VLC, PowerToys and more.",body)
 
 def render_support()->None:
     content={

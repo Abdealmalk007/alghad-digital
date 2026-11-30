@@ -96,6 +96,18 @@
       "sha256": "e07526ae09ac8534e5399447f24327279377cf56d82d0379eb96c35cab834c7e",
       "size": 7843,
       "usage": "App identity/attribution on ALGHAD DIGITAL software directory; all branding belongs to respective publisher."
+    },
+    "concat": {
+      "publisher_art_url": "https://raw.githubusercontent.com/jub0t/Concat/076c97763e7cf2101e58653ad4831d45dfcc8d29/assets/icons/concat_logo_256.png",
+      "source_archive_member": null,
+      "source_dimensions": [
+        256,
+        256
+      ],
+      "asset": "assets/tools/vendor/concat.png",
+      "sha256": "60bc3defd6ac19f0968f780841e365389d3810865f7dd909099d5f108074e16c",
+      "size": 9803,
+      "usage": "App identity/attribution on ALGHAD DIGITAL software directory; all branding belongs to respective publisher."
     }
   }
 }

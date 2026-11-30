@@ -14,6 +14,7 @@ Each logo's original HTTPS source, original pixel dimensions, normalized PNG che
 | VLC | [VideoLAN original icon](https://images.videolan.org/images/VLC-IconSmall.png) |
 | Free Download Manager | [FDM original favicon](https://www.freedownloadmanager.org/favicon.ico) |
 | Microsoft PowerToys | [Microsoft PowerToys official GitHub PNG](https://github.com/microsoft/PowerToys/tree/main/doc/images/icons/PowerToys%20icon/PNG) |
+| Concat | [Official upstream application icon](https://raw.githubusercontent.com/jub0t/Concat/076c97763e7cf2101e58653ad4831d45dfcc8d29/assets/icons/concat_logo_256.png) |
 
 The vendor images are stored in `assets/tools/vendor` and embedded in local self-contained `assets/tools/{id}.svg` cards. **No external images or ad/analytics endpoints are contacted to render these logos.** `python scripts/build_real_tool_art.py` regenerates and verifies covers offline. `python scripts/generate_tool_art.py` delegates to the same verified builder, preserving compatibility. The site does not redistribute vendor installers; existing official download-site links remain unchanged.
 

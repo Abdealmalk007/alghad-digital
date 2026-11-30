@@ -28,11 +28,11 @@ for(const item of news.articles) {
   previous=ms;
   assert.ok(item.source_name&&item.category);
 }
-assert.equal(tools.items.length,8);
-const expected=["everything","ventoy","rufus","irfanview","fileconverter","vlc","fdm","powertoys"];
+assert.equal(tools.items.length,9);
+const expected=["everything","ventoy","rufus","irfanview","fileconverter","vlc","fdm","powertoys","concat"];
 assert.deepEqual(Array.from(tools.items.map(x=>x.id)),expected);
 const allowedVendors=["voidtools.com","ventoy.net","rufus.ie","irfanview.com",
- "file-converter.io","videolan.org","freedownloadmanager.org","github.com"];
+ "file-converter.io","videolan.org","freedownloadmanager.org","github.com","concat.standalones.org"];
 for(const item of tools.items){
   assert.ok(hostAllowed(item.url,allowedVendors),item.url);
   assert.ok(item.description.length>25);
@@ -56,4 +56,4 @@ for(const term of ["Call Recorder PRO","مطبخ ريم","عمر Kids"]){
 }
 assert.ok(fs.existsSync(path.join(root,".github/workflows/update-tech-news.yml")));
 assert.ok(read(".github/workflows/update-tech-news.yml").includes("schedule:"));
-console.log("EDITORIAL_QA_PASS articles="+news.articles.length+" sources="+news.sources.length+" tools="+tools.items.length+" svg=8");
+console.log("EDITORIAL_QA_PASS articles="+news.articles.length+" sources="+news.sources.length+" tools="+tools.items.length+" svg=9");

@@ -120,6 +120,21 @@
         "PowerToys Run وKeyboard Manager"
       ],
       "image": "assets/tools/powertoys.svg"
+    },
+    {
+      "id": "concat",
+      "name": "Concat",
+      "english": "CONCAT",
+      "category": "صور ووسائط",
+      "license": "مجاني ومفتوح المصدر AGPL-3.0",
+      "url": "https://concat.standalones.org/",
+      "description": "محرر فيديو مجاني ومفتوح المصدر وبديل لـ CapCut، يدعم المونتاج متعدد المسارات والترجمة التلقائية وإزالة الخلفية والتصدير حتى 4K، دون علامة مائية أو حساب. نسخة تجريبية؛ قد يكون مثبت Windows غير موقّع رقمياً.",
+      "features": [
+        "تحرير الفيديو متعدد المسارات والتصدير حتى 4K",
+        "ترجمة نصية تلقائية وإزالة الخلفية وتحويل النص إلى صوت",
+        "معالجة محلية دون علامة مائية أو اشتراك"
+      ],
+      "image": "assets/tools/concat.svg"
     }
   ]
 }

@@ -8,7 +8,7 @@ const root=path.resolve(__dirname,"..");
 const read=x=>fs.readFileSync(path.join(root,x),"utf8");
 const catalog=JSON.parse(read("assets/tools.json"));
 const provenance=JSON.parse(read("assets/tools/vendor/SOURCES.json"));
-const ids=["everything","ventoy","rufus","irfanview","fileconverter","vlc","fdm","powertoys"];
+const ids=["everything","ventoy","rufus","irfanview","fileconverter","vlc","fdm","powertoys","concat"];
 assert.deepEqual(catalog.items.map(x=>x.id),ids);
 assert.deepEqual(Object.keys(provenance.assets),ids);
 const sources=provenance.assets;
@@ -39,7 +39,7 @@ for(const item of catalog.items){
  assert.ok(item.url.startsWith("https://"),"Legacy download destination lost");
  bytes+=png.length;
 }
-assert.equal(catalog.items.length,8);
+assert.equal(catalog.items.length,9);
 const homepage=read("index.html");
 const editorial=read("assets/editorial.js");
 assert.ok(homepage.includes("نعرض أيقونات البرامج الأصلية"));
@@ -47,10 +47,10 @@ assert.ok(editorial.includes('img.alt="أيقونة برنامج "+tool.name+" �
 assert.ok(editorial.includes("tool.url"));
 const ar=read("free-windows-tools/index.html");
 const en=read("en/free-windows-tools/index.html");
-assert.equal((ar.match(/class="directory-card tool-card"/g)||[]).length,8);
-assert.equal((en.match(/class="en-product-card"/g)||[]).length,8);
-assert.equal((ar.match(/الأيقونة الأصلية لبرنامج/g)||[]).length,8);
-assert.equal((en.match(/Official app icon:/g)||[]).length,8);
+assert.equal((ar.match(/class="directory-card tool-card"/g)||[]).length,9);
+assert.equal((en.match(/class="en-product-card"/g)||[]).length,9);
+assert.equal((ar.match(/الأيقونة الأصلية لبرنامج/g)||[]).length,9);
+assert.equal((en.match(/Official app icon:/g)||[]).length,9);
 assert.ok(ar.includes('class="directory-grid vendor-tool-grid"'));
 assert.ok(en.includes('class="en-grid vendor-tool-grid"'));
 assert.ok(ar.includes("الأيقونات الأصلية تُعرض للتعريف فقط"));

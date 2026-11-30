@@ -617,7 +617,7 @@ def render_tools(tools: dict) -> None:
     out=ROOT/"free-windows-tools"/"index.html"
     out.parent.mkdir(parents=True,exist_ok=True)
     out.write_text(page(title="أفضل برامج Windows المجانية | الغد ديجتال — تحميل رسمي",
-        description="أدوات Windows مجانية ومفيدة: Everything، Rufus، Ventoy، IrfanView، VLC، File Converter، FDM، Microsoft PowerToys مع شرح وروابط رسمية.",
+        description="أدوات Windows مجانية ومفيدة: Everything، Rufus، Ventoy، IrfanView، VLC، File Converter، FDM، Microsoft PowerToys، Concat مع شرح وروابط رسمية.",
         canonical=DOMAIN+"/free-windows-tools/",content=text,schema=schema),encoding="utf-8",newline="\n")
 
 

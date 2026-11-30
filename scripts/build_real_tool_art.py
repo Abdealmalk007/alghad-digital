@@ -26,6 +26,7 @@ COLORS = {
     "vlc": ("#5b4627", "#1c2336", "#ffd17c"),
     "fdm": ("#13547a", "#142544", "#94d6ff"),
     "powertoys": ("#1b4c7f", "#161b44", "#9abaff"),
+    "concat": ("#25485e", "#111d31", "#83f5df"),
 }
 def main() -> None:
     catalog = json.loads((ROOT / "assets/tools.json").read_text(encoding="utf-8"))
