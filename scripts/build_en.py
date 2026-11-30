@@ -14,6 +14,7 @@ import json
 import re
 import urllib.parse
 from software_sources import render as render_software_sources
+from build_software_hub import nav as software_hub_nav
 from build_top5 import render_body as render_top5_body
 from global_tech_editorial import publisher_highlights
 from datetime import datetime, timezone
@@ -171,6 +172,7 @@ def page(path:str,title:str,description:str,content:str,structured:dict|None=Non
         internal("/en/windows-office/","Windows & Office Programs"),
         internal("/en/#downloads","Downloads"),
         internal("/en/free-windows-tools/","Free Windows Tools"),
+        (internal("/en/software/","Software Hub") if path in ("/","/free-windows-tools/") else ""),
         internal("/en/top-5/","TOP 5"),
         internal("/en/protech/","ProTech"),
     ])
@@ -310,6 +312,7 @@ def render_home(products:list[dict],downloads:dict,industry:dict,tools:dict)->No
     <section class="en-section en-contact" id="contact"><h2>Need more information?</h2><p>Contact ProTech about a product, release status or business software.</p><a class="en-btn en-btn-primary" href="mailto:protech.2025.2026@gmail.com">Email ProTech</a></section>
     <script defer src="/assets/en.js"></script>
     """
+    home=software_hub_nav("en")+home
     page("/","ProTech Software for Business & Design | Alghad Digital",
          "Discover ProTech software, verified preview downloads, kitchen design, stone management and productivity tools. Official English website.",home,
          {"@context":"https://schema.org","@type":"WebSite","name":"Alghad Digital","url":DOMAIN+"/en/","inLanguage":"en","publisher":{"@type":"Organization","name":"ProTech"}})
@@ -424,7 +427,7 @@ def render_tools(tools:dict)->None:
         entries.append(f'<article class="en-product-card"><img src="/{esc(image)}?v=vendor-1" alt="Official app icon: {esc(tool['name'])}" width="960" height="540" loading="lazy" decoding="async"><h3>{esc(tool["name"])}</h3><p>{esc(desc)}</p>{meta}{external(url,"Official website","en-inline-link")}</article>')
     assert len(entries)==len(tools["items"])
     body=hero("FREE WINDOWS UTILITIES","Useful free Windows software","A curated directory with links to the official publishers. Authentic app icons identify their respective software; all trademarks and logo rights belong to their publishers.")
-    body+='<div class="en-grid vendor-tool-grid">'+''.join(entries)+'</div>'
+    body+=software_hub_nav("en")+'<div class="en-grid vendor-tool-grid">'+''.join(entries)+'</div>'
     page("/free-windows-tools/","Free Windows Utilities & Official Downloads | Alghad Digital",
          "Useful free Windows applications with official website links: Concat, Everything, Ventoy, Rufus, VLC, PowerToys and more.",body)
 

@@ -1,0 +1,93 @@
+"""Offline, deterministic software hub; independent of daily news."""
+from pathlib import Path
+import json, hashlib, re, ast, html, urllib.parse, xml.etree.ElementTree as ET
+R=Path(__file__).resolve().parents[1]
+A=R/'assets/software-hub'
+DOMAIN='https://alghad.digital'
+SECTIONS={'windows':('Windows','Windows'),'android':('Android','Android'),'linux':('Linux','Linux'),'gaming':('أدوات الألعاب','Gaming'),'github':('GitHub','GitHub'),'macos':('macOS','macOS'),'ai':('الذكاء الاصطناعي','AI Tools'),'security':('الأمان والخصوصية','Security'),'developers':('أدوات المطورين','Developers')}
+CATS={'files':('الملفات والبحث','Files & search'),'maintenance':('الصيانة والنسخ الاحتياطي','Maintenance & backup'),'media':('الصور والصوت والفيديو','Media'),'office':('المكاتب والمستندات','Office & documents'),'productivity':('الإنتاجية','Productivity'),'security':('الأمان والخصوصية','Security & privacy'),'network':('الشبكات والإنترنت','Networking'),'distributions':('توزيعات Linux','Linux distributions'),'gaming':('الألعاب والأداء','Gaming & performance'),'development':('البرمجة والتطوير','Development'),'reverse':('الهندسة العكسية','Reverse engineering'),'ai':('الذكاء الاصطناعي','AI')}
+def esc(x):return html.escape(str(x),quote=True)
+def read(p):return json.loads(p.read_text(encoding='utf8'))
+def write(p,s):
+ p.parent.mkdir(parents=True,exist_ok=True);p.write_text(s,encoding='utf8',newline='\n')
+def route(s,lang):
+ prefix='/en' if lang=='en' else ''
+ return prefix+('/free-windows-tools/' if s=='windows' else '/software/'+(s+'/' if s else ''))
+def nav(lang):
+ i=int(lang=='en')
+ return '<nav class="hub-legacy-nav" aria-label="'+('Software categories' if i else 'أقسام البرامج')+'">'+''.join(f'<a href="{route(s,lang)}">{esc(SECTIONS[s][i])}</a>' for s in SECTIONS)+f'<a href="{route("",lang)}">{("All software" if i else "جميع البرامج المجانية")}</a></nav>'
+def load_catalog():
+ old=read(R/'assets/tools.json')['items']; provenance=read(R/'assets/tools/vendor/SOURCES.json')['assets']
+ # Existing Windows data remains the upstream source for its legacy pages; no second manual record.
+ en={}
+ for node in ast.parse((R/'scripts/build_en.py').read_text(encoding='utf8')).body:
+  if isinstance(node,ast.Assign) and any(isinstance(t,ast.Name) and t.id=='TOOLS' for t in node.targets):en=ast.literal_eval(node.value)
+ catmap={'بحث وملفات':'files','USB وأنظمة':'maintenance','صور ووسائط':'media','إنترنت وإنتاجية':'productivity','مكاتب ومستندات':'office','صيانة ونسخ احتياطي':'maintenance','أمان وخصوصية':'security'}
+ cross={'obs':['linux','macos','gaming'],'handbrake':['linux','macos'],'losslesscut':['linux','macos','github'],'audacity':['linux','macos'],'gimp':['linux','macos'],'vlc':['linux','macos','android'],'libreoffice':['linux','macos'],'localsend':['linux','macos','android','github'],'keepassxc':['linux','macos','security'],'bleachbit':['linux','security'],'freefilesync':['linux','macos'],'7zip':['linux'],'powertoys':['github','developers'],'concat':['github']}
+ out=[]
+ for x in old:
+  z=provenance[x['id']]
+  out.append(dict(id=x['id'],name=x['name'],sections=['windows']+cross.get(x['id'],[]),category=catmap.get(x['category'],'productivity'),url=x['url'],description_ar=x['description'],description_en=x.get('description_en') or en.get(x['id']) or x['name']+' — see publisher for details.',license=x['license'],license_en=x.get('license_en') or ('Open source' if 'مفتوح' in x['license'] else 'Free edition; see publisher terms'),license_source=x['url'],source_verified=True,icon='/'+z['asset'],icon_source=z['publisher_art_url'],icon_sha256=z['sha256'],checked_at='2026-11-30',legacy_windows=True))
+ new=read(A/'seed-verified.json')
+ for d in new:
+  if not d['source_verified']:continue
+  if d.get('archived'):d['maintenance_note']='archived'
+  out.append(d)
+ assert len({x['id'] for x in out})==len(out)
+ for d in out:
+  assert d['url'].startswith('https://') and d['category'] in CATS and all(s in SECTIONS for s in d['sections'])
+  if d.get('icon'):
+   p=R/d['icon'].lstrip('/'); assert p.is_file() and hashlib.sha256(p.read_bytes()).hexdigest()==d['icon_sha256'],d['id']
+ return sorted(out,key=lambda x:x['name'].casefold())
+def license_text(d,lang):
+ l=d['license']
+ if d.get('legacy_windows'):return d.get('license_en',l) if lang=='en' else l
+ v={'publisher terms':('مجاني بحسب الإصدار؛ راجع ترخيص الناشر','Free edition; verify publisher terms'),'freeware':('مجاني؛ حقوق الملكية محفوظة','Freeware; proprietary'),'free edition':('إصدار مجاني؛ مزايا مدفوعة محتملة','Free edition; paid features may exist'),'source available':('مصدر متاح؛ قيود الترخيص','Source available; license restrictions'),'mixed':('تراخيص متعددة؛ راجع المكونات','Multiple licenses; check components')}
+ return v.get(l,(l,l))[int(lang=='en')]
+def card(d,lang):
+ en=lang=='en';i=int(en)
+ name=esc(d['name']); desc=esc(d['description_'+lang]); icon=d.get('icon')
+ art=f'<img src="{esc(icon)}" width="64" height="64" loading="lazy" decoding="async" alt="">' if icon else '<span class="hub-monogram" aria-hidden="true">'+esc(d['name'][:2].upper())+'</span>'
+ tags=' · '.join(SECTIONS[s][i] for s in d['sections'])
+ note=d.get('distribution_note_'+lang,'')
+ if 'android' in d['sections'] and not note:note=('Check the publisher for available Android distribution channels.' if en else 'راجع الناشر لمعرفة قنوات توزيع Android المتاحة.')
+ if d.get('archived'):note+=(' Archived repository; check maintenance status.' if en else ' المستودع مؤرشف؛ تحقق من حالة الصيانة.')
+ if d['category']=='distributions':note+=(' Verify official ISO checksums before installing.' if en else ' تحقق من بصمة ISO الرسمية قبل التثبيت.')
+ search=' '.join([d['name'],d['description_ar'],d['description_en'],CATS[d['category']][0],CATS[d['category']][1],*d['sections'],tags,license_text(d,lang)])
+ repo=d.get('repo_url')
+ if not repo and 'github' in d['sections'] and d['url'].startswith('https://github.com/'):repo=d['url']
+ github=f'<a href="{esc(repo)}" target="_blank" rel="noopener noreferrer">GitHub</a>' if repo and repo!=d['url'] else ''
+ stars=f'<span class="hub-stat">★ {d["stars"]:,} · {esc(d["checked_at"])}</span>' if d.get('stars') is not None else ''
+ if d.get('latest_release') and d.get('release_url'):
+  stars+=f'<p class="hub-stat"><a href="{esc(d["release_url"])}" target="_blank" rel="noopener noreferrer">{("Latest stable release" if en else "آخر إصدار مستقر")}: {esc(d["latest_release"])}</a></p>'
+ fallback='' if icon else f'<small>{("Text label — official icon unavailable" if en else "رمز نصي — الأيقونة الرسمية غير متاحة")}</small>'
+ return f'<article class="hub-card" data-id="{esc(d["id"])}" data-category="{esc(d["category"])}" data-sections="{esc(" ".join(d["sections"]))}" data-search="{esc(search)}"><div class="hub-card-head">{art}<div><h2 dir="auto">{name}</h2><p class="hub-category">{esc(CATS[d["category"]][i])}</p>{fallback}</div></div><p class="hub-desc">{desc}</p><p class="hub-meta">{esc(tags)}</p><p class="hub-license"><a href="{esc(d["license_source"])}" target="_blank" rel="noopener noreferrer">{esc(license_text(d,lang))}</a></p>{f"<p class=hub-note>{esc(note)}</p>" if note else ""}{stars}<div class="hub-actions"><a class="hub-primary" href="{esc(d["url"])}" target="_blank" rel="noopener noreferrer">{("Official source / download" if en else "المصدر الرسمي / التحميل")}</a>{github}</div></article>'
+def page(lang,section,items):
+ en=lang=='en';i=int(en);url=route(section,lang);other=route(section,'ar' if en else 'en')
+ title=SECTIONS[section][i] if section else ('Free Software Hub' if en else 'مكتبة البرامج المجانية')
+ desc=('Discover free software and official download sources, categorized by operating system and specialty.' if en else 'اكتشف البرامج المجانية ومصادر التحميل الرسمية حسب نظام التشغيل والتخصص.')
+ if section:desc=title+' — '+desc
+ if section=='android':desc=('Official Android distribution channels outside Google Play; some apps also have Play editions.' if en else 'تطبيقات Android بمصادر توزيع رسمية خارج Google Play؛ قد تتوفر لبعضها نسخ في المتجر أيضًا.')
+ if section=='linux':desc=('Linux distributions, official ISO download pages, and useful tools.' if en else 'توزيعات Linux وروابط تنزيل ISO الرسمية وأدوات مفيدة.')
+ prefix='/en/' if en else '/'
+ options=''.join(f'<option value="{k}">{esc(v[i])}</option>' for k,v in CATS.items() if any(d['category']==k for d in items))
+ sections=''.join(f'<option value="{k}">{esc(v[i])}</option>' for k,v in SECTIONS.items()) if not section else ''
+ categories=''.join(f'<a class="hub-tile" href="{route(k,lang)}" {"aria-current=page" if k==section else ""}><strong>{esc(v[i])}</strong></a>' for k,v in SECTIONS.items())
+ disclaimer='Free does not always mean open source. Check publisher terms and installation requirements. We do not host installers. Logos identify their owners; no affiliation implied.' if en else 'المجاني لا يعني دائمًا مفتوح المصدر. راجع تراخيص الناشر ومتطلبات التشغيل. لا نستضيف ملفات التثبيت. الأيقونات للتعريف بأصحابها ولا تعني شراكة.'
+ cards=''.join(card(d,lang) for d in items)
+ direction='ltr' if en else 'rtl'
+ return f'''<!doctype html>
+<html lang="{lang}" dir="{direction}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101D35"><meta name="color-scheme" content="dark light"><title>{esc(title)} — {("Free Software" if en else "البرامج المجانية")} | ALGHAD DIGITAL</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{DOMAIN}{url}"><link rel="alternate" hreflang="ar" href="{DOMAIN}{route(section,"ar")}"><link rel="alternate" hreflang="en" href="{DOMAIN}{route(section,"en")}"><link rel="alternate" hreflang="x-default" href="{DOMAIN}{route(section,"ar")}"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"><link rel="icon" href="/favicon.ico"><script src="/assets/v7-theme.js"></script><link rel="stylesheet" href="/assets/fonts/plex.css?v=5.3.1"><link rel="stylesheet" href="/assets/software-hub/hub.css?v=1"><script defer src="/assets/software-hub/hub.js?v=1"></script></head><body><a class="hub-skip" href="#main">{("Skip to content" if en else "انتقل إلى المحتوى")}</a><header class="hub-header"><a class="hub-brand" href="{prefix}"><img width="42" height="42" src="/assets/brand/dawn-g.svg" alt="">ALGHAD DIGITAL</a><nav><a href="{prefix}programs/">{("ProTech" if en else "برامج ProTech")}</a><a href="{route("",lang)}">{("Software Hub" if en else "مكتبة البرامج")}</a><a href="{prefix}news/">{("News" if en else "الأخبار")}</a><a href="{other}" hreflang="{("ar" if en else "en")}">{("العربية" if en else "EN")}</a><button type="button" id="hub-theme">{("Theme" if en else "المظهر")}</button></nav></header><main id="main" class="hub-shell"><div class="hub-hero"><a href="{route("",lang)}">{("Software Hub" if en else "مكتبة البرامج المجانية")}</a><h1>{esc(title)}</h1><p>{esc(desc)}</p></div><nav class="hub-sections" aria-label="{("Software sections" if en else "أقسام البرامج")}">{categories}</nav><div class="hub-toolbar"><label>{("Search software" if en else "ابحث عن برنامج")}<input id="hub-search" type="search" placeholder="{("Name, description or specialty" if en else "الاسم أو الوصف أو التخصص")}"></label><label>{("Specialty" if en else "التخصص")}<select id="hub-category"><option value="">{("All specialties" if en else "كل التخصصات")}</option>{options}</select></label>{f'<label>{("Section" if en else "القسم")}<select id="hub-section"><option value="">{("All sections" if en else "جميع الأقسام")}</option>{sections}</select></label>' if sections else ''}<button id="hub-clear" type="button">{("Clear" if en else "مسح البحث")}</button><p id="hub-count" aria-live="polite">{len(items)} / {len(items)}</p></div><noscript><p>{("All cards are visible; search requires JavaScript." if en else "جميع البطاقات ظاهرة؛ البحث يحتاج JavaScript.")}</p></noscript><p id="hub-empty" hidden>{("No matching software" if en else "لا توجد نتائج مطابقة")}</p><div class="hub-grid">{cards}</div><p class="hub-disclaimer">{esc(disclaimer)}</p></main><footer class="hub-shell"><a href="{prefix}privacy/">{("Privacy" if en else "الخصوصية")}</a> · <a href="{prefix}">{("Home" if en else "الرئيسية")}</a> · ALGHAD DIGITAL</footer></body></html>'''
+def main():
+ items=load_catalog()
+ write(A/'catalog.json',json.dumps({'version':1,'items':items},ensure_ascii=False,indent=2)+'\n')
+ ns='http://www.sitemaps.org/schemas/sitemap/0.9';ET.register_namespace('',ns);root=ET.Element('{'+ns+'}urlset')
+ for lang in ('ar','en'):
+  for s in ['']+[k for k in SECTIONS if k!='windows']:
+   subset=[d for d in items if not s or s in d['sections']]
+   path=route(s,lang)
+   write(R/path.strip('/')/'index.html',page(lang,s,subset))
+   node=ET.SubElement(root,'{'+ns+'}url');ET.SubElement(node,'{'+ns+'}loc').text=DOMAIN+path
+ ET.indent(root);ET.ElementTree(root).write(R/'software/sitemap.xml',encoding='utf-8',xml_declaration=True)
+ print('SOFTWARE_HUB_BUILD_PASS',len(items),{k:sum(k in d['sections'] for d in items) for k in SECTIONS},'icons',sum(bool(d.get('icon')) for d in items))
+if __name__=='__main__':main()

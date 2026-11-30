@@ -35,8 +35,8 @@ for url in urls:
  assert s.index('V7_BOOT_BEGIN')<s.index('rel="stylesheet"')
 
  assets='<!-- V7_ASSETS_BEGIN --><link rel="stylesheet" href="/assets/fonts/plex.css?v=5.3.1"><link rel="stylesheet" href="/assets/v7.css?v=7.1.0"><script defer src="/assets/v7.js?v=7.0.0"></script><!-- V7_ASSETS_END -->'
- if route in ('','free-windows-tools','en/free-windows-tools'):
-  assets=assets.replace('v7.css?v=7.1.0','v7.css?v=7.1.1')
+ if route in ('','en','free-windows-tools','en/free-windows-tools'):
+  assets=assets.replace('v7.css?v=7.1.0','v7.css?v=7.1.2')
  assert s.count('</head>')==1
  s=s.replace('</head>',assets+'</head>',1)
  if route=='':

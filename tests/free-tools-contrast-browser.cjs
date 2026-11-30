@@ -23,7 +23,7 @@ const pause=ms=>new Promise(r=>setTimeout(r,ms));
   for(const route of ['/free-windows-tools/','/en/free-windows-tools/','/']){
    const home=route==='/'; const sel=home?'.windows-tool-card':'.vendor-tool-grid article';
    await call('Page.navigate',{url:base+route});
-   let count=0;for(let i=0;i<60;i++){await pause(250);count=await evaljs('document.querySelectorAll('+JSON.stringify(sel)+').length');if(count===24 && await evaljs("document.readyState === 'complete' && [...document.styleSheets].some(s=>s.href?.includes('v7.css?v=7.1.1'))"))break}
+   let count=0;for(let i=0;i<60;i++){await pause(250);count=await evaljs('document.querySelectorAll('+JSON.stringify(sel)+').length');if(count===24 && await evaljs("document.readyState === 'complete' && [...document.styleSheets].some(s=>s.href?.includes('v7.css?v=7.1.2'))"))break}
    assert.equal(count,24,route+' card count');
    for(const width of [1280,390]){
     await call('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:width===390});

@@ -221,3 +221,8 @@ html[data-v7-theme] .vendor-tool-grid .tool-meta{display:block;margin-block:8px}
 html[data-v7-theme] .windows-tool-filter{font-size:14px;min-height:44px}
 html[data-v7-theme] .windows-tool-card{background:var(--surface);color:var(--ink)}
 @media(max-width:580px){html[data-v7-theme] .windows-tool-card{flex-direction:column}html[data-v7-theme] .windows-tool-picture{width:100%;aspect-ratio:16/9}}
+
+/* Software Hub bridge: platform links, scoped to directory navigation. */
+html[data-v7-theme] .hub-legacy-nav{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 24px;align-items:center}
+html[data-v7-theme] .hub-legacy-nav a{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border:1px solid var(--surface-line);border-radius:10px;background:var(--surface);color:var(--ink);font-size:15px;font-weight:600;text-decoration:none}
+html[data-v7-theme] .hub-legacy-nav a:last-child,html[data-v7-theme] .hub-legacy-nav a:hover{border-color:var(--primary);color:var(--primary)}

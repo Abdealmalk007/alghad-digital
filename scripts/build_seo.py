@@ -12,6 +12,7 @@ import subprocess
 from pathlib import Path
 from html import unescape
 from software_sources import render as render_software_sources
+from build_software_hub import nav as software_hub_nav
 from global_tech_editorial import publisher_highlights
 from urllib.parse import quote
 from xml.etree import ElementTree as ET
@@ -611,6 +612,7 @@ def render_tools(tools: dict) -> None:
       <span class="eyebrow">FREE WINDOWS TOOLS</span>
       <h1>أفضل برامج Windows المجانية والمفيدة</h1>
       <p class="hero-desc">أدوات Windows موصى بتجربتها من مواقعها الرسمية، منها Rufus وVentoy وEverything وVLC وMicrosoft PowerToys. تراخيص البرامج تختلف، وبعضها مجاني للاستخدام غير التجاري فقط. الأيقونات الأصلية تُعرض للتعريف فقط وحقوقها لأصحابها.</p>
+      {software_hub_nav("ar")}
       <div class="directory-grid vendor-tool-grid">{''.join(items)}</div>"""
     schema={"@context":"https://schema.org","@type":"CollectionPage",
         "name":"أفضل برامج ويندوز المجانية | الغد ديجتال","url":DOMAIN+"/free-windows-tools/"}
@@ -654,6 +656,8 @@ def update_home(products: list) -> None:
     else:
         replace(r"</head>", social_meta + "\n</head>")
 
+    if 'class="hub-legacy-nav"' not in html_text:
+        replace(r'<div class="windows-tools-toolbar">', software_hub_nav("ar")+'<div class="windows-tools-toolbar">')
     cards = ''.join(f'<a href="programs/{esc(p["id"])}/">{esc(p["title"])}</a>' for p in products)
     directory = f"""<!-- SEO DIRECTORY START -->
     <section class="seo-home-directory" aria-labelledby="seo-directory-title">
@@ -758,7 +762,7 @@ def update_sitemap(products: list) -> None:
     ET.indent(tree,space="  ")
     tree.write(ROOT/"sitemap.xml",encoding="utf-8",xml_declaration=True)
     (ROOT/"robots.txt").write_text(
-        "User-agent: *\nAllow: /\nSitemap: "+DOMAIN+"/sitemap.xml\n",encoding="utf-8")
+        "User-agent: *\nAllow: /\nSitemap: "+DOMAIN+"/software/sitemap.xml\nSitemap: "+DOMAIN+"/sitemap.xml\n",encoding="utf-8")
     print("SITEMAP_URLS="+str(len(urls)))
 
 
