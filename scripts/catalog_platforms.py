@@ -1,7 +1,7 @@
 """Explicit audited platform membership and transparent editorial ordering."""
 PLATFORMS={
 'windows': '7zip audacity bitwarden bleachbit bruno capframex concat crystaldiskinfo devtoys everything ffmpeg fileconverter filezilla fdm fancontrol freefilesync ghidra gimp handbrake heroic imhex irfanview kdeconnect kdenlive keepassxc libreoffice llamacpp lmstudio localsend losslesscut markitdown moonlight afterburner obs ollama openwebui openrgb paintnet playnite powertoys presentmon rtss rufus rustdesk scrcpy sharex sniffnet specialk stirlingpdf sumatrapdf sunshine syncthing uptimekuma ventoy vlc vscodium wireshark',
-'linux':'7zip arch audacity bazzite bitwarden bleachbit bottles bruno btop debian devtoys distrobox fedora ffmpeg filezilla fdm flatpak freefilesync ghidra gimp gnomeboxes gparted handbrake heroic homebrew imhex kali kdeconnect kdenlive keepassxc libreoffice mint llamacpp lmstudio localsend losslesscut lubuntu lutris mangohud markitdown moonlight obs ollama openwebui openrgb opensuse parrot popos protonupqt rustdesk scrcpy sniffnet stirlingpdf sunshine syncthing timeshift ubuntu uptimekuma ventoy vlc vscodium wine wireshark zorin',
+'linux':'mxlinux kubuntu linuxlite elementary ubuntubudgie 7zip arch audacity bazzite bitwarden bleachbit bottles bruno btop debian devtoys distrobox fedora ffmpeg filezilla fdm flatpak freefilesync ghidra gimp gnomeboxes gparted handbrake heroic homebrew imhex kali kdeconnect kdenlive keepassxc libreoffice mint llamacpp lmstudio localsend losslesscut lubuntu lutris mangohud markitdown moonlight obs ollama openwebui openrgb opensuse parrot popos protonupqt rustdesk scrcpy sniffnet stirlingpdf sunshine syncthing timeshift ubuntu uptimekuma ventoy vlc vscodium wine wireshark zorin',
 'android':'adaway appmanager aurora bitwarden breezyweather droidify fdm fdroid heliboard kdeconnect localsend moonlight newpipe obtainium rustdesk seal smartautoclicker termux vlc',
 'macos':'7zip audacity bitwarden bruno btop devtoys ffmpeg filezilla fdm freefilesync ghidra gimp handbrake heroic homebrew iina imhex kdeconnect kdenlive keepassxc libreoffice llamacpp lmstudio localsend losslesscut markitdown moonlight obs ollama openwebui openrgb rectangle rustdesk scrcpy sniffnet stirlingpdf sunshine syncthing uptimekuma vlc vscodium wine wireshark'
 }
@@ -10,7 +10,7 @@ PLATFORMS={
 # Ventoy Linux refers to its host installation tool; 7-Zip Linux/macOS refers to CLI.
 FEATURED={
 'windows':'vlc 7zip libreoffice gimp obs powertoys rufus audacity everything handbrake sumatrapdf sharex ffmpeg paintnet crystaldiskinfo localsend ollama scrcpy filezilla keepassxc',
-'linux':'ubuntu mint debian fedora arch opensuse zorin popos kali lubuntu bazzite parrot vlc libreoffice gimp ffmpeg obs audacity flatpak wine gparted kdenlive ollama timeshift',
+'linux':'ubuntu mint mxlinux debian fedora zorin kubuntu elementary ubuntubudgie linuxlite arch opensuse popos kali lubuntu bazzite parrot vlc libreoffice gimp ffmpeg obs audacity flatpak wine gparted kdenlive ollama timeshift',
 'android':'fdroid newpipe termux vlc localsend bitwarden obtainium aurora seal adaway droidify heliboard kdeconnect moonlight rustdesk appmanager breezyweather smartautoclicker',
 'macos':'homebrew vlc libreoffice gimp obs iina rectangle audacity handbrake ollama ffmpeg localsend',
 'gaming':'afterburner rtss obs playnite heroic sunshine moonlight mangohud lutris openrgb fancontrol presentmon capframex bottles protonupqt specialk bazzite',

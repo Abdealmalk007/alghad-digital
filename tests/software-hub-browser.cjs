@@ -31,7 +31,7 @@ const pause=ms=>new Promise(r=>setTimeout(r,ms));
     const filt=await ev('(()=>{document.getElementById("hub-clear").click();const s=document.getElementById("hub-section");s.value="linux";s.dispatchEvent(new Event("change"));return document.querySelectorAll(".hub-card:not([hidden])").length})()');
     assert.equal(filt,catalog.filter(d=>d.sections.includes('linux')).length);
     const dist=await ev('(()=>{const c=document.getElementById("hub-category");c.value="distributions";c.dispatchEvent(new Event("change"));return document.querySelectorAll(".hub-card:not([hidden])").length})()');
-    assert.equal(dist,12);
+    assert.equal(dist,17);
    }
    console.log('HUB_BROWSER_ROUTE_PASS',route,'cards='+expected,'desktop/mobile light/dark');
   }

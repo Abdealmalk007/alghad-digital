@@ -21,11 +21,11 @@ const pause=ms=>new Promise(r=>setTimeout(r,ms));
    for(const width of [1440,390])for(const theme of ['light','dark']){
     await call('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:width===390});
     const v=await ev('(()=>{window.AlghadTheme.set('+JSON.stringify(theme)+');const n=document.querySelector(".v8-navigation"),m=n.querySelector(".v8-mobile-toggle");if('+width+'===390 && !n.classList.contains("v8-open"))m.click();const links=[...n.querySelectorAll(".v8-nav-list > a")];const a=links[0],c=getComputedStyle(a),b=getComputedStyle(n);return {count:links.length,visible:links.every(x=>x.getClientRects().length>0),overflow:document.documentElement.scrollWidth>innerWidth+3,navOverflow:n.scrollWidth>n.clientWidth+3,theme:document.documentElement.dataset.v7Theme,more:n.querySelector(".v8-more").getClientRects().length>0}})()');
-    assert.ok(v.count===11&&v.visible&&!v.overflow&&!v.navOverflow&&v.theme===theme&&v.more,route+' '+width+' '+theme+' '+JSON.stringify(v));
+    assert.ok(v.count===10&&v.visible&&!v.overflow&&!v.navOverflow&&v.theme===theme&&v.more,route+' '+width+' '+theme+' '+JSON.stringify(v));
     if(width===390)await ev('document.querySelector(".v8-mobile-toggle").click()');
    }
    if(route==='/'||route==='/en/'){
-    assert.equal(await ev('document.querySelectorAll(".v8-tile").length'),13);
+    assert.equal(await ev('document.querySelectorAll(".v8-tile").length'),12);
     await ev('document.querySelector(".v8-portal-search").click()');
     await ev('(()=>{const i=document.querySelector(".sitewide-search-input");i.value="Ubuntu";i.dispatchEvent(new Event("input",{bubbles:true}));return true})()');
     let found=false;for(let i=0;i<80;i++){await pause(150);found=await ev('!!document.querySelector(".sitewide-search-list a[href$=\\"#app-ubuntu\\"]")');if(found)break}
@@ -44,7 +44,7 @@ const pause=ms=>new Promise(r=>setTimeout(r,ms));
    }
    if(route.includes('/software/linux/')){
     assert.equal(await ev('document.querySelectorAll(".hub-group").length'),2);
-    assert.equal(await ev('document.querySelectorAll(".hub-group:first-of-type .hub-card").length'),12);
+    assert.equal(await ev('document.querySelector(".hub-group").querySelectorAll(".hub-card").length'),17);
     const result=await ev('(()=>{const i=document.getElementById("hub-search");i.value="Ubuntu";i.dispatchEvent(new Event("input"));return [...document.querySelectorAll(".hub-card:not([hidden])")].map(x=>x.dataset.id)})()');
     assert.ok(result.includes('ubuntu'));
     await ev('document.getElementById("hub-clear").click()');

@@ -6,11 +6,11 @@ sys.path.insert(0,str(R/'scripts'))
 import build_software_hub as hub
 def load(p):return json.loads((R/p).read_text(encoding='utf8'))
 items=load('assets/software-hub/catalog.json')['items']; ids={d['id'] for d in items}
-assert len(ids)==len(items)==95
+assert len(ids)==len(items)==100
 legacy=load('assets/tools.json')['items']
 assert {x['id'] for x in legacy}=={x['id'] for x in items if x.get('legacy_windows')}
 assert all(x['source_verified'] and x['url'].startswith('https://') and x['license_source'].startswith('https://') for x in items)
-assert sum(x['category']=='distributions' for x in items)==12
+assert sum(x['category']=='distributions' for x in items)==17
 for d in items:
  if d.get('icon'):
   p=R/d['icon'].lstrip('/');assert p.exists() and hashlib.sha256(p.read_bytes()).hexdigest()==d['icon_sha256']

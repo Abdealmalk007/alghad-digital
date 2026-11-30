@@ -4,8 +4,8 @@ import html,json,re,xml.etree.ElementTree as ET
 R=Path(__file__).resolve().parents[1]
 DOMAIN='https://alghad.digital'
 ITEMS=[
-('','الرئيسية','Home','home'),('programs/','برامجنا','Our software','layers'),('software/windows/','ويندوز','Windows','monitor'),('windows-office/','أوفيس','Office','file'),('software/linux/','لينكس','Linux','terminal'),('software/android/','أندرويد','Android','phone'),('software/security/','الأمان','Security','shield'),('software/gaming/','الجيمر','Gaming','gamepad'),('software/github/','GitHub','GitHub','github'),('software/ai/','الذكاء الاصطناعي','AI Tools','spark'),('software/courses/','الدورات المجانية','Free courses','file')]
-MORE=[('software/macos/','ماك','macOS','apple'),('software/developers/','المطورون','Developers','code'),('software/','مكتبة البرامج','Software Hub','grid'),('#downloads','التحميلات','Downloads','download'),('top-5/','TOP 5','TOP 5','news'),('news/','أخبار التقنية','Technology news','news'),('about/','من نحن','About','info'),('security/','أمان التحميلات','Download safety','shield'),('protech/','عن ProTech','About ProTech','layers'),('privacy/','الخصوصية','Privacy','shield'),('#contact','تواصل معنا','Contact','mail')]
+('','الرئيسية','Home','home'),('programs/','برامجنا','Our software','layers'),('software/windows/','ويندوز','Windows','monitor'),('software/linux/','لينكس','Linux','terminal'),('software/android/','أندرويد','Android','phone'),('software/security/','الأمان','Security','shield'),('software/gaming/','الجيمر','Gaming','gamepad'),('software/github/','GitHub','GitHub','github'),('software/ai/','الذكاء الاصطناعي','AI Tools','spark'),('software/courses/','الدورات المجانية','Free courses','file')]
+MORE=[('windows-office/','تحميل ويندوز وأوفيس','Windows & Office downloads','file'),('software/macos/','ماك','macOS','apple'),('software/developers/','المطورون','Developers','code'),('software/','مكتبة البرامج','Software Hub','grid'),('#downloads','التحميلات','Downloads','download'),('top-5/','TOP 5','TOP 5','news'),('news/','أخبار التقنية','Technology news','news'),('about/','من نحن','About','info'),('security/','أمان التحميلات','Download safety','shield'),('protech/','عن ProTech','About ProTech','layers'),('privacy/','الخصوصية','Privacy','shield'),('#contact','تواصل معنا','Contact','mail')]
 ICONS={'home':'⌂','layers':'▱','monitor':'▣','file':'▤','terminal':'›_','phone':'▯','shield':'◇','gamepad':'✛','github':'⌘','spark':'✦','apple':'◉','code':'〈〉','grid':'▦','download':'↓','news':'▤','info':'ⓘ','mail':'✉'}
 def esc(s):return html.escape(str(s),quote=True)
 def path(slug,en):return ('/en/' if en else '/')+slug
@@ -19,7 +19,7 @@ def navigation(route,en):
 def tiles(en):
  idx=2 if en else 1
  catalog=json.loads((R/'assets/software-hub/catalog.json').read_text(encoding='utf8'))['items']
- chosen=ITEMS[1:]+[MORE[0],MORE[1],MORE[5]]
+ chosen=ITEMS[1:]+[next(x for x in MORE if x[0]==k) for k in ('software/macos/','software/developers/','news/')]
  # Keep the approved order; 12 cards. No fictional product totals.
  lookup={'software/windows/':'windows','software/linux/':'linux','software/android/':'android','software/security/':'security','software/gaming/':'gaming','software/github/':'github','software/ai/':'ai','software/macos/':'macos','software/developers/':'developers'}
  cards=[]
@@ -33,7 +33,7 @@ def apply(s,route):
  if '</header>' not in s:return s
  s=re.sub(r'(/assets/site-search\.js\?v=)[0-9.]+',r'\g<1>8.1',s)
  s=re.sub(r'<article class="hub-card" data-id="([a-z0-9-]+)"',r'<article class="hub-card" id="app-\1" data-id="\1"',s)
- asset='<!-- V8_ASSETS_BEGIN --><link rel="stylesheet" href="/assets/v8.css?v=8.1.0"><script defer src="/assets/v8.js?v=8.1.0"></script>'
+ asset='<!-- V8_ASSETS_BEGIN --><link rel="stylesheet" href="/assets/v8.css?v=8.2.0"><script defer src="/assets/v8.js?v=8.2.0"></script>'
  if '/software/' in route and '/assets/site-search.js?' not in s:asset+='<link rel="stylesheet" href="/assets/site-search.css?v=1"><script defer src="/assets/site-search.js?v=8.1"></script>'
  asset+='<!-- V8_ASSETS_END -->'
  s=s.replace('</head>',asset+'</head>',1)

@@ -1,0 +1,129 @@
+[
+  {
+    "id": "mxlinux",
+    "name": "MX Linux",
+    "sections": [
+      "linux"
+    ],
+    "category": "distributions",
+    "url": "https://sourceforge.net/projects/mx-linux/files/Final/",
+    "description_ar": "توزيعة مبنية على Debian، بواجهات Xfce وKDE Plasma وFluxbox وأدوات MX؛ مناسبة للانتقال من Windows والأجهزة محدودة الموارد.",
+    "description_en": "Debian-based distribution with Xfce, KDE Plasma and Fluxbox and MX Tools; suitable for Windows migration and modest hardware.",
+    "license": "mixed",
+    "license_source": "https://mxlinux.org/",
+    "checked_at": "2026-11-30",
+    "icon": "/assets/software-hub/icons/mxlinux.png",
+    "source_verified": true,
+    "verification_source": "https://mxlinux.org/mx-linux-blog/page/21/",
+    "verified_url": "https://sourceforge.net/projects/mx-linux/files/Final/",
+    "verification_note": "Official project download page and SourceForge destination verified independently; Windows HTTP request to mxlinux.org returned 403.",
+    "icon_source": "https://avatars.githubusercontent.com/u/11539390?v=4",
+    "icon_sha256": "359dbe46dd05019509bb6d86b356e3b2876697f1485dbc36843a404b4fee2639",
+    "icon_source_sha256": "8b7f43ac4c151b44eb9e3380b8e9363b1ab4b9f4189d7f2f8cb1aad4d9734e22",
+    "icon_dimensions": [
+      181,
+      181
+    ],
+    "icon_kind": "official MX Linux organization avatar"
+  },
+  {
+    "id": "kubuntu",
+    "name": "Kubuntu",
+    "sections": [
+      "linux"
+    ],
+    "category": "distributions",
+    "url": "https://kubuntu.org/getkubuntu/",
+    "description_ar": "توزيعة Ubuntu بسطح مكتب KDE Plasma قابل للتخصيص وواجهة مألوفة لمستخدمي Windows.",
+    "description_en": "Ubuntu with a customizable KDE Plasma desktop and a familiar layout for Windows users.",
+    "license": "mixed",
+    "license_source": "https://kubuntu.org/",
+    "checked_at": "2026-11-30",
+    "icon": "/assets/software-hub/icons/kubuntu.png",
+    "verified_url": "https://kubuntu.org/getkubuntu/",
+    "source_verified": true,
+    "icon_source": "https://kubuntu.org/images/favicon.ico",
+    "icon_sha256": "0bf79b0115be2b4d9439896e53a96e49cc6f880ac58eca3e3314d3c26984cc5b",
+    "icon_source_sha256": "2991e6e44d6530f101d4acd7a430b9d96fb003b0f1a2462f01e5ac4f0da38e61",
+    "icon_dimensions": [
+      48,
+      48
+    ],
+    "icon_kind": "publisher website icon"
+  },
+  {
+    "id": "linuxlite",
+    "name": "Linux Lite",
+    "sections": [
+      "linux"
+    ],
+    "category": "distributions",
+    "url": "https://www.linuxliteos.com/download.php",
+    "description_ar": "توزيعة مبنية على Ubuntu بواجهة Xfce، موجهة إلى القادمين من Windows والأجهزة محدودة الموارد.",
+    "description_en": "Ubuntu-based Xfce distribution aimed at Windows newcomers and modest hardware.",
+    "license": "mixed",
+    "license_source": "https://www.linuxliteos.com/",
+    "checked_at": "2026-11-30",
+    "icon": "/assets/software-hub/icons/linuxlite.png",
+    "verified_url": "https://www.linuxliteos.com/download.php",
+    "source_verified": true,
+    "icon_source": "https://www.linuxliteos.com/images/logo.jpg",
+    "icon_sha256": "6ebbf3177208f5b03a386b70d8ce6b56b0806bb63a78bbe81cebe20e1163bd1e",
+    "icon_source_sha256": "1c73e3bb6a4faa46d79d744e574450812e6c4c7d99e656795480585887f1ba36",
+    "icon_dimensions": [
+      80,
+      80
+    ],
+    "icon_kind": "publisher website icon"
+  },
+  {
+    "id": "elementary",
+    "name": "elementary OS",
+    "sections": [
+      "linux"
+    ],
+    "category": "distributions",
+    "url": "https://elementary.io/",
+    "description_ar": "واجهة Pantheon بتصميم قريب من تجربة macOS؛ نموذج ادفع ما تريد، ويمكن اختيار مبلغ صفر للتنزيل.",
+    "description_en": "Pantheon desktop with a macOS-like experience; pay-what-you-want download, including zero.",
+    "license": "mixed",
+    "license_source": "https://elementary.io/",
+    "checked_at": "2026-11-30",
+    "icon": "/assets/software-hub/icons/elementary.png",
+    "verified_url": "https://elementary.io/",
+    "source_verified": true,
+    "icon_source": "https://elementary.io/favicon.ico",
+    "icon_sha256": "9f7be5791f087cfb0f54f36c4b42ef71ae19a9f475bc9f9250829e06bdd35212",
+    "icon_source_sha256": "2db1821d6d77424a4a26b131e4ada34b1b38f25830b41826496ae6649ffb3b73",
+    "icon_dimensions": [
+      128,
+      128
+    ],
+    "icon_kind": "publisher website icon"
+  },
+  {
+    "id": "ubuntubudgie",
+    "name": "Ubuntu Budgie",
+    "sections": [
+      "linux"
+    ],
+    "category": "distributions",
+    "url": "https://ubuntubudgie.org/downloads/",
+    "description_ar": "توزيعة Ubuntu بواجهة Budgie قابلة للتخصيص، مناسبة لمن يحب سطح مكتب أنيقًا وشريط تطبيقات.",
+    "description_en": "Ubuntu with customizable Budgie desktop, suitable for users who prefer a polished desktop and dock-like layout.",
+    "license": "mixed",
+    "license_source": "https://ubuntubudgie.org/",
+    "checked_at": "2026-11-30",
+    "icon": "/assets/software-hub/icons/ubuntubudgie.png",
+    "verified_url": "https://ubuntubudgie.org/downloads/",
+    "source_verified": true,
+    "icon_source": "https://ubuntubudgie.org/favicon.ico",
+    "icon_sha256": "32424a1ac0cb9abb84d3e6731aec907e54557c9121af35ea749cc0f879156d2c",
+    "icon_source_sha256": "fc6a7f1d37c57c61660c5afff6e5379cc22c2318eda6e607bb458f3c7eda729a",
+    "icon_dimensions": [
+      64,
+      64
+    ],
+    "icon_kind": "publisher website icon"
+  }
+]
