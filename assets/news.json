@@ -1,50 +1,216 @@
 {
   "version": 1,
-  "generated_at": "2026-11-29T19:10:50Z",
+  "generated_at": "2026-11-30T04:30:32Z",
   "articles": [
     {
-      "title": "11 Googlebook settings you may want to change after setting it up",
-      "url": "https://www.engadget.com/2326411/googlebook-settings-to-change-after-setup/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-11-29T18:45:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "11 إعدادًا من إعدادات جهاز Chromebook قد ترغب في تغييرها بعد إعداده",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
+      "title": "Apple توقف الثقة بشهادات emSign وقد تؤثر في مواقع على iPhone وMac",
+      "url": "https://3arrafni.com/tech-news/apple-emsign-certificate-distrust",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-11-30T03:31:24Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "Apple توقف الثقة بشهادات emSign وقد تؤثر في مواقع على iPhone وMac",
+      "translation_status": "original_ar"
     },
     {
-      "title": "Trump-backed crypto token takes another dive",
-      "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
+      "title": "اختراق College Board: ما الذي ينبغي لمستخدمي SAT وCSS Profile فعله الآن؟",
+      "url": "https://3arrafni.com/tech-news/college-board-data-breach-sat-css-profile",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-11-30T02:36:24Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "اختراق College Board: ما الذي ينبغي لمستخدمي SAT وCSS Profile فعله الآن؟",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Gemini Notebook يضيف صوراً ومؤقتاً وتذكيرات للبطاقات التعليمية مجاناً",
+      "url": "https://3arrafni.com/tech-news/gemini-notebook-flashcards-images-stopwatch-reminders",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-11-30T01:41:24Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "Gemini Notebook يضيف صوراً ومؤقتاً وتذكيرات للبطاقات التعليمية مجاناً",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "تحديث ColorOS 17 لهاتف OnePlus Open يصل إلى الهند وأوروبا",
+      "url": "https://3arrafni.com/tech-news/oneplus-open-coloros-17-india-europe",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-11-30T00:46:24Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "تحديث ColorOS 17 لهاتف OnePlus Open يصل إلى الهند وأوروبا",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+      "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
       "source": "techcrunch",
       "source_name": "TechCrunch",
-      "published_at": "2026-11-29T18:38:49Z",
+      "published_at": "2026-11-30T00:00:00Z",
       "category": "أخبار التقنية",
-      "title_ar": "العملة المشفرة التي يدعمها ترامب تتراجع مرة أخرى",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
+      "title_ar": null,
+      "translation_status": "unavailable"
     },
     {
-      "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
-      "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
+      "title": "Tesla تتيح تهيئة البطارية للشحن السريع يدوياً في تحديث جديد",
+      "url": "https://3arrafni.com/tesla-manual-fast-charging-preconditioning",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-11-29T23:51:24Z",
+      "category": "أخبار التقنية",
+      "title_ar": "Tesla تتيح تهيئة البطارية للشحن السريع يدوياً في تحديث جديد",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-11-29T21:54:57Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "تود هاورد يكشف تفاصيل جديدة عن The Elder Scrolls 6",
+      "url": "https://arabhardware.net/post-55260",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-11-29T21:47:23Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تود هاورد يكشف تفاصيل جديدة عن The Elder Scrolls 6",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
       "source": "theverge",
       "source_name": "The Verge",
-      "published_at": "2026-11-29T18:33:42Z",
+      "published_at": "2026-11-29T21:43:48Z",
       "category": "أخبار التقنية",
-      "title_ar": "توفر عروض أجهزة الكمبيوتر المحمولة للألعاب المبكرة في يوم الإثنين السيبراني أفضل معالج رسومات بأقل سعر",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
+      "title_ar": null,
+      "translation_status": "unavailable"
     },
     {
-      "title": "How to change the default browser on your Mac and stop any reverts",
-      "url": "https://www.engadget.com/2326408/how-to-change-default-browser-mac-stop-reverts/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-11-29T18:30:00Z",
+      "title": "مايكروسوفت تتمسك بتعريفٍ ضار يحذر منه Windows Defender!",
+      "url": "https://arabhardware.net/post-55259",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-11-29T21:31:28Z",
+      "category": "البرامج والإنترنت",
+      "title_ar": "مايكروسوفت تتمسك بتعريفٍ ضار يحذر منه Windows Defender!",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-11-29T21:29:31Z",
       "category": "أخبار التقنية",
-      "title_ar": "كيفية تغيير المتصفح الافتراضي على جهاز Mac الخاص بك وإيقاف أي عمليات إعادة",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "جهاز لمراقبة جودة الهواء يساعد في اكتشاف ذوبان كابل 12VHPWR",
+      "url": "https://arabhardware.net/post-55258",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-11-29T21:20:51Z",
+      "category": "أخبار التقنية",
+      "title_ar": "جهاز لمراقبة جودة الهواء يساعد في اكتشاف ذوبان كابل 12VHPWR",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "تسريب ضخم يهدد ملياري حساب من جيميل وفيسبوك وباي بال وغيرهم",
+      "url": "https://arabhardware.net/post-55257",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-11-29T21:12:41Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تسريب ضخم يهدد ملياري حساب من جيميل وفيسبوك وباي بال وغيرهم",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "هل يتعمد Claude Code إبطاء تطوير الذكاء الاصطناعي؟",
+      "url": "https://arabhardware.net/post-55256",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-11-29T21:02:29Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "هل يتعمد Claude Code إبطاء تطوير الذكاء الاصطناعي؟",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "رعب وادي السيليكون القادم.. اختراق الذكاء الاصطناعي للتشفير",
+      "url": "https://www.aljazeera.net/news/2026/11/30/10174546?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-11-29T20:45:05Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "رعب وادي السيليكون القادم.. اختراق الذكاء الاصطناعي للتشفير",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Asus تطرح ExpertCenter PN55 بمعالج Ryzen AI 7 450 ودعم ذاكرة حتى 96GB",
+      "url": "https://www.tech-wd.com/wd/2026/11/29/asus-%d8%aa%d8%b7%d8%b1%d8%ad-expertcenter-pn55-%d8%a8%d9%85%d8%b9%d8%a7%d9%84%d8%ac-ryzen-ai-7-450-%d9%88%d8%af%d8%b9%d9%85-%d8%b0%d8%a7%d9%83%d8%b1%d8%a9-%d8%ad%d8%aa%d9%89-96gb/",
+      "source": "techwd",
+      "source_name": "عالم التقنية",
+      "published_at": "2026-11-29T20:39:38Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "Asus تطرح ExpertCenter PN55 بمعالج Ryzen AI 7 450 ودعم ذاكرة حتى 96GB",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "ون بلس تطلق Turbo 6Xs في الصين ببطارية 7000mAh وشاشة 144Hz بنحو 290 دولار",
+      "url": "https://www.tech-wd.com/wd/2026/11/29/%d9%88%d9%86-%d8%a8%d9%84%d8%b3-%d8%aa%d8%b7%d9%84%d9%82-turbo-6xs-%d9%81%d9%8a-%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%a8%d8%a8%d8%b7%d8%a7%d8%b1%d9%8a%d8%a9-7000mah-%d9%88%d8%b4%d8%a7%d8%b4%d8%a9-144hz/",
+      "source": "techwd",
+      "source_name": "عالم التقنية",
+      "published_at": "2026-11-29T20:35:03Z",
+      "category": "أخبار التقنية",
+      "title_ar": "ون بلس تطلق Turbo 6Xs في الصين ببطارية 7000mAh وشاشة 144Hz بنحو 290 دولار",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Asus تطرح NUC 16 Pro بمعالجات Panther Lake في متجرها الأمريكي بدءاً من 559 دولار",
+      "url": "https://www.tech-wd.com/wd/2026/11/29/asus-%d8%aa%d8%b7%d8%b1%d8%ad-nuc-16-pro-%d8%a8%d9%85%d8%b9%d8%a7%d9%84%d8%ac%d8%a7%d8%aa-panther-lake-%d9%81%d9%8a-%d9%85%d8%aa%d8%ac%d8%b1%d9%87%d8%a7-%d8%a7%d9%84%d8%a3%d9%85%d8%b1%d9%8a%d9%83/",
+      "source": "techwd",
+      "source_name": "عالم التقنية",
+      "published_at": "2026-11-29T20:31:34Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "Asus تطرح NUC 16 Pro بمعالجات Panther Lake في متجرها الأمريكي بدءاً من 559 دولار",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Is the newsletter business slowing down?",
+      "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-11-29T20:20:12Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "RuneScape breached, dev says change your password ASAP",
+      "url": "https://www.theverge.com/tech/1045947/runescape-breach",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-11-29T20:02:26Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday",
+      "url": "https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-11-29T20:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
     },
     {
       "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
@@ -68,58 +234,15 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "When is it worth investing in a graphics card repair vs. buying a new one?",
-      "url": "https://www.engadget.com/2326228/graphics-card-repair-vs-new-purchase/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-11-29T18:15:00Z",
+      "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
+      "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-11-29T17:17:00Z",
       "category": "أخبار التقنية",
-      "title_ar": "متى يكون من المفيد الاستثمار في إصلاح بطاقة الرسومات مقابل شراء بطاقة جديدة؟",
+      "title_ar": "توفر عروض أجهزة الكمبيوتر المحمولة للألعاب المبكرة في يوم الإثنين السيبراني أفضل معالج رسومات بأقل سعر",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
-    },
-    {
-      "title": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
-      "url": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-11-29T18:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "تعمل سماعات QuietOn 4 المزودة بخاصية إلغاء الضوضاء بشكل جيد في البيئات الصاخبة في الهند، ولكن لديّ شكوى كبيرة واحدة",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Samsung will reportedly reveal its first humanoid robot at CES",
-      "url": "https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-11-29T17:43:03Z",
-      "category": "أخبار التقنية",
-      "title_ar": "من المفترض أن تكشف سامسونج عن أول روبوت بشري لها في معرض الإلكترونيات الاستهلاكية (CES)",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
-      "url": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-11-29T17:35:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "تُعدّ كاديلاك فيستيك صفقة جيدة وفاخرة، ولكن ربما لن يكون ذلك لفترة طويلة",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Microsoft تؤجل Windows 12 وتركز على جودة Windows 11 أولاً",
-      "url": "https://3arrafni.com/tech-news/microsoft-windows-12-delay-windows-11-quality",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-11-29T17:26:24Z",
-      "category": "البرامج والإنترنت",
-      "title_ar": "Microsoft تؤجل Windows 12 وتركز على جودة Windows 11 أولاً",
-      "translation_status": "original_ar"
     },
     {
       "title": "How GoPro built a better action camera at the exact right time",
@@ -143,119 +266,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "وزارة التربية الإماراتية تقترح 12 أداة ذكاء اصطناعي للطلاب",
-      "url": "https://3arrafni.com/tech-news/uae-ai-tools-for-students",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-11-29T16:31:24Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "وزارة التربية الإماراتية تقترح 12 أداة ذكاء اصطناعي للطلاب",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Iran reportedly used Starlink in war with US",
-      "url": "https://www.theverge.com/science/1045688/iran-starlink-war",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-11-29T16:07:29Z",
-      "category": "أخبار التقنية",
-      "title_ar": "أفادت التقارير أن إيران استخدمت ستارلينك في حربها مع الولايات المتحدة",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "تشيلي تطلب تغريم Apple 80 مليون دولار وفتح iPhone لمتاجر بديلة",
-      "url": "https://3arrafni.com/tech-news/apple-chile-app-store-case",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-11-29T15:36:24Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "تشيلي تطلب تغريم Apple 80 مليون دولار وفتح iPhone لمتاجر بديلة",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "إنفيديا وإسرائيل.. من يسيطر على مفاتيح الذكاء الاصطناعي؟",
-      "url": "https://www.aljazeera.net/video/the-observatory/2026/11/29/%d8%a5%d9%86%d9%81%d9%8a%d8%af%d9%8a%d8%a7-%d9%88%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84-%d9%85%d9%86-%d9%8a%d8%b3%d9%8a%d8%b7%d8%b1-%d8%b9%d9%84%d9%89-%d9%85%d9%81%d8%a7%d8%aa%d9%8a%d8%ad?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-11-29T15:01:46Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "إنفيديا وإسرائيل.. من يسيطر على مفاتيح الذكاء الاصطناعي؟",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "اختراق pCloud Pass يكشف عناوين بريد إلكتروني ويثير محاولات تسجيل دخول",
-      "url": "https://3arrafni.com/tech-news/pcloud-pass-hack-email-exposure-login-attempts",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-11-29T14:41:24Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "اختراق pCloud Pass يكشف عناوين بريد إلكتروني ويثير محاولات تسجيل دخول",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "شبكات. تلميذ في جبال المغرب وعناكب في حقائب السفر ومائدة زوكربيرغ بالذكاء الاصطناعي",
-      "url": "https://www.aljazeera.net/video/networks/2026/11/29/%d8%b4%d8%a8%d9%83%d8%a7%d8%aa-%d8%aa%d9%84%d9%85%d9%8a%d8%b0-%d9%81%d9%8a-%d8%ac%d8%a8%d8%a7%d9%84-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d9%88%d8%b9%d9%86%d8%a7%d9%83%d8%a8-%d9%81%d9%8a?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-11-29T14:31:44Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "شبكات. تلميذ في جبال المغرب وعناكب في حقائب السفر ومائدة زوكربيرغ بالذكاء الاصطناعي",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Want to return your iPhone Duo? Here's what you should know",
-      "url": "https://www.engadget.com/2326087/iphone-duo-return-policy-what-to-know/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-11-29T14:30:00Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "هل ترغب في إرجاع جهاز iPhone Duo الخاص بك؟ إليك ما يجب أن تعرفه",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "\"أنا أقرأ\".. عراقيون يراهنون على الكتاب الورقي في زمن الهواتف الذكية",
-      "url": "https://www.aljazeera.net/culture/2026/11/29/%d8%a3%d9%86%d8%a7-%d8%a3%d9%82%d8%b1%d8%a3-%d8%b9%d8%b1%d8%a7%d9%82%d9%8a%d9%88%d9%86-%d9%8a%d8%b1%d8%a7%d9%87%d9%86%d9%88%d9%86-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d9%83%d8%aa%d8%a7%d8%a8?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-11-29T14:08:17Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "\"أنا أقرأ\".. عراقيون يراهنون على الكتاب الورقي في زمن الهواتف الذكية",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "شركات الأمن السيبراني تحذر من مخاطر الذكاء الاصطناعي الأمنية",
-      "url": "https://arabhardware.net/post-55253",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-11-29T14:07:09Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "شركات الأمن السيبراني تحذر من مخاطر الذكاء الاصطناعي الأمنية",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "بدء التحديث العالمي لـ HyperOS 4 لهاتف Xiaomi 17 Ultra",
-      "url": "https://3arrafni.com/tech-news/hyperos-4-global-update-xiaomi-17-ultra",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-11-29T13:46:24Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "بدء التحديث العالمي لـ HyperOS 4 لهاتف Xiaomi 17 Ultra",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "The AO3 outage that threw the fanfic world into chaos",
-      "url": "https://www.theverge.com/column/1042107/ao3-outage-fanfic",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-11-29T13:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "تعطل موقع AO3 الذي ألقى بعالم الأعمال الإبداعية للمُعجبين في حالة من الفوضى",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
       "title": "AOC تطرح شاشة Q25G5SE6 بدقة QHD وتردد 360Hz بنحو 218 دولار",
       "url": "https://www.tech-wd.com/wd/2026/11/29/aoc-%d8%aa%d8%b7%d8%b1%d8%ad-%d8%b4%d8%a7%d8%b4%d8%a9-q25g5se6-%d8%a8%d8%af%d9%82%d8%a9-qhd-%d9%88%d8%aa%d8%b1%d8%af%d8%af-360hz-%d8%a8%d9%86%d8%ad%d9%88-218-%d8%af%d9%88%d9%84%d8%a7%d8%b1/",
       "source": "techwd",
@@ -276,43 +286,13 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "مشروع جماهيري مجاني يجلب تتبع الأشعة وDLSS وFSR إلى Silent Hill 3 على الحاسوب",
-      "url": "https://www.tech-wd.com/wd/2026/11/29/%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d8%ac%d9%85%d8%a7%d9%87%d9%8a%d8%b1%d9%8a-%d9%85%d8%ac%d8%a7%d9%86%d9%8a-%d9%8a%d8%ac%d9%84%d8%a8-%d8%aa%d8%aa%d8%a8%d8%b9-%d8%a7%d9%84%d8%a3%d8%b4%d8%b9%d8%a9-%d9%88dl/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-11-29T12:47:39Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "مشروع جماهيري مجاني يجلب تتبع الأشعة وDLSS وFSR إلى Silent Hill 3 على الحاسوب",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "إطلاق لابتوبات Vaio S13 وPro PG في اليابان بشاشة 13.3 إنش وذاكرة رام 32GB",
-      "url": "https://www.tech-wd.com/wd/2026/11/29/%d8%a5%d8%b7%d9%84%d8%a7%d9%82-%d9%84%d8%a7%d8%a8%d8%aa%d9%88%d8%a8%d8%a7%d8%aa-vaio-s13-%d9%88pro-pg-%d9%81%d9%8a-%d8%a7%d9%84%d9%8a%d8%a7%d8%a8%d8%a7%d9%86-%d8%a8%d8%b4%d8%a7%d8%b4%d8%a9-13-3-%d8%a5/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-11-29T12:42:52Z",
+      "title": "بيانات أقمار صناعية تُظهر مدى سرعة غرق بعض المدن منها الإسكندرية",
+      "url": "https://www.bbc.com/arabic/articles/crz6q98llq0do?at_medium=RSS&at_campaign=rss",
+      "source": "bbc",
+      "source_name": "BBC عربي",
+      "published_at": "2026-11-29T02:01:38Z",
       "category": "أخبار التقنية",
-      "title_ar": "إطلاق لابتوبات Vaio S13 وPro PG في اليابان بشاشة 13.3 إنش وذاكرة رام 32GB",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "مانيج إنجن تستعرض إمكانات الأتمتة الذكية وحوكمة الذكاء الاصطناعي والأمن المتكامل للمؤسسات في مختلف أنحاء الشرق الأوسط",
-      "url": "https://technologyarabia.com/archives/18199/%d9%85%d8%a7%d9%86%d9%8a%d8%ac-%d8%a5%d9%86%d8%ac%d9%86-%d8%aa%d8%b3%d8%aa%d8%b9%d8%b1%d8%b6-%d8%a5%d9%85%d9%83%d8%a7%d9%86%d8%a7%d8%aa-%d8%a7%d9%84%d8%a3%d8%aa%d9%85%d8%aa%d8%a9-%d8%a7%d9%84%d8%b0/",
-      "source": "technologyarabia",
-      "source_name": "مجلة التقنية العربية",
-      "published_at": "2026-11-29T12:30:34Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "مانيج إنجن تستعرض إمكانات الأتمتة الذكية وحوكمة الذكاء الاصطناعي والأمن المتكامل للمؤسسات في مختلف أنحاء الشرق الأوسط",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "مطور ينقل Counter-Strike 1.6 إلى AutoCAD بخريطة Dust 2",
-      "url": "https://www.tech-wd.com/wd/2026/11/29/%d9%85%d8%b7%d9%88%d8%b1-%d9%8a%d9%86%d9%82%d9%84-counter-strike-1-6-%d8%a5%d9%84%d9%89-autocad-%d8%a8%d8%ae%d8%b1%d9%8a%d8%b7%d8%a9-dust-2/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-11-29T11:59:17Z",
-      "category": "أخبار التقنية",
-      "title_ar": "مطور ينقل Counter-Strike 1.6 إلى AutoCAD بخريطة Dust 2",
+      "title_ar": "بيانات أقمار صناعية تُظهر مدى سرعة غرق بعض المدن منها الإسكندرية",
       "translation_status": "original_ar"
     },
     {
@@ -327,15 +307,24 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-11-28T17:46:47Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "تتهم الدعوى القضائية المضادة الجديدة من OpenAI شركة Apple بـ \"الضغط بشكل غير قانوني على البائعين\"",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
+      "title": "مؤسس بينانس ينتقد تقصير الإدارة في الأمن السيبراني قبل اختراق بقيمة 6.3 مليارات دولار",
+      "url": "https://aitnews.com/2026/11/28/%d9%85%d8%a4%d8%b3%d8%b3-%d8%a8%d9%8a%d9%86%d8%a7%d9%86%d8%b3-%d9%8a%d9%86%d8%aa%d9%82%d8%af-%d8%aa%d9%82%d8%b5%d9%8a%d8%b1-%d8%a7%d9%84%d8%a5%d8%af%d8%a7%d8%b1%d8%a9/",
+      "source": "aitnews",
+      "source_name": "البوابة التقنية",
+      "published_at": "2026-11-28T17:18:47Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "مؤسس بينانس ينتقد تقصير الإدارة في الأمن السيبراني قبل اختراق بقيمة 6.3 مليارات دولار",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "تيليجرام تحذر مستخدمي آيفون من مخاطر الاختراق وتدعوهم إلى تحديث هواتفهم",
+      "url": "https://aitnews.com/2026/11/28/%d8%aa%d9%8a%d9%84%d9%8a%d8%ac%d8%b1%d8%a7%d9%85-%d8%aa%d8%ad%d8%b0%d9%8a%d8%b1-%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-%d8%a2%d9%8a%d9%81%d9%88%d9%86/",
+      "source": "aitnews",
+      "source_name": "البوابة التقنية",
+      "published_at": "2026-11-28T16:20:35Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "تيليجرام تحذر مستخدمي آيفون من مخاطر الاختراق وتدعوهم إلى تحديث هواتفهم",
+      "translation_status": "original_ar"
     },
     {
       "title": "Volvo's big batteries: We drive its updated 2028 plug-in hybrids",
@@ -411,7 +400,7 @@
       "id": "technologyarabia",
       "name": "مجلة التقنية العربية",
       "url": "https://technologyarabia.com/",
-      "active": true
+      "active": false
     },
     {
       "id": "arrafni",
@@ -465,7 +454,7 @@
       "id": "engadget",
       "name": "Engadget",
       "url": "https://www.engadget.com/",
-      "active": true
+      "active": false
     },
     {
       "id": "unlimit",
