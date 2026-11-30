@@ -6,7 +6,30 @@ DOMAIN='https://alghad.digital'
 ITEMS=[
 ('','الرئيسية','Home','home'),('programs/','برامجنا','Our software','layers'),('software/windows/','ويندوز','Windows','monitor'),('software/linux/','لينكس','Linux','terminal'),('software/android/','أندرويد','Android','phone'),('software/security/','الأمان','Security','shield'),('software/gaming/','الجيمر','Gaming','gamepad'),('software/github/','GitHub','GitHub','github'),('software/ai/','الذكاء الاصطناعي','AI Tools','spark'),('software/courses/','الدورات المجانية','Free courses','file')]
 MORE=[('windows-office/','تحميل ويندوز وأوفيس','Windows & Office downloads','file'),('software/macos/','ماك','macOS','apple'),('software/developers/','المطورون','Developers','code'),('software/','مكتبة البرامج','Software Hub','grid'),('#downloads','التحميلات','Downloads','download'),('top-5/','TOP 5','TOP 5','news'),('news/','أخبار التقنية','Technology news','news'),('about/','من نحن','About','info'),('security/','أمان التحميلات','Download safety','shield'),('protech/','عن ProTech','About ProTech','layers'),('privacy/','الخصوصية','Privacy','shield'),('#contact','تواصل معنا','Contact','mail')]
-ICONS={'home':'⌂','layers':'▱','monitor':'▣','file':'▤','terminal':'›_','phone':'▯','shield':'◇','gamepad':'✛','github':'⌘','spark':'✦','apple':'◉','code':'〈〉','grid':'▦','download':'↓','news':'▤','info':'ⓘ','mail':'✉'}
+# Original, self-contained 24px line icons; no external font or runtime dependency.
+ICONS={
+'home':'<path d="m3 10 9-7 9 7v10H3zM9 20v-7h6v7"/>',
+'layers':'<path d="m12 3 9 5-9 5-9-5zM3 12l9 5 9-5M3 16l9 5 9-5"/>',
+'monitor':'<rect x="3" y="3" width="18" height="13" rx="2"/><path d="M8 21h8m-4-5v5M12 5v9M5 9.5h14"/>',
+'file':'<path d="M4 4h7a3 3 0 0 1 3 3v14a4 4 0 0 0-3-2H4zM20 4h-3a3 3 0 0 0-3 3m0 14a4 4 0 0 1 3-2h3V4"/>',
+'terminal':'<rect x="3" y="4" width="18" height="16" rx="3"/><path d="m7 9 4 3-4 3m6 0h4"/>',
+'phone':'<rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 5h4m-3 14h2"/>',
+'shield':'<path d="m12 3 8 3v6c0 4-3 7-8 9-5-2-8-5-8-9V6zM8 12l3 3 5-6"/>',
+'gamepad':'<path d="M7 7h10c3 0 4 3 5 8s-3 6-5 3l-2-3H9l-2 3c-2 3-6 2-5-3s2-8 5-8zM6 11v4m-2-2h4"/><circle cx="17" cy="11" r="0.7"/><circle cx="19" cy="14" r="0.7"/>',
+'github':'<path d="M8 20c-4 1-4-2-6-2m14 4v-4a4 4 0 0 0-1-3c4-.4 6-2 6-6a5 5 0 0 0-2-4c.2-1 .2-2 0-3-2 0-4 1-4 2a14 14 0 0 0-6 0C8 3 6 2 4 2c-.2 1-.2 2 0 3a5 5 0 0 0-2 4c0 4 2 5.6 6 6a4 4 0 0 0-1 3v4"/>',
+'spark':'<path d="M12 2l2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5zM20 2v5m-2.5-2.5h5"/>',
+'apple':'<rect x="3" y="3" width="18" height="14" rx="2"/><path d="M3 14h18M9 21h6m-3-4v4"/>',
+'code':'<path d="m8 6-6 6 6 6m8-12 6 6-6 6M14 4l-4 16"/>',
+'grid':'<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>',
+'download':'<path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/>',
+'news':'<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 7h10M7 11h10M7 15h4m3 0h3M7 18h10"/>',
+'info':'<circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10v.1"/>',
+'mail':'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/>',
+'search':'<circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/>',
+}
+def svg_icon(name):
+ return '<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">'+ICONS[name]+'</svg>'
+
 def esc(s):return html.escape(str(s),quote=True)
 def path(slug,en):return ('/en/' if en else '/')+slug
 def navigation(route,en):
@@ -25,7 +48,10 @@ def tiles(en):
  cards=[]
  for x in chosen:
   k=lookup.get(x[0]);n=sum(k in d['sections'] for d in catalog) if k else None
-  cards.append(f'<a class="v8-tile" href="{path(x[0],en)}"><span class="v8-tile-icon" aria-hidden="true">{esc(ICONS[x[3]])}</span><strong>{esc(x[idx])}</strong>'+ (f'<small>{n}</small>' if n is not None else '')+'</a>')
+  if x[0]=='software/courses/':
+   from build_courses import records
+   n=len(records())
+  cards.append(f'<a class="v8-tile" href="{path(x[0],en)}"><span class="v8-tile-icon" aria-hidden="true">{svg_icon(x[3])}</span><strong>{esc(x[idx])}</strong>'+ (f'<small>{n}</small>' if n is not None else '')+'</a>')
  return '<!-- V8_PORTAL_BEGIN --><div class="v8-portal"><div class="v8-portal-kicker">ALGHAD DIGITAL / TECHNOLOGY HUB</div><h2>'+('Explore the technology hub' if en else 'استكشف عالم التقنية')+'</h2><p>'+('Free software, apps and tools by platform and specialty.' if en else 'برامج وتطبيقات وأدوات مجانية حسب النظام والتخصص.')+'</p><button type="button" class="v8-search-button v8-portal-search">'+('Search software, tools and news…' if en else 'ابحث عن برنامج أو تطبيق أو خبر…')+' <span aria-hidden="true">⌕</span></button><div class="v8-tiles">'+''.join(cards)+'</div><div class="v8-portal-footer"><a href="'+path('software/',en)+'">'+('Explore all software' if en else 'استكشف مكتبة البرامج كاملة')+' ↗</a><span>'+str(len(catalog))+' '+('apps & distributions' if en else 'برنامجًا وتوزيعة')+'</span></div></div><!-- V8_PORTAL_END -->'
 def apply(s,route):
  en=route.startswith('/en/')
@@ -33,11 +59,18 @@ def apply(s,route):
  if '</header>' not in s:return s
  s=re.sub(r'(/assets/site-search\.js\?v=)[0-9.]+',r'\g<1>8.1',s)
  s=re.sub(r'<article class="hub-card" data-id="([a-z0-9-]+)"',r'<article class="hub-card" id="app-\1" data-id="\1"',s)
- asset='<!-- V8_ASSETS_BEGIN --><link rel="stylesheet" href="/assets/v8.css?v=8.2.0"><script defer src="/assets/v8.js?v=8.2.0"></script>'
+ asset='<!-- V8_ASSETS_BEGIN --><link rel="stylesheet" href="/assets/v8.css?v=8.3.0"><link rel="stylesheet" href="/assets/v8-quality.css?v=8.3.0"><script defer src="/assets/v8.js?v=8.3.0"></script>'
  if '/software/' in route and '/assets/site-search.js?' not in s:asset+='<link rel="stylesheet" href="/assets/site-search.css?v=1"><script defer src="/assets/site-search.js?v=8.1"></script>'
  asset+='<!-- V8_ASSETS_END -->'
  s=s.replace('</head>',asset+'</head>',1)
  s=s.replace('</header>',navigation(route,en)+'</header>',1)
+ icons={path(x[0],en):x[3] for x in ITEMS+MORE}
+ def hub_icon(m):
+  head,href,label,tail=m.groups()
+  label=re.sub(r'<svg\b[^>]*>.*?</svg>','',label,flags=re.S)
+  return head+svg_icon(icons.get(href,'grid'))+label+tail
+ s=re.sub(r'(<a class="hub-tile" href="([^"]+)"[^>]*>)(.*?)(</a>)',hub_icon,s,flags=re.S)
+
  if route=='/':
   a=re.search(r'<div class="hero-art"[^>]*>',s);assert a
   s=s[:a.end()]+tiles(en)+s[a.end():]
