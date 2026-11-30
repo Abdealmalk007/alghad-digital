@@ -141,14 +141,27 @@
         });
       });
     }
+    function prepareWithHub(records) {
+      return new Promise(function(resolve) {
+        function finish() {
+          var extra=window.AL_GHAD_HUB_SEARCH;
+          var language=isEn?"en":"ar";
+          resolve(prepare(records.concat(Array.isArray(extra)?extra.filter(function(r){return r.lang===language;}):[])));
+        }
+        if (Array.isArray(window.AL_GHAD_HUB_SEARCH)) {finish();return;}
+        var script=document.createElement("script");
+        script.src="/assets/software-hub/search-data.js?v=8";
+        script.async=true;script.onload=finish;script.onerror=finish;
+        document.head.append(script);
+      });
+    }
     function loadIndex() {
       if (cache) return Promise.resolve(cache);
       if (dataPromise) return dataPromise;
       dataPromise = new Promise(function (resolve,reject) {
         if (window.AL_GHAD_SITE_SEARCH && window.AL_GHAD_SITE_SEARCH.schema===1 &&
             Array.isArray(window.AL_GHAD_SITE_SEARCH.records)) {
-          cache=prepare(window.AL_GHAD_SITE_SEARCH.records);
-          resolve(cache); return;
+          prepareWithHub(window.AL_GHAD_SITE_SEARCH.records).then(function(v){cache=v;resolve(v);}); return;
         }
         var s=document.createElement("script");
         s.src="/assets/site-search-index.js?v="+new Date().toISOString().slice(0,13);
@@ -158,7 +171,7 @@
           if (!data || data.schema!==1 || !Array.isArray(data.records) || data.records.length<20) {
             reject(new Error("Invalid first-party index"));return;
           }
-          cache=prepare(data.records);resolve(cache);
+          prepareWithHub(data.records).then(function(v){cache=v;resolve(v);});
         };
         s.onerror=function () {reject(new Error("Unable to download search index"));};
         document.head.append(s);
@@ -219,7 +232,7 @@
         var href=item.url;
         if (isEn && item.kind==="news" && !href.startsWith("/en/")) href="/en"+href;
         // The published index only contains first-party paths.
-        if (!/^\/(?:[a-z0-9-]+\/)*$/i.test(href)) return;
+        if (!/^\/(?:[a-z0-9-]+\/)*$/i.test(href) && !/^\/(?:en\/)?software\/#app-[a-z0-9-]+$/i.test(href)) return;
         link.href=href;
         highlight(link,item.title,input.value);
         var description=document.createElement("p");

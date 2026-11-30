@@ -73,3 +73,6 @@ for url in urls:
    s=s.replace(anchor,block+anchor,1)
  p.write_text(s,encoding='utf8',newline='\n')
 print("V7_BUILD_PASS",len(urls))
+
+from build_v8 import main as build_v8_main
+build_v8_main()

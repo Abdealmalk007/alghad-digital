@@ -61,7 +61,7 @@ def card(d,lang):
  if d.get('latest_release') and d.get('release_url'):
   stars+=f'<p class="hub-stat"><a href="{esc(d["release_url"])}" target="_blank" rel="noopener noreferrer">{("Latest stable release" if en else "آخر إصدار مستقر")}: {esc(d["latest_release"])}</a></p>'
  fallback='' if icon else f'<small>{("Text label — official icon unavailable" if en else "رمز نصي — الأيقونة الرسمية غير متاحة")}</small>'
- return f'<article class="hub-card" data-id="{esc(d["id"])}" data-category="{esc(d["category"])}" data-sections="{esc(" ".join(d["sections"]))}" data-search="{esc(search)}"><div class="hub-card-head">{art}<div><h2 dir="auto">{name}</h2><p class="hub-category">{esc(CATS[d["category"]][i])}</p>{fallback}</div></div><p class="hub-desc">{desc}</p><p class="hub-meta">{esc(tags)}</p><p class="hub-license"><a href="{esc(d["license_source"])}" target="_blank" rel="noopener noreferrer">{esc(license_text(d,lang))}</a></p>{f"<p class=hub-note>{esc(note)}</p>" if note else ""}{stars}<div class="hub-actions"><a class="hub-primary" href="{esc(d["url"])}" target="_blank" rel="noopener noreferrer">{("Official source / download" if en else "المصدر الرسمي / التحميل")}</a>{github}</div></article>'
+ return f'<article class="hub-card" id="app-{esc(d["id"])}" data-id="{esc(d["id"])}" data-category="{esc(d["category"])}" data-sections="{esc(" ".join(d["sections"]))}" data-search="{esc(search)}"><div class="hub-card-head">{art}<div><h2 dir="auto">{name}</h2><p class="hub-category">{esc(CATS[d["category"]][i])}</p>{fallback}</div></div><p class="hub-desc">{desc}</p><p class="hub-meta">{esc(tags)}</p><p class="hub-license"><a href="{esc(d["license_source"])}" target="_blank" rel="noopener noreferrer">{esc(license_text(d,lang))}</a></p>{f"<p class=hub-note>{esc(note)}</p>" if note else ""}{stars}<div class="hub-actions"><a class="hub-primary" href="{esc(d["url"])}" target="_blank" rel="noopener noreferrer">{("Official source / download" if en else "المصدر الرسمي / التحميل")}</a>{github}</div></article>'
 def page(lang,section,items):
  en=lang=='en';i=int(en);url=route(section,lang);other=route(section,'ar' if en else 'en')
  title=SECTIONS[section][i] if section else ('Free Software Hub' if en else 'مكتبة البرامج المجانية')
@@ -90,4 +90,7 @@ def main():
    node=ET.SubElement(root,'{'+ns+'}url');ET.SubElement(node,'{'+ns+'}loc').text=DOMAIN+path
  ET.indent(root);ET.ElementTree(root).write(R/'software/sitemap.xml',encoding='utf-8',xml_declaration=True)
  print('SOFTWARE_HUB_BUILD_PASS',len(items),{k:sum(k in d['sections'] for d in items) for k in SECTIONS},'icons',sum(bool(d.get('icon')) for d in items))
-if __name__=='__main__':main()
+if __name__=='__main__':
+ main()
+ from build_v8 import main as build_v8_main
+ build_v8_main()

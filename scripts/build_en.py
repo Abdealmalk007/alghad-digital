@@ -508,8 +508,8 @@ def main()->None:
     render_top5_page()
     render_tools(tools)
     render_support()
-    created=[p for p in EN.rglob("index.html") if p != EN/"programs"/"porcelain"/"index.html"]
-    assert len(created)==len(PAGES),(len(created),created)
+    created=[p for p in EN.rglob("index.html") if p != EN/"programs"/"porcelain"/"index.html" and not p.is_relative_to(EN/"software")]
+    assert {p.relative_to(EN).as_posix() for p in created}=={x.strip("/")+"/index.html" if x!="/" else "index.html" for x in PAGES},(len(created),created)
     extend_sitemap()
     print("ENGLISH_PAGES="+str(len(created))+" ARABIC_DEFAULT=True")
 
