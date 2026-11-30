@@ -1,5 +1,7 @@
 """Offline, deterministic software hub; independent of daily news."""
 from pathlib import Path
+from catalog_platforms import enrich, ranked
+from build_courses import render as render_courses
 import json, hashlib, re, ast, html, urllib.parse, xml.etree.ElementTree as ET
 R=Path(__file__).resolve().parents[1]
 A=R/'assets/software-hub'
@@ -12,7 +14,7 @@ def write(p,s):
  p.parent.mkdir(parents=True,exist_ok=True);p.write_text(s,encoding='utf8',newline='\n')
 def route(s,lang):
  prefix='/en' if lang=='en' else ''
- return prefix+('/free-windows-tools/' if s=='windows' else '/software/'+(s+'/' if s else ''))
+ return prefix+'/software/'+(s+'/' if s else '')
 def nav(lang):
  i=int(lang=='en')
  return '<nav class="hub-legacy-nav" aria-label="'+('Software categories' if i else 'أقسام البرامج')+'">'+''.join(f'<a href="{route(s,lang)}">{esc(SECTIONS[s][i])}</a>' for s in SECTIONS)+f'<a href="{route("",lang)}">{("All software" if i else "جميع البرامج المجانية")}</a></nav>'
@@ -38,7 +40,7 @@ def load_catalog():
   assert d['url'].startswith('https://') and d['category'] in CATS and all(s in SECTIONS for s in d['sections'])
   if d.get('icon'):
    p=R/d['icon'].lstrip('/'); assert p.is_file() and hashlib.sha256(p.read_bytes()).hexdigest()==d['icon_sha256'],d['id']
- return sorted(out,key=lambda x:x['name'].casefold())
+ return sorted(enrich(out),key=lambda x:x['name'].casefold())
 def license_text(d,lang):
  l=d['license']
  if d.get('legacy_windows'):return d.get('license_en',l) if lang=='en' else l
@@ -48,7 +50,7 @@ def card(d,lang):
  en=lang=='en';i=int(en)
  name=esc(d['name']); desc=esc(d['description_'+lang]); icon=d.get('icon')
  art=f'<img src="{esc(icon)}" width="64" height="64" loading="lazy" decoding="async" alt="">' if icon else '<span class="hub-monogram" aria-hidden="true">'+esc(d['name'][:2].upper())+'</span>'
- tags=' · '.join(SECTIONS[s][i] for s in d['sections'])
+ tags=' · '.join(SECTIONS[s][i] for s in d['platforms']) or ('See publisher' if en else 'راجع الناشر')
  note=d.get('distribution_note_'+lang,'')
  if 'android' in d['sections'] and not note:note=('Check the publisher for available Android distribution channels.' if en else 'راجع الناشر لمعرفة قنوات توزيع Android المتاحة.')
  if d.get('archived'):note+=(' Archived repository; check maintenance status.' if en else ' المستودع مؤرشف؛ تحقق من حالة الصيانة.')
@@ -74,21 +76,31 @@ def page(lang,section,items):
  sections=''.join(f'<option value="{k}">{esc(v[i])}</option>' for k,v in SECTIONS.items()) if not section else ''
  categories=''.join(f'<a class="hub-tile" href="{route(k,lang)}" {"aria-current=page" if k==section else ""}><strong>{esc(v[i])}</strong></a>' for k,v in SECTIONS.items())
  disclaimer='Free does not always mean open source. Check publisher terms and installation requirements. We do not host installers. Logos identify their owners; no affiliation implied.' if en else 'المجاني لا يعني دائمًا مفتوح المصدر. راجع تراخيص الناشر ومتطلبات التشغيل. لا نستضيف ملفات التثبيت. الأيقونات للتعريف بأصحابها ولا تعني شراكة.'
+ items=ranked(items,section)
  cards=''.join(card(d,lang) for d in items)
+ if section=='linux':
+  dist=[d for d in items if d['category']=='distributions'];tools=[d for d in items if d['category']!='distributions']
+  cards=''.join(f'<section class="hub-group"><h2>{label}</h2><div class="hub-grid">{"".join(card(d,lang) for d in subset)}</div></section>' for label,subset in [(('Linux distributions' if en else 'توزيعات Linux'),dist),(('Linux apps and tools' if en else 'برامج وأدوات Linux'),tools)])
+ ranking=('GitHub stars (dated snapshot); unmeasured projects follow.' if en else 'الترتيب حسب نجوم GitHub وقت التحقق، ثم المشاريع التي لا تتوفر لها بيانات.') if section=='github' else ('Editorial popularity picks first, then available GitHub stars; not a measured download ranking.' if en else 'الأشهر بحسب الاختيار التحريري أولاً، ثم نجوم GitHub المتاحة؛ ليس ترتيبًا إحصائيًا للتنزيلات.')
+ if section=='windows':desc+=(' · The original Windows directory is preserved.' if en else ' · دليل ويندوز السابق محفوظ.')
  direction='ltr' if en else 'rtl'
  return f'''<!doctype html>
-<html lang="{lang}" dir="{direction}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101D35"><meta name="color-scheme" content="dark light"><title>{esc(title)} — {("Free Software" if en else "البرامج المجانية")} | ALGHAD DIGITAL</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{DOMAIN}{url}"><link rel="alternate" hreflang="ar" href="{DOMAIN}{route(section,"ar")}"><link rel="alternate" hreflang="en" href="{DOMAIN}{route(section,"en")}"><link rel="alternate" hreflang="x-default" href="{DOMAIN}{route(section,"ar")}"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"><link rel="icon" href="/favicon.ico"><script src="/assets/v7-theme.js"></script><link rel="stylesheet" href="/assets/fonts/plex.css?v=5.3.1"><link rel="stylesheet" href="/assets/software-hub/hub.css?v=1"><script defer src="/assets/software-hub/hub.js?v=1"></script></head><body><a class="hub-skip" href="#main">{("Skip to content" if en else "انتقل إلى المحتوى")}</a><header class="hub-header"><a class="hub-brand" href="{prefix}"><img width="42" height="42" src="/assets/brand/dawn-g.svg" alt="">ALGHAD DIGITAL</a><nav><a href="{prefix}programs/">{("ProTech" if en else "برامج ProTech")}</a><a href="{route("",lang)}">{("Software Hub" if en else "مكتبة البرامج")}</a><a href="{prefix}news/">{("News" if en else "الأخبار")}</a><a href="{other}" hreflang="{("ar" if en else "en")}">{("العربية" if en else "EN")}</a><button type="button" id="hub-theme">{("Theme" if en else "المظهر")}</button></nav></header><main id="main" class="hub-shell"><div class="hub-hero"><a href="{route("",lang)}">{("Software Hub" if en else "مكتبة البرامج المجانية")}</a><h1>{esc(title)}</h1><p>{esc(desc)}</p></div><nav class="hub-sections" aria-label="{("Software sections" if en else "أقسام البرامج")}">{categories}</nav><div class="hub-toolbar"><label>{("Search software" if en else "ابحث عن برنامج")}<input id="hub-search" type="search" placeholder="{("Name, description or specialty" if en else "الاسم أو الوصف أو التخصص")}"></label><label>{("Specialty" if en else "التخصص")}<select id="hub-category"><option value="">{("All specialties" if en else "كل التخصصات")}</option>{options}</select></label>{f'<label>{("Section" if en else "القسم")}<select id="hub-section"><option value="">{("All sections" if en else "جميع الأقسام")}</option>{sections}</select></label>' if sections else ''}<button id="hub-clear" type="button">{("Clear" if en else "مسح البحث")}</button><p id="hub-count" aria-live="polite">{len(items)} / {len(items)}</p></div><noscript><p>{("All cards are visible; search requires JavaScript." if en else "جميع البطاقات ظاهرة؛ البحث يحتاج JavaScript.")}</p></noscript><p id="hub-empty" hidden>{("No matching software" if en else "لا توجد نتائج مطابقة")}</p><div class="hub-grid">{cards}</div><p class="hub-disclaimer">{esc(disclaimer)}</p></main><footer class="hub-shell"><a href="{prefix}privacy/">{("Privacy" if en else "الخصوصية")}</a> · <a href="{prefix}">{("Home" if en else "الرئيسية")}</a> · ALGHAD DIGITAL</footer></body></html>'''
+<html lang="{lang}" dir="{direction}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101D35"><meta name="color-scheme" content="dark light"><title>{esc(title)} — {("Free Software" if en else "البرامج المجانية")} | ALGHAD DIGITAL</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{DOMAIN}{url}"><link rel="alternate" hreflang="ar" href="{DOMAIN}{route(section,"ar")}"><link rel="alternate" hreflang="en" href="{DOMAIN}{route(section,"en")}"><link rel="alternate" hreflang="x-default" href="{DOMAIN}{route(section,"ar")}"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"><link rel="icon" href="/favicon.ico"><script src="/assets/v7-theme.js"></script><link rel="stylesheet" href="/assets/fonts/plex.css?v=5.3.1"><link rel="stylesheet" href="/assets/software-hub/hub.css?v=2"><script defer src="/assets/software-hub/hub.js?v=2"></script></head><body><a class="hub-skip" href="#main">{("Skip to content" if en else "انتقل إلى المحتوى")}</a><header class="hub-header"><a class="hub-brand" href="{prefix}"><img width="42" height="42" src="/assets/brand/dawn-g.svg" alt="">ALGHAD DIGITAL</a><nav><a href="{prefix}programs/">{("ProTech" if en else "برامج ProTech")}</a><a href="{route("",lang)}">{("Software Hub" if en else "مكتبة البرامج")}</a><a href="{prefix}news/">{("News" if en else "الأخبار")}</a><a href="{other}" hreflang="{("ar" if en else "en")}">{("العربية" if en else "EN")}</a><button type="button" id="hub-theme">{("Theme" if en else "المظهر")}</button></nav></header><main id="main" class="hub-shell"><div class="hub-hero"><a href="{route("",lang)}">{("Software Hub" if en else "مكتبة البرامج المجانية")}</a><h1>{esc(title)}</h1><p>{esc(desc)}</p></div><nav class="hub-sections" aria-label="{("Software sections" if en else "أقسام البرامج")}">{categories}<a class="hub-tile" href="{prefix}software/courses/"><strong>{("Free courses" if en else "الدورات المجانية")}</strong></a></nav><p class="hub-ranking">{esc(ranking)}</p>{f'<p><a href="{prefix}free-windows-tools/">{("Original Windows directory" if en else "دليل ويندوز السابق")}</a></p>' if section=="windows" else ""}<div class="hub-toolbar"><label>{("Search software" if en else "ابحث عن برنامج")}<input id="hub-search" type="search" placeholder="{("Name, description or specialty" if en else "الاسم أو الوصف أو التخصص")}"></label><label>{("Specialty" if en else "التخصص")}<select id="hub-category"><option value="">{("All specialties" if en else "كل التخصصات")}</option>{options}</select></label>{f'<label>{("Section" if en else "القسم")}<select id="hub-section"><option value="">{("All sections" if en else "جميع الأقسام")}</option>{sections}</select></label>' if sections else ''}<button id="hub-clear" type="button">{("Clear" if en else "مسح البحث")}</button><p id="hub-count" aria-live="polite">{len(items)} / {len(items)}</p></div><noscript><p>{("All cards are visible; search requires JavaScript." if en else "جميع البطاقات ظاهرة؛ البحث يحتاج JavaScript.")}</p></noscript><p id="hub-empty" hidden>{("No matching software" if en else "لا توجد نتائج مطابقة")}</p>{cards if section=="linux" else f'<div class="hub-grid">{cards}</div>'}<p class="hub-disclaimer">{esc(disclaimer)}</p></main><footer class="hub-shell"><a href="{prefix}privacy/">{("Privacy" if en else "الخصوصية")}</a> · <a href="{prefix}">{("Home" if en else "الرئيسية")}</a> · ALGHAD DIGITAL</footer></body></html>'''
 def main():
  items=load_catalog()
  write(A/'catalog.json',json.dumps({'version':1,'items':items},ensure_ascii=False,indent=2)+'\n')
  ns='http://www.sitemaps.org/schemas/sitemap/0.9';ET.register_namespace('',ns);root=ET.Element('{'+ns+'}urlset')
  for lang in ('ar','en'):
-  for s in ['']+[k for k in SECTIONS if k!='windows']:
+  for s in ['']+list(SECTIONS):
    subset=[d for d in items if not s or s in d['sections']]
    path=route(s,lang)
    write(R/path.strip('/')/'index.html',page(lang,s,subset))
    node=ET.SubElement(root,'{'+ns+'}url');ET.SubElement(node,'{'+ns+'}loc').text=DOMAIN+path
- ET.indent(root);ET.ElementTree(root).write(R/'software/sitemap.xml',encoding='utf-8',xml_declaration=True)
+  cp=route('courses',lang)
+  write(R/cp.strip('/')/'index.html',render_courses(lang))
+  node=ET.SubElement(root,'{'+ns+'}url');ET.SubElement(node,'{'+ns+'}loc').text=DOMAIN+cp
+ ET.indent(root)
+ write(R/'software/sitemap.xml',ET.tostring(root,encoding='unicode',xml_declaration=True)+'\n')
  print('SOFTWARE_HUB_BUILD_PASS',len(items),{k:sum(k in d['sections'] for d in items) for k in SECTIONS},'icons',sum(bool(d.get('icon')) for d in items))
 if __name__=='__main__':
  main()

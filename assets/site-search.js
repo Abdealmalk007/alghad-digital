@@ -150,7 +150,7 @@
         }
         if (Array.isArray(window.AL_GHAD_HUB_SEARCH)) {finish();return;}
         var script=document.createElement("script");
-        script.src="/assets/software-hub/search-data.js?v=8";
+        script.src="/assets/software-hub/search-data.js?v=8.1";
         script.async=true;script.onload=finish;script.onerror=finish;
         document.head.append(script);
       });
@@ -232,7 +232,7 @@
         var href=item.url;
         if (isEn && item.kind==="news" && !href.startsWith("/en/")) href="/en"+href;
         // The published index only contains first-party paths.
-        if (!/^\/(?:[a-z0-9-]+\/)*$/i.test(href) && !/^\/(?:en\/)?software\/#app-[a-z0-9-]+$/i.test(href)) return;
+        if (!/^\/(?:[a-z0-9-]+\/)*$/i.test(href) && !/^\/(?:en\/)?software\/#app-[a-z0-9-]+$/i.test(href) && !/^\/(?:en\/)?software\/courses\/#course-[a-z0-9-]+$/i.test(href)) return;
         link.href=href;
         highlight(link,item.title,input.value);
         var description=document.createElement("p");

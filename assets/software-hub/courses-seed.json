@@ -1,0 +1,242 @@
+[
+  [
+    "cs50ai",
+    "ai",
+    "Harvard CS50 — AI with Python",
+    "Harvard University",
+    "https://cs50.harvard.edu/ai/",
+    "الذكاء الاصطناعي والخوارزميات والتعلم الآلي باستخدام Python.",
+    "AI algorithms and machine learning with Python.",
+    "intermediate"
+  ],
+  [
+    "googleml",
+    "ai",
+    "Machine Learning Crash Course",
+    "Google Developers",
+    "https://developers.google.com/machine-learning/crash-course",
+    "أساسيات التعلم الآلي والتمارين العملية.",
+    "Machine learning fundamentals and practical exercises.",
+    "beginner"
+  ],
+  [
+    "msai",
+    "ai",
+    "AI Concepts",
+    "Microsoft Learn",
+    "https://learn.microsoft.com/en-us/training/paths/ai-concepts/",
+    "مفاهيم الذكاء الاصطناعي التوليدي والنماذج والوكلاء.",
+    "Generative AI, models and agents.",
+    "beginner"
+  ],
+  [
+    "hfllm",
+    "ai",
+    "LLM Course",
+    "Hugging Face",
+    "https://huggingface.co/learn/llm-course/chapter1/1",
+    "تعلم النماذج اللغوية ومعالجة اللغة الطبيعية.",
+    "Learn language models and natural language processing.",
+    "intermediate"
+  ],
+  [
+    "hfagents",
+    "ai",
+    "AI Agents Course",
+    "Hugging Face",
+    "https://huggingface.co/learn/agents-course/unit0/introduction",
+    "بناء وكلاء الذكاء الاصطناعي باستخدام أدوات مفتوحة.",
+    "Build AI agents with open tools.",
+    "intermediate"
+  ],
+  [
+    "hfmcp",
+    "ai",
+    "MCP Course",
+    "Hugging Face",
+    "https://huggingface.co/learn/mcp-course/en/unit0/introduction",
+    "تعلم بروتوكول MCP وربط الأدوات بالنماذج.",
+    "Learn MCP and connect tools to models.",
+    "intermediate"
+  ],
+  [
+    "cs50x",
+    "programming",
+    "CS50x",
+    "Harvard University",
+    "https://cs50.harvard.edu/x/",
+    "أساسيات علوم الحاسب والبرمجة وهياكل البيانات.",
+    "Computer science, programming and data structures.",
+    "beginner"
+  ],
+  [
+    "cs50python",
+    "programming",
+    "CS50 Python",
+    "Harvard University",
+    "https://cs50.harvard.edu/python/",
+    "تعلم Python من الأساسيات إلى الاختبارات.",
+    "Python fundamentals through testing.",
+    "beginner"
+  ],
+  [
+    "fcc",
+    "web",
+    "freeCodeCamp",
+    "freeCodeCamp",
+    "https://www.freecodecamp.org/learn/",
+    "مسارات عملية للويب والبرمجة.",
+    "Practical web and programming learning paths.",
+    "beginner"
+  ],
+  [
+    "mdn",
+    "web",
+    "Learn Web Development",
+    "Mozilla MDN",
+    "https://developer.mozilla.org/en-US/docs/Learn_web_development",
+    "HTML وCSS وJavaScript ومعايير الويب.",
+    "HTML, CSS, JavaScript and web standards.",
+    "beginner"
+  ],
+  [
+    "androidcompose",
+    "mobile",
+    "Android Basics with Compose",
+    "Google Android Developers",
+    "https://developer.android.com/courses/android-basics-compose/course",
+    "تطوير Android باستخدام Kotlin وJetpack Compose.",
+    "Android development with Kotlin and Jetpack Compose.",
+    "beginner"
+  ],
+  [
+    "linux101",
+    "linux",
+    "Introduction to Linux (LFS101)",
+    "Linux Foundation",
+    "https://training.linuxfoundation.org/training/introduction-to-linux/",
+    "التعرف على Linux وسطر الأوامر وإدارة النظام.",
+    "Linux fundamentals, terminal and system administration.",
+    "beginner"
+  ],
+  [
+    "githubskills",
+    "devops",
+    "GitHub Skills",
+    "GitHub",
+    "https://skills.github.com/",
+    "تمارين تفاعلية في Git وGitHub وسير العمل.",
+    "Interactive Git, GitHub and workflow exercises.",
+    "beginner"
+  ],
+  [
+    "azure",
+    "cloud",
+    "Azure — Cloud Concepts",
+    "Microsoft Learn",
+    "https://learn.microsoft.com/en-us/training/paths/microsoft-azure-fundamentals-describe-cloud-concepts/",
+    "مفاهيم الحوسبة السحابية ونماذج الخدمات.",
+    "Cloud computing and service models.",
+    "beginner"
+  ],
+  [
+    "cs50sql",
+    "data",
+    "CS50 SQL",
+    "Harvard University",
+    "https://cs50.harvard.edu/sql/",
+    "قواعد البيانات والاستعلامات وتصميم الجداول.",
+    "Databases, queries and schema design.",
+    "beginner"
+  ],
+  [
+    "powerbi",
+    "data",
+    "Get started with Microsoft data analytics",
+    "Microsoft Learn",
+    "https://learn.microsoft.com/en-us/training/paths/data-analytics-microsoft/",
+    "مقدمة لتحليل البيانات باستخدام Power BI.",
+    "Introduction to data analytics using Power BI.",
+    "beginner"
+  ],
+  [
+    "websecurity",
+    "security",
+    "Web Security Academy",
+    "PortSwigger",
+    "https://portswigger.net/web-security/",
+    "دروس ومختبرات أمن تطبيقات الويب في بيئة مصرح بها.",
+    "Web security lessons and authorized labs.",
+    "intermediate"
+  ],
+  [
+    "ibm",
+    "security",
+    "IBM SkillsBuild — Learning Catalog",
+    "IBM",
+    "https://skillsbuild.org/learning-catalog",
+    "مسارات مجانية في الأمن السيبراني والبيانات والذكاء الاصطناعي.",
+    "Free cybersecurity, data and AI learning paths.",
+    "beginner"
+  ],
+  [
+    "cisconetwork",
+    "network",
+    "Networking Basics",
+    "Cisco Networking Academy",
+    "https://www.netacad.com/courses/networking-basics",
+    "أساسيات الشبكات والعناوين والتوجيه.",
+    "Networking fundamentals, addressing and routing.",
+    "beginner"
+  ],
+  [
+    "ciscocyber",
+    "security",
+    "Introduction to Cybersecurity",
+    "Cisco Networking Academy",
+    "https://www.netacad.com/courses/introduction-to-cybersecurity",
+    "مفاهيم الأمن السيبراني والحماية الرقمية.",
+    "Cybersecurity and digital protection fundamentals.",
+    "beginner"
+  ],
+  [
+    "devops",
+    "devops",
+    "Introduction to DevOps",
+    "Microsoft Learn",
+    "https://learn.microsoft.com/en-us/training/modules/introduction-to-devops/",
+    "أساسيات DevOps والتكامل المستمر وإدارة المصدر.",
+    "DevOps, continuous integration and version control.",
+    "beginner"
+  ],
+  [
+    "godot",
+    "games",
+    "Your First 2D Game",
+    "Godot Engine",
+    "https://docs.godotengine.org/en/stable/getting_started/first_2d_game/index.html",
+    "دليل عملي لبناء لعبة ثنائية الأبعاد.",
+    "Practical tutorial to build a 2D game.",
+    "beginner"
+  ],
+  [
+    "blender",
+    "design",
+    "Blender Fundamentals 4.5 LTS",
+    "Blender Studio",
+    "https://studio.blender.org/training/blender-fundamentals-45-lts/",
+    "أساسيات Blender والنمذجة ثلاثية الأبعاد.",
+    "Blender and 3D modeling fundamentals.",
+    "beginner"
+  ],
+  [
+    "accessibility",
+    "design",
+    "Accessibility Fundamentals",
+    "Microsoft Learn",
+    "https://learn.microsoft.com/en-us/training/paths/accessibility-fundamental/",
+    "تصميم تجارب رقمية قابلة للوصول.",
+    "Design accessible digital experiences.",
+    "beginner"
+  ]
+]

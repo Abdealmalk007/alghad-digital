@@ -12,7 +12,7 @@ const sitemap=read("sitemap.xml");
 const paths=Array.from(sitemap.matchAll(/<loc>https:\/\/alghad\.digital(\/[^<]*)<\/loc>/g),m=>m[1]);
 assert.equal(paths.length,50,"All canonical pages remain in sitemap");
 assert.equal(new Set(paths).size,50);
-const scriptSrc="/assets/site-search.js?v=1";
+const scriptSrc="/assets/site-search.js?v=8.1";
 const stylesheet="/assets/site-search.css?v=1";
 for(const route of paths){
   const name=route.replace(/^\//,"")+"index.html";

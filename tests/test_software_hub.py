@@ -29,9 +29,9 @@ class Page(HTMLParser):
   if t=='h1':self.h1+=1
   if t=='title':self.title+=1
 pages=ET.parse(R/'software/sitemap.xml').findall('.//{http://www.sitemaps.org/schemas/sitemap/0.9}loc')
-assert len(pages)==18
+assert len(pages)==22
 for lang in ('ar','en'):
- for s in ['']+[k for k in hub.SECTIONS if k!='windows']:
+ for s in ['']+list(hub.SECTIONS):
   route=hub.route(s,lang);p=R/route.strip('/')/'index.html';q=Page();q.feed(p.read_text(encoding='utf8'))
   expected={x['id'] for x in items if not s or s in x['sections']}
   assert set(q.ids)==expected and len(q.ids)==len(expected),(route,len(q.ids))

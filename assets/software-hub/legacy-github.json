@@ -1,0 +1,98 @@
+{
+  "7zip": {
+    "repo": "ip7z/7zip",
+    "repo_url": "https://github.com/ip7z/7zip",
+    "stars": 4642,
+    "checked_at": "2026-11-30"
+  },
+  "audacity": {
+    "repo": "audacity/audacity",
+    "repo_url": "https://github.com/audacity/audacity",
+    "stars": 19219,
+    "checked_at": "2026-11-30"
+  },
+  "bleachbit": {
+    "repo": "bleachbit/bleachbit",
+    "repo_url": "https://github.com/bleachbit/bleachbit",
+    "stars": 7646,
+    "checked_at": "2026-11-30"
+  },
+  "concat": {
+    "repo": "jub0t/Concat",
+    "repo_url": "https://github.com/jub0t/Concat",
+    "stars": 23459,
+    "checked_at": "2026-11-30"
+  },
+  "fileconverter": {
+    "repo": "Tichau/FileConverter",
+    "repo_url": "https://github.com/Tichau/FileConverter",
+    "stars": 15827,
+    "checked_at": "2026-11-30"
+  },
+  "handbrake": {
+    "repo": "HandBrake/HandBrake",
+    "repo_url": "https://github.com/HandBrake/HandBrake",
+    "stars": 25184,
+    "checked_at": "2026-11-30"
+  },
+  "keepassxc": {
+    "repo": "keepassxreboot/keepassxc",
+    "repo_url": "https://github.com/keepassxreboot/keepassxc",
+    "stars": 30284,
+    "checked_at": "2026-11-30"
+  },
+  "localsend": {
+    "repo": "localsend/localsend",
+    "repo_url": "https://github.com/localsend/localsend",
+    "stars": 101546,
+    "checked_at": "2026-11-30"
+  },
+  "losslesscut": {
+    "repo": "mifi/lossless-cut",
+    "repo_url": "https://github.com/mifi/lossless-cut",
+    "stars": 46546,
+    "checked_at": "2026-11-30"
+  },
+  "obs": {
+    "repo": "obsproject/obs-studio",
+    "repo_url": "https://github.com/obsproject/obs-studio",
+    "stars": 80274,
+    "checked_at": "2026-11-30"
+  },
+  "powertoys": {
+    "repo": "microsoft/PowerToys",
+    "repo_url": "https://github.com/microsoft/PowerToys",
+    "stars": 141566,
+    "checked_at": "2026-11-30"
+  },
+  "rufus": {
+    "repo": "pbatard/rufus",
+    "repo_url": "https://github.com/pbatard/rufus",
+    "stars": 38550,
+    "checked_at": "2026-11-30"
+  },
+  "sharex": {
+    "repo": "ShareX/ShareX",
+    "repo_url": "https://github.com/ShareX/ShareX",
+    "stars": 41521,
+    "checked_at": "2026-11-30"
+  },
+  "sumatrapdf": {
+    "repo": "sumatrapdfreader/sumatrapdf",
+    "repo_url": "https://github.com/sumatrapdfreader/sumatrapdf",
+    "stars": 18097,
+    "checked_at": "2026-11-30"
+  },
+  "ventoy": {
+    "repo": "ventoy/Ventoy",
+    "repo_url": "https://github.com/ventoy/Ventoy",
+    "stars": 81249,
+    "checked_at": "2026-11-30"
+  },
+  "crystaldiskinfo": {
+    "repo": "hiyohiyo/CrystalDiskInfo",
+    "repo_url": "https://github.com/hiyohiyo/CrystalDiskInfo",
+    "stars": 3528,
+    "checked_at": "2026-11-30"
+  }
+}

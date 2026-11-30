@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://alghad.digital"
 ASSETS = ROOT / "assets"
 STYLE_TAG = '<link rel="stylesheet" href="/assets/site-search.css?v=1">'
-SCRIPT_TAG = '<script defer src="/assets/site-search.js?v=1"></script>'
+SCRIPT_TAG = '<script defer src="/assets/site-search.js?v=8.1"></script>'
 NS = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
 
 

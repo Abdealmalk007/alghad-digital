@@ -4,6 +4,9 @@
     <loc>https://alghad.digital/software/</loc>
   </url>
   <url>
+    <loc>https://alghad.digital/software/windows/</loc>
+  </url>
+  <url>
     <loc>https://alghad.digital/software/android/</loc>
   </url>
   <url>
@@ -28,7 +31,13 @@
     <loc>https://alghad.digital/software/developers/</loc>
   </url>
   <url>
+    <loc>https://alghad.digital/software/courses/</loc>
+  </url>
+  <url>
     <loc>https://alghad.digital/en/software/</loc>
+  </url>
+  <url>
+    <loc>https://alghad.digital/en/software/windows/</loc>
   </url>
   <url>
     <loc>https://alghad.digital/en/software/android/</loc>
@@ -53,5 +62,8 @@
   </url>
   <url>
     <loc>https://alghad.digital/en/software/developers/</loc>
+  </url>
+  <url>
+    <loc>https://alghad.digital/en/software/courses/</loc>
   </url>
 </urlset>

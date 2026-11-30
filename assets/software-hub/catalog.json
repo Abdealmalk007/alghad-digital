@@ -6,12 +6,14 @@
       "name": "7-Zip",
       "sections": [
         "windows",
-        "linux"
+        "linux",
+        "macos",
+        "github"
       ],
       "category": "files",
       "url": "https://www.7-zip.org/",
-      "description_ar": "أداة خفيفة لضغط الملفات وفك ضغطها، تدعم 7z وZIP واستخراج RAR وتشفير الأرشيفات.",
-      "description_en": "Lightweight file archiver supporting 7z, ZIP, RAR extraction and archive encryption.",
+      "description_ar": "أداة خفيفة لضغط الملفات وفك ضغطها، تدعم 7z وZIP واستخراج RAR وتشفير الأرشيفات. إصدار Linux وmacOS يعمل عبر سطر الأوامر.",
+      "description_en": "Lightweight file archiver supporting 7z, ZIP, RAR extraction and archive encryption. Linux and macOS editions use the command line.",
       "license": "مفتوح المصدر",
       "license_en": "Open source",
       "license_source": "https://www.7-zip.org/",
@@ -20,7 +22,15 @@
       "icon_source": "https://raw.githubusercontent.com/ip7z/7zip/d3296e39e1f1f92c7b41c0c3848e65640428d42d/CPP/7zip/UI/FileManager/7zipLogo.ico",
       "icon_sha256": "2457d98e8baf0f34c131b6ebc363dbf6fd74d6c14b44ad7028eb00c7fc37288b",
       "checked_at": "2026-11-30",
-      "legacy_windows": true
+      "legacy_windows": true,
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "repo": "ip7z/7zip",
+      "repo_url": "https://github.com/ip7z/7zip",
+      "stars": 4642
     },
     {
       "id": "adaway",
@@ -56,7 +66,10 @@
       "distribution_note_en": "Official distribution outside Google Play; check the available channel for your device.",
       "latest_release": "v6.1.4",
       "release_url": "https://github.com/AdAway/AdAway/releases/tag/v6.1.4",
-      "release_published_at": "2024-10-27T14:19:54Z"
+      "release_published_at": "2024-10-27T14:19:54Z",
+      "platforms": [
+        "android"
+      ]
     },
     {
       "id": "appmanager",
@@ -92,7 +105,10 @@
       "distribution_note_en": "Official distribution outside Google Play; check the available channel for your device.",
       "latest_release": "v4.1.1",
       "release_url": "https://github.com/MuntashirAkon/AppManager/releases/tag/v4.1.1",
-      "release_published_at": "2026-09-04T11:52:33Z"
+      "release_published_at": "2026-09-04T11:52:33Z",
+      "platforms": [
+        "android"
+      ]
     },
     {
       "id": "arch",
@@ -117,7 +133,10 @@
         31,
         32
       ],
-      "source_verified": true
+      "source_verified": true,
+      "platforms": [
+        "linux"
+      ]
     },
     {
       "id": "audacity",
@@ -125,7 +144,8 @@
       "sections": [
         "windows",
         "linux",
-        "macos"
+        "macos",
+        "github"
       ],
       "category": "media",
       "url": "https://www.audacityteam.org/",
@@ -139,7 +159,15 @@
       "icon_source": "https://raw.githubusercontent.com/audacity/audacity/dfe592804d5effb02d34e099caf8eec609947f88/au3/win/audacity.ico",
       "icon_sha256": "749d70197605131f7f0d28b74cdcad9d5a76fff6c61bc3050711b1a991e19cb5",
       "checked_at": "2026-11-30",
-      "legacy_windows": true
+      "legacy_windows": true,
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "repo": "audacity/audacity",
+      "repo_url": "https://github.com/audacity/audacity",
+      "stars": 19219
     },
     {
       "id": "aurora",
@@ -166,7 +194,10 @@
       ],
       "source_verified": true,
       "distribution_note_ar": "يتوفر مصدر رسمي خارج Google Play؛ تحقق من قناة التوزيع المتاحة لجهازك.",
-      "distribution_note_en": "Official distribution outside Google Play; check the available channel for your device."
+      "distribution_note_en": "Official distribution outside Google Play; check the available channel for your device.",
+      "platforms": [
+        "android"
+      ]
     },
     {
       "id": "bazzite",
@@ -200,16 +231,20 @@
       "source_verified": true,
       "latest_release": "45.20261125",
       "release_url": "https://github.com/ublue-os/bazzite/releases/tag/45.20261125",
-      "release_published_at": "2026-11-25T16:22:47Z"
+      "release_published_at": "2026-11-25T16:22:47Z",
+      "platforms": [
+        "linux"
+      ]
     },
     {
       "id": "bitwarden",
       "name": "Bitwarden",
       "sections": [
-        "security",
+        "windows",
+        "linux",
         "android",
         "macos",
-        "linux",
+        "security",
         "github"
       ],
       "category": "security",
@@ -238,7 +273,13 @@
       "distribution_note_en": "See the official website for the Android edition and available distribution channels.",
       "latest_release": "cli-v2026.11.1",
       "release_url": "https://github.com/bitwarden/clients/releases/tag/cli-v2026.11.1",
-      "release_published_at": "2026-11-24T18:06:24Z"
+      "release_published_at": "2026-11-24T18:06:24Z",
+      "platforms": [
+        "windows",
+        "linux",
+        "android",
+        "macos"
+      ]
     },
     {
       "id": "bleachbit",
@@ -246,7 +287,8 @@
       "sections": [
         "windows",
         "linux",
-        "security"
+        "security",
+        "github"
       ],
       "category": "maintenance",
       "url": "https://www.bleachbit.org/",
@@ -260,7 +302,14 @@
       "icon_source": "https://raw.githubusercontent.com/bleachbit/bleachbit/f342498d5876b4d1c2340951d9bf3694834fbe21/windows/bleachbit.ico",
       "icon_sha256": "a89c82ad89936d27b11fefb3e9219686e5dbd196f183eed472120341ebc76dfb",
       "checked_at": "2026-11-30",
-      "legacy_windows": true
+      "legacy_windows": true,
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "repo": "bleachbit/bleachbit",
+      "repo_url": "https://github.com/bleachbit/bleachbit",
+      "stars": 7646
     },
     {
       "id": "bottles",
@@ -294,7 +343,10 @@
       "source_verified": true,
       "latest_release": "67.7",
       "release_url": "https://github.com/bottlesdevs/Bottles/releases/tag/67.7",
-      "release_published_at": "2026-11-17T15:58:38Z"
+      "release_published_at": "2026-11-17T15:58:38Z",
+      "platforms": [
+        "linux"
+      ]
     },
     {
       "id": "breezyweather",
@@ -329,16 +381,20 @@
       "distribution_note_en": "Official distribution outside Google Play; check the available channel for your device.",
       "latest_release": "v6.2.2",
       "release_url": "https://github.com/breezy-weather/breezy-weather/releases/tag/v6.2.2",
-      "release_published_at": "2026-08-23T08:24:42Z"
+      "release_published_at": "2026-08-23T08:24:42Z",
+      "platforms": [
+        "android"
+      ]
     },
     {
       "id": "bruno",
       "name": "Bruno",
       "sections": [
-        "github",
-        "developers",
+        "windows",
         "linux",
-        "macos"
+        "macos",
+        "github",
+        "developers"
       ],
       "category": "development",
       "url": "https://www.usebruno.com/",
@@ -364,7 +420,12 @@
       "source_verified": true,
       "latest_release": "v4.4.0",
       "release_url": "https://github.com/usebruno/bruno/releases/tag/v4.4.0",
-      "release_published_at": "2026-11-24T17:37:49Z"
+      "release_published_at": "2026-11-24T17:37:49Z",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ]
     },
     {
       "id": "btop",
@@ -399,12 +460,17 @@
       "source_verified": true,
       "latest_release": "v1.4.8",
       "release_url": "https://github.com/aristocratos/btop/releases/tag/v1.4.8",
-      "release_published_at": "2026-10-25T08:02:10Z"
+      "release_published_at": "2026-10-25T08:02:10Z",
+      "platforms": [
+        "linux",
+        "macos"
+      ]
     },
     {
       "id": "capframex",
       "name": "CapFrameX",
       "sections": [
+        "windows",
         "gaming",
         "github"
       ],
@@ -432,7 +498,10 @@
       "source_verified": true,
       "latest_release": "v1.9.2",
       "release_url": "https://github.com/CXWorld/CapFrameX/releases/tag/v1.9.2",
-      "release_published_at": "2026-11-11T19:37:19Z"
+      "release_published_at": "2026-11-11T19:37:19Z",
+      "platforms": [
+        "windows"
+      ]
     },
     {
       "id": "concat",
@@ -453,13 +522,20 @@
       "icon_source": "https://raw.githubusercontent.com/jub0t/Concat/076c97763e7cf2101e58653ad4831d45dfcc8d29/assets/icons/concat_logo_256.png",
       "icon_sha256": "60bc3defd6ac19f0968f780841e365389d3810865f7dd909099d5f108074e16c",
       "checked_at": "2026-11-30",
-      "legacy_windows": true
+      "legacy_windows": true,
+      "platforms": [
+        "windows"
+      ],
+      "repo": "jub0t/Concat",
+      "repo_url": "https://github.com/jub0t/Concat",
+      "stars": 23459
     },
     {
       "id": "crystaldiskinfo",
       "name": "CrystalDiskInfo",
       "sections": [
-        "windows"
+        "windows",
+        "github"
       ],
       "category": "maintenance",
       "url": "https://crystalmark.info/en/software/crystaldiskinfo/",
@@ -473,7 +549,13 @@
       "icon_source": "https://raw.githubusercontent.com/hiyohiyo/CrystalDiskInfo/cabe686f0b09a8d0a777a24b410c0041630010ad/resA/DiskInfo.ico",
       "icon_sha256": "e4f5973824ee26bde051a974c40b1596eabb80258a2c112aa83a7763449911df",
       "checked_at": "2026-11-30",
-      "legacy_windows": true
+      "legacy_windows": true,
+      "platforms": [
+        "windows"
+      ],
+      "repo": "hiyohiyo/CrystalDiskInfo",
+      "repo_url": "https://github.com/hiyohiyo/CrystalDiskInfo",
+      "stars": 3528
     },
     {
       "id": "debian",
@@ -498,16 +580,20 @@
         32,
         32
       ],
-      "source_verified": true
+      "source_verified": true,
+      "platforms": [
+        "linux"
+      ]
     },
     {
       "id": "devtoys",
       "name": "DevToys",
       "sections": [
-        "github",
-        "developers",
+        "windows",
         "linux",
-        "macos"
+        "macos",
+        "github",
+        "developers"
       ],
       "category": "development",
       "url": "https://devtoys.app/",
@@ -533,7 +619,12 @@
       "source_verified": true,
       "latest_release": "v1.0.13.0",
       "release_url": "https://github.com/DevToys-app/DevToys/releases/tag/v1.0.13.0",
-      "release_published_at": "2023-07-25T14:23:58Z"
+      "release_published_at": "2023-07-25T14:23:58Z",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ]
     },
     {
       "id": "distrobox",
@@ -567,7 +658,10 @@
       "source_verified": true,
       "latest_release": "1.8.2.6",
       "release_url": "https://github.com/89luca89/distrobox/releases/tag/1.8.2.6",
-      "release_published_at": "2026-11-23T04:06:59Z"
+      "release_published_at": "2026-11-23T04:06:59Z",
+      "platforms": [
+        "linux"
+      ]
     },
     {
       "id": "droidify",
@@ -599,7 +693,10 @@
       "distribution_note_en": "Official distribution outside Google Play; check the available channel for your device.",
       "latest_release": "v0.7.8",
       "release_url": "https://github.com/Droid-ify/client/releases/tag/v0.7.8",
-      "release_published_at": "2026-09-12T18:59:36Z"
+      "release_published_at": "2026-09-12T18:59:36Z",
+      "platforms": [
+        "android"
+      ]
     },
     {
       "id": "everything",
@@ -619,7 +716,10 @@
       "icon_source": "https://www.voidtools.com/Everything-Icons.zip",
       "icon_sha256": "65f9829b25d8e20c2fee3d099107663c2f21a5513e77e60dc243316f6286f1c2",
       "checked_at": "2026-11-30",
-      "legacy_windows": true
+      "legacy_windows": true,
+      "platforms": [
+        "windows"
+      ]
     },
     {
       "id": "fdroid",
@@ -646,12 +746,16 @@
       ],
       "source_verified": true,
       "distribution_note_ar": "يتوفر مصدر رسمي خارج Google Play؛ تحقق من قناة التوزيع المتاحة لجهازك.",
-      "distribution_note_en": "Official distribution outside Google Play; check the available channel for your device."
+      "distribution_note_en": "Official distribution outside Google Play; check the available channel for your device.",
+      "platforms": [
+        "android"
+      ]
     },
     {
       "id": "fancontrol",
       "name": "Fan Control",
       "sections": [
+        "windows",
         "gaming",
         "github"
       ],
@@ -672,7 +776,10 @@
       "icon": null,
       "latest_release": "V287",
       "release_url": "https://github.com/Rem0o/FanControl.Releases/releases/tag/V287",
-      "release_published_at": "2026-11-27T20:48:08Z"
+      "release_published_at": "2026-11-27T20:48:08Z",
+      "platforms": [
+        "windows"
+      ]
     },
     {
       "id": "fedora",
@@ -697,16 +804,20 @@
         48,
         48
       ],
-      "source_verified": true
+      "source_verified": true,
+      "platforms": [
+        "linux"
+      ]
     },
     {
       "id": "ffmpeg",
       "name": "FFmpeg",
       "sections": [
-        "github",
-        "developers",
+        "windows",
         "linux",
-        "macos"
+        "macos",
+        "github",
+        "developers"
       ],
       "category": "media",
       "url": "https://ffmpeg.org/",
@@ -729,13 +840,19 @@
         64,
         64
       ],
-      "source_verified": true
+      "source_verified": true,
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ]
     },
     {
       "id": "fileconverter",
       "name": "File Converter",
       "sections": [
-        "windows"
+        "windows",
+        "github"
       ],
       "category": "media",
       "url": "https://file-converter.io/",
@@ -749,12 +866,19 @@
       "icon_source": "https://file-converter.io/images/application-icon.png",
       "icon_sha256": "aa228a8a9de30adf49d8c8917746704a8a4d0571132a410fc84e92c9060278d9",
       "checked_at": "2026-11-30",
-      "legacy_windows": true
+      "legacy_windows": true,
+      "platforms": [
+        "windows"
+      ],
+      "repo": "Tichau/FileConverter",
+      "repo_url": "https://github.com/Tichau/FileConverter",
+      "stars": 15827
     },
     {
       "id": "filezilla",
       "name": "FileZilla Client",
       "sections": [
+        "windows",
         "linux",
         "macos"
       ],
@@ -775,6 +899,11 @@
       "icon_dimensions": [
         485,
         80
+      ],
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
       ]
     },
     {
@@ -809,16 +938,22 @@
       "source_verified": true,
       "latest_release": "1.18.6",
       "release_url": "https://github.com/flatpak/flatpak/releases/tag/1.18.6",
-      "release_published_at": "2026-11-24T14:18:34Z"
+      "release_published_at": "2026-11-24T14:18:34Z",
+      "platforms": [
+        "linux"
+      ]
     },
     {
       "id": "fdm",
       "name": "Free Download Manager",
       "sections": [
-        "windows"
+        "windows",
+        "linux",
+        "android",
+        "macos"
       ],
       "category": "productivity",
-      "url": "https://www.freedownloadmanager.org/",
+      "url": "https://www.freedownloadmanager.org/download.htm",
       "description_ar": "مدير لتنزيل الملفات مع استكمال التحميل وتنظيم التنزيلات وإدارة سرعة الاتصال.",
       "description_en": "Download manager with queueing and browser integration.",
       "license": "برنامج مجاني",
@@ -829,7 +964,15 @@
       "icon_source": "https://www.freedownloadmanager.org/favicon.ico",
       "icon_sha256": "7d34d2f674a68c21e7418f1b3094733691e1da185dbe2f6f86e0e0685d8b9221",
       "checked_at": "2026-11-30",
-      "legacy_windows": true
+      "legacy_windows": true,
+      "platforms": [
+        "windows",
+        "linux",
+        "android",
+        "macos"
+      ],
+      "distribution_note_ar": "يتوفر على Android؛ راجع قنوات التنزيل الرسمية ولا تفترض أنه حصري خارج المتجر.",
+      "distribution_note_en": "Android is supported; see official download channels, not necessarily outside Play."
     },
     {
       "id": "freefilesync",
@@ -851,17 +994,23 @@
       "icon_source": "https://freefilesync.org/images/FreeFileSync.png",
       "icon_sha256": "b4fcc164a58d763917b3675272256ca2be9ca5c37db82474fe83baa031d247ab",
       "checked_at": "2026-11-30",
-      "legacy_windows": true
+      "legacy_windows": true,
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ]
     },
     {
       "id": "ghidra",
       "name": "Ghidra",
       "sections": [
+        "windows",
+        "linux",
+        "macos",
         "github",
         "developers",
-        "security",
-        "linux",
-        "macos"
+        "security"
       ],
       "category": "reverse",
       "url": "https://github.com/NationalSecurityAgency/ghidra",
@@ -887,7 +1036,12 @@
       "source_verified": true,
       "latest_release": "Ghidra_12.2_build",
       "release_url": "https://github.com/NationalSecurityAgency/ghidra/releases/tag/Ghidra_12.2_build",
-      "release_published_at": "2026-10-22T08:31:12Z"
+      "release_published_at": "2026-10-22T08:31:12Z",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ]
     },
     {
       "id": "gimp",
@@ -909,7 +1063,12 @@
       "icon_source": "https://www.gimp.org/images/frontpage/wilber-big.png",
       "icon_sha256": "b7247209d44ecc96231dee7da726f56814f85f2c128a365a7d7398a9c9613f25",
       "checked_at": "2026-11-30",
-      "legacy_windows": true
+      "legacy_windows": true,
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ]
     },
     {
       "id": "gnomeboxes",
@@ -931,7 +1090,10 @@
       "icon_source": "https://gitlab.gnome.org/GNOME/gnome-boxes/-/raw/main/data/icons/hicolor/scalable/apps/org.gnome.Boxes.svg",
       "icon_sha256": "0a0d84dcf48464a9e569b121a6b734970d8a2bbf221d22f85649d868240b6d61",
       "icon_source_sha256": "0a0d84dcf48464a9e569b121a6b734970d8a2bbf221d22f85649d868240b6d61",
-      "icon_dimensions": null
+      "icon_dimensions": null,
+      "platforms": [
+        "linux"
+      ]
     },
     {
       "id": "gparted",
@@ -956,7 +1118,10 @@
         16,
         16
       ],
-      "source_verified": true
+      "source_verified": true,
+      "platforms": [
+        "linux"
+      ]
     },
     {
       "id": "handbrake",
@@ -964,7 +1129,8 @@
       "sections": [
         "windows",
         "linux",
-        "macos"
+        "macos",
+        "github"
       ],
       "category": "media",
       "url": "https://handbrake.fr/",
@@ -978,7 +1144,15 @@
       "icon_source": "https://raw.githubusercontent.com/HandBrake/HandBrake/5d8bb3846d375976e92d729785a809d1d88a6fde/gtk/icons/256x256/apps/fr.handbrake.ghb.png",
       "icon_sha256": "699673ad76a67c3708b1d9cb4d713f26f233f22af32ea1c7ea8ea4c5251bdb71",
       "checked_at": "2026-11-30",
-      "legacy_windows": true
+      "legacy_windows": true,
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "repo": "HandBrake/HandBrake",
+      "repo_url": "https://github.com/HandBrake/HandBrake",
+      "stars": 25184
     },
     {
       "id": "heliboard",
@@ -1013,15 +1187,19 @@
       "distribution_note_en": "Official distribution outside Google Play; check the available channel for your device.",
       "latest_release": "v4.2",
       "release_url": "https://github.com/HeliBorg/HeliBoard/releases/tag/v4.2",
-      "release_published_at": "2026-10-12T17:32:37Z"
+      "release_published_at": "2026-10-12T17:32:37Z",
+      "platforms": [
+        "android"
+      ]
     },
     {
       "id": "heroic",
       "name": "Heroic Games Launcher",
       "sections": [
-        "gaming",
+        "windows",
         "linux",
         "macos",
+        "gaming",
         "github"
       ],
       "category": "gaming",
@@ -1048,14 +1226,19 @@
       "source_verified": true,
       "latest_release": "v2.22.4",
       "release_url": "https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/releases/tag/v2.22.4",
-      "release_published_at": "2026-10-15T02:27:48Z"
+      "release_published_at": "2026-10-15T02:27:48Z",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ]
     },
     {
       "id": "homebrew",
       "name": "Homebrew",
       "sections": [
-        "macos",
         "linux",
+        "macos",
         "github",
         "developers"
       ],
@@ -1083,7 +1266,11 @@
       "source_verified": true,
       "latest_release": "7.0.17",
       "release_url": "https://github.com/Homebrew/brew/releases/tag/7.0.17",
-      "release_published_at": "2026-11-27T14:44:12Z"
+      "release_published_at": "2026-11-27T14:44:12Z",
+      "platforms": [
+        "linux",
+        "macos"
+      ]
     },
     {
       "id": "iina",
@@ -1116,16 +1303,20 @@
       "source_verified": true,
       "latest_release": "v1.5.2",
       "release_url": "https://github.com/iina/iina/releases/tag/v1.5.2",
-      "release_published_at": "2026-11-29T04:58:35Z"
+      "release_published_at": "2026-11-29T04:58:35Z",
+      "platforms": [
+        "macos"
+      ]
     },
     {
       "id": "imhex",
       "name": "ImHex",
       "sections": [
-        "github",
-        "developers",
+        "windows",
         "linux",
-        "macos"
+        "macos",
+        "github",
+        "developers"
       ],
       "category": "reverse",
       "url": "https://imhex.werwolv.net/",
@@ -1151,12 +1342,18 @@
       ],
       "latest_release": "v1.38.1",
       "release_url": "https://github.com/WerWolv/ImHex/releases/tag/v1.38.1",
-      "release_published_at": "2025-12-21T18:57:18Z"
+      "release_published_at": "2025-12-21T18:57:18Z",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ]
     },
     {
       "id": "presentmon",
       "name": "Intel PresentMon",
       "sections": [
+        "windows",
         "gaming",
         "github",
         "developers"
@@ -1178,7 +1375,10 @@
       "icon": null,
       "latest_release": "v2.6.0",
       "release_url": "https://github.com/GameTechDev/PresentMon/releases/tag/v2.6.0",
-      "release_published_at": "2026-09-21T17:30:36Z"
+      "release_published_at": "2026-09-21T17:30:36Z",
+      "platforms": [
+        "windows"
+      ]
     },
     {
       "id": "irfanview",
@@ -1198,7 +1398,10 @@
       "icon_source": "https://www.irfanview.com/images/logo-download.png",
       "icon_sha256": "91ec1c3d594f19bfb864b0a06037abb9b1e819f7e2ff1fc4380e824684f9393c",
       "checked_at": "2026-11-30",
-      "legacy_windows": true
+      "legacy_windows": true,
+      "platforms": [
+        "windows"
+      ]
     },
     {
       "id": "kali",
@@ -1224,12 +1427,16 @@
         32,
         32
       ],
-      "source_verified": true
+      "source_verified": true,
+      "platforms": [
+        "linux"
+      ]
     },
     {
       "id": "kdeconnect",
       "name": "KDE Connect",
       "sections": [
+        "windows",
         "linux",
         "android",
         "macos"
@@ -1237,8 +1444,8 @@
       "category": "productivity",
       "url": "https://kdeconnect.kde.org/download.html",
       "repo": null,
-      "description_ar": "ربط الحاسوب بالهاتف ومشاركة الملفات والإشعارات.",
-      "description_en": "Connect computers and phones; share files and notifications.",
+      "description_ar": "ربط الحاسوب بالهاتف ومشاركة الملفات والإشعارات. تتفاوت حالة الدعم والميزات بين الأنظمة.",
+      "description_en": "Connect computers and phones; share files and notifications. Support status and features vary across platforms.",
       "license": "GPL-2.0-or-later",
       "license_source": "https://apps.kde.org/kdeconnect/",
       "checked_at": "2026-11-30",
@@ -1250,12 +1457,19 @@
       "icon_source_sha256": "c12b64a6d0b81ae0af9a919a8f99ceadc7f4b0d6a6ef764f5f751ae1636b4393",
       "icon_dimensions": null,
       "distribution_note_ar": "متاح عبر F-Droid وGoogle Play حسب صفحة التنزيل الرسمية.",
-      "distribution_note_en": "Available via F-Droid and Google Play according to the official download page."
+      "distribution_note_en": "Available via F-Droid and Google Play according to the official download page.",
+      "platforms": [
+        "windows",
+        "linux",
+        "android",
+        "macos"
+      ]
     },
     {
       "id": "kdenlive",
       "name": "Kdenlive",
       "sections": [
+        "windows",
         "linux",
         "macos"
       ],
@@ -1276,6 +1490,11 @@
       "icon_dimensions": [
         256,
         256
+      ],
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
       ]
     },
     {
@@ -1285,7 +1504,8 @@
         "windows",
         "linux",
         "macos",
-        "security"
+        "security",
+        "github"
       ],
       "category": "security",
       "url": "https://keepassxc.org/",
@@ -1299,7 +1519,15 @@
       "icon_source": "https://raw.githubusercontent.com/keepassxreboot/keepassxc/e9dc281454a12b0296f173035d9c1b8af25520c8/share/icons/application/256x256/apps/keepassxc.png",
       "icon_sha256": "f15a9aaefcb083d17a7ab7db48ff655a93ebe9148eccf3807560cd63ea918410",
       "checked_at": "2026-11-30",
-      "legacy_windows": true
+      "legacy_windows": true,
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "repo": "keepassxreboot/keepassxc",
+      "repo_url": "https://github.com/keepassxreboot/keepassxc",
+      "stars": 30284
     },
     {
       "id": "libreoffice",
@@ -1321,7 +1549,12 @@
       "icon_source": "https://raw.githubusercontent.com/LibreOffice/core/master/sysui/desktop/icons/hicolor/256x256/apps/main.png",
       "icon_sha256": "74c63affaf6be294c4bc6c759a9f0cd8e210d5dc4026c4acfa6dd835250983b2",
       "checked_at": "2026-11-30",
-      "legacy_windows": true
+      "legacy_windows": true,
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ]
     },
     {
       "id": "mint",
@@ -1346,23 +1579,27 @@
         48,
         48
       ],
-      "source_verified": true
+      "source_verified": true,
+      "platforms": [
+        "linux"
+      ]
     },
     {
       "id": "llamacpp",
       "name": "llama.cpp",
       "sections": [
+        "windows",
+        "linux",
+        "macos",
         "ai",
         "github",
-        "developers",
-        "linux",
-        "macos"
+        "developers"
       ],
       "category": "ai",
       "url": "https://github.com/ggml-org/llama.cpp",
       "repo": "ggml-org/llama.cpp",
-      "description_ar": "تشغيل نماذج اللغة محليًا على أجهزة متنوعة.",
-      "description_en": "Run language models locally on varied hardware.",
+      "description_ar": "تشغيل نماذج اللغة محليًا على أجهزة متنوعة. قد يتطلب Python أو حاوية أو بيئة تشغيل مناسبة بحسب النظام.",
+      "description_en": "Run language models locally on varied hardware. May require Python, containers, or a compatible runtime depending on platform.",
       "license": "MIT",
       "license_source": "https://github.com/ggml-org/llama.cpp",
       "checked_at": "2026-11-30",
@@ -1375,15 +1612,21 @@
       "icon": null,
       "latest_release": "v1.1.0",
       "release_url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.0",
-      "release_published_at": "2026-11-26T09:16:47Z"
+      "release_published_at": "2026-11-26T09:16:47Z",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ]
     },
     {
       "id": "lmstudio",
       "name": "LM Studio",
       "sections": [
-        "ai",
+        "windows",
+        "linux",
         "macos",
-        "linux"
+        "ai"
       ],
       "category": "ai",
       "url": "https://lmstudio.ai/",
@@ -1402,7 +1645,12 @@
         192,
         192
       ],
-      "source_verified": true
+      "source_verified": true,
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ]
     },
     {
       "id": "localsend",
@@ -1410,8 +1658,8 @@
       "sections": [
         "windows",
         "linux",
-        "macos",
         "android",
+        "macos",
         "github"
       ],
       "category": "productivity",
@@ -1426,7 +1674,16 @@
       "icon_source": "https://raw.githubusercontent.com/localsend/localsend/44f48f18a5503c43873570ff489d27ff1983e198/app/assets/img/logo-256.png",
       "icon_sha256": "29979ea2fcf2ef45cf4a0d7dab8b58f3d8d1a10436b2f97caf5a71bb2fe88f32",
       "checked_at": "2026-11-30",
-      "legacy_windows": true
+      "legacy_windows": true,
+      "platforms": [
+        "windows",
+        "linux",
+        "android",
+        "macos"
+      ],
+      "repo": "localsend/localsend",
+      "repo_url": "https://github.com/localsend/localsend",
+      "stars": 101546
     },
     {
       "id": "losslesscut",
@@ -1449,7 +1706,15 @@
       "icon_source": "https://raw.githubusercontent.com/mifi/lossless-cut/a30b05393768002f52a14b02fa8da374471c25a0/website/public/favicon.ico",
       "icon_sha256": "b00c132fab742448c5284fa6af7576e95c07cb7aedc315a9c1cd5f79e1d9683a",
       "checked_at": "2026-11-30",
-      "legacy_windows": true
+      "legacy_windows": true,
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "repo": "mifi/lossless-cut",
+      "repo_url": "https://github.com/mifi/lossless-cut",
+      "stars": 46546
     },
     {
       "id": "lubuntu",
@@ -1476,14 +1741,17 @@
       "icon_dimensions": [
         512,
         512
+      ],
+      "platforms": [
+        "linux"
       ]
     },
     {
       "id": "lutris",
       "name": "Lutris",
       "sections": [
-        "gaming",
         "linux",
+        "gaming",
         "github"
       ],
       "category": "gaming",
@@ -1510,14 +1778,17 @@
       "source_verified": true,
       "latest_release": "v0.5.23",
       "release_url": "https://github.com/lutris/lutris/releases/tag/v0.5.23",
-      "release_published_at": "2026-11-26T01:45:06Z"
+      "release_published_at": "2026-11-26T01:45:06Z",
+      "platforms": [
+        "linux"
+      ]
     },
     {
       "id": "mangohud",
       "name": "MangoHud",
       "sections": [
-        "gaming",
         "linux",
+        "gaming",
         "github"
       ],
       "category": "gaming",
@@ -1537,12 +1808,18 @@
       "icon": null,
       "latest_release": "v0.8.4",
       "release_url": "https://github.com/flightlessmango/MangoHud/releases/tag/v0.8.4",
-      "release_published_at": "2026-05-27T14:19:51Z"
+      "release_published_at": "2026-05-27T14:19:51Z",
+      "platforms": [
+        "linux"
+      ]
     },
     {
       "id": "markitdown",
       "name": "MarkItDown",
       "sections": [
+        "windows",
+        "linux",
+        "macos",
         "github",
         "ai",
         "developers"
@@ -1550,8 +1827,8 @@
       "category": "development",
       "url": "https://github.com/microsoft/markitdown",
       "repo": "microsoft/markitdown",
-      "description_ar": "تحويل المستندات إلى Markdown لتحليلها ومعالجتها.",
-      "description_en": "Convert documents into Markdown for processing.",
+      "description_ar": "تحويل المستندات إلى Markdown لتحليلها ومعالجتها. قد يتطلب Python أو حاوية أو بيئة تشغيل مناسبة بحسب النظام.",
+      "description_en": "Convert documents into Markdown for processing. May require Python, containers, or a compatible runtime depending on platform.",
       "license": "MIT",
       "license_source": "https://github.com/microsoft/markitdown",
       "checked_at": "2026-11-30",
@@ -1564,7 +1841,12 @@
       "icon": null,
       "latest_release": "v0.1.9",
       "release_url": "https://github.com/microsoft/markitdown/releases/tag/v0.1.9",
-      "release_published_at": "2026-10-21T19:40:32Z"
+      "release_published_at": "2026-10-21T19:40:32Z",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ]
     },
     {
       "id": "powertoys",
@@ -1586,16 +1868,23 @@
       "icon_source": "https://raw.githubusercontent.com/microsoft/PowerToys/main/doc/images/icons/PowerToys%20icon/PNG/PowerToysAppList.targetsize-256.png",
       "icon_sha256": "e07526ae09ac8534e5399447f24327279377cf56d82d0379eb96c35cab834c7e",
       "checked_at": "2026-11-30",
-      "legacy_windows": true
+      "legacy_windows": true,
+      "platforms": [
+        "windows"
+      ],
+      "repo": "microsoft/PowerToys",
+      "repo_url": "https://github.com/microsoft/PowerToys",
+      "stars": 141566
     },
     {
       "id": "moonlight",
       "name": "Moonlight",
       "sections": [
-        "gaming",
+        "windows",
         "linux",
-        "macos",
         "android",
+        "macos",
+        "gaming",
         "github"
       ],
       "category": "gaming",
@@ -1624,12 +1913,19 @@
       "distribution_note_en": "See the official website for the Android edition and available distribution channels.",
       "latest_release": "v6.2.0",
       "release_url": "https://github.com/moonlight-stream/moonlight-qt/releases/tag/v6.2.0",
-      "release_published_at": "2026-10-04T00:44:48Z"
+      "release_published_at": "2026-10-04T00:44:48Z",
+      "platforms": [
+        "windows",
+        "linux",
+        "android",
+        "macos"
+      ]
     },
     {
       "id": "afterburner",
       "name": "MSI Afterburner",
       "sections": [
+        "windows",
         "gaming"
       ],
       "category": "gaming",
@@ -1644,7 +1940,10 @@
       "source_verified": true,
       "verification_note": "Publisher page independently verified; direct automated fetch may be blocked.",
       "verification_source": "https://www.msi.com/Landing/Afterburner",
-      "icon": null
+      "icon": null,
+      "platforms": [
+        "windows"
+      ]
     },
     {
       "id": "newpipe",
@@ -1679,7 +1978,10 @@
       "distribution_note_en": "Official distribution outside Google Play; check the available channel for your device.",
       "latest_release": "v0.29.3",
       "release_url": "https://github.com/TeamNewPipe/NewPipe/releases/tag/v0.29.3",
-      "release_published_at": "2026-11-10T09:52:10Z"
+      "release_published_at": "2026-11-10T09:52:10Z",
+      "platforms": [
+        "android"
+      ]
     },
     {
       "id": "obs",
@@ -1688,7 +1990,8 @@
         "windows",
         "linux",
         "macos",
-        "gaming"
+        "gaming",
+        "github"
       ],
       "category": "media",
       "url": "https://obsproject.com/",
@@ -1702,7 +2005,15 @@
       "icon_source": "https://raw.githubusercontent.com/obsproject/obs-studio/6b658101861d406e6e5c0e2d3c99fa094a0bfde4/frontend/cmake/linux/icons/obs-logo-256.png",
       "icon_sha256": "5f65ea5d8b8ae76782f36a6d4191ff42233d6a3e9f293cbd6a2a835633b622f9",
       "checked_at": "2026-11-30",
-      "legacy_windows": true
+      "legacy_windows": true,
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "repo": "obsproject/obs-studio",
+      "repo_url": "https://github.com/obsproject/obs-studio",
+      "stars": 80274
     },
     {
       "id": "obtainium",
@@ -1737,17 +2048,21 @@
       "distribution_note_en": "Official distribution outside Google Play; check the available channel for your device.",
       "latest_release": "v1.7.5",
       "release_url": "https://github.com/ImranR98/Obtainium/releases/tag/v1.7.5",
-      "release_published_at": "2026-11-23T19:41:54Z"
+      "release_published_at": "2026-11-23T19:41:54Z",
+      "platforms": [
+        "android"
+      ]
     },
     {
       "id": "ollama",
       "name": "Ollama",
       "sections": [
+        "windows",
+        "linux",
+        "macos",
         "github",
         "ai",
-        "developers",
-        "linux",
-        "macos"
+        "developers"
       ],
       "category": "ai",
       "url": "https://ollama.com/",
@@ -1773,23 +2088,29 @@
       "source_verified": true,
       "latest_release": "v0.40.19",
       "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.19",
-      "release_published_at": "2026-11-26T17:52:02Z"
+      "release_published_at": "2026-11-26T17:52:02Z",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ]
     },
     {
       "id": "openwebui",
       "name": "Open WebUI",
       "sections": [
+        "windows",
+        "linux",
+        "macos",
         "github",
         "ai",
-        "developers",
-        "linux",
-        "macos"
+        "developers"
       ],
       "category": "ai",
       "url": "https://openwebui.com/",
       "repo": "open-webui/open-webui",
-      "description_ar": "واجهة للنماذج المحلية والخارجية؛ راجع قيود ترخيص العلامة التجارية.",
-      "description_en": "Interface for local and remote models; review branding license restrictions.",
+      "description_ar": "واجهة للنماذج المحلية والخارجية؛ راجع قيود ترخيص العلامة التجارية. قد يتطلب Python أو حاوية أو بيئة تشغيل مناسبة بحسب النظام.",
+      "description_en": "Interface for local and remote models; review branding license restrictions. May require Python, containers, or a compatible runtime depending on platform.",
       "license": "source available",
       "license_source": "https://openwebui.com/",
       "checked_at": "2026-11-30",
@@ -1809,15 +2130,21 @@
       "source_verified": true,
       "latest_release": "v0.13.5",
       "release_url": "https://github.com/open-webui/open-webui/releases/tag/v0.13.5",
-      "release_published_at": "2026-11-25T09:37:55Z"
+      "release_published_at": "2026-11-25T09:37:55Z",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ]
     },
     {
       "id": "openrgb",
       "name": "OpenRGB",
       "sections": [
-        "gaming",
+        "windows",
         "linux",
-        "macos"
+        "macos",
+        "gaming"
       ],
       "category": "gaming",
       "url": "https://openrgb.org/",
@@ -1836,7 +2163,12 @@
         180,
         180
       ],
-      "source_verified": true
+      "source_verified": true,
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ]
     },
     {
       "id": "opensuse",
@@ -1861,7 +2193,10 @@
         48,
         48
       ],
-      "source_verified": true
+      "source_verified": true,
+      "platforms": [
+        "linux"
+      ]
     },
     {
       "id": "paintnet",
@@ -1881,7 +2216,10 @@
       "icon_source": "https://paint.net/apple-touch-icon.png",
       "icon_sha256": "8d207868c2361ad12413bb0fb09553016efb1cf6d08e322f063980dcabb7c601",
       "checked_at": "2026-11-30",
-      "legacy_windows": true
+      "legacy_windows": true,
+      "platforms": [
+        "windows"
+      ]
     },
     {
       "id": "parrot",
@@ -1907,12 +2245,16 @@
         50,
         50
       ],
-      "source_verified": true
+      "source_verified": true,
+      "platforms": [
+        "linux"
+      ]
     },
     {
       "id": "playnite",
       "name": "Playnite",
       "sections": [
+        "windows",
         "gaming",
         "github"
       ],
@@ -1940,7 +2282,10 @@
       "source_verified": true,
       "latest_release": "10.66",
       "release_url": "https://github.com/JosefNemec/Playnite/releases/tag/10.66",
-      "release_published_at": "2026-11-29T13:12:42Z"
+      "release_published_at": "2026-11-29T13:12:42Z",
+      "platforms": [
+        "windows"
+      ]
     },
     {
       "id": "popos",
@@ -1958,14 +2303,17 @@
       "checked_at": "2026-11-30",
       "verified_url": "https://system76.com/pop",
       "source_verified": true,
-      "icon": null
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
     },
     {
       "id": "protonupqt",
       "name": "ProtonUp-Qt",
       "sections": [
-        "gaming",
         "linux",
+        "gaming",
         "github"
       ],
       "category": "gaming",
@@ -1992,7 +2340,10 @@
       "source_verified": true,
       "latest_release": "v2.16.0",
       "release_url": "https://github.com/DavidoTek/ProtonUp-Qt/releases/tag/v2.16.0",
-      "release_published_at": "2026-10-11T19:13:36Z"
+      "release_published_at": "2026-10-11T19:13:36Z",
+      "platforms": [
+        "linux"
+      ]
     },
     {
       "id": "rectangle",
@@ -2025,12 +2376,16 @@
       "source_verified": true,
       "latest_release": "v2.0.5",
       "release_url": "https://github.com/rxhanson/Rectangle/releases/tag/v2.0.5",
-      "release_published_at": "2026-11-20T15:33:45Z"
+      "release_published_at": "2026-11-20T15:33:45Z",
+      "platforms": [
+        "macos"
+      ]
     },
     {
       "id": "rtss",
       "name": "RivaTuner Statistics Server",
       "sections": [
+        "windows",
         "gaming"
       ],
       "category": "gaming",
@@ -2045,13 +2400,17 @@
       "source_verified": true,
       "verification_note": "Publisher page independently verified; direct automated fetch may be blocked.",
       "verification_source": "https://www.guru3d.com/download/rtss-rivatuner-statistics-server-download/",
-      "icon": null
+      "icon": null,
+      "platforms": [
+        "windows"
+      ]
     },
     {
       "id": "rufus",
       "name": "Rufus",
       "sections": [
-        "windows"
+        "windows",
+        "github"
       ],
       "category": "maintenance",
       "url": "https://rufus.ie/ar/",
@@ -2065,16 +2424,23 @@
       "icon_source": "https://rufus.ie/pics/rufus-256.png",
       "icon_sha256": "1fb4b9a2986cbc6e63bef328e11954b654185e623088c4c0ecb47bbe6fdcb1e5",
       "checked_at": "2026-11-30",
-      "legacy_windows": true
+      "legacy_windows": true,
+      "platforms": [
+        "windows"
+      ],
+      "repo": "pbatard/rufus",
+      "repo_url": "https://github.com/pbatard/rufus",
+      "stars": 38550
     },
     {
       "id": "rustdesk",
       "name": "RustDesk",
       "sections": [
-        "github",
+        "windows",
         "linux",
-        "macos",
         "android",
+        "macos",
+        "github",
         "security"
       ],
       "category": "network",
@@ -2103,22 +2469,29 @@
       "distribution_note_en": "See the official website for the Android edition and available distribution channels.",
       "latest_release": "1.5.3",
       "release_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.5.3",
-      "release_published_at": "2026-11-09T09:43:52Z"
+      "release_published_at": "2026-11-09T09:43:52Z",
+      "platforms": [
+        "windows",
+        "linux",
+        "android",
+        "macos"
+      ]
     },
     {
       "id": "scrcpy",
       "name": "scrcpy",
       "sections": [
-        "github",
-        "developers",
+        "windows",
         "linux",
-        "macos"
+        "macos",
+        "github",
+        "developers"
       ],
       "category": "development",
       "url": "https://github.com/Genymobile/scrcpy",
       "repo": "Genymobile/scrcpy",
-      "description_ar": "عرض شاشة Android والتحكم بها عبر USB أو الشبكة.",
-      "description_en": "Mirror and control Android over USB or network.",
+      "description_ar": "عرض شاشة Android والتحكم بها عبر USB أو الشبكة. يُشغّل على الكمبيوتر وليس تطبيق Android مستقلًا.",
+      "description_en": "Mirror and control Android over USB or network. Runs on the computer, not as a standalone Android app.",
       "license": "Apache-2.0",
       "license_source": "https://github.com/Genymobile/scrcpy",
       "checked_at": "2026-11-30",
@@ -2138,7 +2511,12 @@
       "source_verified": true,
       "latest_release": "v5.0.1",
       "release_url": "https://github.com/Genymobile/scrcpy/releases/tag/v5.0.1",
-      "release_published_at": "2026-10-08T06:44:27Z"
+      "release_published_at": "2026-10-08T06:44:27Z",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ]
     },
     {
       "id": "seal",
@@ -2173,13 +2551,17 @@
       "distribution_note_en": "Official distribution outside Google Play; check the available channel for your device.",
       "latest_release": "v1.13.1",
       "release_url": "https://github.com/JunkFood02/Seal/releases/tag/v1.13.1",
-      "release_published_at": "2024-10-16T17:00:00Z"
+      "release_published_at": "2024-10-16T17:00:00Z",
+      "platforms": [
+        "android"
+      ]
     },
     {
       "id": "sharex",
       "name": "ShareX",
       "sections": [
-        "windows"
+        "windows",
+        "github"
       ],
       "category": "media",
       "url": "https://getsharex.com/",
@@ -2193,7 +2575,13 @@
       "icon_source": "https://raw.githubusercontent.com/ShareX/ShareX/9a806cad31da045b8d474f406a2ddc20280a86df/ShareX.HelpersLib/Resources/ShareX_Icon.ico",
       "icon_sha256": "b274066f6a94d1fe715ce329ef4b8a83830f076ebdd287c02c36bcbc9a8a98ad",
       "checked_at": "2026-11-30",
-      "legacy_windows": true
+      "legacy_windows": true,
+      "platforms": [
+        "windows"
+      ],
+      "repo": "ShareX/ShareX",
+      "repo_url": "https://github.com/ShareX/ShareX",
+      "stars": 41521
     },
     {
       "id": "smartautoclicker",
@@ -2228,16 +2616,20 @@
       "distribution_note_en": "Official distribution outside Google Play; check the available channel for your device.",
       "latest_release": "4.1.2",
       "release_url": "https://github.com/Nain57/Smart-AutoClicker/releases/tag/4.1.2",
-      "release_published_at": "2026-10-23T15:21:03Z"
+      "release_published_at": "2026-10-23T15:21:03Z",
+      "platforms": [
+        "android"
+      ]
     },
     {
       "id": "sniffnet",
       "name": "Sniffnet",
       "sections": [
-        "github",
-        "security",
+        "windows",
         "linux",
-        "macos"
+        "macos",
+        "github",
+        "security"
       ],
       "category": "network",
       "url": "https://sniffnet.net/",
@@ -2263,12 +2655,18 @@
       "source_verified": true,
       "latest_release": "v1.6.0",
       "release_url": "https://github.com/GyulyVGC/sniffnet/releases/tag/v1.6.0",
-      "release_published_at": "2026-11-16T09:39:14Z"
+      "release_published_at": "2026-11-16T09:39:14Z",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ]
     },
     {
       "id": "specialk",
       "name": "Special K",
       "sections": [
+        "windows",
         "gaming",
         "github"
       ],
@@ -2296,21 +2694,25 @@
       "source_verified": true,
       "latest_release": "SK_26_10_10",
       "release_url": "https://github.com/SpecialKO/SpecialK/releases/tag/SK_26_10_10",
-      "release_published_at": "2026-10-16T06:22:03Z"
+      "release_published_at": "2026-10-16T06:22:03Z",
+      "platforms": [
+        "windows"
+      ]
     },
     {
       "id": "stirlingpdf",
       "name": "Stirling PDF",
       "sections": [
-        "github",
+        "windows",
         "linux",
-        "macos"
+        "macos",
+        "github"
       ],
       "category": "office",
       "url": "https://www.stirlingpdf.com/",
       "repo": "Stirling-Tools/Stirling-PDF",
-      "description_ar": "أدوات معالجة PDF ذاتية الاستضافة؛ إصدار مجاني ومزايا مدفوعة.",
-      "description_en": "Self-hosted PDF toolkit; free edition and optional paid features.",
+      "description_ar": "أدوات معالجة PDF ذاتية الاستضافة؛ إصدار مجاني ومزايا مدفوعة. قد يتطلب Python أو حاوية أو بيئة تشغيل مناسبة بحسب النظام.",
+      "description_en": "Self-hosted PDF toolkit; free edition and optional paid features. May require Python, containers, or a compatible runtime depending on platform.",
       "license": "free edition",
       "license_source": "https://www.stirlingpdf.com/",
       "checked_at": "2026-11-30",
@@ -2330,13 +2732,19 @@
       "source_verified": true,
       "latest_release": "v3.5.0",
       "release_url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.5.0",
-      "release_published_at": "2026-11-22T00:57:23Z"
+      "release_published_at": "2026-11-22T00:57:23Z",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ]
     },
     {
       "id": "sumatrapdf",
       "name": "SumatraPDF",
       "sections": [
-        "windows"
+        "windows",
+        "github"
       ],
       "category": "office",
       "url": "https://www.sumatrapdfreader.org/",
@@ -2350,14 +2758,22 @@
       "icon_source": "https://raw.githubusercontent.com/sumatrapdfreader/sumatrapdf/a771059537f93b8a89755aa96dabd3980c04b5c2/src/ng/linux/icons/sumatrapdf-256.png",
       "icon_sha256": "c1865a27042f1eb360db313168132786ffae1d2cc93c34ed1b39906130e89f35",
       "checked_at": "2026-11-30",
-      "legacy_windows": true
+      "legacy_windows": true,
+      "platforms": [
+        "windows"
+      ],
+      "repo": "sumatrapdfreader/sumatrapdf",
+      "repo_url": "https://github.com/sumatrapdfreader/sumatrapdf",
+      "stars": 18097
     },
     {
       "id": "sunshine",
       "name": "Sunshine",
       "sections": [
-        "gaming",
+        "windows",
         "linux",
+        "macos",
+        "gaming",
         "github"
       ],
       "category": "gaming",
@@ -2381,15 +2797,21 @@
       "source_verified": true,
       "latest_release": "v2026.914.233613",
       "release_url": "https://github.com/SunshineStream/Sunshine/releases/tag/v2026.914.233613",
-      "release_published_at": "2026-09-15T01:17:17Z"
+      "release_published_at": "2026-09-15T01:17:17Z",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ]
     },
     {
       "id": "syncthing",
       "name": "Syncthing",
       "sections": [
-        "github",
+        "windows",
         "linux",
         "macos",
+        "github",
         "security"
       ],
       "category": "maintenance",
@@ -2416,7 +2838,12 @@
       "source_verified": true,
       "latest_release": "v2.1.7",
       "release_url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.7",
-      "release_published_at": "2026-10-21T06:09:14Z"
+      "release_published_at": "2026-10-21T06:09:14Z",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ]
     },
     {
       "id": "termux",
@@ -2452,7 +2879,10 @@
       "distribution_note_en": "GitHub and F-Droid builds differ from the Google Play build.",
       "latest_release": "v0.118.3",
       "release_url": "https://github.com/termux/termux-app/releases/tag/v0.118.3",
-      "release_published_at": "2025-05-22T22:47:26Z"
+      "release_published_at": "2025-05-22T22:47:26Z",
+      "platforms": [
+        "android"
+      ]
     },
     {
       "id": "timeshift",
@@ -2485,7 +2915,10 @@
       ],
       "latest_release": "master.mint27",
       "release_url": "https://github.com/linuxmint/timeshift/releases/tag/master.mint27",
-      "release_published_at": "2026-11-24T16:34:25Z"
+      "release_published_at": "2026-11-24T16:34:25Z",
+      "platforms": [
+        "linux"
+      ]
     },
     {
       "id": "ubuntu",
@@ -2510,21 +2943,26 @@
         180,
         180
       ],
-      "source_verified": true
+      "source_verified": true,
+      "platforms": [
+        "linux"
+      ]
     },
     {
       "id": "uptimekuma",
       "name": "Uptime Kuma",
       "sections": [
+        "windows",
+        "linux",
+        "macos",
         "github",
-        "developers",
-        "linux"
+        "developers"
       ],
       "category": "network",
       "url": "https://github.com/louislam/uptime-kuma",
       "repo": "louislam/uptime-kuma",
-      "description_ar": "مراقبة المواقع والخدمات ذاتيًا.",
-      "description_en": "Self-hosted website and service monitoring.",
+      "description_ar": "مراقبة المواقع والخدمات ذاتيًا. قد يتطلب Python أو حاوية أو بيئة تشغيل مناسبة بحسب النظام.",
+      "description_en": "Self-hosted website and service monitoring. May require Python, containers, or a compatible runtime depending on platform.",
       "license": "MIT",
       "license_source": "https://github.com/louislam/uptime-kuma",
       "checked_at": "2026-11-30",
@@ -2541,18 +2979,25 @@
       "source_verified": true,
       "latest_release": "2.5.12",
       "release_url": "https://github.com/louislam/uptime-kuma/releases/tag/2.5.12",
-      "release_published_at": "2026-11-17T15:26:08Z"
+      "release_published_at": "2026-11-17T15:26:08Z",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ]
     },
     {
       "id": "ventoy",
       "name": "Ventoy",
       "sections": [
-        "windows"
+        "windows",
+        "linux",
+        "github"
       ],
       "category": "maintenance",
       "url": "https://www.ventoy.net/en/download.html",
-      "description_ar": "لإعداد USB متعدد الإقلاع: انسخ ملفات ISO وWIM إلى وحدة واحدة واستخدم قائمة الإقلاع.",
-      "description_en": "Create a multiboot USB drive using ISO files.",
+      "description_ar": "لإعداد USB متعدد الإقلاع: انسخ ملفات ISO وWIM إلى وحدة واحدة واستخدم قائمة الإقلاع. أداة إنشاء USB متاحة على Windows وLinux.",
+      "description_en": "Create a multiboot USB drive using ISO files. USB creation utility available on Windows and Linux.",
       "license": "مفتوح المصدر",
       "license_en": "Open source",
       "license_source": "https://www.ventoy.net/en/download.html",
@@ -2561,7 +3006,14 @@
       "icon_source": "https://raw.githubusercontent.com/ventoy/Ventoy/master/ICON/logo_512.png",
       "icon_sha256": "97375edbd30edbaa3051a80d5983e6ced3179eed9fb156d36d25277f1c5fee23",
       "checked_at": "2026-11-30",
-      "legacy_windows": true
+      "legacy_windows": true,
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "repo": "ventoy/Ventoy",
+      "repo_url": "https://github.com/ventoy/Ventoy",
+      "stars": 81249
     },
     {
       "id": "vlc",
@@ -2569,8 +3021,8 @@
       "sections": [
         "windows",
         "linux",
-        "macos",
-        "android"
+        "android",
+        "macos"
       ],
       "category": "media",
       "url": "https://www.videolan.org/vlc/",
@@ -2584,16 +3036,23 @@
       "icon_source": "https://images.videolan.org/images/VLC-IconSmall.png",
       "icon_sha256": "5d6af1afbdd0fead1b91233145889c89f3114f582bd954fa3101f612c62344ed",
       "checked_at": "2026-11-30",
-      "legacy_windows": true
+      "legacy_windows": true,
+      "platforms": [
+        "windows",
+        "linux",
+        "android",
+        "macos"
+      ]
     },
     {
       "id": "vscodium",
       "name": "VSCodium",
       "sections": [
-        "github",
-        "developers",
+        "windows",
         "linux",
-        "macos"
+        "macos",
+        "github",
+        "developers"
       ],
       "category": "development",
       "url": "https://vscodium.com/",
@@ -2616,7 +3075,12 @@
       "source_verified": true,
       "latest_release": "1.143.17232",
       "release_url": "https://github.com/VSCodium/vscodium/releases/tag/1.143.17232",
-      "release_published_at": "2026-10-28T08:54:31Z"
+      "release_published_at": "2026-10-28T08:54:31Z",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ]
     },
     {
       "id": "wine",
@@ -2644,15 +3108,20 @@
       "icon_dimensions": [
         194,
         313
+      ],
+      "platforms": [
+        "linux",
+        "macos"
       ]
     },
     {
       "id": "wireshark",
       "name": "Wireshark",
       "sections": [
-        "security",
+        "windows",
         "linux",
         "macos",
+        "security",
         "developers"
       ],
       "category": "network",
@@ -2672,7 +3141,12 @@
         32,
         32
       ],
-      "source_verified": true
+      "source_verified": true,
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ]
     },
     {
       "id": "zorin",
@@ -2697,7 +3171,10 @@
         180,
         180
       ],
-      "source_verified": true
+      "source_verified": true,
+      "platforms": [
+        "linux"
+      ]
     }
   ]
 }

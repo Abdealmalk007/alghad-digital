@@ -21,7 +21,7 @@ for u in urls:
  assert b.apply(b.apply(t,route),route)==b.apply(t,route),route
  nav=t.split('<!-- V8_NAV_BEGIN -->')[1].split('<!-- V8_NAV_END -->')[0]
  hrefs=re.findall(r'class="v8-link" href="([^"]+)"',nav)
- assert hrefs[:10]==[b.path(x[0],route.startswith('/en/')) for x in b.ITEMS],route
+ assert hrefs[:len(b.ITEMS)]==[b.path(x[0],route.startswith('/en/')) for x in b.ITEMS],route
  for href in hrefs:
   path,_,fragment=href.partition('#');target=R/path.strip('/')/'index.html'
   assert target.is_file(),href
