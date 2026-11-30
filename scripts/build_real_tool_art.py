@@ -27,6 +27,21 @@ COLORS = {
     "fdm": ("#13547a", "#142544", "#94d6ff"),
     "powertoys": ("#1b4c7f", "#161b44", "#9abaff"),
     "concat": ("#25485e", "#111d31", "#83f5df"),
+    "7zip": ("#25485e", "#111d31", "#83f5df"),
+    "libreoffice": ("#25485e", "#111d31", "#83f5df"),
+    "sumatrapdf": ("#25485e", "#111d31", "#83f5df"),
+    "obs": ("#25485e", "#111d31", "#83f5df"),
+    "handbrake": ("#25485e", "#111d31", "#83f5df"),
+    "losslesscut": ("#25485e", "#111d31", "#83f5df"),
+    "audacity": ("#25485e", "#111d31", "#83f5df"),
+    "gimp": ("#25485e", "#111d31", "#83f5df"),
+    "paintnet": ("#25485e", "#111d31", "#83f5df"),
+    "sharex": ("#25485e", "#111d31", "#83f5df"),
+    "localsend": ("#25485e", "#111d31", "#83f5df"),
+    "freefilesync": ("#25485e", "#111d31", "#83f5df"),
+    "crystaldiskinfo": ("#25485e", "#111d31", "#83f5df"),
+    "keepassxc": ("#25485e", "#111d31", "#83f5df"),
+    "bleachbit": ("#25485e", "#111d31", "#83f5df"),
 }
 def main() -> None:
     catalog = json.loads((ROOT / "assets/tools.json").read_text(encoding="utf-8"))

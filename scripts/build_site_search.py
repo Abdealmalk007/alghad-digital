@@ -101,7 +101,7 @@ def page_record(url: str, filename: Path) -> dict:
 # and already-public program README files. No private files or external crawl.
 TOPIC_TERMS: dict[str, str] = {
     "/windows-office/": "ويندوز وندوز Windows Windows 11 Office اوفيس أوفيس ISO IMG ملف تنزيل تحميل Arabic English Microsoft",
-    "/free-windows-tools/": "أدوات ويندوز Windows tools صيانة إصلاح تنظيف برامج مجانية free utility tools Concat CapCut video editing مونتاج تحرير الفيديو",
+    "/free-windows-tools/": "أدوات ويندوز Windows tools صيانة إصلاح تنظيف برامج مجانية free utility tools Concat CapCut video editing مونتاج تحرير الفيديو 7-Zip LibreOffice SumatraPDF OBS Studio HandBrake LosslessCut Audacity GIMP Paint.NET ShareX LocalSend FreeFileSync CrystalDiskInfo KeePassXC BleachBit ضغط الملفات نسخ احتياطي كلمات المرور مستندات",
     "/news/": "أخبار news technology تقنية تحديثات releases reports",
     "/ai-news/": "ذكاء اصطناعي artificial intelligence AI models GPT OpenAI",
     "/tech-companies/": "شركات companies technology big tech Microsoft Google Apple",

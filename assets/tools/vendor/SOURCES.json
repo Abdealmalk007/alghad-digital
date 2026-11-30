@@ -108,6 +108,201 @@
       "sha256": "60bc3defd6ac19f0968f780841e365389d3810865f7dd909099d5f108074e16c",
       "size": 9803,
       "usage": "App identity/attribution on ALGHAD DIGITAL software directory; all branding belongs to respective publisher."
+    },
+    "7zip": {
+      "publisher_art_url": "https://raw.githubusercontent.com/ip7z/7zip/d3296e39e1f1f92c7b41c0c3848e65640428d42d/CPP/7zip/UI/FileManager/7zipLogo.ico",
+      "source_archive_member": null,
+      "source_dimensions": [
+        110,
+        63
+      ],
+      "source_sha256": "905ab5e21ad2291168509305542e760b4c8369a4f9ceb4f0eb7cf5a7906f9285",
+      "asset": "assets/tools/vendor/7zip.png",
+      "sha256": "2457d98e8baf0f34c131b6ebc363dbf6fd74d6c14b44ad7028eb00c7fc37288b",
+      "size": 2837,
+      "usage": "App identity/attribution only; all branding belongs to respective publisher."
+    },
+    "libreoffice": {
+      "publisher_art_url": "https://raw.githubusercontent.com/LibreOffice/core/master/sysui/desktop/icons/hicolor/256x256/apps/main.png",
+      "source_archive_member": null,
+      "source_dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "b9b116e770031040e653370a025d3e97290192f653f018fb08f82a23d7e218cf",
+      "asset": "assets/tools/vendor/libreoffice.png",
+      "sha256": "74c63affaf6be294c4bc6c759a9f0cd8e210d5dc4026c4acfa6dd835250983b2",
+      "size": 8729,
+      "usage": "App identity/attribution only; all branding belongs to respective publisher."
+    },
+    "sumatrapdf": {
+      "publisher_art_url": "https://raw.githubusercontent.com/sumatrapdfreader/sumatrapdf/a771059537f93b8a89755aa96dabd3980c04b5c2/src/ng/linux/icons/sumatrapdf-256.png",
+      "source_archive_member": null,
+      "source_dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "8b5c075b9cc59a6f6ae7ac9d2a10b17c4c62013969672ac87b77e1175b49edd0",
+      "asset": "assets/tools/vendor/sumatrapdf.png",
+      "sha256": "c1865a27042f1eb360db313168132786ffae1d2cc93c34ed1b39906130e89f35",
+      "size": 14549,
+      "usage": "App identity/attribution only; all branding belongs to respective publisher."
+    },
+    "obs": {
+      "publisher_art_url": "https://raw.githubusercontent.com/obsproject/obs-studio/6b658101861d406e6e5c0e2d3c99fa094a0bfde4/frontend/cmake/linux/icons/obs-logo-256.png",
+      "source_archive_member": null,
+      "source_dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "b56657342921cefcb7aac7f9ac34def73974ade8bbd49e60c8e1230863fe307b",
+      "asset": "assets/tools/vendor/obs.png",
+      "sha256": "5f65ea5d8b8ae76782f36a6d4191ff42233d6a3e9f293cbd6a2a835633b622f9",
+      "size": 43413,
+      "usage": "App identity/attribution only; all branding belongs to respective publisher."
+    },
+    "handbrake": {
+      "publisher_art_url": "https://raw.githubusercontent.com/HandBrake/HandBrake/5d8bb3846d375976e92d729785a809d1d88a6fde/gtk/icons/256x256/apps/fr.handbrake.ghb.png",
+      "source_archive_member": null,
+      "source_dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "5491be44ad553919ce1caec4288545bdea575933809d96da9dc15e78dfa1e92d",
+      "asset": "assets/tools/vendor/handbrake.png",
+      "sha256": "699673ad76a67c3708b1d9cb4d713f26f233f22af32ea1c7ea8ea4c5251bdb71",
+      "size": 80541,
+      "usage": "App identity/attribution only; all branding belongs to respective publisher."
+    },
+    "losslesscut": {
+      "publisher_art_url": "https://raw.githubusercontent.com/mifi/lossless-cut/a30b05393768002f52a14b02fa8da374471c25a0/website/public/favicon.ico",
+      "source_archive_member": null,
+      "source_dimensions": [
+        64,
+        64
+      ],
+      "source_sha256": "b5461229c3df7011637a1b414cb974a856ba68119dc7b45287eb67faea0ee9da",
+      "asset": "assets/tools/vendor/losslesscut.png",
+      "sha256": "b00c132fab742448c5284fa6af7576e95c07cb7aedc315a9c1cd5f79e1d9683a",
+      "size": 3399,
+      "usage": "App identity/attribution only; all branding belongs to respective publisher. Original app icon by Dimi Kazak (Flaticon), CC BY 3.0, as credited in the upstream README."
+    },
+    "audacity": {
+      "publisher_art_url": "https://raw.githubusercontent.com/audacity/audacity/dfe592804d5effb02d34e099caf8eec609947f88/au3/win/audacity.ico",
+      "source_archive_member": null,
+      "source_dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "9adaf3397de72c8ef34c341311a489d94ca149803af846e8b4616dac323aba8b",
+      "asset": "assets/tools/vendor/audacity.png",
+      "sha256": "749d70197605131f7f0d28b74cdcad9d5a76fff6c61bc3050711b1a991e19cb5",
+      "size": 36211,
+      "usage": "App identity/attribution only; all branding belongs to respective publisher."
+    },
+    "gimp": {
+      "publisher_art_url": "https://www.gimp.org/images/frontpage/wilber-big.png",
+      "source_archive_member": null,
+      "source_dimensions": [
+        200,
+        200
+      ],
+      "source_sha256": "3c3d1e89d0385fae0d8c759d9b7b0e81b926e7dc3274db28ad6e8a5d5c7024b3",
+      "asset": "assets/tools/vendor/gimp.png",
+      "sha256": "b7247209d44ecc96231dee7da726f56814f85f2c128a365a7d7398a9c9613f25",
+      "size": 10996,
+      "usage": "App identity/attribution only; all branding belongs to respective publisher."
+    },
+    "paintnet": {
+      "publisher_art_url": "https://paint.net/apple-touch-icon.png",
+      "source_archive_member": null,
+      "source_dimensions": [
+        180,
+        180
+      ],
+      "source_sha256": "c3d825aa2cc100b4c81639cd89dae1c76d92a7742573f916549f9a45fcb626e7",
+      "asset": "assets/tools/vendor/paintnet.png",
+      "sha256": "8d207868c2361ad12413bb0fb09553016efb1cf6d08e322f063980dcabb7c601",
+      "size": 33065,
+      "usage": "App identity/attribution only; all branding belongs to respective publisher."
+    },
+    "sharex": {
+      "publisher_art_url": "https://raw.githubusercontent.com/ShareX/ShareX/9a806cad31da045b8d474f406a2ddc20280a86df/ShareX.HelpersLib/Resources/ShareX_Icon.ico",
+      "source_archive_member": null,
+      "source_dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "7c0edf2e90f3dbac9c76a4719df1a1f543a2a30d4cfe3dc37eb83671cae682e9",
+      "asset": "assets/tools/vendor/sharex.png",
+      "sha256": "b274066f6a94d1fe715ce329ef4b8a83830f076ebdd287c02c36bcbc9a8a98ad",
+      "size": 25707,
+      "usage": "App identity/attribution only; all branding belongs to respective publisher."
+    },
+    "localsend": {
+      "publisher_art_url": "https://raw.githubusercontent.com/localsend/localsend/44f48f18a5503c43873570ff489d27ff1983e198/app/assets/img/logo-256.png",
+      "source_archive_member": null,
+      "source_dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "d2e8192cdcb02d5615eed91ecc3e9fe9c4289a3d2a4d7adecb9037d8f015fe33",
+      "asset": "assets/tools/vendor/localsend.png",
+      "sha256": "29979ea2fcf2ef45cf4a0d7dab8b58f3d8d1a10436b2f97caf5a71bb2fe88f32",
+      "size": 5317,
+      "usage": "App identity/attribution only; all branding belongs to respective publisher."
+    },
+    "freefilesync": {
+      "publisher_art_url": "https://freefilesync.org/images/FreeFileSync.png",
+      "source_archive_member": null,
+      "source_dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "8cdcc2019362cbfc25cfb73d625ebcf803bf137812c48e170913270ca7a22c2c",
+      "asset": "assets/tools/vendor/freefilesync.png",
+      "sha256": "b4fcc164a58d763917b3675272256ca2be9ca5c37db82474fe83baa031d247ab",
+      "size": 31767,
+      "usage": "App identity/attribution only; all branding belongs to respective publisher."
+    },
+    "crystaldiskinfo": {
+      "publisher_art_url": "https://raw.githubusercontent.com/hiyohiyo/CrystalDiskInfo/cabe686f0b09a8d0a777a24b410c0041630010ad/resA/DiskInfo.ico",
+      "source_archive_member": null,
+      "source_dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "f814efce7038a7cf4bc3be8972023fcda1be3efaa2ceb1f7574e0de60cd3cc51",
+      "asset": "assets/tools/vendor/crystaldiskinfo.png",
+      "sha256": "e4f5973824ee26bde051a974c40b1596eabb80258a2c112aa83a7763449911df",
+      "size": 38439,
+      "usage": "App identity/attribution only; all branding belongs to respective publisher."
+    },
+    "keepassxc": {
+      "publisher_art_url": "https://raw.githubusercontent.com/keepassxreboot/keepassxc/e9dc281454a12b0296f173035d9c1b8af25520c8/share/icons/application/256x256/apps/keepassxc.png",
+      "source_archive_member": null,
+      "source_dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "517e021ae33591d41139ac187d84b3d6a64564de4942858bf8d789f25c17f9c5",
+      "asset": "assets/tools/vendor/keepassxc.png",
+      "sha256": "f15a9aaefcb083d17a7ab7db48ff655a93ebe9148eccf3807560cd63ea918410",
+      "size": 26638,
+      "usage": "App identity/attribution only; all branding belongs to respective publisher."
+    },
+    "bleachbit": {
+      "publisher_art_url": "https://raw.githubusercontent.com/bleachbit/bleachbit/f342498d5876b4d1c2340951d9bf3694834fbe21/windows/bleachbit.ico",
+      "source_archive_member": null,
+      "source_dimensions": [
+        256,
+        256
+      ],
+      "source_sha256": "b07a22a3eb1f878c5f0fc30020562af6f78bbcf7c8f8fc2aea6c0ee0615f87e0",
+      "asset": "assets/tools/vendor/bleachbit.png",
+      "sha256": "a89c82ad89936d27b11fefb3e9219686e5dbd196f183eed472120341ebc76dfb",
+      "size": 34657,
+      "usage": "App identity/attribution only; all branding belongs to respective publisher."
     }
   }
 }

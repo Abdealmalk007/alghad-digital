@@ -417,10 +417,11 @@ def render_tools(tools:dict)->None:
     for tool in tools["items"]:
         url=tool.get("url","")
         if not safe(url):continue
-        desc=TOOLS.get(tool["id"],"Free Windows software; refer to the official site for details.")
+        desc=tool.get("description_en") or TOOLS.get(tool["id"],"Free Windows software; refer to the official site for details.")
         image=tool.get("image","")
         if not re.fullmatch(r"assets/tools/[a-z0-9-]+\.svg",image):continue
-        entries.append(f'<article class="en-product-card"><img src="/{esc(image)}?v=vendor-1" alt="Official app icon: {esc(tool['name'])}" width="960" height="540" loading="lazy" decoding="async"><h3>{esc(tool["name"])}</h3><p>{esc(desc)}</p>{external(url,"Official website","en-inline-link")}</article>')
+        meta = f'<span class="tool-meta">{esc(tool["license_en"])} · {esc(tool["category_en"])}</span>' if tool.get("license_en") and tool.get("category_en") else ""
+        entries.append(f'<article class="en-product-card"><img src="/{esc(image)}?v=vendor-1" alt="Official app icon: {esc(tool['name'])}" width="960" height="540" loading="lazy" decoding="async"><h3>{esc(tool["name"])}</h3><p>{esc(desc)}</p>{meta}{external(url,"Official website","en-inline-link")}</article>')
     assert len(entries)==len(tools["items"])
     body=hero("FREE WINDOWS UTILITIES","Useful free Windows software","A curated directory with links to the official publishers. Authentic app icons identify their respective software; all trademarks and logo rights belong to their publishers.")
     body+='<div class="en-grid vendor-tool-grid">'+''.join(entries)+'</div>'

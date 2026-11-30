@@ -10,7 +10,7 @@
     "technologyarabia.com","3arrafni.com","th3professional.com","aljazeera.net",
     "bbc.com","bbc.co.uk","unlimit-tech.com","theverge.com","techcrunch.com","arstechnica.com","wired.com","engadget.com"];
   const VENDOR_HOSTS=["voidtools.com","ventoy.net","rufus.ie","irfanview.com",
-    "file-converter.io","videolan.org","freedownloadmanager.org","github.com"];
+    "file-converter.io","videolan.org","freedownloadmanager.org","github.com","concat.standalones.org","crystalmark.info","freefilesync.org","getsharex.com","handbrake.fr","keepassxc.org","obsproject.com","www.7-zip.org","www.audacityteam.org","www.bleachbit.org","www.getpaint.net","www.gimp.org","www.libreoffice.org","www.sumatrapdfreader.org"];
   function isAllowed(url,hosts){
     try {
       const u=new URL(url);

@@ -7,7 +7,7 @@ for(const route of refs){
  const h=read(route+"index.html");
  assert.equal((h.match(/V7_ASSETS_BEGIN/g)||[]).length,1);
  assert.equal((h.match(/V7_BOOT_BEGIN/g)||[]).length,1);
- assert.ok(h.includes("/assets/fonts/plex.css?v=5.3.1")&&h.includes("/assets/v7.css?v=7.1.0"));
+ assert.ok(h.includes("/assets/fonts/plex.css?v=5.3.1")&&h.includes("/assets/v7.css?v="+(["","free-windows-tools/","en/free-windows-tools/"].includes(route)?"7.1.1":"7.1.0")));
  const boot=h.match(/<script id="v7-theme-bootstrap">([\s\S]*?)<\/script>/)?.[1];
  assert.equal(boot,read("assets/v7-theme.js").trim());
  const hash="'sha256-"+crypto.createHash("sha256").update(boot).digest("base64")+"'";

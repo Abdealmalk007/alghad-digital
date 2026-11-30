@@ -599,7 +599,7 @@ def render_brand(products: list[dict], downloads: dict) -> None:
 
 def render_tools(tools: dict) -> None:
     items = []
-    for tool in tools.get("items", [])[:20]:
+    for tool in tools.get("items", []):
         url=tool.get("url","")
         if not url.startswith("https://"):continue
         items.append(f"""<article class="directory-card tool-card">

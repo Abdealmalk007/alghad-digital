@@ -210,3 +210,14 @@ html[data-v7-theme] #back-to-top-floating{inset-inline-start:auto;inset-inline-e
 
 html[data-v7-theme] body:has(.protech-analytics-consent) .protech-whatsapp-float{display:none!important}
 html[data-v7-theme] body:has(#compare-tray:not([hidden])) #back-to-top-floating{bottom:126px}
+
+/* Free Windows catalog: readable descriptions and metadata in both themes. */
+html[data-v7-theme="light"]{--tool-description:#334155;--tool-link:#087C70}
+html[data-v7-theme="dark"]{--tool-description:#CBD5E1;--tool-link:#65E8D5}
+html[data-v7-theme] :is(.vendor-tool-grid .directory-card p,.vendor-tool-grid .en-product-card p,.windows-tool-description,.windows-tool-features li){color:var(--tool-description);font-size:16px;font-weight:500;line-height:1.9;opacity:1}
+html[data-v7-theme] :is(.vendor-tool-grid .directory-card span,.vendor-tool-grid .tool-meta,.windows-license,.windows-tool-category){color:var(--tool-description);font-size:13px;line-height:1.65;font-weight:500;opacity:1}
+html[data-v7-theme] :is(.vendor-tool-grid a,.windows-tool-button){color:var(--tool-link);font-size:15px;font-weight:600;line-height:1.6}
+html[data-v7-theme] .vendor-tool-grid .tool-meta{display:block;margin-block:8px}
+html[data-v7-theme] .windows-tool-filter{font-size:14px;min-height:44px}
+html[data-v7-theme] .windows-tool-card{background:var(--surface);color:var(--ink)}
+@media(max-width:580px){html[data-v7-theme] .windows-tool-card{flex-direction:column}html[data-v7-theme] .windows-tool-picture{width:100%;aspect-ratio:16/9}}

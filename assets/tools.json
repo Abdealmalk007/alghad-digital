@@ -135,6 +135,276 @@
         "معالجة محلية دون علامة مائية أو اشتراك"
       ],
       "image": "assets/tools/concat.svg"
+    },
+    {
+      "id": "7zip",
+      "name": "7-Zip",
+      "english": "7-ZIP",
+      "category": "بحث وملفات",
+      "category_en": "File management",
+      "license": "مفتوح المصدر",
+      "license_en": "Open source",
+      "url": "https://www.7-zip.org/",
+      "description": "أداة خفيفة لضغط الملفات وفك ضغطها، تدعم 7z وZIP واستخراج RAR وتشفير الأرشيفات.",
+      "description_en": "Lightweight file archiver supporting 7z, ZIP, RAR extraction and archive encryption.",
+      "features": [
+        "ضغط وفك ضغط الملفات",
+        "تشفير AES-256 لصيغ مدعومة",
+        "تكامل مع مستكشف Windows"
+      ],
+      "image": "assets/tools/7zip.svg"
+    },
+    {
+      "id": "libreoffice",
+      "name": "LibreOffice",
+      "english": "LIBREOFFICE",
+      "category": "مكاتب ومستندات",
+      "category_en": "Office & documents",
+      "license": "مفتوح المصدر",
+      "license_en": "Open source",
+      "url": "https://www.libreoffice.org/",
+      "description": "حزمة مكتبية مجانية لتحرير المستندات والجداول والعروض، مع دعم صيغ OpenDocument وملفات Office الشائعة.",
+      "description_en": "Free office suite for documents, spreadsheets and presentations, supporting OpenDocument and common Microsoft Office formats.",
+      "features": [
+        "Writer للمستندات",
+        "Calc للجداول",
+        "Impress للعروض"
+      ],
+      "image": "assets/tools/libreoffice.svg"
+    },
+    {
+      "id": "sumatrapdf",
+      "name": "SumatraPDF",
+      "english": "SUMATRAPDF",
+      "category": "مكاتب ومستندات",
+      "category_en": "Office & documents",
+      "license": "مفتوح المصدر",
+      "license_en": "Open source",
+      "url": "https://www.sumatrapdfreader.org/",
+      "description": "قارئ خفيف وسريع لملفات PDF والكتب الإلكترونية، مناسب للقراءة اليومية دون أدوات تحرير معقدة.",
+      "description_en": "Lightweight, fast PDF and ebook reader for everyday reading.",
+      "features": [
+        "قراءة PDF وEPUB",
+        "واجهة بسيطة",
+        "إصدار محمول متاح"
+      ],
+      "image": "assets/tools/sumatrapdf.svg"
+    },
+    {
+      "id": "obs",
+      "name": "OBS Studio",
+      "english": "OBS STUDIO",
+      "category": "صور ووسائط",
+      "category_en": "Images & media",
+      "license": "مفتوح المصدر",
+      "license_en": "Open source",
+      "url": "https://obsproject.com/",
+      "description": "برنامج احترافي مجاني لتسجيل الشاشة والبث المباشر، مع إدارة المشاهد ومصادر الفيديو والصوت.",
+      "description_en": "Free screen recording and live streaming software with scenes and multiple video and audio sources.",
+      "features": [
+        "تسجيل الشاشة",
+        "البث المباشر",
+        "مزج مصادر الصوت والفيديو"
+      ],
+      "image": "assets/tools/obs.svg"
+    },
+    {
+      "id": "handbrake",
+      "name": "HandBrake",
+      "english": "HANDBRAKE",
+      "category": "صور ووسائط",
+      "category_en": "Images & media",
+      "license": "مفتوح المصدر",
+      "license_en": "Open source",
+      "url": "https://handbrake.fr/",
+      "description": "أداة لتحويل الفيديو وضغطه مع التحكم في الجودة والدقة والترميز وإعدادات جاهزة للأجهزة.",
+      "description_en": "Video transcoder for converting and compressing videos with quality, resolution and codec controls.",
+      "features": [
+        "تحويل وضغط الفيديو",
+        "إعدادات ترميز جاهزة",
+        "معالجة عدة ملفات"
+      ],
+      "image": "assets/tools/handbrake.svg"
+    },
+    {
+      "id": "losslesscut",
+      "name": "LosslessCut",
+      "english": "LOSSLESSCUT",
+      "category": "صور ووسائط",
+      "category_en": "Images & media",
+      "license": "مفتوح المصدر؛ GitHub مجاني",
+      "license_en": "Open source; free GitHub builds",
+      "url": "https://github.com/mifi/lossless-cut",
+      "description": "أداة لقص ودمج الفيديو والصوت بسرعة دون إعادة الترميز عندما تسمح الصيغة ونقاط القطع بذلك.",
+      "description_en": "Fast video and audio trimming and merging without re-encoding when formats and cut points permit; free GitHub builds.",
+      "features": [
+        "قص سريع دون إعادة الترميز عند الإمكان",
+        "دمج مقاطع متوافقة",
+        "تصدير أجزاء الفيديو"
+      ],
+      "image": "assets/tools/losslesscut.svg"
+    },
+    {
+      "id": "audacity",
+      "name": "Audacity",
+      "english": "AUDACITY",
+      "category": "صور ووسائط",
+      "category_en": "Images & media",
+      "license": "مفتوح المصدر",
+      "license_en": "Open source",
+      "url": "https://www.audacityteam.org/",
+      "description": "محرر صوت متعدد المسارات للتسجيل والتحرير وإزالة الضوضاء وتطبيق المؤثرات وتصدير التسجيلات.",
+      "description_en": "Multitrack audio editor for recording, editing, noise reduction, effects and exporting audio.",
+      "features": [
+        "تسجيل الصوت",
+        "تحرير متعدد المسارات",
+        "تقليل الضوضاء والمؤثرات"
+      ],
+      "image": "assets/tools/audacity.svg"
+    },
+    {
+      "id": "gimp",
+      "name": "GIMP",
+      "english": "GIMP",
+      "category": "صور ووسائط",
+      "category_en": "Images & media",
+      "license": "مفتوح المصدر",
+      "license_en": "Open source",
+      "url": "https://www.gimp.org/",
+      "description": "محرر صور متقدم يدعم الطبقات والأقنعة والفلاتر وتنقيح الصور وإضافة الملحقات.",
+      "description_en": "Advanced image editor with layers, masks, filters, photo retouching and plugins.",
+      "features": [
+        "تحرير الصور والطبقات",
+        "الفلاتر والأقنعة",
+        "دعم الإضافات"
+      ],
+      "image": "assets/tools/gimp.svg"
+    },
+    {
+      "id": "paintnet",
+      "name": "Paint.NET",
+      "english": "PAINT.NET",
+      "category": "صور ووسائط",
+      "category_en": "Images & media",
+      "license": "نسخة Classic مجانية",
+      "license_en": "Free Classic edition",
+      "url": "https://www.getpaint.net/",
+      "description": "محرر صور لويندوز بواجهة بسيطة وطبقات ومؤثرات وإضافات. التنزيل التقليدي مجاني؛ نسخة المتجر قد تكون مدفوعة.",
+      "description_en": "Windows image editor with layers, effects and plugins. Classic download is free; the Store edition may be paid.",
+      "features": [
+        "طبقات ومؤثرات",
+        "تحرير الصور بسهولة",
+        "دعم الإضافات"
+      ],
+      "image": "assets/tools/paintnet.svg"
+    },
+    {
+      "id": "sharex",
+      "name": "ShareX",
+      "english": "SHAREX",
+      "category": "صور ووسائط",
+      "category_en": "Images & media",
+      "license": "مفتوح المصدر",
+      "license_en": "Open source",
+      "url": "https://getsharex.com/",
+      "description": "أداة لالتقاط الشاشة وتسجيلها وتحرير اللقطات واستخراج النصوص، مع خيارات مرنة للحفظ والمشاركة.",
+      "description_en": "Screen capture and recording utility with annotation, OCR and configurable saving and sharing.",
+      "features": [
+        "تصوير وتسجيل الشاشة",
+        "تحرير وتعليق على اللقطات",
+        "استخراج النصوص OCR"
+      ],
+      "image": "assets/tools/sharex.svg"
+    },
+    {
+      "id": "localsend",
+      "name": "LocalSend",
+      "english": "LOCALSEND",
+      "category": "إنترنت وإنتاجية",
+      "category_en": "Network & productivity",
+      "license": "مفتوح المصدر",
+      "license_en": "Open source",
+      "url": "https://github.com/localsend/localsend",
+      "description": "نقل الملفات بين الكمبيوتر والجوال والأجهزة الأخرى على الشبكة المحلية دون حساب أو اتصال بالإنترنت.",
+      "description_en": "Transfer files between computers and phones on a local network without an account or internet connection.",
+      "features": [
+        "نقل الملفات عبر الشبكة المحلية",
+        "دعم أنظمة متعددة",
+        "لا يحتاج حساباً"
+      ],
+      "image": "assets/tools/localsend.svg"
+    },
+    {
+      "id": "freefilesync",
+      "name": "FreeFileSync",
+      "english": "FREEFILESYNC",
+      "category": "صيانة ونسخ احتياطي",
+      "category_en": "Maintenance & backup",
+      "license": "إصدار أساسي مجاني ومفتوح المصدر",
+      "license_en": "Free open-source basic edition",
+      "url": "https://freefilesync.org/",
+      "description": "أداة لمقارنة المجلدات ومزامنة الملفات وإنشاء نسخ احتياطية؛ بعض مزايا إصدار التبرع إضافية.",
+      "description_en": "Folder comparison, file synchronization and backup software; extra features are available in the donation edition.",
+      "features": [
+        "مقارنة المجلدات",
+        "المزامنة والنسخ الاحتياطي",
+        "معاينة التغييرات قبل التنفيذ"
+      ],
+      "image": "assets/tools/freefilesync.svg"
+    },
+    {
+      "id": "crystaldiskinfo",
+      "name": "CrystalDiskInfo",
+      "english": "CRYSTALDISKINFO",
+      "category": "صيانة ونسخ احتياطي",
+      "category_en": "Maintenance & backup",
+      "license": "مجاني",
+      "license_en": "Free",
+      "url": "https://crystalmark.info/en/software/crystaldiskinfo/",
+      "description": "مراقبة صحة أقراص HDD وSSD المدعومة ودرجة حرارتها ومؤشرات SMART للكشف المبكر عن بعض المشكلات.",
+      "description_en": "Monitor supported HDD and SSD health, temperature and SMART attributes for early warning of some issues.",
+      "features": [
+        "مؤشرات صحة الأقراص SMART",
+        "مراقبة درجة الحرارة",
+        "عرض معلومات القرص"
+      ],
+      "image": "assets/tools/crystaldiskinfo.svg"
+    },
+    {
+      "id": "keepassxc",
+      "name": "KeePassXC",
+      "english": "KEEPASSXC",
+      "category": "أمان وخصوصية",
+      "category_en": "Security & privacy",
+      "license": "مفتوح المصدر",
+      "license_en": "Open source",
+      "url": "https://keepassxc.org/",
+      "description": "مدير كلمات مرور محلي يحفظ البيانات داخل قاعدة مشفرة، مع مولد كلمات مرور وتكامل اختياري مع المتصفح.",
+      "description_en": "Local password manager with an encrypted database, password generator and optional browser integration.",
+      "features": [
+        "قاعدة بيانات مشفرة",
+        "توليد كلمات مرور قوية",
+        "تكامل اختياري مع المتصفح"
+      ],
+      "image": "assets/tools/keepassxc.svg"
+    },
+    {
+      "id": "bleachbit",
+      "name": "BleachBit",
+      "english": "BLEACHBIT",
+      "category": "صيانة ونسخ احتياطي",
+      "category_en": "Maintenance & backup",
+      "license": "مفتوح المصدر",
+      "license_en": "Open source",
+      "url": "https://www.bleachbit.org/",
+      "description": "تنظيف الملفات المؤقتة وذاكرة التخزين المؤقت لتحرير مساحة وتحسين الخصوصية. راجع المعاينة قبل حذف البيانات.",
+      "description_en": "Clean temporary files and caches to recover disk space and improve privacy. Preview changes before deleting data.",
+      "features": [
+        "تنظيف الملفات المؤقتة",
+        "معاينة الملفات قبل الحذف",
+        "خيارات الخصوصية"
+      ],
+      "image": "assets/tools/bleachbit.svg"
     }
   ]
 }
