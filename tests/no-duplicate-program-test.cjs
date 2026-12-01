@@ -15,7 +15,7 @@ assert.ok(!products.some(p=>["porcelain","recorder","omar","reem","tv"].includes
 for(const rel of ["programs/index.html","en/programs/index.html"]){
   const content=read(rel);
   assert.ok(!content.includes("Porcelain Manager"),rel+" duplicate listed");
-  assert.ok(content.includes("/assets/share.js?v=1"),rel+" missing share function");
+  assert.ok(content.includes("/assets/share.js?v=2"),rel+" missing share function");
 }
 for(const [rel,target] of [
   ["programs/porcelain/index.html","https://alghad.digital/programs/stone/"],

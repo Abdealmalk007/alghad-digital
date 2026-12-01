@@ -6,7 +6,7 @@ R=Path(__file__).resolve().parents[1]
 P=R/"index.html"
 GROUPS=[
  ("core",["assets/style.css","assets/v2.css","assets/v3.css","assets/v3_1.css","assets/downloads.css","assets/v3_3.css","assets/v3_4.css"]),
- ("secondary",["assets/seo-home.css","assets/product-first.css","assets/language.css","/assets/share.css?v=1","/assets/refinement.css?v=1"]),
+ ("secondary",["assets/seo-home.css","assets/product-first.css","assets/language.css","/assets/share.css?v=2","/assets/refinement.css?v=1"]),
 ]
 def tags(items):return "\n".join(f'  <link rel="stylesheet" href="{x}">' for x in items)
 def restore(s):

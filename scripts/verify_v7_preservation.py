@@ -4,7 +4,9 @@ from pathlib import Path
 from html.parser import HTMLParser
 from xml.etree import ElementTree as ET
 R=Path(__file__).resolve().parents[1]
-BASE='7de1fd473648b09983a654849e96f3c9ca3df676'
+# Keep published release links and assets intact against the exact PR base.
+# Fallback is the verified main snapshot immediately before universal sharing.
+BASE='7c1fb10976c50914569ff810fef4cb15815ad423'
 def old(p):return subprocess.check_output(['git','show',BASE+':'+p],cwd=R).decode('utf8')
 def routes(data):return {e.text for e in ET.fromstring(data).iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')}
 urls=routes((R/'sitemap.xml').read_bytes());assert urls==routes(old('sitemap.xml'))

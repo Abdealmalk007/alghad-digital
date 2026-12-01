@@ -116,6 +116,7 @@ jobs:
           node tests/search-visibility-test.cjs
           node tests/no-duplicate-program-test.cjs
           node tests/share-download-test.cjs
+          node tests/universal-share-browser.cjs --static
           node tests/two-actions-test.cjs
           node tests/program-documentation-test.cjs
           node tests/site-search-test.cjs

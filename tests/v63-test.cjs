@@ -11,11 +11,14 @@ for(const [name,files] of Object.entries(groups)){
  assert.ok(h.includes("/assets/home-"+name+".bundle.css?v="+digest));
  for(const f of files)assert.ok(!new RegExp('<link rel="stylesheet" href="(?:/)?assets/'+f.replace(".","\\.")+'(?:\\?[^"]*)?"').test(h));
 }
-assert.equal((h.match(/rel="stylesheet"/g)||[]).length,14);
+const styles=[...h.matchAll(/<link rel="stylesheet" href="([^"]+)"/g)].map(m=>m[1].split("?")[0].replace(/^\//,""));
+const expected=["home-core.bundle.css","editorial.css","home-secondary.bundle.css","site-search.css","topic-tags.css","program-experience.css","contact-safe.css","home-redesign-v4.css","hero-adfree-v5.css","top5-hub.css","analytics-consent.css","v6.css","fonts/plex.css","v7.css","v8.css","v8-quality.css","social-links.css"].map(f=>"assets/"+f);
+assert.deepEqual([...styles].sort(),[...expected].sort());
+assert.equal(new Set(styles).size,expected.length);
 for(const prefix of ["","en/"])for(const id of ["smart-excel","reports","hr","download"]){
  const page=read(prefix+"programs/"+id+"/index.html");assert.equal((page.match(/V6_TUTORIAL_BEGIN/g)||[]).length,1);assert.ok(page.includes('data-v6-tutorial="'+id+'"'));
  if(id==="download")assert.ok(page.includes("/assets/screenshots/download-v6-tools-20261029.webp"));
 }
 const img=fs.readFileSync(path.join(root,"assets/screenshots/download-v6-tools-20261029.webp"));assert.equal(img.toString("ascii",0,4),"RIFF");assert.equal(img.toString("ascii",8,12),"WEBP");assert.ok(img.length<150000);
 const w=read(".github/workflows/update-tech-news.yml");assert.ok(w.indexOf("bundle_home_css.py --restore")<w.indexOf("scripts/prerender_home.py"));assert.ok(w.indexOf("run: python scripts/bundle_home_css.py\n")>w.indexOf("scripts/polish_search_snippets.py"));
-console.log("V63_PASS styles=14 tutorials=8 screenshotBytes="+img.length);
+console.log("V63_PASS styles=17 tutorials=8 screenshotBytes="+img.length);

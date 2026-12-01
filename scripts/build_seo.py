@@ -136,7 +136,7 @@ def page(*, title: str, description: str, canonical: str, content: str,
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=6">
   <link rel="manifest" href="/site.webmanifest">
   <link rel="stylesheet" href="{home}assets/seo-pages.css">
-  <link rel="stylesheet" href="/assets/share.css?v=1">
+  <link rel="stylesheet" href="/assets/share.css?v=2">
   <link rel="stylesheet" href="/assets/global-tech-sources.css?v=1">
   <link rel="stylesheet" href="/assets/refinement.css?v=1">
   <meta property="og:type" content="website">
@@ -175,7 +175,7 @@ def page(*, title: str, description: str, canonical: str, content: str,
       <a href="mailto:protech.2025.2026@gmail.com">protech.2025.2026@gmail.com</a>
     </div>
   </footer>
-  <script defer src="/assets/share.js?v=1"></script>
+  <script defer src="/assets/share.js?v=2"></script>
 </body>
 </html>
 """

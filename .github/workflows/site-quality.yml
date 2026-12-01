@@ -24,3 +24,4 @@ jobs:
           export CHROME_PATH="$(command -v google-chrome || command -v chromium)"
           test -n "$CHROME_PATH"
           node tests/v83-quality-browser.cjs
+          node tests/universal-share-browser.cjs
