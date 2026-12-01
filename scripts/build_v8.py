@@ -97,7 +97,8 @@ def apply(s,route):
  if footer:s=s[:footer.start()]+social+s[footer.start():]
  else:s=s.replace('</body>',social+'</body>',1)
  from ui_refinement import apply as refine_ui
- return refine_ui(s,route)
+ from search_identity import apply as refine_search
+ return refine_search(refine_ui(s,route),route)
 def main():
  urls=[]
  for f in ['sitemap.xml','software/sitemap.xml','articles/sitemap.xml']:

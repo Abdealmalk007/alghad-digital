@@ -135,6 +135,7 @@ jobs:
           node tests/v7-static-test.cjs
           python tests/test_v83.py
           python tests/test_learning.py
+          python tests/test_search_identity.py
           python tests/test_catalog_courses.py
           node tests/v7-progress-test.cjs
       - name: Validate generated news data

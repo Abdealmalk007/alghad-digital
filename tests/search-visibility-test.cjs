@@ -9,8 +9,8 @@ const base="https://alghad.digital/";
 const home=read("index.html"),english=read("en/index.html"),sitemap=read("sitemap.xml");
 const homepageTitle=home.match(/<title>(.*?)<\/title>/s)?.[1];
 const englishTitle=english.match(/<title>(.*?)<\/title>/s)?.[1];
-assert.equal(homepageTitle,"الغد ديجتال (جيل الغد) | برامج Pro Tech لويندوز وأندرويد");
-assert.equal(englishTitle,"Alghad Digital | ProTech Software for Windows &amp; Android");
+assert.equal(homepageTitle,"الغد ديجتال (جيل الغد) | أخبار التقنية وبرامج Pro Tech");
+assert.equal(englishTitle,"Alghad Digital | Tech News, AI &amp; ProTech Software");
 for(const [code,lang] of [[home,"ar"],[english,"en"]]){
  assert.match(code,/<meta name="robots" content="index,follow/);
  assert.ok(code.includes('hreflang="ar"')&&code.includes('hreflang="en"'));
