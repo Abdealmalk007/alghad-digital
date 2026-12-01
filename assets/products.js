@@ -424,5 +424,36 @@ window.AL_GHAD_PRODUCTS = [
     "preview": "assets/previews/astool-dashboard.png",
     "previewAlt": "واجهة أسطول التجريبية ببيانات اصطناعية",
     "displayStatus": "Beta / Preview"
-  }
+  },
+{
+  "id": "masareef",
+  "title": "مصاريف بلس | Masareef Plus",
+  "english": "MASAREEF PLUS",
+  "category": "إدارة ميزانية الأسرة",
+  "description": "إدارة ميزانية الأسرة والمقاضي والمصاريف والفواتير والديون والالتزامات. الربط المحلي بين هاتفين قيد التطوير.",
+  "details": "إدارة ميزانية الأسرة والمقاضي والمصاريف والفواتير والديون والالتزامات. الربط المحلي بين هاتفين قيد التطوير.",
+  "platforms": [
+    "Android"
+  ],
+  "version": "Preview",
+  "status": "development",
+  "github": "https://github.com/Abdealmalk007/MasareefPlus",
+  "features": [
+    "المقاضي والمصاريف",
+    "الفواتير والديون",
+    "الالتزامات الشهرية",
+    "الربط المحلي قيد التطوير"
+  ],
+  "emblem": "Wallet",
+  "colors": [
+    "#007752",
+    "#004530",
+    "#26c894"
+  ],
+  "keywords": "masareef plus مصاريف بلس ميزانية الأسرة",
+  "summary": "إدارة المصاريف العائلية",
+  "preview": "assets/previews/masareef.svg",
+  "previewAlt": "مصاريف بلس",
+  "displayStatus": "قيد التطوير"
+}
 ];
