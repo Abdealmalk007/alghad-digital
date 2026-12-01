@@ -36,4 +36,4 @@ for lang in ('ar', 'en'):
         for href in re.findall(r'href="(/[^"?#]*)', page):
             target = ROOT / href.strip('/')
             assert (target / 'index.html').exists() if href.endswith('/') else target.exists(), href
-print('LEARNING_TEST_PASS courses=51 Arabic=27 categories=16 articles=5 translated_pages=10')
+print(f'LEARNING_TEST_PASS courses={len(rows)} Arabic={len(arabic)} categories={len(CATS)} articles={len(articles())} translated_pages={2*len(articles())}')

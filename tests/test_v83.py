@@ -24,7 +24,7 @@ count=0
 for u in urls:
  route=u.removeprefix('https://alghad.digital')
  f=R/route.strip('/')/'index.html';s=f.read_text(encoding='utf8')
- assert s.count('/assets/v8-quality.css?v=8.3.0')==1,route
+ assert s.count('/assets/v8-quality.css?v=8.4.0')==1,route
  assert apply(apply(s,route),route)==apply(s,route),route
  parser=Tiles();parser.feed(s)
  for href,n in parser.tiles:

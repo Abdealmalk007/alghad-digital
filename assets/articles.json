@@ -1,72 +1,643 @@
 [
   {
-    "slug": "verify-download-sha256", "category": "security", "date": "2026-12-01",
-    "ar": {"title": "تحقق من ملف التحميل باستخدام SHA256", "category": "أمان التحميلات", "description": "تعلم مقارنة بصمة ملف محمل بالبصمة الرسمية باستخدام PowerShell، وافهم ما الذي تثبته المطابقة وما الذي لا تثبته عن أمان البرنامج.", "sections": [
-      {"title": "احصل على مرجع موثوق", "text": "نزّل البرنامج من موقع ناشره، ثم ابحث عن بصمة SHA256 الخاصة بالإصدار نفسه. البصمة ملخص لمحتوى الملف؛ اختلاف حرف واحد يعني أن الملفين غير متطابقين. لا تستخدم بصمة من تعليق مجهول كمرجع للتحقق."},
-      {"title": "احسب البصمة في PowerShell", "text": "استبدل المسار التالي بمسار الملف عندك. الأمر يقرأ الملف لحساب البصمة ولا يشغّل برنامج التثبيت. قارن قيمة Hash كاملة بالقيمة التي نشرها صاحب البرنامج، وليس أول بضعة أحرف فقط.", "code": "Get-FileHash -LiteralPath 'C:\\Downloads\\installer.exe' -Algorithm SHA256"},
-      {"title": "فسّر النتيجة قبل التشغيل", "text": "عند الاختلاف توقف عن تشغيل الملف وتحقق من الإصدار وأعد التنزيل من المصدر الرسمي. المطابقة تثبت توافق الملف مع المرجع المستخدم، لكنها لا تثبت وحدها أن البرنامج آمن أو أن الناشر موثوق. راجع التوقيع الرقمي وسمعة المصدر أيضًا."}
-    ]},
-    "en": {"title": "Verify a download with SHA256", "category": "Download safety", "description": "Compare a downloaded file with its publisher's SHA256 checksum using PowerShell, and understand what a matching hash does and does not prove.", "sections": [
-      {"title": "Find a trusted reference", "text": "Get the checksum from the publisher for the exact release you downloaded. A checksum summarizes file contents. A different value means the files differ; an anonymous comment is not a trustworthy reference."},
-      {"title": "Calculate the hash", "text": "Replace this path with your file. This command reads the file without running the installer. Compare the complete Hash value with the publisher's value.", "code": "Get-FileHash -LiteralPath 'C:\\Downloads\\installer.exe' -Algorithm SHA256"},
-      {"title": "Interpret the result", "text": "If values differ, check the release and download again from the official source. A match establishes consistency with that reference; it does not establish software safety. Also consider the publisher and digital signature."}
-    ]},
-    "sources": [{"name": "Microsoft Learn — Get-FileHash", "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-filehash"}]
+    "slug": "ai-llm-token-context-explained",
+    "category": "ai-basics",
+    "date": "2026-12-01",
+    "ar": {
+      "title": "LLM وToken وPrompt: افهم لغة الذكاء الاصطناعي",
+      "category": "الذكاء الاصطناعي ببساطة",
+      "description": "ما معنى LLM وToken وPrompt ونافذة السياق؟ شرح بسيط بأمثلة يومية يساعدك على فهم أدوات المحادثة وكتابة طلب أوضح دون مصطلحات معقدة.",
+      "sections": [
+        {
+          "title": "LLM: المحرك الذي يصوغ الإجابة",
+          "text": "تفتح أداة محادثة وتطلب منها كتابة رسالة اعتذار، فترد خلال ثوانٍ. خلف هذه التجربة غالبًا نموذج لغوي كبير، أو LLM. تعلّم هذا النموذج أنماط اللغة من كميات كبيرة من البيانات، ويولّد النص جزءًا بعد جزء. تخيّله مساعدًا بارعًا في الصياغة، مع تذكّر أن التشبيه محدود: جودة عباراته لا تعني أن كل معلومة يقولها صحيحة، ولا أنه بحث في الإنترنت قبل الإجابة."
+        },
+        {
+          "title": "Token: القطعة أصغر من جملة، وليست دائمًا كلمة",
+          "text": "يتعامل النموذج مع النص على هيئة وحدات تسمى Tokens. قد تكون الوحدة كلمة أو جزءًا منها أو علامة ترقيم. لذلك لا تساوِ بين ألف Token وألف كلمة، ولا تفترض أن العربية والإنجليزية تعطيان العدد نفسه للنص المترجم. تصور النص مثل لعبة تركيب: القطع هي الوحدات، والجملة هي الشكل الذي تنتجه معًا. يختلف تقسيم القطع من نموذج لآخر."
+        },
+        {
+          "title": "Prompt: قل ما تريده فعلًا",
+          "text": "الـPrompt هو الطلب الذي تقدمه للأداة. عبارة «اكتب عن القهوة» تترك اختيارات كثيرة مفتوحة. جرّب بدلًا منها: «اكتب وصفًا من ثلاثة أسطر لقهوة عربية، لجمهور متجر إلكتروني، بلغة بسيطة ودون ادعاءات صحية». أنت هنا حددت الهدف والجمهور والطول والقيود. لا تحتاج كلمات سحرية؛ تحتاج وصفًا واضحًا للنتيجة التي تنتظرها."
+        },
+        {
+          "title": "Context Window: مساحة العمل أمام النموذج",
+          "text": "نافذة السياق هي الحد الذي يستطيع النموذج التعامل معه من الوحدات في الطلب الواحد، وفق طريقة حساب النظام للمدخلات والمخرجات. يشغلها نص المحادثة والتعليمات والمعلومات المرفقة. تخيّلها مساحة على مكتب: اتساع المكتب لا يعني العثور على كل ورقة بسهولة. في محادثة طويلة قد يلخص التطبيق أجزاء قديمة أو يستبعدها؛ لهذا يفيد إعادة ذكر القيود المهمة وإرفاق الجزء المناسب من الملف، بدل افتراض أن كل ما قلته سابقًا حاضر بالتفصيل."
+        }
+      ]
+    },
+    "en": {
+      "title": "LLM, token, prompt and context in plain language",
+      "category": "AI made simple",
+      "description": "Understand the vocabulary behind AI conversations with everyday examples: language models, tokens, prompts and the limits of a context window.",
+      "sections": [
+        {
+          "title": "LLM: the language engine",
+          "text": "A large language model learns language patterns and generates text in small steps. Think of a writing assistant, while remembering the limit of that analogy: fluent writing does not establish factual accuracy or prove that a web search happened."
+        },
+        {
+          "title": "Token: a piece of text",
+          "text": "A token can be a word, part of a word or punctuation. A thousand tokens are not necessarily a thousand words. Counts vary with the model and language, including between an Arabic text and its English translation."
+        },
+        {
+          "title": "Prompt: a clear request",
+          "text": "Instead of asking for something about coffee, specify three lines for an online store, a general audience and no health claims. The useful ingredients are your goal, audience, length and constraints, rather than a secret formula."
+        },
+        {
+          "title": "Context: the working space",
+          "text": "A context window limits the tokens a model can handle in a request. The application's rules determine how inputs and outputs count. Instructions, conversation and supplied information occupy that space. Older messages may be summarized or omitted, so restate important constraints in a long task."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "IBM — Large language models",
+        "url": "https://www.ibm.com/think/topics/large-language-models"
+      },
+      {
+        "name": "Cloudflare — Context",
+        "url": "https://developers.cloudflare.com/agents/concepts/context/"
+      }
+    ]
   },
   {
-    "slug": "first-git-repository", "category": "development", "date": "2026-12-01",
-    "ar": {"title": "ابدأ مشروعك الأول باستخدام Git", "category": "أدوات المطورين", "description": "خطوات عملية لإنشاء مستودع Git محلي ومراجعة التغييرات وحفظ أول commit، مع التمييز بين سجل الإصدارات المحلي والنسخ الاحتياطي الخارجي.", "sections": [
-      {"title": "جهّز مجلد تجربة", "text": "بعد تثبيت Git، افتح الطرفية داخل مجلد جديد للتجربة. ينشئ init سجل المستودع داخل هذا المجلد. اكتب ملف README.md بسيطًا يصف هدف مشروعك قبل متابعة الأوامر.", "code": "git init\ngit status"},
-      {"title": "راجع ثم احفظ", "text": "أضف الملف المقصود وحده، ثم راجع التغييرات المجهزة للحفظ. لا تضف ملفات كلمات المرور أو مفاتيح API أو إعداداتك السرية. يحتاج commit إلى اسم وبريد معرفين في إعدادات Git لديك.", "code": "git add README.md\ngit diff --cached\ngit commit -m \"Add project introduction\"\ngit log --oneline"},
-      {"title": "ميّز بين المحلي والبعيد", "text": "الحفظ السابق محلي؛ لم يرفع ملفاتك إلى GitHub. المستودع البعيد خطوة منفصلة تحتاج اختيار وجهة وصلاحيات. احتفظ بنسخة احتياطية مستقلة أيضًا: سجل Git على القرص نفسه لا يحمي من تلف ذلك القرص."}
-    ]},
-    "en": {"title": "Start your first Git repository", "category": "Developer tools", "description": "Create a local Git repository, inspect staged changes and record your first commit while distinguishing local version history from an external backup.", "sections": [
-      {"title": "Use a practice folder", "text": "With Git installed, open a terminal in a new practice folder. Initialize the repository and create a README.md describing your project.", "code": "git init\ngit status"},
-      {"title": "Inspect before committing", "text": "Stage only the intended file and inspect the staged diff. Keep passwords and API keys out of version history. Committing requires your Git author name and email configuration.", "code": "git add README.md\ngit diff --cached\ngit commit -m \"Add project introduction\"\ngit log --oneline"},
-      {"title": "Local is not remote", "text": "These commands do not upload to GitHub. A remote destination and access permissions are separate decisions. Keep an independent backup: version history stored on the same disk cannot protect against disk failure."}
-    ]},
-    "sources": [{"name": "Pro Git — Getting a Git Repository", "url": "https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository"}, {"name": "Pro Git — Recording Changes", "url": "https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository"}]
+    "slug": "ai-hallucination-explained",
+    "category": "ai-basics",
+    "date": "2026-12-01",
+    "ar": {
+      "title": "هلوسة الذكاء الاصطناعي: لماذا يخطئ بثقة؟",
+      "category": "الذكاء الاصطناعي ببساطة",
+      "description": "قد يقدم الذكاء الاصطناعي إجابة مقنعة لكنها غير صحيحة. افهم معنى الهلوسة، وكيف تميز بين أسلوب واثق ومعلومة يمكن التحقق منها عمليًا.",
+      "sections": [
+        {
+          "title": "مرجع يبدو حقيقيًا… لكنه غير موجود",
+          "text": "تخيّل أنك طلبت اسم كتاب عن موضوع معين. حصلت على عنوان مرتب واسم مؤلف وسنة نشر، ثم بحثت فلم تجد الكتاب. هذا مثال على الهلوسة: مخرجات تبدو معقولة لكنها غير صحيحة أو مختلقة. المصطلح تقني هنا؛ لا يعني أن البرنامج يمر بتجربة بشرية أو أنه تعمد خداعك."
+        },
+        {
+          "title": "لماذا لا يكفي أسلوب الإجابة؟",
+          "text": "قد يكون النص سلسًا حتى عندما تكون تفاصيله خاطئة. النموذج يولّد استجابة اعتمادًا على أنماط تعلمها وما أتيح له من سياق، وليس كل جواب نتيجة فحص في قاعدة حقائق. لذلك فإن عبارة مثل «بالتأكيد» أو قائمة مراجع طويلة لا تصلح دليلًا بمفردها. كذلك طلب «لا تخطئ» لا يضمن منع الخطأ."
+        },
+        {
+          "title": "تجربة تحقق تستغرق دقائق",
+          "text": "اختر ادعاءً محددًا من الإجابة، مثل تاريخ إصدار برنامج، وافتح صفحة الإصدار لدى المطور. هل تقول الصفحة الشيء نفسه؟ إن أعطتك الأداة رابطًا، افتحه واقرأ الفقرة المعنية؛ وجود الرابط لا يعني أنه يدعم الكلام. في مثال الكتاب السابق، ابحث في موقع الناشر أو فهرس مكتبة معروفة، بدل طلب عنوان مختلف من الأداة والاعتماد عليه فورًا."
+        },
+        {
+          "title": "استخدمه كمساعد، ثم راجع ما ستعتمد عليه",
+          "text": "يمكنك طلب مسودة أو تبسيط نص قدمته أنت، ثم مراجعة الأسماء والأرقام والاقتباسات قبل النشر. اطلب تمييز المعلومة عن التخمين، وقل إن عبارة «لا أعرف» مقبولة. هذه طريقة لتنظيم العمل، وليست ضمانًا تقنيًا لاختفاء الهلوسة. كلما كان القرار أهم، احتجت إلى تحقق أقوى من المصدر المناسب."
+        }
+      ]
+    },
+    "en": {
+      "title": "AI hallucinations: why a confident answer can be wrong",
+      "category": "AI made simple",
+      "description": "Learn what an AI hallucination is, why polished wording is not proof, and how to check a specific claim before relying on or publishing it.",
+      "sections": [
+        {
+          "title": "The imaginary reference",
+          "text": "Imagine receiving a book title, author and publication year, only to discover the book does not exist. That is a hallucination: plausible but incorrect or invented output. The term does not imply human experience or deliberate deception."
+        },
+        {
+          "title": "Confidence is not evidence",
+          "text": "A smooth answer can contain false details. Not every response results from checking a factual database. Confident wording and a long reference list cannot establish correctness by themselves."
+        },
+        {
+          "title": "Check one concrete claim",
+          "text": "For a software release date, open the developer's release page. Read the relevant passage rather than trusting the presence of a link. For the imaginary book, check a publisher or library catalogue."
+        },
+        {
+          "title": "Review what matters",
+          "text": "Use the tool to draft or explain supplied text, then verify names, numbers and quotations. Ask it to separate facts from guesses. This improves your review process; it does not guarantee error-free output."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "IBM — AI hallucinations",
+        "url": "https://www.ibm.com/think/topics/ai-hallucinations"
+      },
+      {
+        "name": "Google Cloud — AI hallucinations",
+        "url": "https://cloud.google.com/discover/what-are-ai-hallucinations"
+      }
+    ]
   },
   {
-    "slug": "http-request-response", "category": "web", "date": "2026-12-01",
-    "ar": {"title": "كيف يعمل طلب HTTP واستجابة الخادم؟", "category": "تقنيات الويب", "description": "افهم رحلة طلب الويب بين المتصفح والخادم، ومعنى الطريقة والمسار ورمز الحالة والترويسات، ثم افحص طلبًا فعليًا من أدوات المتصفح.", "sections": [
-      {"title": "ابدأ بسؤال محدد", "text": "عند فتح صفحة يطلب المتصفح موردًا من الخادم. يحدد الطلب طريقة مثل GET ومسارًا مثل /articles/، وقد يرسل ترويسات إضافية. يمكن أن تتطلب الصفحة طلبات أخرى للصور وملفات CSS وJavaScript."},
-      {"title": "اقرأ الاستجابة", "text": "تحمل الاستجابة رمز حالة وترويسات وقد تحمل محتوى. يشير 200 عادة إلى نجاح الطلب، و404 إلى عدم العثور على المورد. نجاح HTTP وحده لا يعني أن كل وظائف الصفحة تعمل: قد يصل HTML بنجاح ويتعطل JavaScript بعد ذلك."},
-      {"title": "جرّب أدوات المطور", "text": "افتح Network في أدوات المطور، ثم أعد تحميل هذه الصفحة واختر طلب المستند. راقب Method وStatus وContent-Type. قارن طلب HTML بطلب صورة لتفهم الفرق. لا تشارك ترويسات Authorization أو Cookie، فقد تحتوي بيانات دخول."}
-    ]},
-    "en": {"title": "How HTTP requests and responses work", "category": "Web technology", "description": "Understand the browser-to-server request cycle, methods, paths, status codes and headers, then inspect a real request in your browser's developer tools.", "sections": [
-      {"title": "Identify the resource", "text": "A browser requests a resource with a method such as GET and a path such as /articles/. Loading one page can require additional requests for stylesheets, scripts and images."},
-      {"title": "Read the response", "text": "Responses include a status code, headers and possibly a body. A 200 usually indicates success; 404 means the resource was not found. A successful HTML request does not prove that every interactive feature works."},
-      {"title": "Try the Network panel", "text": "Reload this page with the developer tools Network panel open. Select the document request and inspect Method, Status and Content-Type. Compare it with an image request. Do not share Authorization or Cookie headers: they may contain access credentials."}
-    ]},
-    "sources": [{"name": "MDN — Overview of HTTP", "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview"}]
+    "slug": "rag-embeddings-vector-search",
+    "category": "ai-basics",
+    "date": "2026-12-01",
+    "ar": {
+      "title": "RAG وEmbeddings: كيف يجيب AI من ملفاتك؟",
+      "category": "الذكاء الاصطناعي ببساطة",
+      "description": "شرح مبسط للاسترجاع المعزز بالتوليد والتمثيلات العددية والبحث الدلالي، بمثال مساعد يجيب عن الأسئلة من دليل متجر بدل التخمين.",
+      "sections": [
+        {
+          "title": "ابدأ بمثال متجر صغير",
+          "text": "لديك متجر ودليل يشرح الاستبدال والتوصيل. تريد مساعدًا يجيب عن سؤال: «وصلني مقاس غير مناسب، ماذا أفعل؟». الإجابة المفيدة يجب أن تعتمد على سياسة متجرك الحالية. هنا تظهر فكرة RAG، أي الاسترجاع المعزز بالتوليد: يبحث النظام عن مقاطع مناسبة من مصادر محددة، ثم يقدمها للنموذج ليستعين بها في صياغة الرد."
+        },
+        {
+          "title": "Embeddings: تمثيل المعنى بأرقام",
+          "text": "الـEmbedding تمثيل عددي للنص أو نوع آخر من البيانات، يساعد على مقارنة التشابه. تخيّل خريطة توضع فيها النصوص المتقاربة في المعنى قرب بعضها؛ إنها صورة تقريبية للفكرة، وليست خريطة جغرافية حقيقية. قد يرتبط سؤال «المقاس لا يناسبني» بفقرة عنوانها «إجراءات الاستبدال»، حتى إن لم تتكرر الكلمات نفسها."
+        },
+        {
+          "title": "البحث الدلالي وقاعدة المتجهات",
+          "text": "البحث الدلالي يحاول الوصول إلى المحتوى القريب في المعنى، بدل الاقتصار على تطابق الكلمات. ويمكن لقاعدة متجهات تخزين هذه التمثيلات والبحث عن الأقرب بينها. كلمة «قريب» هنا تعني متشابهًا وفق النموذج وطريقة القياس، لا صحيحًا تلقائيًا. كما أن RAG لا يشترط قاعدة متجهات دائمًا؛ يمكن أن يستعين ببحث نصي أو أساليب مختلطة."
+        },
+        {
+          "title": "أين يقع الخطأ رغم وجود الملفات؟",
+          "text": "قد يُسترجع دليل قديم أو مقطع لا يحتوي الاستثناء المهم. وقد يفهم النموذج المقطع بشكل غير صحيح. لهذا اطلب عرض المصدر وتاريخه، وجرّب أسئلة تعرف إجاباتها وأسئلة لا يغطيها الدليل. تحديث الملفات والصلاحيات مهم أيضًا: لا ينبغي أن يحصل عميل المتجر على مستند داخلي لمجرد أن محرك البحث وجده. RAG يساعد على الاستناد إلى مصادر، لكنه لا يضمن صحة كل جواب."
+        }
+      ]
+    },
+    "en": {
+      "title": "RAG, embeddings and searching by meaning",
+      "category": "AI made simple",
+      "description": "Understand how an AI assistant can retrieve information from documents, what embeddings represent, and why retrieved text still needs verification.",
+      "sections": [
+        {
+          "title": "A shop's returns guide",
+          "text": "A shopper asks what to do about the wrong size. Retrieval-augmented generation, or RAG, retrieves relevant material from chosen sources and supplies it to a model to help compose an answer."
+        },
+        {
+          "title": "Meaning represented numerically",
+          "text": "An embedding represents text or other data as numbers. Imagine a map where similar meanings sit near each other. This is an analogy: the actual representation is numerical, not a physical map."
+        },
+        {
+          "title": "Semantic and vector search",
+          "text": "Semantic search seeks related meaning. A vector database can store and search numerical representations, but similarity does not establish truth. RAG can also use keyword or hybrid retrieval."
+        },
+        {
+          "title": "Check the source and access rules",
+          "text": "Retrieval might select an outdated guide or miss an exception. Ask for the supporting passage and date, and test known and unanswered questions. Apply document permissions: finding an internal file does not authorize showing it to a customer."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "IBM — Retrieval augmented generation",
+        "url": "https://www.ibm.com/think/topics/retrieval-augmented-generation"
+      },
+      {
+        "name": "IBM — Embedding",
+        "url": "https://www.ibm.com/think/topics/embedding"
+      }
+    ]
   },
   {
-    "slug": "free-and-open-source", "category": "software", "date": "2026-12-01",
-    "ar": {"title": "الفرق بين البرنامج المجاني ومفتوح المصدر", "category": "اختيار البرامج", "description": "تعرف إلى الفرق بين سعر البرنامج وحقوق استخدامه وتعديل شفرته، وكيف تقرأ الترخيص قبل اعتماد أداة مجانية في مشروع شخصي أو تجاري.", "sections": [
-      {"title": "السعر سؤال والترخيص سؤال آخر", "text": "قد تحصل على برنامج بلا مقابل لكن لا تملك حق تعديل شفرته أو إعادة توزيعه. وصف مجاني يشرح السعر في سياق معين؛ اقرأ هل الخطة المجانية تسمح بالاستخدام التجاري أو تفرض حدودًا على الميزات."},
-      {"title": "ماذا يعني مفتوح المصدر؟", "text": "المصدر المفتوح مرتبط بترخيص يمنح حقوقًا تشمل الوصول للشيفرة وتعديلها وإعادة توزيعها وفق شروطه. مجرد عرض الشيفرة للعامة لا يكفي. كما يمكن بيع خدمات الدعم أو الاستضافة لبرنامج مفتوح المصدر."},
-      {"title": "قائمة فحص قبل الاعتماد", "text": "افتح ملف LICENSE ووثائق المشروع الرسمية. تحقق من شروط الإسناد وإعادة التوزيع ومتطلبات نشر التعديلات إن وجدت. في مكتبتنا نفصل رابط المشروع عن جهة التحميل، ونوصي بالرجوع للنص الفعلي للترخيص عند اتخاذ قرار الاستخدام."}
-    ]},
-    "en": {"title": "Free software and open source: the difference", "category": "Choosing software", "description": "Separate a software product's price from its license rights, and learn what to check before adopting a free tool for a personal or commercial project.", "sections": [
-      {"title": "Price and permission differ", "text": "A zero-price download may not permit source modification or redistribution. Check whether a free plan allows commercial use and whether features have limits."},
-      {"title": "Look for a license", "text": "Open source concerns license rights, including access to source, modification and redistribution under its terms. Publicly visible code alone is insufficient. Support and hosted services may still cost money."},
-      {"title": "Check before adopting", "text": "Read LICENSE and official project documentation. Check attribution, redistribution and any obligations for modified versions. Use the actual license text when deciding whether a tool fits your project."}
-    ]},
-    "sources": [{"name": "Open Source Initiative — Open Source Definition", "url": "https://opensource.org/osd"}]
+    "slug": "training-inference-fine-tuning",
+    "category": "ai-basics",
+    "date": "2026-12-01",
+    "ar": {
+      "title": "التدريب والاستدلال وFine-tuning: ما الفرق؟",
+      "category": "الذكاء الاصطناعي ببساطة",
+      "description": "هل يتعلم النموذج من كل رسالة تكتبها؟ افهم الفرق بين تدريب النموذج وتشغيله وضبطه الدقيق، ولماذا تختلف ذاكرة المحادثة عن تحديث الأوزان.",
+      "sections": [
+        {
+          "title": "Training: مرحلة بناء القدرة",
+          "text": "تخيّل أنك تتعلم التمييز بين صور القطط والكلاب عبر أمثلة كثيرة. في التدريب، يعالج النموذج بيانات ويُعدّل معاملات داخلية تسمى Parameters لتحسين أدائه وفق هدف محدد. تسمى كثير من هذه القيم أوزانًا، أو Weights. التشبيه بالتعلم البشري يساعد على البداية، لكن الآلية حسابية ولا تعني أن النموذج يعيش تجربة التعلم كما نعيشها."
+        },
+        {
+          "title": "Inference: استخدام ما تعلمه النموذج",
+          "text": "عندما تعرض صورة جديدة على النموذج فيعطي تصنيفًا، أو تكتب سؤالًا فيولد جوابًا، فهذا استدلال. كلمة Inference هنا تعني تشغيل النموذج لإنتاج مخرجات من مدخلات جديدة. تشبه الفرق بين التدرب على وصفة وإعداد طبق باستخدامها، مع فارق مهم: تشغيل النموذج المعتاد لا يغيّر أوزانه تلقائيًا مع كل طلب."
+        },
+        {
+          "title": "Fine-tuning: تدريب إضافي لهدف محدد",
+          "text": "الضبط الدقيق هو تكييف نموذج مدرّب سابقًا عبر تدريب إضافي. مثلًا، قد تريد منه الالتزام بنمط محدد لتصنيف تذاكر الدعم. بدل البدء من الصفر، تستخدم نموذجًا موجودًا وأمثلة مناسبة للمهمة. نجاح ذلك يعتمد على جودة البيانات والتقييم؛ زيادة الأمثلة وحدها لا تضمن نتيجة أفضل. كما أن كتابة تعليمات طويلة في المحادثة ليست في حد ذاتها Fine-tuning."
+        },
+        {
+          "title": "وماذا عن تذكّر اسمي؟",
+          "text": "إذا ذكرت اسمك ثم استخدمه المساعد في الرد التالي، فقد يكون الاسم موجودًا في سياق المحادثة أو في ذاكرة يحتفظ بها التطبيق. هذا لا يثبت حدوث تدريب جديد. كذلك سياسة استخدام المحادثات لتحسين النماذج مسألة منفصلة تختلف باختلاف الخدمة والإعدادات. افحص سياسة المنتج الذي تستخدمه، ولا تستنتجها من كلمة «يتعلم» في إعلان تسويقي."
+        }
+      ]
+    },
+    "en": {
+      "title": "Training, inference and fine-tuning explained",
+      "category": "AI made simple",
+      "description": "Distinguish model training from everyday inference and fine-tuning, and understand why remembering a message does not prove that model weights changed.",
+      "sections": [
+        {
+          "title": "Training builds capability",
+          "text": "Training uses data to adjust internal parameters toward an objective. Many of these values are called weights. Comparing this with learning from examples is useful, but the mechanism is computational rather than human experience."
+        },
+        {
+          "title": "Inference uses the model",
+          "text": "Classifying a new image or generating a response is inference. Ordinary inference does not automatically change the model's weights with each request."
+        },
+        {
+          "title": "Fine-tuning adds targeted training",
+          "text": "Fine-tuning adapts a pretrained model using further training, such as examples of support-ticket categories. It requires suitable data and evaluation. A long instruction in a chat is not, by itself, fine-tuning."
+        },
+        {
+          "title": "Memory is a separate question",
+          "text": "Using your name from an earlier message can rely on context or application memory. That does not prove new training occurred. Whether a service uses conversations for future model improvement depends on its policy and settings."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "IBM — AI inference",
+        "url": "https://www.ibm.com/think/topics/ai-inference"
+      },
+      {
+        "name": "IBM — Fine-tuning",
+        "url": "https://www.ibm.com/think/topics/fine-tuning"
+      }
+    ]
   },
   {
-    "slug": "python-virtual-environment", "category": "development", "date": "2026-12-01",
-    "ar": {"title": "اعزل حزم مشروع Python ببيئة افتراضية", "category": "أدوات المطورين", "description": "أنشئ بيئة Python افتراضية للمشروع وثبّت الحزم داخلها باستخدام مسار المفسر مباشرة، دون الحاجة إلى تغيير سياسة تشغيل PowerShell.", "sections": [
-      {"title": "لماذا نفصل الحزم؟", "text": "قد يحتاج مشروعان إلى إصدارين مختلفين من الحزمة نفسها. البيئة الافتراضية تعطي كل مشروع مساحة لحزمه. هي ليست آلة افتراضية ولا صندوق حماية أمنيًا؛ لا تجعل تشغيل شيفرة مجهولة آمنًا."},
-      {"title": "أنشئ البيئة على Windows", "text": "داخل مجلد المشروع وبعد تثبيت Python 3، أنشئ البيئة ثم استدع مفسرها مباشرة. بهذه الطريقة لا تحتاج إلى تشغيل سكربت التفعيل أو تغيير ExecutionPolicy. إذا لم يتوفر py استخدم أمر Python المثبت لديك.", "code": "py -3 -m venv .venv\n.\\.venv\\Scripts\\python.exe -m pip --version"},
-      {"title": "ثبت اعتمادًا معروفًا", "text": "إذا كان المشروع يضم requirements.txt موثوقًا فثبّت محتواه بالمفسر نفسه. أضف .venv/ إلى .gitignore واحتفظ بوصف الاعتمادات في Git بدل نسخ البيئة. لإنشاء نسخة جديدة لاحقًا استخدم Python المناسب وثبت الاعتمادات من جديد.", "code": ".\\.venv\\Scripts\\python.exe -m pip install -r requirements.txt"}
-    ]},
-    "en": {"title": "Isolate Python packages with a virtual environment", "category": "Developer tools", "description": "Create a project-specific Python environment and use its interpreter directly on Windows, without changing your PowerShell script execution policy.", "sections": [
-      {"title": "Separate dependencies", "text": "Projects can require incompatible package versions. A virtual environment gives each project its own packages. It is not a virtual machine or a security sandbox."},
-      {"title": "Create it on Windows", "text": "With Python 3 installed, run these commands in the project folder. Calling the interpreter directly avoids activation scripts. If py is unavailable, use your installed Python command.", "code": "py -3 -m venv .venv\n.\\.venv\\Scripts\\python.exe -m pip --version"},
-      {"title": "Install known dependencies", "text": "For a trusted project with requirements.txt, install through this interpreter. Add .venv/ to .gitignore. Track dependency declarations rather than the environment folder, and recreate environments with the appropriate Python version.", "code": ".\\.venv\\Scripts\\python.exe -m pip install -r requirements.txt"}
-    ]},
-    "sources": [{"name": "Python Documentation — Virtual Environments and Packages", "url": "https://docs.python.org/3/tutorial/venv.html"}]
+    "slug": "ai-agent-api-mcp-explained",
+    "category": "tech-terms",
+    "date": "2026-12-01",
+    "ar": {
+      "title": "AI Agent وAPI وMCP: من الإجابة إلى تنفيذ المهمة",
+      "category": "مصطلحات تقنية يومية",
+      "description": "ما الفرق بين روبوت المحادثة ووكيل الذكاء الاصطناعي؟ تعرف إلى API وMCP واستدعاء الأدوات من خلال مثال بسيط لتنظيم موعد في التقويم.",
+      "sections": [
+        {
+          "title": "إجابة عن الموعد أم إنشاء الموعد؟",
+          "text": "تطلب من مساعد اقتراح موعد، فيكتب لك نصًا مناسبًا. ثم تطلب إنشاء الموعد في التقويم. الطلب الثاني يحتاج إلى اتصال بأداة وصلاحية تنفيذ. يُستخدم اسم AI Agent، أو وكيل ذكاء اصطناعي، لأنظمة يمكنها اختيار خطوات واستخدام أدوات للوصول إلى هدف. التعريف يختلف بين المنتجات؛ لذلك اسأل عما يستطيع النظام فعله فعليًا، لا عن الاسم المكتوب على الزر."
+        },
+        {
+          "title": "API: واجهة يفهمها برنامج آخر",
+          "text": "واجهة برمجة التطبيقات، أو API، هي طريقة محددة للتفاعل مع برنامج أو خدمة. تشبه قائمة طلبات متفقًا عليها: أرسل تاريخًا وعنوانًا إلى وظيفة إنشاء الموعد، فتعود نتيجة. لا تحتاج واجهة API إلى شاشة يضغط عليها المستخدم، وليست كل API خدمة عبر الإنترنت؛ توجد واجهات داخل الأنظمة والمكتبات أيضًا."
+        },
+        {
+          "title": "Tool Calling وMCP: كيف يصل المساعد إلى الأدوات؟",
+          "text": "استدعاء الأدوات يعني أن يطلب النموذج تنفيذ وظيفة متاحة، بينما يتولى التطبيق تشغيلها وإرجاع نتيجتها وفق صلاحياته. أما MCP فهو بروتوكول معياري لربط تطبيقات الذكاء الاصطناعي بمصادر بيانات وأدوات خارجية. قد يعتمد خادم MCP نفسه على API لخدمة التقويم. إذن المصطلحان يعملان في طبقات يمكن أن تتكامل؛ MCP لا يلغي الحاجة إلى واجهات الخدمات."
+        },
+        {
+          "title": "قبل أن تقول له: نفّذ",
+          "text": "في مثال الموعد، تحقق من التقويم المستهدف والمنطقة الزمنية والأشخاص المدعوين. يمكن للتطبيق أن يعرض مسودة قبل الإرسال، ويسجل نتيجة التنفيذ بعده. قول المساعد «تم» لا يكفي إذا لم يظهر الموعد في التقويم. ومنح الوصول إلى أداة لا يعني منح إذن مفتوح لكل إجراء؛ الصلاحيات وحدود المهمة جزء من تصميم النظام الجيد."
+        }
+      ]
+    },
+    "en": {
+      "title": "AI agents, APIs and MCP: from answers to actions",
+      "category": "Everyday technology terms",
+      "description": "Explore agents, APIs, tool calling and MCP through a calendar example, with a clear distinction between suggesting an action and completing it.",
+      "sections": [
+        {
+          "title": "Suggesting versus scheduling",
+          "text": "Suggesting a meeting time produces text. Creating an event needs a tool and permission. AI agent commonly describes a system that selects steps and uses tools toward a goal, though product definitions vary."
+        },
+        {
+          "title": "API: a software interface",
+          "text": "An API defines how software interacts with another component or service. A calendar operation might accept a date and title and return a result. APIs are not limited to web services."
+        },
+        {
+          "title": "Tool calling and MCP",
+          "text": "In tool calling, a model requests an available function and the application executes it under its permissions. MCP standardizes connections between AI applications and external tools or data. An MCP server may itself call a service's API."
+        },
+        {
+          "title": "Check the real outcome",
+          "text": "For a meeting, verify the calendar, time zone and invitees. Review a draft where appropriate and confirm that the event exists afterward. Tool access should remain bounded by the task and its permissions."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "Anthropic — Building effective agents",
+        "url": "https://www.anthropic.com/research/building-effective-agents"
+      },
+      {
+        "name": "MDN — API",
+        "url": "https://developer.mozilla.org/en-US/docs/Glossary/API"
+      },
+      {
+        "name": "Model Context Protocol — Introduction",
+        "url": "https://modelcontextprotocol.io/docs/getting-started/intro"
+      }
+    ]
+  },
+  {
+    "slug": "cloud-dns-cache-https-explained",
+    "category": "tech-terms",
+    "date": "2026-12-01",
+    "ar": {
+      "title": "السحابة وDNS وCache وHTTPS: مصطلحات تستخدمها يوميًا",
+      "category": "مصطلحات تقنية يومية",
+      "description": "ماذا يحدث عندما تفتح موقعًا أو تحفظ ملفًا في السحابة؟ شرح يومي مبسط للسحابة وDNS والتخزين المؤقت وHTTPS والتشفير، مع تصحيح أفكار شائعة.",
+      "sections": [
+        {
+          "title": "Cloud: ملفك على أجهزة تصل إليها عبر الشبكة",
+          "text": "عندما تحفظ صورة في خدمة سحابية ثم تفتحها من هاتف آخر، فالملف لا يطفو في مكان غامض. توجد خوادم وتخزين تديرها جهة ما، وأنت تصل إلى الخدمة عبر الشبكة. الفائدة العملية هي الوصول والمشاركة، لكن لا تخلط المزامنة بالنسخ الاحتياطي: حذف ملف متزامن قد ينتقل إلى الأجهزة الأخرى، بحسب الخدمة وإعداداتها."
+        },
+        {
+          "title": "DNS: كيف يصل الاسم إلى عنوان؟",
+          "text": "تكتب اسم موقع بدل حفظ عنوان رقمي. يساعد نظام أسماء النطاقات، DNS، على الوصول من هذا الاسم إلى عنوان IP المناسب. يمكنك تشبيهه بالبحث عن جهة اتصال بالاسم للوصول إلى رقمها. إذا تعطل حل الاسم، قد لا يفتح الموقع رغم أن اتصالك بالإنترنت يعمل. تغيير DNS ليس علاجًا سحريًا لكل بطء أو عطل؛ الخطوة المناسبة تعتمد على سبب المشكلة."
+        },
+        {
+          "title": "Cache: نسخة قريبة لتوفير الوقت",
+          "text": "التخزين المؤقت يحتفظ بنسخة من بيانات يمكن إعادة استخدامها، بدل جلبها كل مرة من البداية. لهذا قد تظهر صورة الموقع بسرعة في الزيارة التالية، وقد ترى أحيانًا نسخة قديمة بعد تحديثه. تختلف مدة الاحتفاظ وآلية التجديد باختلاف الإعدادات. مسح كل البيانات بلا تمييز قد يسجل خروجك من خدمات إذا شمل ملفات الارتباط؛ ابدأ بفهم ما تريد مسحه."
+        },
+        {
+          "title": "HTTPS والتشفير: حماية الطريق لا شهادة نزاهة",
+          "text": "HTTPS يحمي انتقال البيانات بين المتصفح والموقع باستخدام TLS. والتشفير يحول البيانات إلى صيغة لا تُقرأ دون الوسيلة المناسبة لفكها. لكن وجود HTTPS لا يثبت أن صاحب الموقع أمين أو أن عرضه التجاري حقيقي. تخيّل رسالة تسير داخل ظرف مغلق: الإغلاق يحميها في الطريق، لكنه لا يضمن صدق ما كُتب فيها. راجع اسم النطاق والمصدر أيضًا قبل إدخال معلوماتك."
+        }
+      ]
+    },
+    "en": {
+      "title": "Cloud, DNS, cache and HTTPS in everyday language",
+      "category": "Everyday technology terms",
+      "description": "Understand familiar internet terms through ordinary tasks: saving a file, opening a website, reusing cached data and protecting a connection with HTTPS.",
+      "sections": [
+        {
+          "title": "Cloud: remotely accessible computers",
+          "text": "A cloud file is stored on infrastructure operated by a provider and accessed over a network. Synchronization is not automatically an independent backup: deletions may propagate, depending on the service."
+        },
+        {
+          "title": "DNS: from a name to an address",
+          "text": "DNS helps resolve a readable domain name to an IP address. A resolution failure can stop a website loading even with a working internet connection. Changing DNS is not a universal performance fix."
+        },
+        {
+          "title": "Cache: a reusable copy",
+          "text": "Caching keeps copies to avoid retrieving everything again. This can speed up repeat visits or temporarily show older content. Clearing browser data broadly may also remove cookies and sign you out; check the selected categories."
+        },
+        {
+          "title": "HTTPS: protect the connection",
+          "text": "HTTPS uses TLS to protect data in transit between browser and website. Encryption does not prove that the site's owner is honest. A sealed envelope can protect a message without making its contents true. Check the domain and source as well."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "Cloudflare — What is the cloud?",
+        "url": "https://www.cloudflare.com/learning/cloud/what-is-the-cloud/"
+      },
+      {
+        "name": "Cloudflare — DNS",
+        "url": "https://www.cloudflare.com/learning/dns/what-is-dns/"
+      },
+      {
+        "name": "Cloudflare — Caching",
+        "url": "https://www.cloudflare.com/learning/cdn/what-is-caching/"
+      },
+      {
+        "name": "Cloudflare — HTTPS",
+        "url": "https://www.cloudflare.com/learning/ssl/what-is-https/"
+      },
+      {
+        "name": "Cloudflare — Encryption",
+        "url": "https://www.cloudflare.com/learning/ssl/what-is-encryption/"
+      }
+    ]
+  },
+  {
+    "slug": "verify-download-sha256",
+    "category": "security",
+    "date": "2026-12-01",
+    "ar": {
+      "title": "تحقق من ملف التحميل باستخدام SHA256",
+      "category": "أمان التحميلات",
+      "description": "تعلم مقارنة بصمة ملف محمل بالبصمة الرسمية باستخدام PowerShell، وافهم ما الذي تثبته المطابقة وما الذي لا تثبته عن أمان البرنامج.",
+      "sections": [
+        {
+          "title": "احصل على مرجع موثوق",
+          "text": "نزّل البرنامج من موقع ناشره، ثم ابحث عن بصمة SHA256 الخاصة بالإصدار نفسه. البصمة ملخص لمحتوى الملف؛ اختلاف حرف واحد يعني أن الملفين غير متطابقين. لا تستخدم بصمة من تعليق مجهول كمرجع للتحقق."
+        },
+        {
+          "title": "احسب البصمة في PowerShell",
+          "text": "استبدل المسار التالي بمسار الملف عندك. الأمر يقرأ الملف لحساب البصمة ولا يشغّل برنامج التثبيت. قارن قيمة Hash كاملة بالقيمة التي نشرها صاحب البرنامج، وليس أول بضعة أحرف فقط.",
+          "code": "Get-FileHash -LiteralPath 'C:\\Downloads\\installer.exe' -Algorithm SHA256"
+        },
+        {
+          "title": "فسّر النتيجة قبل التشغيل",
+          "text": "عند الاختلاف توقف عن تشغيل الملف وتحقق من الإصدار وأعد التنزيل من المصدر الرسمي. المطابقة تثبت توافق الملف مع المرجع المستخدم، لكنها لا تثبت وحدها أن البرنامج آمن أو أن الناشر موثوق. راجع التوقيع الرقمي وسمعة المصدر أيضًا."
+        }
+      ]
+    },
+    "en": {
+      "title": "Verify a download with SHA256",
+      "category": "Download safety",
+      "description": "Compare a downloaded file with its publisher's SHA256 checksum using PowerShell, and understand what a matching hash does and does not prove.",
+      "sections": [
+        {
+          "title": "Find a trusted reference",
+          "text": "Get the checksum from the publisher for the exact release you downloaded. A checksum summarizes file contents. A different value means the files differ; an anonymous comment is not a trustworthy reference."
+        },
+        {
+          "title": "Calculate the hash",
+          "text": "Replace this path with your file. This command reads the file without running the installer. Compare the complete Hash value with the publisher's value.",
+          "code": "Get-FileHash -LiteralPath 'C:\\Downloads\\installer.exe' -Algorithm SHA256"
+        },
+        {
+          "title": "Interpret the result",
+          "text": "If values differ, check the release and download again from the official source. A match establishes consistency with that reference; it does not establish software safety. Also consider the publisher and digital signature."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "Microsoft Learn — Get-FileHash",
+        "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-filehash"
+      }
+    ]
+  },
+  {
+    "slug": "first-git-repository",
+    "category": "development",
+    "date": "2026-12-01",
+    "ar": {
+      "title": "ابدأ مشروعك الأول باستخدام Git",
+      "category": "أدوات المطورين",
+      "description": "خطوات عملية لإنشاء مستودع Git محلي ومراجعة التغييرات وحفظ أول commit، مع التمييز بين سجل الإصدارات المحلي والنسخ الاحتياطي الخارجي.",
+      "sections": [
+        {
+          "title": "جهّز مجلد تجربة",
+          "text": "بعد تثبيت Git، افتح الطرفية داخل مجلد جديد للتجربة. ينشئ init سجل المستودع داخل هذا المجلد. اكتب ملف README.md بسيطًا يصف هدف مشروعك قبل متابعة الأوامر.",
+          "code": "git init\ngit status"
+        },
+        {
+          "title": "راجع ثم احفظ",
+          "text": "أضف الملف المقصود وحده، ثم راجع التغييرات المجهزة للحفظ. لا تضف ملفات كلمات المرور أو مفاتيح API أو إعداداتك السرية. يحتاج commit إلى اسم وبريد معرفين في إعدادات Git لديك.",
+          "code": "git add README.md\ngit diff --cached\ngit commit -m \"Add project introduction\"\ngit log --oneline"
+        },
+        {
+          "title": "ميّز بين المحلي والبعيد",
+          "text": "الحفظ السابق محلي؛ لم يرفع ملفاتك إلى GitHub. المستودع البعيد خطوة منفصلة تحتاج اختيار وجهة وصلاحيات. احتفظ بنسخة احتياطية مستقلة أيضًا: سجل Git على القرص نفسه لا يحمي من تلف ذلك القرص."
+        }
+      ]
+    },
+    "en": {
+      "title": "Start your first Git repository",
+      "category": "Developer tools",
+      "description": "Create a local Git repository, inspect staged changes and record your first commit while distinguishing local version history from an external backup.",
+      "sections": [
+        {
+          "title": "Use a practice folder",
+          "text": "With Git installed, open a terminal in a new practice folder. Initialize the repository and create a README.md describing your project.",
+          "code": "git init\ngit status"
+        },
+        {
+          "title": "Inspect before committing",
+          "text": "Stage only the intended file and inspect the staged diff. Keep passwords and API keys out of version history. Committing requires your Git author name and email configuration.",
+          "code": "git add README.md\ngit diff --cached\ngit commit -m \"Add project introduction\"\ngit log --oneline"
+        },
+        {
+          "title": "Local is not remote",
+          "text": "These commands do not upload to GitHub. A remote destination and access permissions are separate decisions. Keep an independent backup: version history stored on the same disk cannot protect against disk failure."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "Pro Git — Getting a Git Repository",
+        "url": "https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository"
+      },
+      {
+        "name": "Pro Git — Recording Changes",
+        "url": "https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository"
+      }
+    ]
+  },
+  {
+    "slug": "http-request-response",
+    "category": "web",
+    "date": "2026-12-01",
+    "ar": {
+      "title": "كيف يعمل طلب HTTP واستجابة الخادم؟",
+      "category": "تقنيات الويب",
+      "description": "افهم رحلة طلب الويب بين المتصفح والخادم، ومعنى الطريقة والمسار ورمز الحالة والترويسات، ثم افحص طلبًا فعليًا من أدوات المتصفح.",
+      "sections": [
+        {
+          "title": "ابدأ بسؤال محدد",
+          "text": "عند فتح صفحة يطلب المتصفح موردًا من الخادم. يحدد الطلب طريقة مثل GET ومسارًا مثل /articles/، وقد يرسل ترويسات إضافية. يمكن أن تتطلب الصفحة طلبات أخرى للصور وملفات CSS وJavaScript."
+        },
+        {
+          "title": "اقرأ الاستجابة",
+          "text": "تحمل الاستجابة رمز حالة وترويسات وقد تحمل محتوى. يشير 200 عادة إلى نجاح الطلب، و404 إلى عدم العثور على المورد. نجاح HTTP وحده لا يعني أن كل وظائف الصفحة تعمل: قد يصل HTML بنجاح ويتعطل JavaScript بعد ذلك."
+        },
+        {
+          "title": "جرّب أدوات المطور",
+          "text": "افتح Network في أدوات المطور، ثم أعد تحميل هذه الصفحة واختر طلب المستند. راقب Method وStatus وContent-Type. قارن طلب HTML بطلب صورة لتفهم الفرق. لا تشارك ترويسات Authorization أو Cookie، فقد تحتوي بيانات دخول."
+        }
+      ]
+    },
+    "en": {
+      "title": "How HTTP requests and responses work",
+      "category": "Web technology",
+      "description": "Understand the browser-to-server request cycle, methods, paths, status codes and headers, then inspect a real request in your browser's developer tools.",
+      "sections": [
+        {
+          "title": "Identify the resource",
+          "text": "A browser requests a resource with a method such as GET and a path such as /articles/. Loading one page can require additional requests for stylesheets, scripts and images."
+        },
+        {
+          "title": "Read the response",
+          "text": "Responses include a status code, headers and possibly a body. A 200 usually indicates success; 404 means the resource was not found. A successful HTML request does not prove that every interactive feature works."
+        },
+        {
+          "title": "Try the Network panel",
+          "text": "Reload this page with the developer tools Network panel open. Select the document request and inspect Method, Status and Content-Type. Compare it with an image request. Do not share Authorization or Cookie headers: they may contain access credentials."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MDN — Overview of HTTP",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview"
+      }
+    ]
+  },
+  {
+    "slug": "free-and-open-source",
+    "category": "software",
+    "date": "2026-12-01",
+    "ar": {
+      "title": "الفرق بين البرنامج المجاني ومفتوح المصدر",
+      "category": "اختيار البرامج",
+      "description": "تعرف إلى الفرق بين سعر البرنامج وحقوق استخدامه وتعديل شفرته، وكيف تقرأ الترخيص قبل اعتماد أداة مجانية في مشروع شخصي أو تجاري.",
+      "sections": [
+        {
+          "title": "السعر سؤال والترخيص سؤال آخر",
+          "text": "قد تحصل على برنامج بلا مقابل لكن لا تملك حق تعديل شفرته أو إعادة توزيعه. وصف مجاني يشرح السعر في سياق معين؛ اقرأ هل الخطة المجانية تسمح بالاستخدام التجاري أو تفرض حدودًا على الميزات."
+        },
+        {
+          "title": "ماذا يعني مفتوح المصدر؟",
+          "text": "المصدر المفتوح مرتبط بترخيص يمنح حقوقًا تشمل الوصول للشيفرة وتعديلها وإعادة توزيعها وفق شروطه. مجرد عرض الشيفرة للعامة لا يكفي. كما يمكن بيع خدمات الدعم أو الاستضافة لبرنامج مفتوح المصدر."
+        },
+        {
+          "title": "قائمة فحص قبل الاعتماد",
+          "text": "افتح ملف LICENSE ووثائق المشروع الرسمية. تحقق من شروط الإسناد وإعادة التوزيع ومتطلبات نشر التعديلات إن وجدت. في مكتبتنا نفصل رابط المشروع عن جهة التحميل، ونوصي بالرجوع للنص الفعلي للترخيص عند اتخاذ قرار الاستخدام."
+        }
+      ]
+    },
+    "en": {
+      "title": "Free software and open source: the difference",
+      "category": "Choosing software",
+      "description": "Separate a software product's price from its license rights, and learn what to check before adopting a free tool for a personal or commercial project.",
+      "sections": [
+        {
+          "title": "Price and permission differ",
+          "text": "A zero-price download may not permit source modification or redistribution. Check whether a free plan allows commercial use and whether features have limits."
+        },
+        {
+          "title": "Look for a license",
+          "text": "Open source concerns license rights, including access to source, modification and redistribution under its terms. Publicly visible code alone is insufficient. Support and hosted services may still cost money."
+        },
+        {
+          "title": "Check before adopting",
+          "text": "Read LICENSE and official project documentation. Check attribution, redistribution and any obligations for modified versions. Use the actual license text when deciding whether a tool fits your project."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "Open Source Initiative — Open Source Definition",
+        "url": "https://opensource.org/osd"
+      }
+    ]
+  },
+  {
+    "slug": "python-virtual-environment",
+    "category": "development",
+    "date": "2026-12-01",
+    "ar": {
+      "title": "اعزل حزم مشروع Python ببيئة افتراضية",
+      "category": "أدوات المطورين",
+      "description": "أنشئ بيئة Python افتراضية للمشروع وثبّت الحزم داخلها باستخدام مسار المفسر مباشرة، دون الحاجة إلى تغيير سياسة تشغيل PowerShell.",
+      "sections": [
+        {
+          "title": "لماذا نفصل الحزم؟",
+          "text": "قد يحتاج مشروعان إلى إصدارين مختلفين من الحزمة نفسها. البيئة الافتراضية تعطي كل مشروع مساحة لحزمه. هي ليست آلة افتراضية ولا صندوق حماية أمنيًا؛ لا تجعل تشغيل شيفرة مجهولة آمنًا."
+        },
+        {
+          "title": "أنشئ البيئة على Windows",
+          "text": "داخل مجلد المشروع وبعد تثبيت Python 3، أنشئ البيئة ثم استدع مفسرها مباشرة. بهذه الطريقة لا تحتاج إلى تشغيل سكربت التفعيل أو تغيير ExecutionPolicy. إذا لم يتوفر py استخدم أمر Python المثبت لديك.",
+          "code": "py -3 -m venv .venv\n.\\.venv\\Scripts\\python.exe -m pip --version"
+        },
+        {
+          "title": "ثبت اعتمادًا معروفًا",
+          "text": "إذا كان المشروع يضم requirements.txt موثوقًا فثبّت محتواه بالمفسر نفسه. أضف .venv/ إلى .gitignore واحتفظ بوصف الاعتمادات في Git بدل نسخ البيئة. لإنشاء نسخة جديدة لاحقًا استخدم Python المناسب وثبت الاعتمادات من جديد.",
+          "code": ".\\.venv\\Scripts\\python.exe -m pip install -r requirements.txt"
+        }
+      ]
+    },
+    "en": {
+      "title": "Isolate Python packages with a virtual environment",
+      "category": "Developer tools",
+      "description": "Create a project-specific Python environment and use its interpreter directly on Windows, without changing your PowerShell script execution policy.",
+      "sections": [
+        {
+          "title": "Separate dependencies",
+          "text": "Projects can require incompatible package versions. A virtual environment gives each project its own packages. It is not a virtual machine or a security sandbox."
+        },
+        {
+          "title": "Create it on Windows",
+          "text": "With Python 3 installed, run these commands in the project folder. Calling the interpreter directly avoids activation scripts. If py is unavailable, use your installed Python command.",
+          "code": "py -3 -m venv .venv\n.\\.venv\\Scripts\\python.exe -m pip --version"
+        },
+        {
+          "title": "Install known dependencies",
+          "text": "For a trusted project with requirements.txt, install through this interpreter. Add .venv/ to .gitignore. Track dependency declarations rather than the environment folder, and recreate environments with the appropriate Python version.",
+          "code": ".\\.venv\\Scripts\\python.exe -m pip install -r requirements.txt"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "Python Documentation — Virtual Environments and Packages",
+        "url": "https://docs.python.org/3/tutorial/venv.html"
+      }
+    ]
   }
 ]

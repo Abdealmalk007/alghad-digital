@@ -49,5 +49,5 @@ const source=read("assets/v3_4.js");
 assert.ok(source.includes('document.getElementById("gallery-portfolio-count")'),"Internal counts retained");
 const apps=read("assets/app.js");
 assert.ok(apps.includes('get("stat-apps")'),"Catalog metrics internally retained");
-assert.ok(englishHero.includes('href="/en/programs/"')&&hero.includes('href="#products"'),"Category navigation retained");
+assert.ok(englishHero.includes('href="/en/programs/"')&&hero.includes('href="/programs/"'),"Program directory navigation retained");
 console.log("HERO_ADFREE_V5_PASS",JSON.stringify({ar:true,en:true,categories:4,svgIcons:true,internalCountsPreserved:true,visibleCountsHidden:true,claimQualified:true}));

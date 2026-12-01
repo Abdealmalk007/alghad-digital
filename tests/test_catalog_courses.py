@@ -39,4 +39,4 @@ assert len(data)==2*(len(catalog)+len(all_courses())+len(articles()))
 for d in data:
  path,_,anchor=d['url'].partition('#');f=R/path.strip('/')/'index.html';assert f.is_file()
  if anchor:assert 'id="'+anchor+'"' in f.read_text(encoding='utf8')
-print('CATALOG_COURSES_PASS platforms=4 courses=51 categories=16 search=312 distributions=17')
+print(f'CATALOG_COURSES_PASS platforms=4 courses={len(all_courses())} categories={len(CATS)} search={len(data)} distributions=17')
