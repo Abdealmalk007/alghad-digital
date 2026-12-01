@@ -69,6 +69,12 @@ descriptions = {
     "/programs/stone/": "ProTech Stone Manager برنامج إدارة الرخام والبورسلان والعملاء والمخزون والعقود والتقارير. راجع الميزات وحالة الإصدار.",
 }
 
+# This final workflow step must retain the shared search identity metadata.
+from search_identity import HOME
+
+titles.update({route: data[0] for route, data in HOME.items()})
+descriptions.update({route: data[1] for route, data in HOME.items()})
+
 heading_pages = {
     "/en/ai-news/", "/en/cars/", "/en/free-windows-tools/", "/en/tech-companies/"
 }
