@@ -84,3 +84,26 @@
 html[lang="en"] .alghad-share-panel { direction: ltr; text-align: left; }
 html[lang="en"] .alghad-share-option { text-align: left; }
 
+
+/* Universal share v2: shared design tokens, modal dialog, no inline styles. */
+.alghad-share-button{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;max-width:100%;margin-block:6px;padding:8px 14px;border:1px solid var(--primary,#087C70);border-radius:10px;background:var(--surface,#fff);color:var(--primary,#087C70);font:inherit;font-size:.9rem;font-weight:600;cursor:pointer;box-sizing:border-box}
+.alghad-share-button::before{content:"↗";font-size:1.1em}
+.alghad-share-button:hover,.alghad-share-button[aria-expanded="true"]{background:var(--surface-elevated,#e7f3f6);color:var(--primary,#087C70)}
+.alghad-page-share{margin-block:10px 16px}
+.tool-card>.alghad-share-button,.hub-card>.alghad-share-button,.news-article>.alghad-share-button{width:100%;margin-block-start:8px}
+.hub-actions,.hub-ms-actions,.microsoft-direct-actions,.v6-actions,.directory-actions,.card-actions,.pre-product-actions,.en-product-actions{flex-wrap:wrap}
+dialog.alghad-share-panel{position:fixed!important;inset:0!important;margin:auto;width:min(480px,calc(100% - 28px));max-width:none;max-height:calc(100dvh - 28px);overflow:auto;box-sizing:border-box;padding:0;border:1px solid var(--surface-line,#a3c4cc);border-radius:16px;background:var(--surface,#fff);color:var(--ink,#172b40);text-align:start;direction:inherit;box-shadow:0 18px 60px #0005}
+dialog.alghad-share-panel::backdrop{background:rgba(8,18,35,.65)}
+dialog.alghad-share-panel:not([open]){display:none!important}
+.alghad-share-content{padding:18px}
+.alghad-share-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.alghad-share-head h2{font:inherit;font-size:1.12rem;font-weight:700;margin:0}
+.alghad-share-close{font:inherit;color:var(--ink,#172b40);background:var(--surface-elevated,#edf3f8);border:1px solid var(--surface-line,#a3c4cc);border-radius:8px;min-height:44px;padding:6px 12px;cursor:pointer}
+.alghad-share-title,.alghad-share-help{color:var(--ink-muted,#526479);overflow-wrap:anywhere;font-size:.9rem;margin:10px 0}
+.alghad-share-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.alghad-share-grid .alghad-share-option{display:flex;justify-content:center;align-items:center;text-align:center;min-height:44px;padding:8px;border:1px solid var(--surface-line,#a3c4cc);border-radius:8px;background:var(--surface-elevated,#edf3f8);color:var(--ink,#172b40)!important;font:inherit;font-size:.9rem;font-weight:600;overflow-wrap:anywhere}
+.alghad-share-grid .alghad-share-option:hover{color:var(--primary,#087C70)!important;background:var(--surface,#fff)}
+.alghad-share-button:focus-visible,.alghad-share-option:focus-visible,.alghad-share-close:focus-visible{outline:3px solid var(--primary,#087C70);outline-offset:2px}
+.alghad-share-status{color:var(--primary,#087C70);padding:4px 0}
+.alghad-share-link{width:100%;box-sizing:border-box;direction:ltr;font:inherit}
+@media(max-width:360px){.alghad-share-content{padding:12px}.alghad-share-grid{gap:6px}}

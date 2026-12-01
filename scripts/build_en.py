@@ -200,7 +200,7 @@ def page(path:str,title:str,description:str,content:str,structured:dict|None=Non
   <link rel="manifest" href="/site.webmanifest">
   <link rel="stylesheet" href="/assets/en.css">{extra_css}
   <link rel="stylesheet" href="/assets/global-tech-sources.css?v=1"><link rel="stylesheet" href="/assets/home-redesign-v4.css?v=1"><link rel="stylesheet" href="/assets/hero-adfree-v5.css?v=1">
-  <link rel="stylesheet" href="/assets/share.css?v=1">
+  <link rel="stylesheet" href="/assets/share.css?v=2">
   <link rel="stylesheet" href="/assets/refinement.css?v=1">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Alghad Digital">
@@ -233,7 +233,7 @@ def page(path:str,title:str,description:str,content:str,structured:dict|None=Non
     <a href="mailto:protech.2025.2026@gmail.com">protech.2025.2026@gmail.com</a>
     <p class="program-rights">© 2026 ProTech · Alghad Digital. All Rights Reserved. Existing open-source licenses remain applicable.</p>
   </footer>
-  <script defer src="/assets/share.js?v=1"></script>
+  <script defer src="/assets/share.js?v=2"></script>
 </body>
 </html>
 """

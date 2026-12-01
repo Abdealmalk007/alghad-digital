@@ -25,7 +25,7 @@ const pages=["index.html","en/index.html","programs/index.html","en/programs/ind
 for(const file of pages){
  const html=read(file);
  assert.ok(!html.includes(archive),file+" has redundant Stone source download");
- assert.ok(html.includes("/assets/share.js?v=1"),file+" missing sharing support");
+ assert.ok(html.includes("/assets/share.js?v=2"),file+" missing sharing support");
  assert.ok(!html.includes('id="compare-tray"')&&!html.includes("compare-toggle"),file+" compare UI still present");
 }
 function actionBlocks(file,cardMarker,actionsMarker){

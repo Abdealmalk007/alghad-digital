@@ -16,8 +16,8 @@ const pages=[
 ];
 for(const filename of pages){
   const html=read(filename);
-  assert.ok(html.includes("/assets/share.js?v=1"),filename+" missing share script");
-  assert.ok(html.includes("/assets/share.css?v=1") || (filename==="index.html" && html.includes("/assets/home-secondary.bundle.css?v=") && read("assets/home-secondary.bundle.css").replace(/\r\n/g,"\n").includes(read("assets/share.css").replace(/\r\n/g,"\n").trim())),filename+" missing share CSS");
+  assert.ok(html.includes("/assets/share.js?v=2"),filename+" missing share script");
+  assert.ok(html.includes("/assets/share.css?v=2") || (filename==="index.html" && html.includes("/assets/home-secondary.bundle.css?v=") && read("assets/home-secondary.bundle.css").replace(/\r\n/g,"\n").includes(read("assets/share.css").replace(/\r\n/g,"\n").trim())),filename+" missing share CSS");
   assert.doesNotMatch(html,/releases\/tag\/untagged|releases\/download\/v2\.0\.0\/Setup\.exe/);
 }
 for(const filename of ["index.html","programs/index.html","programs/stone/index.html",
@@ -39,7 +39,7 @@ for(const destination of ["api.whatsapp.com","t.me/share/url","twitter.com/inten
 }
 assert.ok(js.includes("MutationObserver"),"Newly rendered news and product cards must get share buttons");
 for(const route of ["scripts/build_seo.py","scripts/build_en.py"]){
-  assert.ok(read(route).includes("/assets/share.js?v=1"),route+" generator must persist share script");
+  assert.ok(read(route).includes("/assets/share.js?v=2"),route+" generator must persist share script");
 }
 assert.ok(!read("scripts/prerender_home.py").includes(archive));
 assert.ok(!read("assets/app.js").includes(archive));
