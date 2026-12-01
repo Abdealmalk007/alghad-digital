@@ -1,0 +1,72 @@
+[
+  {
+    "slug": "verify-download-sha256", "category": "security", "date": "2026-12-01",
+    "ar": {"title": "تحقق من ملف التحميل باستخدام SHA256", "category": "أمان التحميلات", "description": "تعلم مقارنة بصمة ملف محمل بالبصمة الرسمية باستخدام PowerShell، وافهم ما الذي تثبته المطابقة وما الذي لا تثبته عن أمان البرنامج.", "sections": [
+      {"title": "احصل على مرجع موثوق", "text": "نزّل البرنامج من موقع ناشره، ثم ابحث عن بصمة SHA256 الخاصة بالإصدار نفسه. البصمة ملخص لمحتوى الملف؛ اختلاف حرف واحد يعني أن الملفين غير متطابقين. لا تستخدم بصمة من تعليق مجهول كمرجع للتحقق."},
+      {"title": "احسب البصمة في PowerShell", "text": "استبدل المسار التالي بمسار الملف عندك. الأمر يقرأ الملف لحساب البصمة ولا يشغّل برنامج التثبيت. قارن قيمة Hash كاملة بالقيمة التي نشرها صاحب البرنامج، وليس أول بضعة أحرف فقط.", "code": "Get-FileHash -LiteralPath 'C:\\Downloads\\installer.exe' -Algorithm SHA256"},
+      {"title": "فسّر النتيجة قبل التشغيل", "text": "عند الاختلاف توقف عن تشغيل الملف وتحقق من الإصدار وأعد التنزيل من المصدر الرسمي. المطابقة تثبت توافق الملف مع المرجع المستخدم، لكنها لا تثبت وحدها أن البرنامج آمن أو أن الناشر موثوق. راجع التوقيع الرقمي وسمعة المصدر أيضًا."}
+    ]},
+    "en": {"title": "Verify a download with SHA256", "category": "Download safety", "description": "Compare a downloaded file with its publisher's SHA256 checksum using PowerShell, and understand what a matching hash does and does not prove.", "sections": [
+      {"title": "Find a trusted reference", "text": "Get the checksum from the publisher for the exact release you downloaded. A checksum summarizes file contents. A different value means the files differ; an anonymous comment is not a trustworthy reference."},
+      {"title": "Calculate the hash", "text": "Replace this path with your file. This command reads the file without running the installer. Compare the complete Hash value with the publisher's value.", "code": "Get-FileHash -LiteralPath 'C:\\Downloads\\installer.exe' -Algorithm SHA256"},
+      {"title": "Interpret the result", "text": "If values differ, check the release and download again from the official source. A match establishes consistency with that reference; it does not establish software safety. Also consider the publisher and digital signature."}
+    ]},
+    "sources": [{"name": "Microsoft Learn — Get-FileHash", "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-filehash"}]
+  },
+  {
+    "slug": "first-git-repository", "category": "development", "date": "2026-12-01",
+    "ar": {"title": "ابدأ مشروعك الأول باستخدام Git", "category": "أدوات المطورين", "description": "خطوات عملية لإنشاء مستودع Git محلي ومراجعة التغييرات وحفظ أول commit، مع التمييز بين سجل الإصدارات المحلي والنسخ الاحتياطي الخارجي.", "sections": [
+      {"title": "جهّز مجلد تجربة", "text": "بعد تثبيت Git، افتح الطرفية داخل مجلد جديد للتجربة. ينشئ init سجل المستودع داخل هذا المجلد. اكتب ملف README.md بسيطًا يصف هدف مشروعك قبل متابعة الأوامر.", "code": "git init\ngit status"},
+      {"title": "راجع ثم احفظ", "text": "أضف الملف المقصود وحده، ثم راجع التغييرات المجهزة للحفظ. لا تضف ملفات كلمات المرور أو مفاتيح API أو إعداداتك السرية. يحتاج commit إلى اسم وبريد معرفين في إعدادات Git لديك.", "code": "git add README.md\ngit diff --cached\ngit commit -m \"Add project introduction\"\ngit log --oneline"},
+      {"title": "ميّز بين المحلي والبعيد", "text": "الحفظ السابق محلي؛ لم يرفع ملفاتك إلى GitHub. المستودع البعيد خطوة منفصلة تحتاج اختيار وجهة وصلاحيات. احتفظ بنسخة احتياطية مستقلة أيضًا: سجل Git على القرص نفسه لا يحمي من تلف ذلك القرص."}
+    ]},
+    "en": {"title": "Start your first Git repository", "category": "Developer tools", "description": "Create a local Git repository, inspect staged changes and record your first commit while distinguishing local version history from an external backup.", "sections": [
+      {"title": "Use a practice folder", "text": "With Git installed, open a terminal in a new practice folder. Initialize the repository and create a README.md describing your project.", "code": "git init\ngit status"},
+      {"title": "Inspect before committing", "text": "Stage only the intended file and inspect the staged diff. Keep passwords and API keys out of version history. Committing requires your Git author name and email configuration.", "code": "git add README.md\ngit diff --cached\ngit commit -m \"Add project introduction\"\ngit log --oneline"},
+      {"title": "Local is not remote", "text": "These commands do not upload to GitHub. A remote destination and access permissions are separate decisions. Keep an independent backup: version history stored on the same disk cannot protect against disk failure."}
+    ]},
+    "sources": [{"name": "Pro Git — Getting a Git Repository", "url": "https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository"}, {"name": "Pro Git — Recording Changes", "url": "https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository"}]
+  },
+  {
+    "slug": "http-request-response", "category": "web", "date": "2026-12-01",
+    "ar": {"title": "كيف يعمل طلب HTTP واستجابة الخادم؟", "category": "تقنيات الويب", "description": "افهم رحلة طلب الويب بين المتصفح والخادم، ومعنى الطريقة والمسار ورمز الحالة والترويسات، ثم افحص طلبًا فعليًا من أدوات المتصفح.", "sections": [
+      {"title": "ابدأ بسؤال محدد", "text": "عند فتح صفحة يطلب المتصفح موردًا من الخادم. يحدد الطلب طريقة مثل GET ومسارًا مثل /articles/، وقد يرسل ترويسات إضافية. يمكن أن تتطلب الصفحة طلبات أخرى للصور وملفات CSS وJavaScript."},
+      {"title": "اقرأ الاستجابة", "text": "تحمل الاستجابة رمز حالة وترويسات وقد تحمل محتوى. يشير 200 عادة إلى نجاح الطلب، و404 إلى عدم العثور على المورد. نجاح HTTP وحده لا يعني أن كل وظائف الصفحة تعمل: قد يصل HTML بنجاح ويتعطل JavaScript بعد ذلك."},
+      {"title": "جرّب أدوات المطور", "text": "افتح Network في أدوات المطور، ثم أعد تحميل هذه الصفحة واختر طلب المستند. راقب Method وStatus وContent-Type. قارن طلب HTML بطلب صورة لتفهم الفرق. لا تشارك ترويسات Authorization أو Cookie، فقد تحتوي بيانات دخول."}
+    ]},
+    "en": {"title": "How HTTP requests and responses work", "category": "Web technology", "description": "Understand the browser-to-server request cycle, methods, paths, status codes and headers, then inspect a real request in your browser's developer tools.", "sections": [
+      {"title": "Identify the resource", "text": "A browser requests a resource with a method such as GET and a path such as /articles/. Loading one page can require additional requests for stylesheets, scripts and images."},
+      {"title": "Read the response", "text": "Responses include a status code, headers and possibly a body. A 200 usually indicates success; 404 means the resource was not found. A successful HTML request does not prove that every interactive feature works."},
+      {"title": "Try the Network panel", "text": "Reload this page with the developer tools Network panel open. Select the document request and inspect Method, Status and Content-Type. Compare it with an image request. Do not share Authorization or Cookie headers: they may contain access credentials."}
+    ]},
+    "sources": [{"name": "MDN — Overview of HTTP", "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview"}]
+  },
+  {
+    "slug": "free-and-open-source", "category": "software", "date": "2026-12-01",
+    "ar": {"title": "الفرق بين البرنامج المجاني ومفتوح المصدر", "category": "اختيار البرامج", "description": "تعرف إلى الفرق بين سعر البرنامج وحقوق استخدامه وتعديل شفرته، وكيف تقرأ الترخيص قبل اعتماد أداة مجانية في مشروع شخصي أو تجاري.", "sections": [
+      {"title": "السعر سؤال والترخيص سؤال آخر", "text": "قد تحصل على برنامج بلا مقابل لكن لا تملك حق تعديل شفرته أو إعادة توزيعه. وصف مجاني يشرح السعر في سياق معين؛ اقرأ هل الخطة المجانية تسمح بالاستخدام التجاري أو تفرض حدودًا على الميزات."},
+      {"title": "ماذا يعني مفتوح المصدر؟", "text": "المصدر المفتوح مرتبط بترخيص يمنح حقوقًا تشمل الوصول للشيفرة وتعديلها وإعادة توزيعها وفق شروطه. مجرد عرض الشيفرة للعامة لا يكفي. كما يمكن بيع خدمات الدعم أو الاستضافة لبرنامج مفتوح المصدر."},
+      {"title": "قائمة فحص قبل الاعتماد", "text": "افتح ملف LICENSE ووثائق المشروع الرسمية. تحقق من شروط الإسناد وإعادة التوزيع ومتطلبات نشر التعديلات إن وجدت. في مكتبتنا نفصل رابط المشروع عن جهة التحميل، ونوصي بالرجوع للنص الفعلي للترخيص عند اتخاذ قرار الاستخدام."}
+    ]},
+    "en": {"title": "Free software and open source: the difference", "category": "Choosing software", "description": "Separate a software product's price from its license rights, and learn what to check before adopting a free tool for a personal or commercial project.", "sections": [
+      {"title": "Price and permission differ", "text": "A zero-price download may not permit source modification or redistribution. Check whether a free plan allows commercial use and whether features have limits."},
+      {"title": "Look for a license", "text": "Open source concerns license rights, including access to source, modification and redistribution under its terms. Publicly visible code alone is insufficient. Support and hosted services may still cost money."},
+      {"title": "Check before adopting", "text": "Read LICENSE and official project documentation. Check attribution, redistribution and any obligations for modified versions. Use the actual license text when deciding whether a tool fits your project."}
+    ]},
+    "sources": [{"name": "Open Source Initiative — Open Source Definition", "url": "https://opensource.org/osd"}]
+  },
+  {
+    "slug": "python-virtual-environment", "category": "development", "date": "2026-12-01",
+    "ar": {"title": "اعزل حزم مشروع Python ببيئة افتراضية", "category": "أدوات المطورين", "description": "أنشئ بيئة Python افتراضية للمشروع وثبّت الحزم داخلها باستخدام مسار المفسر مباشرة، دون الحاجة إلى تغيير سياسة تشغيل PowerShell.", "sections": [
+      {"title": "لماذا نفصل الحزم؟", "text": "قد يحتاج مشروعان إلى إصدارين مختلفين من الحزمة نفسها. البيئة الافتراضية تعطي كل مشروع مساحة لحزمه. هي ليست آلة افتراضية ولا صندوق حماية أمنيًا؛ لا تجعل تشغيل شيفرة مجهولة آمنًا."},
+      {"title": "أنشئ البيئة على Windows", "text": "داخل مجلد المشروع وبعد تثبيت Python 3، أنشئ البيئة ثم استدع مفسرها مباشرة. بهذه الطريقة لا تحتاج إلى تشغيل سكربت التفعيل أو تغيير ExecutionPolicy. إذا لم يتوفر py استخدم أمر Python المثبت لديك.", "code": "py -3 -m venv .venv\n.\\.venv\\Scripts\\python.exe -m pip --version"},
+      {"title": "ثبت اعتمادًا معروفًا", "text": "إذا كان المشروع يضم requirements.txt موثوقًا فثبّت محتواه بالمفسر نفسه. أضف .venv/ إلى .gitignore واحتفظ بوصف الاعتمادات في Git بدل نسخ البيئة. لإنشاء نسخة جديدة لاحقًا استخدم Python المناسب وثبت الاعتمادات من جديد.", "code": ".\\.venv\\Scripts\\python.exe -m pip install -r requirements.txt"}
+    ]},
+    "en": {"title": "Isolate Python packages with a virtual environment", "category": "Developer tools", "description": "Create a project-specific Python environment and use its interpreter directly on Windows, without changing your PowerShell script execution policy.", "sections": [
+      {"title": "Separate dependencies", "text": "Projects can require incompatible package versions. A virtual environment gives each project its own packages. It is not a virtual machine or a security sandbox."},
+      {"title": "Create it on Windows", "text": "With Python 3 installed, run these commands in the project folder. Calling the interpreter directly avoids activation scripts. If py is unavailable, use your installed Python command.", "code": "py -3 -m venv .venv\n.\\.venv\\Scripts\\python.exe -m pip --version"},
+      {"title": "Install known dependencies", "text": "For a trusted project with requirements.txt, install through this interpreter. Add .venv/ to .gitignore. Track dependency declarations rather than the environment folder, and recreate environments with the appropriate Python version.", "code": ".\\.venv\\Scripts\\python.exe -m pip install -r requirements.txt"}
+    ]},
+    "sources": [{"name": "Python Documentation — Virtual Environments and Packages", "url": "https://docs.python.org/3/tutorial/venv.html"}]
+  }
+]

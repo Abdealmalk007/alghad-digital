@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 Sitemap: https://alghad.digital/software/sitemap.xml
+Sitemap: https://alghad.digital/articles/sitemap.xml
 Sitemap: https://alghad.digital/sitemap.xml

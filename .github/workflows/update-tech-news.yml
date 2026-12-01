@@ -83,7 +83,9 @@ jobs:
       - name: Apply Signature V7 design after existing generators
         run: python scripts/build_v7.py
       - name: Refresh sitewide search over pages, software and latest news
-        run: python scripts/build_site_search.py
+        run: |
+          python scripts/build_learning.py
+          python scripts/build_site_search.py
       - name: Keep search snippets concise and heading hierarchy accessible
         run: python scripts/polish_search_snippets.py
 
@@ -132,6 +134,8 @@ jobs:
           node tests/v63-test.cjs
           node tests/v7-static-test.cjs
           python tests/test_v83.py
+          python tests/test_learning.py
+          python tests/test_catalog_courses.py
           node tests/v7-progress-test.cjs
       - name: Validate generated news data
         run: |

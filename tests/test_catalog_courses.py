@@ -5,6 +5,7 @@ R=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(R/'scripts'))
 from catalog_platforms import PLATFORMS, ranked
 from build_courses import records,CATS
+from learning_courses import all_courses
 catalog=json.loads((R/'assets/software-hub/catalog.json').read_text(encoding='utf8'))['items']
 lookup={d['id']:d for d in catalog};assert len(lookup)==100
 for platform,ids in PLATFORMS.items():
@@ -28,12 +29,14 @@ for lang in ('','en/'):
  measured=[lookup[i]['stars'] for i in ids if lookup[i].get('stars') is not None]
  assert measured==sorted(measured,reverse=True)
  s=(R/lang/'software/courses/index.html').read_text(encoding='utf8')
- assert re.findall(r'class="hub-card" id="course-([a-z0-9-]+)"',s)==[x[0] for x in records()]
+ assert re.findall(r'class="hub-card" id="course-([a-z0-9-]+)"',s)==[x['id'] for x in all_courses()]
  assert len(records())==24 and len({x[1] for x in records()})==12
  for row in records():assert row[4].startswith('https://') and row[4] in s
 raw=(R/'assets/software-hub/search-data.js').read_text(encoding='utf8')
 data=json.loads(raw.strip().removeprefix('window.AL_GHAD_HUB_SEARCH = ').removesuffix(';'))
-assert len(data)==248
+from build_learning import articles
+assert len(data)==2*(len(catalog)+len(all_courses())+len(articles()))
 for d in data:
- path,anchor=d['url'].split('#');f=R/path.strip('/')/'index.html';assert 'id="'+anchor+'"' in f.read_text(encoding='utf8')
-print('CATALOG_COURSES_PASS platforms=4 courses=24 categories=12 search=248 distributions=17')
+ path,_,anchor=d['url'].partition('#');f=R/path.strip('/')/'index.html';assert f.is_file()
+ if anchor:assert 'id="'+anchor+'"' in f.read_text(encoding='utf8')
+print('CATALOG_COURSES_PASS platforms=4 courses=51 categories=16 search=312 distributions=17')

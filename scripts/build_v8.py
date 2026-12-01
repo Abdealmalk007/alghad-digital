@@ -4,7 +4,7 @@ import html,json,re,xml.etree.ElementTree as ET
 R=Path(__file__).resolve().parents[1]
 DOMAIN='https://alghad.digital'
 ITEMS=[
-('','الرئيسية','Home','home'),('programs/','برامجنا','Our software','layers'),('software/windows/','ويندوز','Windows','monitor'),('software/linux/','لينكس','Linux','terminal'),('software/android/','أندرويد','Android','phone'),('software/security/','الأمان','Security','shield'),('software/gaming/','الجيمر','Gaming','gamepad'),('software/github/','GitHub','GitHub','github'),('software/ai/','الذكاء الاصطناعي','AI Tools','spark'),('software/courses/','الدورات المجانية','Free courses','file')]
+('','الرئيسية','Home','home'),('programs/','برامجنا','Our software','layers'),('software/windows/','ويندوز','Windows','monitor'),('software/linux/','لينكس','Linux','terminal'),('software/android/','أندرويد','Android','phone'),('software/security/','الأمان','Security','shield'),('software/gaming/','الجيمر','Gaming','gamepad'),('software/github/','GitHub','GitHub','github'),('software/ai/','الذكاء الاصطناعي','AI Tools','spark'),('software/courses/','الدورات المجانية','Free courses','file'),('articles/','المقالات التقنية','Articles','news')]
 MORE=[('windows-office/','تحميل ويندوز وأوفيس','Windows & Office downloads','file'),('software/macos/','ماك','macOS','apple'),('software/developers/','المطورون','Developers','code'),('software/','مكتبة البرامج','Software Hub','grid'),('#downloads','التحميلات','Downloads','download'),('top-5/','TOP 5','TOP 5','news'),('news/','أخبار التقنية','Technology news','news'),('about/','من نحن','About','info'),('security/','أمان التحميلات','Download safety','shield'),('protech/','عن ProTech','About ProTech','layers'),('privacy/','الخصوصية','Privacy','shield'),('#contact','تواصل معنا','Contact','mail')]
 # Original, self-contained 24px line icons; no external font or runtime dependency.
 ICONS={
@@ -43,14 +43,14 @@ def tiles(en):
  idx=2 if en else 1
  catalog=json.loads((R/'assets/software-hub/catalog.json').read_text(encoding='utf8'))['items']
  chosen=ITEMS[1:]+[next(x for x in MORE if x[0]==k) for k in ('software/macos/','software/developers/','news/')]
- # Keep the approved order; 12 cards. No fictional product totals.
+ # Preserve existing sections and append the learning hub.
  lookup={'software/windows/':'windows','software/linux/':'linux','software/android/':'android','software/security/':'security','software/gaming/':'gaming','software/github/':'github','software/ai/':'ai','software/macos/':'macos','software/developers/':'developers'}
  cards=[]
  for x in chosen:
   k=lookup.get(x[0]);n=sum(k in d['sections'] for d in catalog) if k else None
   if x[0]=='software/courses/':
-   from build_courses import records
-   n=len(records())
+   from learning_courses import all_courses
+   n=len(all_courses())
   cards.append(f'<a class="v8-tile" href="{path(x[0],en)}"><span class="v8-tile-icon" aria-hidden="true">{svg_icon(x[3])}</span><strong>{esc(x[idx])}</strong>'+ (f'<small>{n}</small>' if n is not None else '')+'</a>')
  return '<!-- V8_PORTAL_BEGIN --><div class="v8-portal"><div class="v8-portal-kicker">ALGHAD DIGITAL / TECHNOLOGY HUB</div><h2>'+('Explore the technology hub' if en else 'استكشف عالم التقنية')+'</h2><p>'+('Free software, apps and tools by platform and specialty.' if en else 'برامج وتطبيقات وأدوات مجانية حسب النظام والتخصص.')+'</p><button type="button" class="v8-search-button v8-portal-search">'+('Search software, tools and news…' if en else 'ابحث عن برنامج أو تطبيق أو خبر…')+' <span aria-hidden="true">⌕</span></button><div class="v8-tiles">'+''.join(cards)+'</div><div class="v8-portal-footer"><a href="'+path('software/',en)+'">'+('Explore all software' if en else 'استكشف مكتبة البرامج كاملة')+' ↗</a><span>'+str(len(catalog))+' '+('apps & distributions' if en else 'برنامجًا وتوزيعة')+'</span></div></div><!-- V8_PORTAL_END -->'
 def apply(s,route):
@@ -61,7 +61,7 @@ def apply(s,route):
  s=re.sub(r'(/assets/site-search\.js\?v=)[0-9.]+',r'\g<1>8.1',s)
  s=re.sub(r'<article class="hub-card" data-id="([a-z0-9-]+)"',r'<article class="hub-card" id="app-\1" data-id="\1"',s)
  asset='<!-- V8_ASSETS_BEGIN --><link rel="stylesheet" href="/assets/v8.css?v=8.3.0"><link rel="stylesheet" href="/assets/v8-quality.css?v=8.3.0"><link rel="stylesheet" href="/assets/social-links.css?v=1"><script defer src="/assets/v8.js?v=8.3.0"></script>'
- if '/software/' in route and '/assets/site-search.js?' not in s:asset+='<link rel="stylesheet" href="/assets/site-search.css?v=1"><script defer src="/assets/site-search.js?v=8.1"></script>'
+ if ('/software/' in route or '/articles/' in route) and '/assets/site-search.js?' not in s:asset+='<link rel="stylesheet" href="/assets/site-search.css?v=1"><script defer src="/assets/site-search.js?v=8.1"></script>'
  asset+='<!-- V8_ASSETS_END -->'
  s=s.replace('</head>',asset+'</head>',1)
  s=s.replace('</header>',navigation(route,en)+'</header>',1)
@@ -99,7 +99,8 @@ def apply(s,route):
  return s
 def main():
  urls=[]
- for f in ['sitemap.xml','software/sitemap.xml']:
+ for f in ['sitemap.xml','software/sitemap.xml','articles/sitemap.xml']:
+  if not (R/f).exists():continue
   urls.extend(e.text for e in ET.parse(R/f).getroot().iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc'))
  for u in dict.fromkeys(urls):
   route=u.removeprefix(DOMAIN);p=R/route.strip('/')/'index.html'
@@ -109,10 +110,17 @@ def main():
  for d in catalog:
   for lang in ('ar','en'):
    records.append(dict(id='hub-'+lang+'-'+d['id'],kind='program',lang=lang,title=d['name'],description=d['description_'+lang],content=d['description_ar']+' '+d['description_en'],category=' · '.join(d['sections']),aliases=' '.join([d['name'],d['category'],*d['sections'],d['description_ar'],d['description_en']]),url=('/en' if lang=='en' else '')+'/software/#app-'+d['id']))
- from build_courses import records as course_records
- for ident,cat,name,provider,url,ar,en,level in course_records():
+ from learning_courses import all_courses
+ for course in all_courses():
+  ident,cat,name,provider=course['id'],course['category'],course['name'],course['provider']
+  ar,en=course['description_ar'],course['description_en']
   for lang in ('ar','en'):
    records.append(dict(id='course-'+lang+'-'+ident,kind='page',lang=lang,title=name,description=ar if lang=='ar' else en,content=ar+' '+en,category='دورات مجانية' if lang=='ar' else 'Free courses',aliases=' '.join([provider,cat,ar,en]),url=('/en' if lang=='en' else '')+'/software/courses/#course-'+ident))
+ from build_learning import articles
+ for article in articles():
+  for lang in ('ar','en'):
+   data=article[lang]
+   records.append(dict(id='article-'+lang+'-'+article['slug'],kind='page',lang=lang,title=data['title'],description=data['description'],content=' '.join(section['text'] for section in data['sections']),category=data['category'],aliases=article['ar']['title']+' '+article['en']['title'],url=('/en' if lang=='en' else '')+'/articles/'+article['slug']+'/'))
  payload=json.dumps(records,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c').replace('>','\\u003e')
  (R/'assets/software-hub/search-data.js').write_text('window.AL_GHAD_HUB_SEARCH = '+payload+';\n',encoding='utf8',newline='\n')
  print('V8_BUILD_PASS',len(set(urls)),len(records))

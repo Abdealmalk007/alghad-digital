@@ -18,7 +18,7 @@ class Tiles(HTMLParser):
  def handle_endtag(self,t):
   if t=='a':self.current=None
 urls=[]
-for f in ['sitemap.xml','software/sitemap.xml']:
+for f in ['sitemap.xml','software/sitemap.xml','articles/sitemap.xml']:
  urls.extend(x.text for x in ET.parse(R/f).getroot().iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc'))
 count=0
 for u in urls:
@@ -31,7 +31,7 @@ for u in urls:
   assert n==1,(route,href,n)
   assert (R/href.strip('/')/'index.html').exists(),href
   count+=1
- if route in ('/','/en/'):assert len(parser.tiles)==12
+ if route in ('/','/en/'):assert len(parser.tiles)==13
 css=(R/'assets/v8-quality.css').read_text(encoding='utf8')
 for token in ['--quality-muted','#334155','#CBD5E1','pointer-events:none','focus-visible','.translation-disclaimer','.original-news-title']:
  assert token in css,token
