@@ -19,9 +19,11 @@ jobs:
           node-version: '22'
       - run: python tests/test_v83.py
       - run: python tests/test_social_links.py
+      - run: python tests/test_program_catalog_art.py
       - name: Browser interaction and contrast
         run: |
           export CHROME_PATH="$(command -v google-chrome || command -v chromium)"
           test -n "$CHROME_PATH"
           node tests/v83-quality-browser.cjs
           node tests/universal-share-browser.cjs
+          node tests/program-catalog-art-browser.cjs

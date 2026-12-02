@@ -125,3 +125,8 @@ h2{font-size:21px;line-height:1.5}
 .vendor-tool-grid .tool-card a{display:inline-flex;align-items:center;min-height:44px}
 .vendor-tool-grid .tool-card:focus-within{border-color:var(--mint)}
 @media(max-width:650px){.vendor-tool-grid{grid-template-columns:1fr}.vendor-tool-grid .tool-card{padding:17px}}
+
+/* Program catalog: preserve artwork aspect ratio and reserve space before loading. */
+.directory-program-art{display:block;aspect-ratio:16/9;overflow:hidden;border-radius:12px;margin-bottom:16px;background:#101d35}
+.directory-card .directory-program-art img{display:block;width:100%;height:100%;object-fit:contain;margin:0;border-radius:0}
+.directory-program-art:focus-visible{outline:3px solid var(--mint,#65e8d5);outline-offset:3px}

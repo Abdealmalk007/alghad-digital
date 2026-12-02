@@ -313,6 +313,15 @@ def render_product(product: dict, downloads: dict) -> None:
         schema=app_schema, asset_prefix="../../"), encoding="utf-8", newline="\n")
 
 
+def catalog_artwork(product: dict) -> str:
+    image=product.get("preview","")
+    if not re.fullmatch(r"assets/previews/[a-z0-9-]+\.(?:svg|png)",image) or not (ROOT/image).is_file():
+        raise ValueError("Missing program artwork: "+str(image))
+    return (f'<a class="directory-program-art" href="{esc(product["id"])}/" aria-label="{esc(product["title"])}">'
+            f'<img src="/{esc(image)}" alt="{esc(product.get("previewAlt") or product["title"])}" '
+            'width="960" height="540" loading="lazy" decoding="async"></a>')
+
+
 def render_catalog(products: list, downloads: dict) -> None:
     items = []
     for product in products:
@@ -328,7 +337,7 @@ def render_catalog(products: list, downloads: dict) -> None:
         link='<div class="directory-actions"><a class="program-details" href="'+esc(slug)+'/">تفاصيل</a>'+link+'</div>'
         if slug in ("stone","quotes","care") and preferred:
             link+='<p class="muted">Beta · مُثبّت Windows غير موقّع رقميًا. تحقق من SHA-256 قبل الاستخدام.</p>'
-        items.append(f'<article class="directory-card"><h2><a href="{esc(slug)}/">{esc(name)}</a></h2><p>{esc(product.get("description", ""))}</p><span>{esc(category)} · {esc(state)}</span>{link}</article>')
+        items.append(f'<article class="directory-card">{catalog_artwork(product)}<h2><a href="{esc(slug)}/">{esc(name)}</a></h2><p>{esc(product.get("description", ""))}</p><span>{esc(category)} · {esc(state)}</span>{link}</article>')
     text = f"""<div class="breadcrumbs"><a href="../">الغد ديجتال</a> / برامج ProTech</div>
       <span class="eyebrow">ALGHAD DIGITAL / PROTECH SOFTWARE</span>
       <h1>برامج ProTech على الغد ديجتال</h1>
