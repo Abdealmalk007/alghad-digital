@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-03T09:29:08Z",
+  "generated_at": "2026-12-03T13:18:15Z",
   "topics": {
     "ai": {
       "title": "الذكاء الاصطناعي",
@@ -672,8 +672,9 @@
           "language": "en",
           "official": true,
           "topic": "cars",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "هوندا تعرض قوتها في مجال التنقل والتكنولوجيا في معرض إيكما 2026",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         },
         {
           "title": "Notice Regarding the Status of Share Repurchase",
@@ -697,20 +698,9 @@
           "language": "en",
           "official": true,
           "topic": "cars",
-          "title_ar": null,
-          "translation_status": "unavailable"
-        },
-        {
-          "title": "HONDA SHOWCASES MULTIPLE MOBILITY INNOVATIONS AT JAPAN MOBILITY SHOW BIZWEEK AND CEATEC 2026",
-          "url": "https://hondanews.eu/eu/en/cars/media/pressreleases/591488/honda-showcases-multiple-mobility-innovations-at-japan-mobility-show-bizweek-and-ceatec-2026",
-          "source": "honda",
-          "source_name": "Honda",
-          "published_at": "2026-10-19T12:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "تجمع بورشه للهندسة وبورشه الرقمية خبراتهما معًا",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         }
       ]
     }
