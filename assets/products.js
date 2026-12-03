@@ -397,11 +397,11 @@ window.AL_GHAD_PRODUCTS = [
     "english": "ASTOOL",
     "category": "إدارة أسطول السيارات",
     "description": "إدارة السيارات والسائقين والوقود والصيانة والمصروفات والتقارير. نسخة تجريبية غير موقعة، للاختبار فقط.",
-    "details": "لوحة تحكم تفاعلية، سجل السيارات والسائقين، تقارير PDF وExcel وCSV واستيراد بيانات السيارات. تنبيهات المستندات المسجلة. النسخ الاحتياطي الشامل وكروت التشغيل لم تكتمل بعد.",
+    "details": "لوحة تحكم تفاعلية، سجل السيارات والسائقين، تقارير PDF وExcel وCSV واستيراد بيانات السيارات والسائقين من الجداول بعد المعاينة. تنبيهات المستندات المسجلة. النسخ الاحتياطي الشامل وكروت التشغيل لم تكتمل بعد.",
     "platforms": [
       "Windows"
     ],
-    "version": "0.1.0-beta.5",
+    "version": "0.1.0-beta.6",
     "status": "public",
     "github": "https://github.com/Abdealmalk007/ProTechFleetManager",
     "features": [
@@ -419,7 +419,7 @@ window.AL_GHAD_PRODUCTS = [
     ],
     "keywords": "أسطول ASTOOL fleet manager سيارات سائقين صيانة وقود",
     "summary": "إدارة أسطول السيارات",
-    "release": "https://github.com/Abdealmalk007/ProTechFleetManager/releases/tag/v0.1.0-beta.5",
+    "release": "https://github.com/Abdealmalk007/ProTechFleetManager/releases/tag/v0.1.0-beta.6",
     "releaseLabel": "تحميل النسخة التجريبية",
     "preview": "assets/previews/astool-dashboard.png",
     "previewAlt": "واجهة أسطول التجريبية ببيانات اصطناعية",
