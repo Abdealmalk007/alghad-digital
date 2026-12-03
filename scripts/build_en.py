@@ -335,11 +335,10 @@ def render_catalog(products:list[dict],downloads:dict)->None:
 def render_windows_office()->None:
     title="Windows & Office Programs"
     body=hero("WINDOWS & OFFICE / MICROSOFT DIRECT MEDIA",title,
-        "Download verified original Windows ISO and Office IMG files in Arabic or English, "
-        "directly from Microsoft CDNs with no third-party landing pages.")
+        "Open Microsoft's official Windows 10 ISO pages or download verified Windows 11 and Office images directly.")
     body+=render_software_sources("en")
     page("/windows-office/",title+" | Alghad Digital",
-        "Direct official Microsoft ISO and IMG files for Windows 11 and Office in Arabic and English. No third-party redirects.",
+        "Official Microsoft Windows 10 ISO pages, plus direct Windows 11 ISO and Office IMG downloads in Arabic and English.",
         body,{"@context":"https://schema.org","@type":"CollectionPage",
               "name":title,"url":DOMAIN+"/en/windows-office/","inLanguage":"en"})
     destination=ROOT/"en/windows-office/index.html"

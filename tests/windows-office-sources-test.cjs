@@ -39,7 +39,15 @@ for(const [rel,lang] of [["windows-office/index.html","ar"],["en/windows-office/
  assert.ok(section.includes(lang==="ar"?"تنزيل عربي":"Download Arabic"));
  assert.ok(section.includes(lang==="ar"?"تنزيل إنجليزي":"Download English"));
  assert.ok(section.includes(lang==="ar"?"13 أكتوبر 2026":"October 13, 2026"));
- assert.ok(!/windowstan|https:\/\/(?:www\.microsoft\.com|support\.microsoft\.com)/i.test(html));
+ assert.ok(!/windowstan|https:\/\/(?:www\.microsoft\.com|support\.microsoft\.com)/i.test(section));
+ const isoSection=html.match(/<section id="windows10-iso"[^>]*>([\s\S]*?)<\/section>/)?.[1];
+ assert.ok(isoSection,rel+" must have a separate Windows 10 section");
+ const isoLinks=[...isoSection.matchAll(/href="([^"]+)"/g)].map(x=>x[1]).sort();
+ assert.deepEqual(isoLinks,["https://www.microsoft.com/ar-sa/software-download/windows10ISO","https://www.microsoft.com/en-us/software-download/windows10ISO"]);
+ assert.ok(isoSection.includes(lang==="ar"?"14 أكتوبر 2025":"October 14, 2025"));
+ const hub=read(lang==="ar"?"software/windows/index.html":"en/software/windows/index.html");
+ assert.ok(hub.includes((lang==="ar"?"/windows-office/":"/en/windows-office/")+"#windows10-iso"));
+
  assert.ok(html.includes('<link rel="stylesheet" href="/assets/microsoft-direct.css?v=1">'));
  assert.equal((html.match(/<h1\b/g)||[]).length,1);
  const route=lang==="ar"?"/windows-office/":"/en/windows-office/";
@@ -60,4 +68,4 @@ assert.ok(read(".github/workflows/update-tech-news.yml").includes("node tests/wi
 assert.ok(read(".github/workflows/update-tech-news.yml").includes("python scripts/check_microsoft_media_health.py"));
 assert.ok(read("scripts/check_microsoft_media_health.py").includes("method=\"HEAD\""));
 assert.ok(read("assets/microsoft-direct.css").includes("@media (max-width: 460px)"));
-console.log("MICROSOFT_OFFICIAL_DIRECT_MEDIA_PASS",JSON.stringify({pages:2,buttonsPerPage:8,categories:4,iso:2,img:6,thirdParty:0,externalLandingPages:0}));
+console.log("MICROSOFT_OFFICIAL_DIRECT_MEDIA_PASS",JSON.stringify({pages:2,buttonsPerPage:8,categories:4,iso:2,img:6,thirdParty:0,directMediaLandingPages:0,windows10OfficialPages:2}));

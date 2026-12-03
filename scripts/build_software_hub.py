@@ -76,7 +76,7 @@ def microsoft_panel(lang):
   rows.append(f'<div class="hub-ms-row"><div><strong dir="auto">{name}</strong><small>{esc(status)}</small></div><div class="hub-ms-actions">{links}</div></div>')
  title='Windows & Office — official downloads' if en else 'تحميل ويندوز وأوفيس من Microsoft'
  intro='Original Microsoft CDN installation images. Choose your language; activation requires a valid license. Office IMG files are mountable; legacy Office 2021 is no longer supported.' if en else 'ملفات التثبيت الأصلية من خوادم Microsoft. اختر اللغة؛ يلزم ترخيص صالح للتفعيل. ملفات Office بصيغة IMG قابلة للتركيب؛ انتهى دعم Office 2021.'
- return f'<section class="hub-ms" id="windows-office-downloads" aria-labelledby="hub-ms-title"><h2 id="hub-ms-title">{title}</h2><p>{intro}</p>{"".join(rows)}<p><a href="{prefix}windows-office/">{("Full download details" if en else "تفاصيل التحميل الكاملة")}</a> · <a href="#hub-search">{("Browse free Windows software" if en else "تصفح برامج ويندوز المجانية")}</a></p></section>'
+ return f'<section class="hub-ms" id="windows-office-downloads" aria-labelledby="hub-ms-title"><h2 id="hub-ms-title">{title}</h2><p>{intro}</p>{"".join(rows)}<p><a href="{prefix}windows-office/">{("Full download details" if en else "تفاصيل التحميل الكاملة")}</a> · <a href="{prefix}windows-office/#windows10-iso">{("Windows 10 ISO from Microsoft" if en else "Windows 10 ISO من Microsoft")}</a> · <a href="#hub-search">{("Browse free Windows software" if en else "تصفح برامج ويندوز المجانية")}</a></p></section>'
 
 MIGRATION_WINDOWS=('mint','zorin','mxlinux','kubuntu','linuxlite')
 MIGRATION_MAC=('elementary','ubuntubudgie','zorin')

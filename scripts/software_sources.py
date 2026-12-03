@@ -3,7 +3,7 @@
 
 All URL entries have been checked from Windows using HTTPS HEAD, with
 Content-Disposition: attachment and Content-Length > 4GB on 2026-11-14.
-No mirrors, third-party links, browser landing pages, or synthetic download URLs.
+The direct-media section has no mirrors or landing pages. Windows 10 has a separate section of official Microsoft ISO pages.
 Office .img images are mountable installation media, not renamed ISOs.
 """
 from dataclasses import dataclass
@@ -92,6 +92,25 @@ def validate()->None:
 
 validate()
 
+def render_windows10_pages(lang: str) -> str:
+    en=lang=="en"
+    title="Windows 10 — Official ISO pages" if en else "ويندوز 10 — صفحات ISO الرسمية"
+    info=("Choose the edition, language and architecture on Microsoft's website. These buttons open Microsoft pages; they are not direct ISO files."
+          if en else "اختر الإصدار واللغة ونوع المعالج على موقع Microsoft. الزران يفتحان صفحتَي Microsoft ولا ينزّلان ملف ISO مباشرة.")
+    warning=("Standard support for Windows 10 Home and Pro ended on October 14, 2025. Use this older release only when needed for compatibility or testing."
+             if en else "انتهى الدعم المعتاد لإصداري Windows 10 Home وPro في 14 أكتوبر 2025. استخدم هذا الإصدار عند الحاجة للتوافق أو الاختبار.")
+    buttons={
+       "ar":'<a class="button microsoft-direct-file" href="https://www.microsoft.com/ar-sa/software-download/windows10ISO" hreflang="ar" lang="ar" dir="rtl">تنزيل صورة قرص Windows 10 (ملف ISO) - Microsoft</a>',
+       "en":'<a class="en-btn en-btn-outline microsoft-direct-file" href="https://www.microsoft.com/en-us/software-download/windows10ISO" hreflang="en" lang="en" dir="ltr">Download Windows 10 Disc Image (ISO File)</a>',
+    }
+    cls="en-section" if en else "more"
+    primary,secondary=("en","ar") if en else ("ar","en")
+    return ('<section id="windows10-iso" class="'+cls+' external-software-sources" aria-labelledby="windows10-iso-title">'
+            '<h2 id="windows10-iso-title">'+escape(title)+'</h2><p>'+escape(info)+'</p>'
+            '<div class="microsoft-direct-actions">'+buttons[primary]+buttons[secondary]+'</div>'
+            '<p class="external-software-notice">'+escape(warning)+'</p></section>')
+
+
 def render(lang:str)->str:
     if lang not in ("ar","en"):raise ValueError("Unsupported locale")
     en=lang=="en"
@@ -101,12 +120,10 @@ def render(lang:str)->str:
            if en else "اختر اللغة العربية أو الإنجليزية لتنزيل صورة التثبيت الأصلية من خوادم Microsoft مباشرة. "
            "كل زر يشير إلى الملف نفسه، دون مواقع وسيطة أو صفحات تنزيل خارجية.")
     note=("Office images use the .img extension (mountable in Windows), not .iso. "
-          "A legitimate Windows or Office product license is still required. Windows 10 is unsupported since October 14, 2025, "
-          "and has no verified stable direct ISO link in this catalog; therefore no unverified link is offered. "
+          "A legitimate Windows or Office product license is still required. "
           "Office 2021 support ended October 13, 2026. Availability and CDN file paths can change at Microsoft's discretion."
           if en else "صور Office تأتي بامتداد IMG ويمكن تركيبها في Windows، وليست ISO حرفيًا. "
-          "تنزيل الملف لا يتضمن ترخيصًا أو تفعيلًا. انتهى الدعم المعتاد لـ Windows 10 في 14 أكتوبر 2025، "
-          "ولم يتوفر لدينا رابط ISO رسمي ثابت متحقق منه لذلك لم نعرض رابطًا غير موثوق. "
+          "تنزيل الملف لا يتضمن ترخيصًا أو تفعيلًا. "
           "انتهى دعم Office 2021 في 13 أكتوبر 2026. قد تغيّر Microsoft توافر الملفات أو مسارات CDN مستقبلًا.")
     cards=[]
     for edition in SOURCES:
@@ -146,12 +163,13 @@ def render(lang:str)->str:
         '<p>'+escape(intro)+'</p>'
         '<div class="external-sources-grid microsoft-direct-grid">'+''.join(cards)+'</div>'
         '<p class="external-software-notice">'+escape(note)+'</p>'
-        '</section>'
+        '</section>'+render_windows10_pages(lang)
     )
 
 if __name__=="__main__":
     for language in ("ar","en"):
         value=render(language)
         assert value.count('class="external-software-source microsoft-direct-source"')==4
-        assert value.count("microsoft-direct-file")==8
+        assert value.split('</section>',1)[0].count("microsoft-direct-file")==8
+        assert "/ar-sa/software-download/windows10ISO" in value and "/en-us/software-download/windows10ISO" in value
         print("MICROSOFT_DIRECT_MEDIA",language,"links=8","cards=4","chars="+str(len(value)))

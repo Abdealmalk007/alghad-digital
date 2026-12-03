@@ -360,15 +360,13 @@ def render_windows_office() -> None:
     url = DOMAIN + "/windows-office/"
     title = "برامج الويندوز والاوفيس"
     description = (
-        "تنزيل Windows 11 ISO وOffice 2024 وOffice 2021 IMG بالعربية والإنجليزية "
-        "مباشرة من خوادم Microsoft الرسمية، دون مواقع وسيطة أو روابط تحويل."
+        "روابط Microsoft الرسمية لتنزيل Windows 10 ISO، وتنزيل Windows 11 ISO وOffice IMG بالعربية والإنجليزية."
     )
     content = (
         '<div class="breadcrumbs"><a href="../">الغد ديجتال</a> / '+title+'</div>'
         '<span class="eyebrow">WINDOWS &amp; OFFICE / MICROSOFT DIRECT MEDIA</span>'
         '<h1>'+title+'</h1>'
-        '<p class="hero-desc">تنزيل مباشر لملفات ISO وIMG الأصلية من Microsoft. '
-        'اختر الإصدار واللغة ثم اضغط تنزيل؛ لا روابط إلى مواقع أخرى ولا صفحات وسيطة.</p>'
+        '<p class="hero-desc">روابط Microsoft الرسمية: صفحات Windows 10 ISO، وتنزيل ملفات Windows 11 وOffice مباشرة.</p>'
         + render_software_sources("ar")
     )
     schema = {
