@@ -1,7 +1,67 @@
 {
   "version": 1,
-  "generated_at": "2026-12-03T06:33:50Z",
+  "generated_at": "2026-12-03T09:29:04Z",
   "articles": [
+    {
+      "title": "نموذج GPT-6.2 Astra يخترق شبكة محاكاة محصنة في اختبار أمني",
+      "url": "https://arabhardware.net/post-55295",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-03T08:45:42Z",
+      "category": "أخبار التقنية",
+      "title_ar": "نموذج GPT-6.2 Astra يخترق شبكة محاكاة محصنة في اختبار أمني",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Tech giants advise shift to new encryption methods over impending AI threat",
+      "url": "https://www.engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-03T08:32:47Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "خوادم Amazon EC2 P7 بمعالجات NVIDIA Rubin متاحة الآن",
+      "url": "https://arabhardware.net/post-55294",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-03T08:27:16Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "خوادم Amazon EC2 P7 بمعالجات NVIDIA Rubin متاحة الآن",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Google Search Favorites توحّد مصادر الأخبار المفضلة في البحث وDiscover",
+      "url": "https://3arrafni.com/tech-news/google-search-favorites-news-sites",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-03T08:25:44Z",
+      "category": "أخبار التقنية",
+      "title_ar": "Google Search Favorites توحّد مصادر الأخبار المفضلة في البحث وDiscover",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "AWS تتيح تشغيل Claude داخل مراكز بيانات العملاء عبر AI Factories",
+      "url": "https://3arrafni.com/tech-news/aws-claude-on-premises-ai-factories",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-03T07:30:44Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "AWS تتيح تشغيل Claude داخل مراكز بيانات العملاء عبر AI Factories",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "تحديث Chrome 158 يعالج 229 ثغرة أمنية: طريقة التحديث الآن",
+      "url": "https://3arrafni.com/tech-news/chrome-158-security-update-229-flaws",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-03T06:35:44Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "تحديث Chrome 158 يعالج 229 ثغرة أمنية: طريقة التحديث الآن",
+      "translation_status": "original_ar"
+    },
     {
       "title": "بدء طرح One UI 9 المستقر لهواتفي Galaxy Tab S9 FE وTab S9 FE+",
       "url": "https://3arrafni.com/tech-news/galaxy-tab-s9-fe-one-ui-9-update",
@@ -10,6 +70,16 @@
       "published_at": "2026-12-03T05:40:44Z",
       "category": "الهواتف والأجهزة",
       "title_ar": "بدء طرح One UI 9 المستقر لهواتفي Galaxy Tab S9 FE وTab S9 FE+",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "بشكل مفاجئ.. غوغل تتراجع عن سياسة مثيرة للجدل في تدريب الذكاء الاصطناعي",
+      "url": "https://www.aljazeera.net/tech/2026/12/3/%d8%a8%d8%b4%d9%83%d9%84-%d9%85%d9%81%d8%a7%d8%ac%d8%a6-%d8%ba%d9%88%d8%ba%d9%84-%d8%aa%d8%aa%d8%b1%d8%a7%d8%ac%d8%b9-%d8%b9%d9%86-%d8%b3%d9%8a%d8%a7%d8%b3%d8%a9-%d9%85%d8%ab%d9%8a%d8%b1%d8%a9?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-03T05:40:39Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "بشكل مفاجئ.. غوغل تتراجع عن سياسة مثيرة للجدل في تدريب الذكاء الاصطناعي",
       "translation_status": "original_ar"
     },
     {
@@ -34,23 +104,23 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "تطبيق Diriyah Parking لمواقف ذكية مدعومة بالذكاء الاصطناعي في الدرعية",
-      "url": "https://3arrafni.com/tech-news/diriyah-parking-smart-parking-app",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-03T03:50:44Z",
+      "title": "بعد التراجع وتسريح عشرات الصحفيين.. ماكلاتشي تراهن على الذكاء الاصطناعي",
+      "url": "https://www.aljazeera.net/media/2026/12/3/%d8%a8%d8%b9%d8%af-%d8%aa%d8%b3%d8%b1%d9%8a%d8%ad-%d8%b9%d8%b4%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d8%ad%d9%81%d9%8a%d9%8a%d9%86-%d9%85%d8%a7%d9%83%d9%84%d8%a7%d8%aa%d8%b4%d9%8a?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-03T04:04:27Z",
       "category": "الذكاء الاصطناعي",
-      "title_ar": "تطبيق Diriyah Parking لمواقف ذكية مدعومة بالذكاء الاصطناعي في الدرعية",
+      "title_ar": "بعد التراجع وتسريح عشرات الصحفيين.. ماكلاتشي تراهن على الذكاء الاصطناعي",
       "translation_status": "original_ar"
     },
     {
-      "title": "ثغرة USB2Shell في Linux تتيح لذاكرة USB مزيفة السيطرة على الحاسوب",
-      "url": "https://3arrafni.com/tech-news/usb2shell-linux-usb-flaw",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-03T02:55:44Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "ثغرة USB2Shell في Linux تتيح لذاكرة USB مزيفة السيطرة على الحاسوب",
+      "title": "الذهب يتماسك والفضة ترتفع وسط ترقب بيانات الوظائف الأمريكية",
+      "url": "https://www.aljazeera.net/ebusiness/2026/12/3/%d8%a7%d9%84%d8%b0%d9%87%d8%a8-%d9%8a%d8%aa%d8%b1%d8%a7%d8%ac%d8%b9-%d8%a3%d8%b3%d9%88%d8%a7%d9%82-%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-%d9%88%d8%b8%d8%a7%d8%a6%d9%81?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-03T03:25:11Z",
+      "category": "أخبار التقنية",
+      "title_ar": "الذهب يتماسك والفضة ترتفع وسط ترقب بيانات الوظائف الأمريكية",
       "translation_status": "original_ar"
     },
     {
@@ -84,16 +154,6 @@
       "title_ar": "تُعيد OpenAI تفعيل Cursor بعد اتفاقية جديدة مع SpaceX",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
-    },
-    {
-      "title": "ويليم دافو رئيسا للتحكيم و\"زوما\" في الافتتاح.. مهرجان برلين يحاكم الذكاء الاصطناعي",
-      "url": "https://www.aljazeera.net/arts/2026/12/3/%d9%88%d9%8a%d9%84%d9%8a%d9%85-%d8%af%d8%a7%d9%81%d9%88-%d8%b1%d8%a6%d9%8a%d8%b3%d8%a7-%d9%84%d9%84%d8%aa%d8%ad%d9%83%d9%8a%d9%85-%d9%88%d8%b2%d9%88%d9%85%d8%a7-%d9%81%d9%8a?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-03T02:03:06Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "ويليم دافو رئيسا للتحكيم و\"زوما\" في الافتتاح.. مهرجان برلين يحاكم الذكاء الاصطناعي",
-      "translation_status": "original_ar"
     },
     {
       "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
@@ -169,6 +229,16 @@
       "published_at": "2026-12-02T22:17:53Z",
       "category": "الهواتف والأجهزة",
       "title_ar": "إدارة ترامب تتعهد بمحاسبة المتورطين في أي تهريب لرقائق إنفيديا إلى الصين",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Seed TTS 3.0 يضيف المشاعر والهمس والضحك إلى تحويل النص لصوت",
+      "url": "https://techvoicearabia.com/seed-tts-3-byteplus-arabic-emotional-text-to-speech/",
+      "source": "techvoice",
+      "source_name": "تيك فويس عربية",
+      "published_at": "2026-12-02T22:17:01Z",
+      "category": "أخبار التقنية",
+      "title_ar": "Seed TTS 3.0 يضيف المشاعر والهمس والضحك إلى تحويل النص لصوت",
       "translation_status": "original_ar"
     },
     {
@@ -270,17 +340,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-      "source": "arstechnica",
-      "source_name": "Ars Technica",
-      "published_at": "2026-12-02T19:21:36Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "تكشف Google عن Gemini 4 Live وGemini 4 Live Translate مع زيادة كبيرة في السرعة",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
       "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
       "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
       "source": "theverge",
@@ -303,78 +362,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "OpenAI's GPT-6.2 Astra cracks UK's hardest cybersecurity test in five hours",
-      "url": "https://www.engadget.com/2333722/openais-gpt-62-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-02T17:28:50Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "GPT-6.2 Astra من OpenAI يجتاز أصعب اختبار للأمن السيبراني في المملكة المتحدة في خمس ساعات",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "إطلاق هاتف vivo V80 FE بكاميرات ZEISS وبطارية 7000 مللي أمبير",
-      "url": "https://arabhardware.net/post-55292",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-02T17:18:49Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "إطلاق هاتف vivo V80 FE بكاميرات ZEISS وبطارية 7000 مللي أمبير",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "اختلافات بارزة بين النسخة الصينية والأوروبية من Oppo Find X10 Pro Max",
-      "url": "https://www.tech-wd.com/wd/2026/12/02/%d8%a7%d8%ae%d8%aa%d9%84%d8%a7%d9%81%d8%a7%d8%aa-%d8%a8%d8%a7%d8%b1%d8%b2%d8%a9-%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d9%86%d8%b3%d8%ae%d8%a9-%d8%a7%d9%84%d8%b5%d9%8a%d9%86%d9%8a%d8%a9-%d9%88%d8%a7%d9%84/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-02T16:54:35Z",
-      "category": "أخبار التقنية",
-      "title_ar": "اختلافات بارزة بين النسخة الصينية والأوروبية من Oppo Find X10 Pro Max",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
-      "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
-      "source": "wired",
-      "source_name": "WIRED",
-      "published_at": "2026-12-02T16:53:30Z",
-      "category": "أخبار التقنية",
-      "title_ar": "لا تزال تطبيقات \"Nudify\" الشهيرة للتزييف العميق متاحة في أوروبا على الرغم من الحظر",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "إطلاق حواسيب Acer Swift Lite 14 بوزن 990 جرام وبسعر يبدأ من 621 دولار",
-      "url": "https://www.tech-wd.com/wd/2026/12/02/%d8%a5%d8%b7%d9%84%d8%a7%d9%82-%d8%ad%d9%88%d8%a7%d8%b3%d9%8a%d8%a8-acer-swift-lite-14-%d8%a8%d9%88%d8%b2%d9%86-990-%d8%ac%d8%b1%d8%a7%d9%85-%d9%88%d8%a8%d8%b3%d8%b9%d8%b1-%d9%8a%d8%a8%d8%af%d8%a3/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-02T16:48:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "إطلاق حواسيب Acer Swift Lite 14 بوزن 990 جرام وبسعر يبدأ من 621 دولار",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "جوجل تبدأ طرح تحديث Android 17 QPR3 Beta 5 لهواتف Pixel مع إصلاحات متنوعة",
-      "url": "https://www.tech-wd.com/wd/2026/12/02/%d8%ac%d9%88%d8%ac%d9%84-%d8%aa%d8%a8%d8%af%d8%a3-%d8%b7%d8%b1%d8%ad-%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-android-17-qpr3-beta-5-%d9%84%d9%87%d9%88%d8%a7%d8%aa%d9%81-pixel-%d9%85%d8%b9-%d8%a5%d8%b5%d9%84/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-02T16:33:59Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "جوجل تبدأ طرح تحديث Android 17 QPR3 Beta 5 لهواتف Pixel مع إصلاحات متنوعة",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "سامسونج تطلق تحديث One UI 9.5 Beta 2 لسلسلة Galaxy S26 مع إصلاحات شاملة",
-      "url": "https://www.tech-wd.com/wd/2026/12/02/%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%d8%ac-%d8%aa%d8%b7%d9%84%d9%82-%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-one-ui-9-5-beta-2-%d9%84%d8%b3%d9%84%d8%b3%d9%84%d8%a9-galaxy-s26-%d9%85%d8%b9-%d8%a5%d8%b5%d9%84/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-02T16:28:55Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "سامسونج تطلق تحديث One UI 9.5 Beta 2 لسلسلة Galaxy S26 مع إصلاحات شاملة",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "German company sets its sights on super heavy rocket after historic launch",
       "url": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
       "source": "arstechnica",
@@ -384,6 +371,16 @@
       "title_ar": "شركة ألمانية تضع نصب عينيها صاروخًا فائق الثقل بعد إطلاق تاريخي",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
+    },
+    {
+      "title": "RFK Jr. announces MAHA mom will take over at FDA as acting commissioner",
+      "url": "https://arstechnica.com/health/2026/12/maha-mom-and-rfk-jr-ally-named-as-acting-fda-head-after-trumps-pick-flamed-out/",
+      "source": "arstechnica",
+      "source_name": "Ars Technica",
+      "published_at": "2026-12-01T17:32:56Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
     }
   ],
   "sources": [
@@ -409,7 +406,7 @@
       "id": "techvoice",
       "name": "تيك فويس عربية",
       "url": "https://techvoicearabia.com/",
-      "active": false
+      "active": true
     },
     {
       "id": "technologyarabia",
