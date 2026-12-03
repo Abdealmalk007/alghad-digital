@@ -1,6 +1,11 @@
 name: Refresh Arabic and Official Technology News
 on:
   workflow_dispatch:
+    inputs:
+      full_site:
+        description: Also rebuild all software and site pages using the full quality gate
+        type: boolean
+        default: false
   schedule:
     # Asia/Riyadh is UTC+3 all year. GitHub scheduled workflows are best-effort
     # and have been observed starting 7+ hours late. Redundant triggers reduce
@@ -12,6 +17,7 @@ on:
 
 permissions:
   contents: write
+  pages: write
 
 concurrency:
   group: refresh-arabic-tech-news
@@ -19,8 +25,9 @@ concurrency:
 
 jobs:
   refresh:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 7
+    timeout-minutes: 15
     steps:
       - name: Check out public website
         uses: actions/checkout@v4
@@ -35,8 +42,10 @@ jobs:
         with:
           node-version: "22"
       - name: Restore homepage CSS sources for generators
+        if: ${{ inputs.full_site }}
         run: python scripts/bundle_home_css.py --restore
       - name: Verify authentic Windows utility icon artwork
+        if: ${{ inputs.full_site }}
         run: python scripts/build_real_tool_art.py
       - name: Collect and verify public RSS headlines
         run: python scripts/update_news.py
@@ -49,24 +58,33 @@ jobs:
       - name: Report source freshness and recorded publication dates
         run: python scripts/news_health_report.py
       - name: Prerender software, safe release links, and a short news digest
+        if: ${{ inputs.full_site }}
         run: python scripts/prerender_home.py
       - name: Rebuild canonical pages and sitemap
+        if: ${{ inputs.full_site }}
         run: python scripts/build_seo.py
       - name: Generate factual security, about and privacy pages
+        if: ${{ inputs.full_site }}
         run: python scripts/build_support_pages.py
       - name: Build complete English edition and bilingual sitemap
+        if: ${{ inputs.full_site }}
         run: python scripts/build_en.py
       - name: Add crawlable software and topic tags to both languages
+        if: ${{ inputs.full_site }}
         run: python scripts/build_topic_tags.py
       - name: Build software benefit sections and email support links
+        if: ${{ inputs.full_site }}
         run: python scripts/build_program_experience.py
       - name: Enforce browser CSP and add non-overlapping WhatsApp contact
+        if: ${{ inputs.full_site }}
         run: python scripts/build_contact_security.py
       - name: Configure optional consent-gated visitor analytics
+        if: ${{ inputs.full_site }}
         env:
           GA4_MEASUREMENT_ID: ${{ vars.GA4_MEASUREMENT_ID }}
         run: python scripts/build_analytics.py
       - name: Report analytics activation status
+        if: ${{ inputs.full_site }}
         env:
           GA4_MEASUREMENT_ID: ${{ vars.GA4_MEASUREMENT_ID }}
         run: |
@@ -77,24 +95,32 @@ jobs:
             echo "GA4 tag generated and consent-gated tests passed."
           fi
       - name: Keep Google search identity and publication dates accurate
+        if: ${{ inputs.full_site }}
         run: python scripts/optimize_search_visibility.py
       - name: Build V6 product experience in both languages
+        if: ${{ inputs.full_site }}
         run: python scripts/build_v6.py
       - name: Apply Signature V7 design after existing generators
+        if: ${{ inputs.full_site }}
         run: python scripts/build_v7.py
       - name: Refresh sitewide search over pages, software and latest news
+        if: ${{ inputs.full_site }}
         run: |
           python scripts/build_learning.py
           python scripts/build_site_search.py
       - name: Keep search snippets concise and heading hierarchy accessible
+        if: ${{ inputs.full_site }}
         run: python scripts/polish_search_snippets.py
 
       - name: Bundle homepage CSS without changing cascade
+        if: ${{ inputs.full_site }}
         run: python scripts/bundle_home_css.py
       - name: Check original Microsoft media download links (non-blocking)
+        if: ${{ inputs.full_site }}
         continue-on-error: true
         run: python scripts/check_microsoft_media_health.py
       - name: Verify indexable pages and editorial integrity
+        if: ${{ inputs.full_site }}
         run: |
           python scripts/test_seo.py
           python scripts/seo_inventory.py --check
@@ -139,6 +165,16 @@ jobs:
           python tests/test_search_identity.py
           python tests/test_catalog_courses.py
           node tests/v7-progress-test.cjs
+      - name: Refresh published news sections only
+        if: ${{ !inputs.full_site }}
+        run: |
+          python scripts/prerender_home.py --news-only
+          python scripts/refresh_news_pages.py
+          python scripts/build_site_search.py
+          node tests/news-refresh-reliability-test.cjs
+          node tests/industry-news-test.cjs
+          node tests/translation-test.cjs
+          python tests/test_top5.py
       - name: Validate generated news data
         run: |
           python - <<'PY'
@@ -149,7 +185,8 @@ jobs:
           assert all(a["url"].startswith("https://") for a in data["articles"])
           print("Verified",len(data["articles"]),"attributed headlines")
           PY
-      - name: Commit snapshot when headlines change
+      - name: Commit full site snapshot when headlines change
+        if: ${{ inputs.full_site }}
         run: |
           git config user.name "alghad-news-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -172,3 +209,23 @@ jobs:
           git commit -m "content: refresh secondary news and primary software landing pages"
           git pull --rebase origin main
           git push origin HEAD:main
+
+      - name: Commit only news data and page fragments
+        if: ${{ !inputs.full_site }}
+        run: |
+          git config user.name "alghad-news-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- assets/news.json assets/news-data.js assets/top5-news.json assets/top5-translation-cache.json
+          git add -- assets/industry-news.json assets/industry-news-data.js assets/translation-cache.json
+          git add -- assets/site-search-index.js index.html news/index.html top-5/index.html ai-news/index.html tech-companies/index.html cars/index.html
+          git add -- en/news/index.html en/top-5/index.html en/ai-news/index.html en/tech-companies/index.html en/cars/index.html
+          if ! git diff --cached --quiet; then
+            git commit -m "content: refresh Arabic and English technology news"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - name: Request production Pages rebuild
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api --method POST "repos/${{ github.repository }}/pages/builds" --jq '.status'

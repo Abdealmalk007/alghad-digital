@@ -7,6 +7,7 @@ Search engines and visitors with JS disabled can read products and download link
 """
 from __future__ import annotations
 from pathlib import Path
+import sys
 from urllib.parse import urlsplit
 import html
 import json
@@ -144,9 +145,12 @@ for item in items:
         +'</h3>'+original+'</article>')
 
 body=PAGE.read_text(encoding="utf-8")
-for label,markup in (("PRODUCTS","\n".join(catalog)),
-                     ("DOWNLOADS","\n".join(release_cards)),
-                     ("NEWS","\n".join(brief))):
+fragments=(("PRODUCTS","\n".join(catalog)),
+           ("DOWNLOADS","\n".join(release_cards)),
+           ("NEWS","\n".join(brief)))
+if "--news-only" in sys.argv:
+    fragments=fragments[-1:]
+for label,markup in fragments:
     pat=re.compile(r"<!-- PRE_RENDER_"+label+r"_START -->[\s\S]*?<!-- PRE_RENDER_"+label+r"_END -->")
     assert len(pat.findall(body))==1,f"Missing or duplicated prerender marker {label}"
     body=pat.sub(lambda _:f"<!-- PRE_RENDER_{label}_START -->\n{markup}\n<!-- PRE_RENDER_{label}_END -->",body,count=1)
