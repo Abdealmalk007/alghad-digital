@@ -18,7 +18,7 @@ html[data-v7-theme] :is(.v8-tile small,.v8-portal p,.v8-portal-footer,.v8-discov
 html[data-v7-theme] :is(.v8-portal-kicker,.v8-portal-footer a,.v8-discover-shortcuts a){color:var(--quality-link)}
 /* Explicit semantic foregrounds prevent stale dark-mode tokens bleeding into light cards. */
 html[data-v7-theme] :is(.news-article,.news-card,.editorial-story,.pre-news-row,.en-news-card){background:var(--quality-panel);color:var(--quality-text)}
-html[data-v7-theme] :is(.news-article h2,.news-article h2 a,.news-card h2,.news-card h3,.editorial-headline,.editorial-headline-link,.pre-news-row h3,.pre-news-row h3 a,.en-news-card h3,.en-news-card h3 a){color:var(--quality-text);opacity:1}
+html[data-v7-theme] :is(.news-article h2,.news-article h2 a,.news-card h2,.news-card h3,.editorial-headline,.editorial-headline-link,.pre-news-row h3,.pre-news-row h3 a,.en-news-card :is(h2,h3),.en-news-card :is(h2,h3) a){color:var(--quality-text);opacity:1}
 html[data-v7-theme] :is(.original-news-title,.translation-disclaimer,.editorial-original-headline,.editorial-translation-label,.pre-news-original,.pre-news-date,.editorial-story-meta,.news-article p,.news-article small,.news-article time,.en-news-card p,.en-news-card time,.en-news-card .en-product-meta,.news-card p,.news-card small){color:var(--quality-muted)!important;opacity:1!important;font-family:var(--font-primary,"IBM Plex Sans Arabic",Arial,sans-serif);font-size:14px!important;line-height:1.8;font-weight:500}
 html[data-v7-theme] :is(.original-news-title,.editorial-original-headline,.pre-news-original){font-size:15px!important}
 html[data-v7-theme] :is(.news-article,.editorial-story,.pre-news-row,.en-news-card) :is(h2,h3) a:hover{color:var(--quality-link)}

@@ -69,7 +69,7 @@ NEWS_TAGS={
 }
 SEO_TITLES={
  "index.html":(
-  "الغد ديجتال | برامج ويندوز وأندرويد وHR - Pro Tech",
+  "الغد الرقمي | برامج ويندوز وأندرويد وHR - Pro Tech",
   "تعرّف على برامج ProTech لنظام Windows وأندرويد: الموارد البشرية HR، إدارة الرخام، عروض الأسعار والعقود، التقارير وتصميم المطابخ، مع روابط الإصدارات الرسمية."
  ),
  "en/index.html":(
@@ -213,7 +213,7 @@ def main():
         slug=p["id"]
         for lang,route in (("ar",f"programs/{slug}/index.html"),("en",f"en/programs/{slug}/index.html")):
             heading=("وسوم مرتبطة ببرنامج "+p["title"]) if lang=="ar" else ("Topics related to "+p["title"])
-            description=("تصفح البرامج والمجالات المتصلة بهذا التطبيق عبر روابط داخل موقع الغد ديجتال."
+            description=("تصفح البرامج والمجالات المتصلة بهذا التطبيق عبر روابط داخل موقع الغد الرقمي."
                if lang=="ar" else
                "Explore related software categories and specific topics through linked site pages.")
             inject(route,section(heading,description,PER_PRODUCT[slug],lang),"before_main_end")

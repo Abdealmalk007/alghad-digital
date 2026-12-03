@@ -15,12 +15,12 @@ titles = {
     '/en/programs/protech-music/': 'ProTech Music | Android Audio Player',
     '/programs/google-maps-reviews-tracker/': 'Google Maps Reviews Tracker | متابعة تقييمات Google',
     '/en/programs/google-maps-reviews-tracker/': 'Google Maps Reviews Tracker | Branch Analytics',
-    "/": "الغد ديجتال (جيل الغد) | برامج Pro Tech لويندوز وأندرويد",
+    "/": "الغد الرقمي (جيل الغد) | برامج Pro Tech لويندوز وأندرويد",
     "/en/": "Alghad Digital | ProTech Software for Windows & Android",
-    "/ai-news/": "أخبار الذكاء الاصطناعي | جيل الغد",
-    "/cars/": "أخبار السيارات والتقنيات الحديثة | جيل الغد",
-    "/news/": "الأخبار التقنية العربية | جيل الغد",
-    "/tech-companies/": "أخبار شركات التقنية العالمية | جيل الغد",
+    "/ai-news/": "أخبار الذكاء الاصطناعي | الغد الرقمي",
+    "/cars/": "أخبار السيارات والتقنيات الحديثة | الغد الرقمي",
+    "/news/": "الأخبار التقنية العربية | الغد الرقمي",
+    "/tech-companies/": "أخبار شركات التقنية العالمية | الغد الرقمي",
     "/protech/": "ProTech (بروتك) | مطور برامج وتطبيقات",
     "/en/free-windows-tools/": "Free Windows Utilities | Alghad Digital",
     "/en/programs/": "ProTech Software for Windows & Android",
@@ -48,7 +48,7 @@ descriptions = {
     '/en/programs/protech-music/': 'ProTech Music is an Android beta audio player with MediaStore indexing, playlists, track sharing, and optional sound effects depending on device support.',
     '/programs/google-maps-reviews-tracker/': 'Google Maps Reviews Tracker برنامج ويندوز لمتابعة تقييمات الفروع والمراجعات والتقارير. نسخة Beta تحتاج OAuth لجلب بيانات الفروع الموثقة.',
     '/en/programs/google-maps-reviews-tracker/': 'Google Maps Reviews Tracker Beta for Windows tracks branch ratings, historical trends and review workflows. Owned-location access requires OAuth.',
-    "/": "الغد ديجتال (جيل الغد) يعرض برامج ProTech لويندوز وأندرويد: تحليل Excel وإدارة الموظفين والرخام والعقود، مع حالة الإصدار وروابطه الرسمية.",
+    "/": "الغد الرقمي (جيل الغد) يعرض برامج ProTech لويندوز وأندرويد: تحليل Excel وإدارة الموظفين والرخام والعقود، مع حالة الإصدار وروابطه الرسمية.",
     "/en/": "Explore ProTech software for Excel analysis, HR, contracts, stone management and reporting, with transparent release status and official downloads.",
     "/en/programs/": "Explore ProTech Windows and Android software for HR, quotations, contracts, stone management and reporting, with verified release information.",
     "/en/programs/care/": "ProTech Windows Care provides Windows maintenance and optimization utilities. Explore features, release status and available Portable or Setup downloads.",
@@ -70,10 +70,10 @@ descriptions = {
 }
 
 # This final workflow step must retain the shared search identity metadata.
-from search_identity import HOME
+from search_identity import SNIPPETS
 
-titles.update({route: data[0] for route, data in HOME.items()})
-descriptions.update({route: data[1] for route, data in HOME.items()})
+titles.update({route: data[0] for route, data in SNIPPETS.items() if route != "/programs/masareef/"})
+descriptions.update({route: data[1] for route, data in SNIPPETS.items() if route != "/programs/masareef/"})
 
 heading_pages = {
     "/en/ai-news/", "/en/cars/", "/en/free-windows-tools/", "/en/tech-companies/"
@@ -145,6 +145,8 @@ def main() -> None:
         assert url and url.startswith("https://alghad.digital/")
         routes.append(url[len("https://alghad.digital"):])
     assert len(routes)>=24 and len(routes)%2==0 and len(set(routes))==len(routes)
+    priority_sections=[route for route in SNIPPETS if route.startswith("/software/") and route not in routes]
+    routes.extend(priority_sections)
     assert set(titles).issubset(routes),set(titles)-set(routes)
     assert set(descriptions).issubset(routes),set(descriptions)-set(routes)
     changed=sum(process(route)["changed"] for route in routes)

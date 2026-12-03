@@ -195,7 +195,7 @@ html[data-v7-theme] #news.editorial-news-section{padding-block:32px!important}
 html[data-v7-theme] #news .editorial-news-grid,html[data-v7-theme] .en-news-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:stretch}
 html[data-v7-theme] #news .editorial-news-grid > :is(.editorial-story,.pre-news-row){grid-column:auto!important;min-width:0;display:flex;flex-direction:column;margin:0;padding:16px;transform:none;box-shadow:none}
 html[data-v7-theme] #news .editorial-story-content{display:flex;flex:1;padding:0}
-html[data-v7-theme] #news .editorial-headline,html[data-v7-theme] #news .pre-news-row h3,html[data-v7-theme] .en-news-card h3{font-size:17px;line-height:1.6;margin-block:8px 12px}
+html[data-v7-theme] #news .editorial-headline,html[data-v7-theme] #news .pre-news-row h3,html[data-v7-theme] .en-news-card :is(h2,h3){font-size:17px;line-height:1.6;margin-block:8px 12px}
 html[data-v7-theme] #news .editorial-story-meta,html[data-v7-theme] #news .pre-news-date,html[data-v7-theme] .en-news-card .en-product-meta{font-size:13px}
 html[data-v7-theme] #news .editorial-story-footer{margin-top:auto;padding-top:10px;gap:8px}
 html[data-v7-theme] #news .editorial-story-footer :is(a,button){font-size:13px;min-height:44px;display:inline-flex;align-items:center}

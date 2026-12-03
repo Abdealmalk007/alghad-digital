@@ -35,7 +35,11 @@ for url in urls[:13+expected_programs]:
     assert script,document
     structured=json.loads(script.group(1))
     assert structured.get("@context")=="https://schema.org"
-    assert '<meta property="og:image" content="https://alghad.digital/assets/social/alghad-digital.png">' in raw,document
+    program_slug=re.fullmatch(r"programs/([a-z0-9-]+)/",path)
+    custom=f"assets/social/items/protech-{program_slug[1]}.jpg" if program_slug else ""
+    social_path=custom if custom and (ROOT/custom).is_file() else "assets/social/alghad-digital.png"
+    assert f'<meta property="og:image" content="{BASE}/{social_path}">' in raw,document
+    assert raw.count('property="og:image"')==1,document
     assert '<meta name="twitter:card" content="summary_large_image">' in raw,document
     schemas=[json.loads(a) for a in re.findall(r'<script type="application/ld\+json">(.*?)</script>',raw,re.S)]
     breadcrumbs=[a for a in schemas if a.get("@type")=="BreadcrumbList"]
@@ -44,7 +48,7 @@ for url in urls[:13+expected_programs]:
         assert breadcrumbs[0]["itemListElement"][-1]["item"]==url,document
     all_pages.append(raw)
 text="\n".join(all_pages)
-assert "الغد ديجتال" in all_pages[0]
+assert "الغد الرقمي" in all_pages[0]
 assert "Download Anything PRO" in text and "Kitchen CAD Pro" in text
 for slug in ("ai-news","tech-companies","cars","about","security","privacy","protech"):
     assert BASE+"/"+slug+"/" in urls,slug

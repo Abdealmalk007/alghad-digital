@@ -9,7 +9,7 @@ const base="https://alghad.digital/";
 const home=read("index.html"),english=read("en/index.html"),sitemap=read("sitemap.xml");
 const homepageTitle=home.match(/<title>(.*?)<\/title>/s)?.[1];
 const englishTitle=english.match(/<title>(.*?)<\/title>/s)?.[1];
-assert.equal(homepageTitle,"الغد ديجتال (جيل الغد) | أخبار التقنية وبرامج Pro Tech");
+assert.equal(homepageTitle,"الغد الرقمي | أخبار التقنية وبرامج ProTech");
 assert.equal(englishTitle,"Alghad Digital | Tech News, AI &amp; ProTech Software");
 for(const [code,lang] of [[home,"ar"],[english,"en"]]){
  assert.match(code,/<meta name="robots" content="index,follow/);
@@ -22,19 +22,18 @@ for(const [code,lang] of [[home,"ar"],[english,"en"]]){
  assert.ok(code.includes("ProTech"),lang+" user-visible brand");
  assert.ok(code.includes('class="protech-whatsapp-float"'));
 }
-assert.ok(home.includes('name="description" content="الغد ديجتال (جيل الغد)'));
+assert.ok(home.includes('name="description" content="الغد الرقمي:'));
 assert.ok(english.includes('name="description" content="Explore ProTech software'));
 const arabicGraph=JSON.parse(home.match(/<!-- SEO JSONLD START --><script type="application\/ld\+json">(.*?)<\/script><!-- SEO JSONLD END -->/s)?.[1]||"null");
 assert.equal(arabicGraph["@graph"].length,2);
 const website=arabicGraph["@graph"].find(n=>n["@type"]==="WebSite");
 const org=arabicGraph["@graph"].find(n=>n["@type"]==="Organization");
 assert.ok(website&&org);
-assert.equal(website.name,"الغد ديجتال");
+assert.equal(website.name,"الغد الرقمي");
 assert.equal(website.url,base);
 assert.equal(website["@id"],base+"#website");
-assert.ok(website.alternateName.includes("جيل الغد"));
+assert.deepEqual(website.alternateName,["Alghad Digital","alghad.digital"]);
 assert.ok(website.alternateName.includes("Alghad Digital"));
-assert.ok(website.alternateName.includes("Jil Al Ghad"));
 assert.ok(website.alternateName.includes("alghad.digital"));
 assert.equal(org.name,"ProTech");
 assert.equal(org["@id"],base+"#protech");

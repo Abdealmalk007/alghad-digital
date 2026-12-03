@@ -100,6 +100,8 @@ def page_record(url: str, filename: Path) -> dict:
 # Search terminology is confined to canonical public pages, their translations
 # and already-public program README files. No private files or external crawl.
 TOPIC_TERMS: dict[str, str] = {
+    "/": "الغد الرقمي Alghad Digital alghad.digital برامج بروتك ProTech أخبار التقنية برامج ويندوز أندرويد",
+    "/protech/": "بروتك ProTech Pro Tech مطور تطبيقات الغد الرقمي برامج إدارة الأعمال التقنية",
     "/windows-office/": "ويندوز وندوز Windows Windows 11 Office اوفيس أوفيس ISO IMG ملف تنزيل تحميل Arabic English Microsoft",
     "/free-windows-tools/": "أدوات ويندوز Windows tools صيانة إصلاح تنظيف برامج مجانية free utility tools Concat CapCut video editing مونتاج تحرير الفيديو 7-Zip LibreOffice SumatraPDF OBS Studio HandBrake LosslessCut Audacity GIMP Paint.NET ShareX LocalSend FreeFileSync CrystalDiskInfo KeePassXC BleachBit ضغط الملفات نسخ احتياطي كلمات المرور مستندات",
     "/news/": "أخبار news technology تقنية تحديثات releases reports",

@@ -333,21 +333,37 @@ def render_body(locale: str, cfg: dict, data: dict) -> str:
          f'<p class="top5-method">{note}</p></div>'
          '<script defer src="/assets/top5-hub.js?v=1"></script>')
 def render_ar(cfg: dict,data: dict) -> None:
+    from news_fragments import replace_fragment
+    dest=ROOT/"top-5/index.html"
+    body=render_body("ar",cfg,data)
+    if dest.is_file():
+        # A daily refresh must retain the published navigation, theme and share controls.
+        marker=("div","#top5-hub")
+        original=dest.read_text(encoding="utf-8")
+        refreshed=replace_fragment(original,body,marker,marker)
+        if refreshed!=original:
+            dest.write_text(refreshed,encoding="utf-8",newline="\n")
+        return
     spec=importlib.util.spec_from_file_location("seo",ROOT/"scripts/build_seo.py")
     assert spec and spec.loader
     import sys
     seo=importlib.util.module_from_spec(spec);sys.modules["seo"]=seo
     spec.loader.exec_module(seo)
-    title="TOP 5 | أهم الأخبار التقنية حسب التخصص | الغد ديجتال"
-    desc="مركز TOP 5 من الغد ديجتال: أهم خمسة أخبار موثقة لكل تخصص، من Android وWindows وApple والذكاء الاصطناعي إلى السيارات والأمن السيبراني."
+    title="TOP 5 | أهم الأخبار التقنية حسب التخصص | الغد الرقمي"
+    desc="مركز TOP 5 من الغد الرقمي: أهم خمسة أخبار موثقة لكل تخصص، من Android وWindows وApple والذكاء الاصطناعي إلى السيارات والأمن السيبراني."
     url=DOMAIN+"/top-5/"
     schema={"@context":"https://schema.org","@type":"CollectionPage","name":title,"url":url,
             "inLanguage":"ar","description":desc}
-    output=seo.page(title=title,description=desc,canonical=url,content=render_body("ar",cfg,data),
+    output=seo.page(title=title,description=desc,canonical=url,content=body,
                     schema=schema,asset_prefix="../")
     output=output.replace("</head>",'<link rel="stylesheet" href="/assets/top5-hub.css?v=1"></head>',1)
-    dest=ROOT/"top-5/index.html";dest.parent.mkdir(parents=True,exist_ok=True)
-    dest.write_text(output,encoding="utf-8",newline="\n")
+    from build_v8 import apply as apply_site_shell
+    # Same-origin bootstrap; a full build can replace these marked V7 blocks.
+    boot='<!-- V7_BOOT_BEGIN --><script src="/assets/v7-theme.js"></script><!-- V7_BOOT_END -->'
+    theme='<link rel="stylesheet" href="/assets/fonts/plex.css?v=5.3.1"><link rel="stylesheet" href="/assets/v7.css?v=7.1.0"><script defer src="/assets/v7.js?v=7.0.0"></script>'
+    output=output.replace('</head>',boot+'<!-- V7_ASSETS_BEGIN -->'+theme+'<!-- V7_ASSETS_END --></head>',1)
+    dest.parent.mkdir(parents=True,exist_ok=True)
+    dest.write_text(apply_site_shell(output,"/top-5/"),encoding="utf-8",newline="\n")
 def main() -> None:
     cfg=load("config/top5_categories.json")
     assert cfg["max_items"]==5 and 1<=cfg["max_age_days"]<=7

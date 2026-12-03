@@ -54,10 +54,11 @@ def tiles(en):
   cards.append(f'<a class="v8-tile" href="{path(x[0],en)}"><span class="v8-tile-icon" aria-hidden="true">{svg_icon(x[3])}</span><strong>{esc(x[idx])}</strong>'+ (f'<small>{n}</small>' if n is not None else '')+'</a>')
  return '<!-- V8_PORTAL_BEGIN --><div class="v8-portal"><div class="v8-portal-kicker">ALGHAD DIGITAL / TECHNOLOGY HUB</div><h2>'+('Explore the technology hub' if en else 'استكشف عالم التقنية')+'</h2><p>'+('Free software, apps and tools by platform and specialty.' if en else 'برامج وتطبيقات وأدوات مجانية حسب النظام والتخصص.')+'</p><button type="button" class="v8-search-button v8-portal-search">'+('Search software, tools and news…' if en else 'ابحث عن برنامج أو تطبيق أو خبر…')+' <span aria-hidden="true">⌕</span></button><div class="v8-tiles">'+''.join(cards)+'</div><div class="v8-portal-footer"><a href="'+path('software/',en)+'">'+('Explore all software' if en else 'استكشف مكتبة البرامج كاملة')+' ↗</a><span>'+str(len(catalog))+' '+('apps & distributions' if en else 'برنامجًا وتوزيعة')+'</span></div></div><!-- V8_PORTAL_END -->'
 def apply(s,route):
+ from search_identity import apply as refine_search
  en=route.startswith('/en/')
  s=re.sub(r'<!-- SOCIAL_LINKS_BEGIN -->.*?<!-- SOCIAL_LINKS_END -->','',s,flags=re.S)
  s=re.sub(r'<!-- V8_(ASSETS|NAV|PORTAL|HOME)_BEGIN -->.*?<!-- V8_\1_END -->','',s,flags=re.S)
- if '</header>' not in s:return s
+ if '</header>' not in s:return refine_search(s,route)
  s=re.sub(r'(/assets/site-search\.js\?v=)[0-9.]+',r'\g<1>8.1',s)
  s=re.sub(r'<article class="hub-card" data-id="([a-z0-9-]+)"',r'<article class="hub-card" id="app-\1" data-id="\1"',s)
  asset='<!-- V8_ASSETS_BEGIN --><link rel="stylesheet" href="/assets/v8.css?v=8.3.0"><link rel="stylesheet" href="/assets/v8-quality.css?v=8.4.0"><link rel="stylesheet" href="/assets/social-links.css?v=1"><script defer src="/assets/v8.js?v=8.3.0"></script>'
@@ -103,11 +104,12 @@ def apply(s,route):
  if footer:s=s[:footer.start()]+social+s[footer.start():]
  else:s=s.replace('</body>',social+'</body>',1)
  from ui_refinement import apply as refine_ui
- from search_identity import apply as refine_search
  return refine_search(refine_ui(s,route),route)
 def main():
+ from search_identity import SITEMAPS, write_sitemaps
+ write_sitemaps(R)
  urls=[]
- for f in ['sitemap.xml','software/sitemap.xml','articles/sitemap.xml']:
+ for f in SITEMAPS:
   if not (R/f).exists():continue
   urls.extend(e.text for e in ET.parse(R/f).getroot().iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc'))
  for u in dict.fromkeys(urls):
@@ -131,6 +133,8 @@ def main():
    records.append(dict(id='article-'+lang+'-'+article['slug'],kind='page',lang=lang,title=data['title'],description=data['description'],content=' '.join(section['text'] for section in data['sections']),category=data['category'],aliases=article['ar']['title']+' '+article['en']['title'],url=('/en' if lang=='en' else '')+'/articles/'+article['slug']+'/'))
  payload=json.dumps(records,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c').replace('>','\\u003e')
  (R/'assets/software-hub/search-data.js').write_text('window.AL_GHAD_HUB_SEARCH = '+payload+';\n',encoding='utf8',newline='\n')
+ from build_item_share import apply_all as apply_item_share
+ apply_item_share()
  print('V8_BUILD_PASS',len(set(urls)),len(records))
 
 if __name__=='__main__':main()

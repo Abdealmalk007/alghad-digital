@@ -68,6 +68,13 @@
       const url=safeUrl(link?.getAttribute("href"));
       return url?{title,url,label:L.news}:null;
     }
+    // Vendor cards have static first-party metadata for social previews.
+    const item=safeUrl(card.dataset.itemShareUrl);
+    if(item){
+      const detail=new URL(item);
+      if(detail.origin===origin && /^\/(?:en\/)?software\/windows\/apps\/[a-z0-9-]+\/$/.test(detail.pathname))
+        return {title,url:detail.origin+detail.pathname,label:L.share};
+    }
     // Existing software/course anchors are language-specific and stable.
     if(card.matches(".hub-card") && card.id)return {title,url:itemAnchor(card,title),label:L.share};
     // Share article and product detail pages rather than direct installer files.
@@ -163,7 +170,9 @@
     const head=node("div","alghad-share-head"),h=node("h2","",L.options);
     h.id="alghad-share-heading";
     const close=node("button","alghad-share-close",L.close);close.type="button";close.addEventListener("click",hide);
-    head.append(h,close);box.append(head,node("p","alghad-share-title",title));
+    const shareTitle=node("p","alghad-share-title",title);
+    shareTitle.dir="auto";
+    head.append(h,close);box.append(head,shareTitle);
     const grid=node("div","alghad-share-grid");
     for(const [label,destination] of platforms(title,url)){
       const a=node("a","alghad-share-option",label);a.href=destination;

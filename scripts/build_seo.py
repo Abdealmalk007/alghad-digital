@@ -59,7 +59,7 @@ PROGRAM_USE_CASES = {
 
 def breadcrumbs_schema(canonical: str, title: str) -> dict:
     segments = canonical.removeprefix(DOMAIN).strip("/").split("/")
-    items = [{"@type": "ListItem", "position": 1, "name": "الغد ديجتال", "item": DOMAIN + "/"}]
+    items = [{"@type": "ListItem", "position": 1, "name": "الغد الرقمي", "item": DOMAIN + "/"}]
     if segments and segments[0] == "programs" and len(segments) == 2:
         items.append({"@type": "ListItem", "position": 2, "name": "برامج ProTech",
                       "item": DOMAIN + "/programs/"})
@@ -141,7 +141,7 @@ def page(*, title: str, description: str, canonical: str, content: str,
   <link rel="stylesheet" href="/assets/refinement.css?v=1">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ar_SA">
-  <meta property="og:site_name" content="الغد ديجتال | Alghad Digital">
+  <meta property="og:site_name" content="الغد الرقمي">
   <meta property="og:url" content="{esc(canonical)}">
   <meta property="og:title" content="{esc(title)}">
   <meta property="og:description" content="{esc(description)}">
@@ -168,7 +168,7 @@ def page(*, title: str, description: str, canonical: str, content: str,
   </header>
   <main id="main" class="shell content">{content}</main>
   <footer class="site-footer">
-    <div class="shell"><strong>الغد ديجتال — Alghad Digital</strong>
+    <div class="shell"><strong>الغد الرقمي — Alghad Digital</strong>
       <span>برامج وحلول تقنية وأخبار من مصادرها الأصلية.</span>
       <p class="program-rights">© 2026 ProTech · Alghad Digital. All Rights Reserved — جميع الحقوق محفوظة. تبقى تراخيص المكونات مفتوحة المصدر سارية.</p>
       <a href="{home}protech/">مطوّر البرامج Pro Tech</a>
@@ -246,10 +246,10 @@ def render_product(product: dict, downloads: dict) -> None:
 
     intent = PROGRAM_SEARCH_INTENTS[slug]
     info = "Beta / Preview" if preferred else "مستودع منشور بلا تنزيل" if status else "قريبًا"
-    keywords = ", ".join([title, "الغد ديجتال", "ProTech", platform, str(product.get("category", ""))])
-    meta = f'{title}، {intent} من ProTech (بروتك) على الغد ديجتال. {desc} الحالة: {info}.'
+    keywords = ", ".join([title, "الغد الرقمي", "ProTech", platform, str(product.get("category", ""))])
+    meta = f'{title}، {intent} من ProTech (بروتك) على الغد الرقمي. {desc} الحالة: {info}.'
     content = f"""
-      <div class="breadcrumbs"><a href="../../">الغد ديجتال</a> / <a href="../">برامج ProTech</a> / {esc(title)}</div>
+      <div class="breadcrumbs"><a href="../../">الغد الرقمي</a> / <a href="../">برامج ProTech</a> / {esc(title)}</div>
       <div class="product-layout">
         <section>
           <span class="eyebrow">PROTECH SOFTWARE / {esc(product.get("category", "برامج"))}</span>
@@ -338,20 +338,20 @@ def render_catalog(products: list, downloads: dict) -> None:
         if slug in ("stone","quotes","care") and preferred:
             link+='<p class="muted">Beta · مُثبّت Windows غير موقّع رقميًا. تحقق من SHA-256 قبل الاستخدام.</p>'
         items.append(f'<article class="directory-card">{catalog_artwork(product)}<h2><a href="{esc(slug)}/">{esc(name)}</a></h2><p>{esc(product.get("description", ""))}</p><span>{esc(category)} · {esc(state)}</span>{link}</article>')
-    text = f"""<div class="breadcrumbs"><a href="../">الغد ديجتال</a> / برامج ProTech</div>
+    text = f"""<div class="breadcrumbs"><a href="../">الغد الرقمي</a> / برامج ProTech</div>
       <span class="eyebrow">ALGHAD DIGITAL / PROTECH SOFTWARE</span>
-      <h1>برامج ProTech على الغد ديجتال</h1>
+      <h1>برامج ProTech على الغد الرقمي</h1>
       <p class="hero-desc">تصفح أسماء البرامج ووصفها ومميزاتها وروابط التنزيل الرسمية عند توفرها. تظهر البرامج قيد التطوير بحالة «قريبًا جدًا» دون تحميل غير موثق.</p>
       <div class="directory-grid">{''.join(items)}</div>"""
     schema = {"@context": "https://schema.org", "@type": "CollectionPage",
-        "name": "برامج ProTech | الغد ديجتال",
+        "name": "برامج ProTech | الغد الرقمي",
         "url": DOMAIN + "/programs/",
         "mainEntity": {"@type": "ItemList", "itemListElement": [
             {"@type":"ListItem","position":i+1,"url":DOMAIN+"/programs/"+p["id"]+"/","name":p["title"]} for i,p in enumerate(products)
         ]}}
     target = PAGES_DIR / "index.html"
-    target.write_text(page(title="برامج ProTech | الغد ديجتال — تحميل برامج Windows وAndroid",
-        description="تصفح برامج ProTech على موقع الغد ديجتال: Download Anything PRO وProTech HR وKitchen CAD Pro وبرامج Windows وAndroid الأخرى.",
+    target.write_text(page(title="برامج ProTech | الغد الرقمي — تحميل برامج Windows وAndroid",
+        description="تصفح برامج ProTech على موقع الغد الرقمي: Download Anything PRO وProTech HR وKitchen CAD Pro وبرامج Windows وAndroid الأخرى.",
         canonical=DOMAIN+"/programs/", content=text, schema=schema), encoding="utf-8", newline="\n")
 
 
@@ -363,7 +363,7 @@ def render_windows_office() -> None:
         "روابط Microsoft الرسمية لتنزيل Windows 10 ISO، وتنزيل Windows 11 ISO وOffice IMG بالعربية والإنجليزية."
     )
     content = (
-        '<div class="breadcrumbs"><a href="../">الغد ديجتال</a> / '+title+'</div>'
+        '<div class="breadcrumbs"><a href="../">الغد الرقمي</a> / '+title+'</div>'
         '<span class="eyebrow">WINDOWS &amp; OFFICE / MICROSOFT DIRECT MEDIA</span>'
         '<h1>'+title+'</h1>'
         '<p class="hero-desc">روابط Microsoft الرسمية: صفحات Windows 10 ISO، وتنزيل ملفات Windows 11 وOffice مباشرة.</p>'
@@ -377,7 +377,7 @@ def render_windows_office() -> None:
     output = ROOT / "windows-office" / "index.html"
     output.parent.mkdir(parents=True,exist_ok=True)
     html = page(
-        title=title+" | الغد ديجتال", description=description,
+        title=title+" | الغد الرقمي", description=description,
         canonical=url, content=content, schema=schema,
     )
     html = html.replace("</head>",
@@ -400,7 +400,7 @@ def translated_article_html(item: dict, url: str) -> str:
     if translated:
         result += ('<p class="original-news-title" lang="en" dir="ltr">'
                    + esc(original) + '</p><p class="translation-disclaimer">'
-                   + "ترجمة آلية من الغد ديجتال، والعنوان الأصلي أعلاه للمراجعة."
+                   + "ترجمة آلية من الغد الرقمي، والعنوان الأصلي أعلاه للمراجعة."
                    + '</p>')
     elif item.get("translation_status") == "unavailable":
         result += ('<p class="translation-disclaimer">'
@@ -449,7 +449,7 @@ def render_news(news: dict) -> None:
     for item in global_sources:
         directory+='<a href="'+esc(item["url"])+'" target="_blank" rel="noopener noreferrer">'+esc(item["name"])+' ↗</a>'
     directory+='</nav></section>'
-    text = f"""<div class="breadcrumbs"><a href="../">الغد ديجتال</a> / الأخبار التقنية</div>
+    text = f"""<div class="breadcrumbs"><a href="../">الغد الرقمي</a> / الأخبار التقنية</div>
       <span class="eyebrow">TECH NEWS / ARABIC SOURCES</span>
       <h1>آخر الأخبار التقنية والتكنولوجيا</h1>
       <p class="hero-desc">عناوين أخبار التقنية من مواقع عربية موثوقة، تتجدد عند نجاح عملية التحديث اليومي. نعرض العنوان والمصدر والتاريخ فقط؛ الخبر الكامل محفوظ لناشره الأصلي.</p>
@@ -459,11 +459,11 @@ def render_news(news: dict) -> None:
       <h2 class="global-other-news-title">بقية الأخبار التقنية من المصادر المعتمدة</h2>
       <div class="directory-grid news-grid">{''.join(items) if items else '<p>الأخبار غير متاحة حاليًا، يرجى مراجعة المصادر مباشرة.</p>'}</div>"""
     schema = {"@context":"https://schema.org","@type":"CollectionPage",
-        "name":"آخر الأخبار التقنية العربية | الغد ديجتال","url":DOMAIN+"/news/"}
+        "name":"آخر الأخبار التقنية العربية | الغد الرقمي","url":DOMAIN+"/news/"}
     out = ROOT/"news"/"index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(page(title="آخر الأخبار التقنية العربية اليوم | الغد ديجتال — Alghad Digital",
-        description="آخر أخبار الذكاء الاصطناعي والأمن السيبراني والهواتف والتكنولوجيا العربية، مع روابط المصادر الأصلية والتحديث اليومي على موقع الغد ديجتال.",
+    out.write_text(page(title="آخر الأخبار التقنية العربية اليوم | الغد الرقمي — Alghad Digital",
+        description="آخر أخبار الذكاء الاصطناعي والأمن السيبراني والهواتف والتكنولوجيا العربية، مع روابط المصادر الأصلية والتحديث اليومي على موقع الغد الرقمي.",
         canonical=DOMAIN+"/news/",content=text,schema=schema), encoding="utf-8", newline="\n")
 
 
@@ -495,7 +495,7 @@ def render_industry(data: dict, topic: str) -> None:
         if topic not in source["topics"]:continue
         text=source["name"]+("" if source["feed_available"] else " (رابط متابعة فقط)")
         sites.append('<a href="'+esc(source["url"])+'" target="_blank" rel="noopener noreferrer">'+esc(text)+" ↗</a>")
-    body=f"""<div class="breadcrumbs"><a href="../">الغد ديجتال</a> / {esc(title)}</div>
+    body=f"""<div class="breadcrumbs"><a href="../">الغد الرقمي</a> / {esc(title)}</div>
       <span class="eyebrow">OFFICIAL NEWSROOM HEADLINES / ALGHAD DIGITAL</span>
       <h1>{esc(title)}</h1>
       <p class="hero-desc">{esc(description)} نحتفظ بالعناوين بلغتها الأصلية؛ قراءة التفاصيل تتم عبر موقع الناشر.</p>
@@ -513,7 +513,7 @@ def render_industry(data: dict, topic: str) -> None:
         "url":canonical,"inLanguage":"ar"}
     out=ROOT/slug/"index.html"
     out.parent.mkdir(parents=True,exist_ok=True)
-    out.write_text(page(title=title+" | الغد ديجتال — Alghad Digital",
+    out.write_text(page(title=title+" | الغد الرقمي — Alghad Digital",
         description=description+" "+brands,
         canonical=canonical,content=body,schema=schema),
         encoding="utf-8",newline="\n")
@@ -558,12 +558,12 @@ def render_brand(products: list[dict], downloads: dict) -> None:
         )
     )
     assert len(cards) == len(products) and public_downloads == expected_public_downloads
-    body=f"""<div class="breadcrumbs"><a href="../">الغد ديجتال</a> / Pro Tech</div>
+    body=f"""<div class="breadcrumbs"><a href="../">الغد الرقمي</a> / Pro Tech</div>
       <span class="eyebrow">PRO TECH / PROTECH SOFTWARE</span>
-      <h1>Pro Tech (بروتك) — برامج الغد ديجتال</h1>
-      <p class="hero-desc">ProTech، ويُكتب أيضًا Pro Tech أو بروتك، هو اسم مطوّر البرامج التي يعرضها موقع الغد ديجتال (Alghad Digital). تتخصص المشاريع في إدارة الأعمال والتصميم والإنتاجية وتطبيقات Windows وAndroid.</p>
+      <h1>Pro Tech (بروتك) — برامج الغد الرقمي</h1>
+      <p class="hero-desc">ProTech، ويُكتب أيضًا Pro Tech أو بروتك، هو اسم مطوّر البرامج التي يعرضها موقع الغد الرقمي (Alghad Digital). تتخصص المشاريع في إدارة الأعمال والتصميم والإنتاجية وتطبيقات Windows وAndroid.</p>
       <section class="more"><h2>أين أجد الموقع الرسمي؟</h2>
-      <p>الموقع الرسمي للبرامج هو <a href="../">alghad.digital — الغد ديجتال</a>. ولمن يبحث بعبارة «جيل الغد» للوصول إلى برامج Pro Tech: الاسم المعتمد للموقع هو «الغد ديجتال» وعنوانه <strong>alghad.digital</strong>، ولا توجد حاجة للانتقال إلى نطاق آخر.</p>
+      <p>الموقع الرسمي للبرامج هو <a href="../">alghad.digital — الغد الرقمي</a>. ولمن يبحث بعبارة «جيل الغد» للوصول إلى برامج Pro Tech: الاسم المعتمد للموقع هو «الغد الرقمي» وعنوانه <strong>alghad.digital</strong>، ولا توجد حاجة للانتقال إلى نطاق آخر.</p>
       <p>يمكنك الاطلاع على <a href="https://github.com/Abdealmalk007" target="_blank" rel="noopener noreferrer">حساب GitHub المرتبط بالمطور</a>، ومقارنة الإصدارات وملفات التنزيل المعتمدة على صفحات البرامج الرسمية.</p></section>
       <section class="more"><h2>برامج ProTech للأعمال والتصميم والإنتاجية</h2>
       <p>تُعرض البرامج حسب حالتها الفعلية: ثمانية برامج لها ملفات تنزيل Beta/Preview مؤكدة، ومشروع واحد قيد التطوير. لا يعني نشر ملف تجريبي أنه إصدار مستقر.</p>
@@ -582,7 +582,7 @@ def render_brand(products: list[dict], downloads: dict) -> None:
     schema={
       "@context":"https://schema.org",
       "@type":"AboutPage",
-      "name":"Pro Tech — مطور برامج الغد ديجتال",
+      "name":"Pro Tech — مطور برامج الغد الرقمي",
       "url":DEVELOPER_URL,
       "inLanguage":"ar",
       "mainEntity":{
@@ -599,8 +599,8 @@ def render_brand(products: list[dict], downloads: dict) -> None:
     out=ROOT/"protech"/"index.html"
     out.parent.mkdir(parents=True,exist_ok=True)
     out.write_text(page(
-      title="Pro Tech (بروتك) — مطور برامج إدارة الأعمال والتصميم | الغد ديجتال",
-      description="ProTech أو Pro Tech (بروتك): المطور الرسمي لبرامج الرخام والمطابخ والموارد البشرية والتقارير وأدوات Windows وAndroid على موقع الغد ديجتال alghad.digital.",
+      title="Pro Tech (بروتك) — مطور برامج إدارة الأعمال والتصميم | الغد الرقمي",
+      description="ProTech أو Pro Tech (بروتك): المطور الرسمي لبرامج الرخام والمطابخ والموارد البشرية والتقارير وأدوات Windows وAndroid على موقع الغد الرقمي alghad.digital.",
       canonical=DEVELOPER_URL,content=body,schema=schema
     ),encoding="utf-8",newline="\n")
 
@@ -615,17 +615,17 @@ def render_tools(tools: dict) -> None:
             <h2>{esc(tool.get('name',''))}</h2><p>{esc(tool.get('description',''))}</p>
             <span>{esc(tool.get('license',''))} · {esc(tool.get('category',''))}</span>
             <p><a href="{esc(url)}" target="_blank" rel="noopener noreferrer">الموقع الرسمي وتحميل البرنامج ↗</a></p></article>""")
-    text = f"""<div class="breadcrumbs"><a href="../">الغد ديجتال</a> / برامج Windows</div>
+    text = f"""<div class="breadcrumbs"><a href="../">الغد الرقمي</a> / برامج Windows</div>
       <span class="eyebrow">FREE WINDOWS TOOLS</span>
       <h1>أفضل برامج Windows المجانية والمفيدة</h1>
       <p class="hero-desc">أدوات Windows موصى بتجربتها من مواقعها الرسمية، منها Rufus وVentoy وEverything وVLC وMicrosoft PowerToys. تراخيص البرامج تختلف، وبعضها مجاني للاستخدام غير التجاري فقط. الأيقونات الأصلية تُعرض للتعريف فقط وحقوقها لأصحابها.</p>
       {software_hub_nav("ar")}
       <div class="directory-grid vendor-tool-grid">{''.join(items)}</div>"""
     schema={"@context":"https://schema.org","@type":"CollectionPage",
-        "name":"أفضل برامج ويندوز المجانية | الغد ديجتال","url":DOMAIN+"/free-windows-tools/"}
+        "name":"أفضل برامج ويندوز المجانية | الغد الرقمي","url":DOMAIN+"/free-windows-tools/"}
     out=ROOT/"free-windows-tools"/"index.html"
     out.parent.mkdir(parents=True,exist_ok=True)
-    out.write_text(page(title="أفضل برامج Windows المجانية | الغد ديجتال — تحميل رسمي",
+    out.write_text(page(title="أفضل برامج Windows المجانية | الغد الرقمي — تحميل رسمي",
         description="أدوات Windows مجانية ومفيدة: Everything، Rufus، Ventoy، IrfanView، VLC، File Converter، FDM، Microsoft PowerToys، Concat مع شرح وروابط رسمية.",
         canonical=DOMAIN+"/free-windows-tools/",content=text,schema=schema),encoding="utf-8",newline="\n")
 
@@ -639,13 +639,13 @@ def update_home(products: list) -> None:
         if count != 1:raise RuntimeError("Could not find unique homepage SEO target: "+pattern[:70])
 
     replace(r'<title>.*?</title>',
-        '<title>الغد ديجتال | برامج Pro Tech (بروتك) للأعمال والتصميم</title>')
+        '<title>الغد الرقمي | برامج Pro Tech (بروتك) للأعمال والتصميم</title>')
     replace(r'<meta name="description" content="[^"]*">',
-        '<meta name="description" content="الغد ديجتال (Alghad Digital) يعرض برامج Pro Tech وبروتك للأعمال والرخام والمطابخ. لمن يبحث عن جيل الغد: الموقع الرسمي alghad.digital.">')
+        '<meta name="description" content="الغد الرقمي (Alghad Digital) يعرض برامج Pro Tech وبروتك للأعمال والرخام والمطابخ. لمن يبحث عن جيل الغد: الموقع الرسمي alghad.digital.">')
     replace(r'<meta property="og:title" content="[^"]*">',
-        '<meta property="og:title" content="الغد ديجتال — برامج ProTech | Alghad Digital">')
+        '<meta property="og:title" content="الغد الرقمي — برامج ProTech | Alghad Digital">')
     replace(r'<meta property="og:description" content="[^"]*">',
-        '<meta property="og:description" content="الموقع الرسمي لبرامج Pro Tech وبروتك على الغد ديجتال، مع روابط التنزيل المعتمدة ومشاريع التصميم والإدارة.">')
+        '<meta property="og:description" content="الموقع الرسمي لبرامج Pro Tech وبروتك على الغد الرقمي، مع روابط التنزيل المعتمدة ومشاريع التصميم والإدارة.">')
     social_meta = f"""<!-- SOCIAL PREVIEW START -->
   <meta property="og:image" content="{SOCIAL_IMAGE}">
   <meta property="og:image:secure_url" content="{SOCIAL_IMAGE}">
@@ -654,8 +654,8 @@ def update_home(products: list) -> None:
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Alghad Digital — ProTech Software">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="الغد ديجتال | برامج Pro Tech">
-  <meta name="twitter:description" content="الغد ديجتال: برامج Pro Tech وبروتك للأعمال والتصميم.">
+  <meta name="twitter:title" content="الغد الرقمي | برامج Pro Tech">
+  <meta name="twitter:description" content="الغد الرقمي: برامج Pro Tech وبروتك للأعمال والتصميم.">
   <meta name="twitter:image" content="{SOCIAL_IMAGE}">
 <!-- SOCIAL PREVIEW END -->"""
     if "<!-- SOCIAL PREVIEW START -->" in html_text:
@@ -665,13 +665,18 @@ def update_home(products: list) -> None:
 
     if 'class="hub-legacy-nav"' not in html_text:
         replace(r'<div class="windows-tools-toolbar">', software_hub_nav("ar")+'<div class="windows-tools-toolbar">')
-    cards = ''.join(f'<a href="programs/{esc(p["id"])}/">{esc(p["title"])}</a>' for p in products)
+    card_labels = {"hr": "إدارة الموارد البشرية والموظفين — ProTech HR",
+                   "smart-excel": "تحليل بيانات Excel — SmartExcelAnalyzer",
+                   "astool": "إدارة المركبات والسائقين — أسطول ASTOOL"}
+    cards = ''.join(f'<a href="programs/{esc(p["id"])}/">{esc(card_labels.get(p["id"],p["title"]))}</a>' for p in products)
+    if (ROOT/"programs/masareef/index.html").is_file():
+        cards += '<a href="programs/masareef/">تنظيم المصاريف الشخصية — مصاريف بلس</a>'
     directory = f"""<!-- SEO DIRECTORY START -->
     <section class="seo-home-directory" aria-labelledby="seo-directory-title">
       <div class="shell">
         <span class="section-kicker">PROTECH / SOFTWARE INDEX</span>
-        <h2 id="seo-directory-title">برامج Pro Tech من الغد ديجتال</h2>
-        <p>الغد ديجتال (Alghad Digital) يعرض برامج Pro Tech (بروتك). ولمن يبحث باسم «جيل الغد» عن هذه البرامج: العنوان الرسمي هو alghad.digital. استكشف صفحات البرامج وروابط الإصدارات الفعلية.</p>
+        <h2 id="seo-directory-title">برامج Pro Tech من الغد الرقمي</h2>
+        <p>الغد الرقمي (Alghad Digital) يعرض برامج Pro Tech (بروتك). ولمن يبحث باسم «جيل الغد» عن هذه البرامج: العنوان الرسمي هو alghad.digital. استكشف صفحات البرامج وروابط الإصدارات الفعلية.</p>
         <nav class="seo-directory-links" aria-label="صفحات برامج ProTech">
           {cards}
         </nav>
@@ -700,8 +705,8 @@ def update_home(products: list) -> None:
         {
           "@type":"WebSite",
           "@id":DOMAIN+"/#website",
-          "name":"الغد ديجتال",
-          "alternateName":["Alghad Digital","جيل الغد","alghad.digital"],
+          "name":"الغد الرقمي",
+          "alternateName":["Alghad Digital","alghad.digital"],
           "url":DOMAIN+"/",
           "inLanguage":"ar",
           "description":"الموقع الرسمي لبرامج ProTech وروابط الإصدارات المتاحة وأخبار التقنية.",
@@ -769,7 +774,7 @@ def update_sitemap(products: list) -> None:
     ET.indent(tree,space="  ")
     tree.write(ROOT/"sitemap.xml",encoding="utf-8",xml_declaration=True)
     (ROOT/"robots.txt").write_text(
-        "User-agent: *\nAllow: /\nSitemap: "+DOMAIN+"/software/sitemap.xml\nSitemap: "+DOMAIN+"/sitemap.xml\n",encoding="utf-8")
+        "User-agent: *\nAllow: /\nSitemap: "+DOMAIN+"/sitemap-index.xml\nSitemap: "+DOMAIN+"/software/sitemap.xml\nSitemap: "+DOMAIN+"/sitemap.xml\n",encoding="utf-8")
     print("SITEMAP_URLS="+str(len(urls)))
 
 

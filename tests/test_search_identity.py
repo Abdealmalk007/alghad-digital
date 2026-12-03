@@ -12,7 +12,7 @@ from search_identity import apply
 DOMAIN = 'https://alghad.digital'
 NS = '{http://www.sitemaps.org/schemas/sitemap/0.9}'
 maps = [x.text for x in ET.parse(ROOT / 'sitemap-index.xml').iter(NS + 'loc')]
-assert len(maps) == 3
+assert len(maps) == 4
 urls = []
 for sitemap in maps:
     urls.extend(x.text for x in ET.parse(ROOT / sitemap.removeprefix(DOMAIN + '/')).iter(NS + 'loc'))

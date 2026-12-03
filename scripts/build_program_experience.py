@@ -102,9 +102,9 @@ BENEFITS={
 def email_link(lang:str, product:str|None=None)->str:
     is_en=lang=="en"
     subject=(f"Question about {product} - Alghad Digital" if product and is_en
-             else f"استفسار عن برنامج {product} - الغد ديجتال" if product
+             else f"استفسار عن برنامج {product} - الغد الرقمي" if product
              else "ProTech software enquiry - Alghad Digital" if is_en
-             else "استفسار عن برامج ProTech - الغد ديجتال")
+             else "استفسار عن برامج ProTech - الغد الرقمي")
     href="mailto:"+EMAIL+"?subject="+quote(subject,safe="")
     title="Contact by email" if is_en else "التواصل عبر البريد الإلكتروني"
     return ('<a class="protech-program-email" href="'+escape(href,quote=True)+

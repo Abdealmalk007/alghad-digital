@@ -245,7 +245,8 @@ def hero(kicker:str,title:str,summary:str)->str:
 def section(title:str,text:str)->str:
     return f'<section class="en-info-block"><h2>{esc(title)}</h2><p>{esc(text)}</p></section>'
 
-def news_cards(items:list[dict],limit:int=18)->str:
+def news_cards(items:list[dict],limit:int=18,heading:str="h3")->str:
+    assert heading in {"h2","h3"}
     entries=[]
     seen=set()
     for item in items:
@@ -257,7 +258,7 @@ def news_cards(items:list[dict],limit:int=18)->str:
         seen.add(url)
         source=item.get("source_name","Original publisher")
         date=str(item.get("published_at",""))[:10]
-        entries.append(f'<article class="en-news-card"><div class="en-product-meta"><span>{esc(source)}</span><time datetime="{esc(date)}">{esc(date)}</time></div><h3>{external(url,title)}</h3><p>Read the original article on the publisher’s website.</p></article>')
+        entries.append(f'<article class="en-news-card"><div class="en-product-meta"><span>{esc(source)}</span><time datetime="{esc(date)}">{esc(date)}</time></div><{heading}>{external(url,title)}</{heading}><p>Read the original article on the publisher’s website.</p></article>')
         if len(entries)>=limit:break
     return '<div class="en-news-grid">' + "".join(entries) + '</div>' if entries else "<p>No recent English headlines from verified sources are available at the moment.</p>"
 
@@ -410,7 +411,7 @@ def render_news(industry:dict)->None:
             top_stories=publisher_highlights(general.get("articles",[]),each=2)
             if top_stories:
                 body+='<section class="global-tech-headlines"><h2>Top stories from global technology publishers</h2><p>Headlines with publisher, publication date and direct links to the original reports. Arabic translations are available in the Arabic edition.</p>'+news_cards(top_stories,limit=10)+'</section>'
-        body+=f'<p class="en-explainer">{esc(note)}</p>'+news_cards(articles)
+        body+=f'<p class="en-explainer">{esc(note)}</p>'+news_cards(articles,heading="h3" if key=="general" else "h2")
         body+='<div class="en-news-links">'+''.join(internal("/en/"+s+"/",name) for s,name in [("ai-news","AI news"),("tech-companies","Tech companies"),("cars","Automotive news"),("news","All news")])+'</div>'
         page("/"+slug+"/",title+" | Alghad Digital",desc+" Latest original English-language headlines and official sources.",body,{"@context":"https://schema.org","@type":"CollectionPage","name":title,"url":DOMAIN+"/en/"+slug+"/","inLanguage":"en"})
 

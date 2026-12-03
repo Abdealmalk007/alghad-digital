@@ -16,19 +16,16 @@ import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
 DOMAIN = "https://alghad.digital"
-AR_TITLE = "الغد ديجتال (جيل الغد) | برامج Pro Tech لويندوز وأندرويد"
-AR_DESCRIPTION = (
-    "الغد ديجتال (جيل الغد) يعرض برامج ProTech (بروتك) لويندوز وأندرويد: "
-    "تحليل Excel والموارد البشرية والرخام والبورسلان والعقود والتقارير، "
-    "مع روابط الإصدارات التجريبية الرسمية."
-)
+from search_identity import HOME, SITE_ALIASES
+
+AR_TITLE, AR_DESC = HOME["/"]
 EN_TITLE = "Alghad Digital | ProTech Software for Windows & Android"
 EN_DESCRIPTION = (
     "Explore ProTech software on Alghad Digital (Jil Al Ghad): "
     "Excel analytics, HR, stone operations, quotations, contracts and reports, "
     "with clearly labeled Windows and Android preview downloads."
 )
-AR_HERO_IDENTITY = "الغد ديجتال (جيل الغد) هو موقع برامج ProTech (بروتك). "
+AR_HERO_IDENTITY = "الغد الرقمي (جيل الغد) هو موقع برامج ProTech (بروتك). "
 EN_HERO_NOTE = (
     "Alghad Digital (Jil Al Ghad / جيل الغد) showcases ProTech applications "
     "with clearly labeled previews and official GitHub downloads."
@@ -103,13 +100,9 @@ def change_arabic_home() -> None:
     website = next((x for x in graph["@graph"] if x["@type"] == "WebSite"), None)
     if website is None:
         raise ValueError("Arabic primary WebSite identity not found")
-    if website["name"] != "الغد ديجتال" or website["url"] != DOMAIN + "/":
+    if website["name"] != "الغد الرقمي" or website["url"] != DOMAIN + "/":
         raise ValueError("Unexpected canonical brand; refusing to rename")
-    aliases = list(website.get("alternateName", []))
-    for alias in ("جيل الغد", "Jil Al Ghad", "Alghad Digital", "alghad.digital"):
-        if alias not in aliases:
-            aliases.insert(-1 if aliases and aliases[-1] == "alghad.digital" else len(aliases), alias)
-    website["alternateName"] = aliases
+    website["alternateName"] = SITE_ALIASES.copy()
     serial = json.dumps(graph, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
     source = source[:match.start(1)] + serial + source[match.end(1):]
     print("AR_HOME_BRAND_SYNC", "changed" if write("index.html", source) else "unchanged")

@@ -57,7 +57,7 @@ def contact(lang: str, product_name: str | None) -> str:
         title = f"Ask about {product_name} on WhatsApp" if product_name else label
     else:
         message = (f"السلام عليكم، لدي استفسار عن برنامج {product_name} على موقع جيل الغد."
-                   if product_name else "السلام عليكم، لدي استفسار عن موقع الغد ديجتال وبرامج ProTech.")
+                   if product_name else "السلام عليكم، لدي استفسار عن موقع الغد الرقمي وبرامج ProTech.")
         label = "واتساب"
         title = f"الاستفسار عن {product_name} عبر واتساب" if product_name else "التواصل عبر واتساب"
     href = BASE + "?text=" + quote(message, safe="")
