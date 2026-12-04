@@ -46,7 +46,16 @@ for route in ['/','/programs/','/news/','/top-5/','/software/windows/','/program
     assert h.metas['og:description'] == h.metas['description'], route
     assert h.metas['twitter:description'] == h.metas['description'], route
     assert LEGACY not in p, route
-for route, term in [('/protech/', 'بروتك'),('/programs/hr/', 'إدارة الموارد البشرية'),('/programs/smart-excel/', 'تحليل بيانات Excel')]:
+assert '<h1 id="hero-title">الغد الرقمي' in home
+assert re.search(r'<a[^>]+href="protech/"[^>]*>[^<]*برو تك', home)
+brand = read('/protech/')
+assert re.search(r'<h1>برو تك \(ProTech\)', brand)
+for page in (home, brand):
+    assert '["Pro Tech","برو تك","بروتك"]' in page
+assert 'برو تك' in Head(brand).metas['description'][0]
+assert 'برو تك' in read('/programs/')
+assert D+'/protech/' in (R/'sitemap.xml').read_text(encoding='utf8')
+for route, term in [('/protech/', 'برو تك'),('/programs/hr/', 'إدارة الموارد البشرية'),('/programs/smart-excel/', 'تحليل بيانات Excel')]:
     markup=read(route)
     assert term in re.search(r'<title>(.*?)</title>',markup).group(1),route
 assert 'href="programs/hr/">إدارة الموارد البشرية' in home

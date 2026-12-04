@@ -18,14 +18,14 @@ ROOT = Path(__file__).resolve().parents[1]
 DOMAIN = "https://alghad.digital"
 from search_identity import HOME, SITE_ALIASES
 
-AR_TITLE, AR_DESC = HOME["/"]
+AR_TITLE, AR_DESCRIPTION = HOME["/"]
 EN_TITLE = "Alghad Digital | ProTech Software for Windows & Android"
 EN_DESCRIPTION = (
     "Explore ProTech software on Alghad Digital (Jil Al Ghad): "
     "Excel analytics, HR, stone operations, quotations, contracts and reports, "
     "with clearly labeled Windows and Android preview downloads."
 )
-AR_HERO_IDENTITY = "الغد الرقمي (جيل الغد) هو موقع برامج ProTech (بروتك). "
+AR_HERO_IDENTITY = "الغد الرقمي يعرض برامج برو تك (ProTech). "
 EN_HERO_NOTE = (
     "Alghad Digital (Jil Al Ghad / جيل الغد) showcases ProTech applications "
     "with clearly labeled previews and official GitHub downloads."
@@ -80,7 +80,7 @@ def patch_head_meta(html: str, *, title: str, description: str) -> str:
 def change_arabic_home() -> None:
     source = read("index.html")
     source = patch_head_meta(source, title=AR_TITLE, description=AR_DESCRIPTION)
-    if AR_HERO_IDENTITY not in source:
+    if not re.search(r'<p class="hero-description">[^<]*الغد الرقمي[^<]*برو تك', source):
         source, count = re.subn(
             r'(<p class="hero-description">)([^<]*)(</p>)',
             lambda m: m.group(1) + escape(AR_HERO_IDENTITY, quote=False) + m.group(2) + m.group(3),

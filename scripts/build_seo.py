@@ -163,7 +163,7 @@ def page(*, title: str, description: str, canonical: str, content: str,
   <header class="site-header">
     <nav class="shell header-inner" aria-label="التنقل الرئيسي">
       <a class="brand" href="{home}"><span class="brand-logo"><img src="{home}icon-192.png?v=6" alt="" width="38" height="38"></span><span>الغد <strong>ديجتال</strong><small>ALGHAD DIGITAL</small></span></a>
-      <div class="nav-links"><a href="{home}programs/">برامج ProTech</a><a href="{home}windows-office/">برامج الويندوز والاوفيس</a><a href="{home}protech/">عن Pro Tech</a><a href="{home}top-5/">TOP 5</a><a href="{home}free-windows-tools/">برامج Windows</a><a href="{home}#contact">تواصل معنا</a><a class="lang-toggle" lang="en" dir="ltr" hreflang="en" href="{esc(english_url)}" aria-label="Switch to English">EN</a></div>
+      <div class="nav-links"><a href="{home}programs/">برامج ProTech</a><a href="{home}windows-office/">برامج الويندوز والاوفيس</a><a href="{home}protech/">عن برو تك</a><a href="{home}top-5/">TOP 5</a><a href="{home}free-windows-tools/">برامج Windows</a><a href="{home}#contact">تواصل معنا</a><a class="lang-toggle" lang="en" dir="ltr" hreflang="en" href="{esc(english_url)}" aria-label="Switch to English">EN</a></div>
     </nav>
   </header>
   <main id="main" class="shell content">{content}</main>
@@ -340,7 +340,7 @@ def render_catalog(products: list, downloads: dict) -> None:
         items.append(f'<article class="directory-card">{catalog_artwork(product)}<h2><a href="{esc(slug)}/">{esc(name)}</a></h2><p>{esc(product.get("description", ""))}</p><span>{esc(category)} · {esc(state)}</span>{link}</article>')
     text = f"""<div class="breadcrumbs"><a href="../">الغد الرقمي</a> / برامج ProTech</div>
       <span class="eyebrow">ALGHAD DIGITAL / PROTECH SOFTWARE</span>
-      <h1>برامج ProTech على الغد الرقمي</h1>
+      <h1>برامج برو تك (ProTech) على الغد الرقمي</h1>
       <p class="hero-desc">تصفح أسماء البرامج ووصفها ومميزاتها وروابط التنزيل الرسمية عند توفرها. تظهر البرامج قيد التطوير بحالة «قريبًا جدًا» دون تحميل غير موثق.</p>
       <div class="directory-grid">{''.join(items)}</div>"""
     schema = {"@context": "https://schema.org", "@type": "CollectionPage",
@@ -558,10 +558,10 @@ def render_brand(products: list[dict], downloads: dict) -> None:
         )
     )
     assert len(cards) == len(products) and public_downloads == expected_public_downloads
-    body=f"""<div class="breadcrumbs"><a href="../">الغد الرقمي</a> / Pro Tech</div>
+    body=f"""<div class="breadcrumbs"><a href="../">الغد الرقمي</a> / برو تك</div>
       <span class="eyebrow">PRO TECH / PROTECH SOFTWARE</span>
-      <h1>Pro Tech (بروتك) — برامج الغد الرقمي</h1>
-      <p class="hero-desc">ProTech، ويُكتب أيضًا Pro Tech أو بروتك، هو اسم مطوّر البرامج التي يعرضها موقع الغد الرقمي (Alghad Digital). تتخصص المشاريع في إدارة الأعمال والتصميم والإنتاجية وتطبيقات Windows وAndroid.</p>
+      <h1>برو تك (ProTech) — برامج الغد الرقمي</h1>
+      <p class="hero-desc">برو تك (ProTech)، ويُكتب أيضًا «بروتك» أو Pro Tech، هو مطوّر البرامج التي يعرضها موقع الغد الرقمي (Alghad Digital). تتخصص المشاريع في إدارة الأعمال والتصميم والإنتاجية وتطبيقات Windows وAndroid.</p>
       <section class="more"><h2>أين أجد الموقع الرسمي؟</h2>
       <p>الموقع الرسمي للبرامج هو <a href="../">alghad.digital — الغد الرقمي</a>. ولمن يبحث بعبارة «جيل الغد» للوصول إلى برامج Pro Tech: الاسم المعتمد للموقع هو «الغد الرقمي» وعنوانه <strong>alghad.digital</strong>، ولا توجد حاجة للانتقال إلى نطاق آخر.</p>
       <p>يمكنك الاطلاع على <a href="https://github.com/Abdealmalk007" target="_blank" rel="noopener noreferrer">حساب GitHub المرتبط بالمطور</a>، ومقارنة الإصدارات وملفات التنزيل المعتمدة على صفحات البرامج الرسمية.</p></section>
@@ -582,7 +582,7 @@ def render_brand(products: list[dict], downloads: dict) -> None:
     schema={
       "@context":"https://schema.org",
       "@type":"AboutPage",
-      "name":"Pro Tech — مطور برامج الغد الرقمي",
+      "name":"برو تك (ProTech) — مطوّر برامج الغد الرقمي",
       "url":DEVELOPER_URL,
       "inLanguage":"ar",
       "mainEntity":{
@@ -590,7 +590,7 @@ def render_brand(products: list[dict], downloads: dict) -> None:
         "@id":DOMAIN+"/#protech",
         "name":"ProTech",
         "founder": FOUNDER_PERSON,
-        "alternateName":["Pro Tech","بروتك"],
+        "alternateName":["Pro Tech","برو تك","بروتك"],
         "url":DEVELOPER_URL,
         "logo":DOMAIN+"/icon-512.png",
         "sameAs":["https://github.com/Abdealmalk007"]
@@ -599,7 +599,7 @@ def render_brand(products: list[dict], downloads: dict) -> None:
     out=ROOT/"protech"/"index.html"
     out.parent.mkdir(parents=True,exist_ok=True)
     out.write_text(page(
-      title="Pro Tech (بروتك) — مطور برامج إدارة الأعمال والتصميم | الغد الرقمي",
+      title="برو تك (ProTech) — مطوّر برامج إدارة الأعمال والتصميم | الغد الرقمي",
       description="ProTech أو Pro Tech (بروتك): المطور الرسمي لبرامج الرخام والمطابخ والموارد البشرية والتقارير وأدوات Windows وAndroid على موقع الغد الرقمي alghad.digital.",
       canonical=DEVELOPER_URL,content=body,schema=schema
     ),encoding="utf-8",newline="\n")
@@ -675,12 +675,12 @@ def update_home(products: list) -> None:
     <section class="seo-home-directory" aria-labelledby="seo-directory-title">
       <div class="shell">
         <span class="section-kicker">PROTECH / SOFTWARE INDEX</span>
-        <h2 id="seo-directory-title">برامج Pro Tech من الغد الرقمي</h2>
-        <p>الغد الرقمي (Alghad Digital) يعرض برامج Pro Tech (بروتك). ولمن يبحث باسم «جيل الغد» عن هذه البرامج: العنوان الرسمي هو alghad.digital. استكشف صفحات البرامج وروابط الإصدارات الفعلية.</p>
+        <h2 id="seo-directory-title">برامج برو تك من الغد الرقمي</h2>
+        <p>الغد الرقمي (Alghad Digital) يعرض برامج برو تك (ProTech) لويندوز وأندرويد. تعرّف على البرامج وروابط الإصدارات المتاحة على الموقع الرسمي alghad.digital، المعروف سابقًا باسم «جيل الغد».</p>
         <nav class="seo-directory-links" aria-label="صفحات برامج ProTech">
           {cards}
         </nav>
-        <div class="seo-directory-extras"><a href="protech/">تعرف على مطور Pro Tech</a><a href="programs/">جميع البرامج</a><a href="news/">أخبار التقنية</a><a href="ai-news/">أخبار الذكاء الاصطناعي</a><a href="tech-companies/">أخبار الشركات</a><a href="cars/">أخبار السيارات</a><a href="free-windows-tools/">برامج Windows المجانية</a><a href="windows-office/">برامج الويندوز والاوفيس</a></div>
+        <div class="seo-directory-extras"><a href="protech/">تعرّف على برو تك (ProTech)</a><a href="programs/">جميع البرامج</a><a href="news/">أخبار التقنية</a><a href="ai-news/">أخبار الذكاء الاصطناعي</a><a href="tech-companies/">أخبار الشركات</a><a href="cars/">أخبار السيارات</a><a href="free-windows-tools/">برامج Windows المجانية</a><a href="windows-office/">برامج الويندوز والاوفيس</a></div>
       </div>
     </section>
 <!-- SEO DIRECTORY END -->"""
@@ -695,7 +695,7 @@ def update_home(products: list) -> None:
           "@type":"Organization",
           "@id":DOMAIN+"/#protech",
           "name":"ProTech",
-          "alternateName":["Pro Tech","بروتك"],
+          "alternateName":["Pro Tech","برو تك","بروتك"],
           "url":DEVELOPER_URL,
           "description":"مطور برامج إدارة الأعمال والتصميم وتطبيقات Windows وAndroid.",
           "logo":DOMAIN+"/icon-512.png",

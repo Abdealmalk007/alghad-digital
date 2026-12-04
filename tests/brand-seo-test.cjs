@@ -23,6 +23,7 @@ assert.deepEqual(website.alternateName,["Alghad Digital","alghad.digital"]);
 assert.equal(org.name,"ProTech");
 assert.ok(org.alternateName.includes("Pro Tech"));
 assert.ok(org.alternateName.includes("بروتك"));
+assert.ok(org.alternateName.includes("برو تك"));
 assert.equal(org.url,siteUrl+"protech/");
 assert.equal(website.publisher["@id"],org["@id"]);
 assert.ok(org.sameAs.includes("https://github.com/Abdealmalk007"));
@@ -38,7 +39,7 @@ assert.ok(title.startsWith("الغد الرقمي"));
 assert.ok(title.includes("ProTech"));
 assert.ok(title.length<80);
 
-assert.match(brand,/<h1>Pro Tech \(بروتك\) — برامج الغد الرقمي<\/h1>/);
+assert.match(brand,/<h1>برو تك \(ProTech\) — برامج الغد الرقمي<\/h1>/);
 assert.match(brand,/<link rel="canonical" href="https:\/\/alghad\.digital\/protech\/">/);
 assert.equal((brand.match(/class="directory-card brand-product-card"/g)||[]).length,12);
 assert.equal((brand.match(/إصدار Beta\/Preview متاح للتنزيل/g)||[]).length,releaseFacts.publicReleases,"Brand release cards follow actual public release data");

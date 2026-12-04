@@ -448,7 +448,7 @@ def render_support()->None:
          ("Third-party destinations","Clicking GitHub release links or external publisher articles takes you to their websites, which have their own terms and privacy policies."),
          ("Contact","If you email ProTech, your message and contact information are processed through the email service for handling your inquiry."),
          ("Changes","We may update the content of this page as the website changes. No claim is made that external services collect no technical logs.")]),
-      "protech":("ProTech — Software Developer","ProTech (also written Pro Tech or بروتك) is the developer behind the software showcased on Alghad Digital.",
+      "protech":("ProTech — Software Developer","ProTech (also written Pro Tech, برو تك or بروتك) is the developer behind the software showcased on Alghad Digital.",
         [("Founder", seo.FOUNDER_CREDIT),
          ("Official publisher","Alghad Digital is the website; ProTech is the developer's identity. All verified software links point to their corresponding GitHub repositories or releases."),
          ("Get in touch","For application support or inquiries: protech.2025.2026@gmail.com."),

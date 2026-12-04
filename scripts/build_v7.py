@@ -52,7 +52,7 @@ for url in urls:
   s=re.sub(r'(<img[^>]*src="assets/previews/[^"]+"[^>]*?)loading="eager"',r'\g<1>loading="lazy"',s)
   if 'data-v7-about' not in s:
    s=s.replace('</nav>','<a data-v7-about class="nav-link" href="/about/">من نحن</a></nav>',1)
-  s,n=re.subn(r'(<h1 id="hero-title">).*?(</h1>)',r'\g<1>تقنيات اليوم.<br><span class="gradient-text">حلول الغد.</span>\g<2>',s,count=1,flags=re.S);assert n==1
+  s,n=re.subn(r'(<h1 id="hero-title">).*?(</h1>)',r'\g<1>الغد الرقمي<br><span class="gradient-text">حلول الغد.</span>\g<2>',s,count=1,flags=re.S);assert n==1
   s,n=re.subn(r'(<p class="hero-description">).*?(</p>)',r'\g<1>منصة رقمية تجمع الحلول البرمجية والأدوات التقنية المبتكرة وأحدث مستجدات التكنولوجيا في مكان واحد.\g<2>',s,count=1,flags=re.S);assert n==1
   s=s.replace('class="button button-secondary button-lg" href="#contact"','class="button button-secondary button-lg" href="/top-5/"',1)
   s=re.sub(r'(<a class="button button-secondary button-lg" href="/top-5/">).*?(</a>)',r'\g<1>أحدث الأخبار <span aria-hidden="true">←</span>\g<2>',s,count=1)
