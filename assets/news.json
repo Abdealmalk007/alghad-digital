@@ -1,25 +1,303 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T05:55:48Z",
+  "generated_at": "2026-12-04T16:26:42Z",
   "articles": [
     {
-      "title": "Gemini Tasks تصبح مجانية في 190 دولة وتصل إلى العالم العربي",
-      "url": "https://3arrafni.com/tech-news/gemini-tasks-free-190-countries-arab-world",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-04T05:16:55Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "Gemini Tasks تصبح مجانية في 190 دولة وتصل إلى العالم العربي",
+      "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
+      "url": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
+      "source": "arstechnica",
+      "source_name": "Ars Technica",
+      "published_at": "2026-12-04T16:16:49Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تقرير الصواريخ: إيران تتصل بصديق للحصول على صواريخ باليستية عابرة للقارات؛ أمازون تعزز قدرتها على الإطلاق",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Sonos adds iPhone home screen widgets to its iOS app",
+      "url": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-04T16:00:12Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "تضيف سونوس عناصر واجهة المستخدم للشاشة الرئيسية لجهاز الآيفون إلى تطبيقها لنظام التشغيل iOS",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Jensen Huang’s testimony does not compute",
+      "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-04T15:03:43Z",
+      "category": "أخبار التقنية",
+      "title_ar": "شهادة جنسن هوانغ لا تصح",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "An unprecedented El Niño is making a bad climate situation worse",
+      "url": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/",
+      "source": "arstechnica",
+      "source_name": "Ars Technica",
+      "published_at": "2026-12-04T14:59:01Z",
+      "category": "أخبار التقنية",
+      "title_ar": "ظاهرة النينيو غير المسبوقة تزيد من سوء الوضع المناخي السيئ",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
+      "url": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-04T14:29:53Z",
+      "category": "أخبار التقنية",
+      "title_ar": "لا، لم تقم أمازون بتسريح فريق الهندسة بأكمله في Goodreads (بل بعضهم فقط)",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Data centers and startups face big changes with new permitting bill",
+      "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-04T14:14:01Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تواجه مراكز البيانات والشركات الناشئة تغييرات كبيرة مع مشروع قانون التصاريح الجديد",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "The Kindle is finally a great gadget",
+      "url": "https://www.theverge.com/tech/1049015/kindle-paperwhite-colorsoft-review",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-04T14:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "أصبح جهاز كيندل أخيرًا جهازًا رائعًا",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "DoorDash systems were hacked using ‘automated AI tools’",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-04T13:57:34Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تعرضت أنظمة DoorDash للاختراق باستخدام \"أدوات الذكاء الاصطناعي الآلية\"",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Samsung Odyssey G8 6K review: When more pixels don't make for a better gaming monitor",
+      "url": "https://www.engadget.com/2335006/samsung-odyssey-g8-6k-review/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-04T13:30:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "مراجعة شاشة سامسونج أوديسي G8 6K: عندما لا تؤدي زيادة عدد وحدات البكسل إلى تحسين شاشة الألعاب",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-04T13:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "أكبر عقبة أمام الذكاء الاصطناعي الجامح هي دفع ثمن الحوسبة",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "بيل غيتس يدعو الكونغرس إلى خطة من سبع خطوات للذكاء الاصطناعي في أول 100 يوم",
+      "url": "https://aitnews.com/2026/12/04/%d8%b1%d8%b3%d8%a7%d9%84%d8%a9-%d8%a8%d9%8a%d9%84-%d8%ba%d9%8a%d8%aa%d8%b3-%d9%84%d9%84%d9%83%d9%88%d9%86%d8%ba%d8%b1%d8%b3/",
+      "source": "aitnews",
+      "source_name": "البوابة التقنية",
+      "published_at": "2026-12-04T12:18:32Z",
+      "category": "أخبار التقنية",
+      "title_ar": "بيل غيتس يدعو الكونغرس إلى خطة من سبع خطوات للذكاء الاصطناعي في أول 100 يوم",
       "translation_status": "original_ar"
     },
     {
-      "title": "Apple Music يصل كتطبيق مدمج في سيارات BMW وMINI دون iPhone",
-      "url": "https://3arrafni.com/tech-news/apple-music-bmw-mini-native-app",
+      "title": "رويترز: مجموعة حنظلة المرتبطة بإيران تخترق مزوّد تقنيات لسجون أمريكية",
+      "url": "https://aitnews.com/2026/12/04/%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ad%d9%86%d8%b8%d9%84%d8%a9-%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%b3%d8%ac%d9%88%d9%86-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a%d8%a9/",
+      "source": "aitnews",
+      "source_name": "البوابة التقنية",
+      "published_at": "2026-12-04T12:16:03Z",
+      "category": "أخبار التقنية",
+      "title_ar": "رويترز: مجموعة حنظلة المرتبطة بإيران تخترق مزوّد تقنيات لسجون أمريكية",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "ثلاث أيد في وعاء واحد.. من يدفع فاتورة طفرة الذكاء الاصطناعي الآن؟",
+      "url": "https://www.aljazeera.net/tech/2026/12/4/%d8%ab%d9%84%d8%a7%d8%ab-%d8%a3%d9%8a%d8%af-%d9%81%d9%8a-%d9%88%d8%b9%d8%a7%d8%a1-%d9%88%d8%a7%d8%ad%d8%af-%d9%85%d9%86-%d9%8a%d8%af%d9%81%d8%b9-%d9%81%d8%a7%d8%aa%d9%88%d8%b1%d8%a9?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-04T12:10:08Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "ثلاث أيد في وعاء واحد.. من يدفع فاتورة طفرة الذكاء الاصطناعي الآن؟",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
+      "url": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/",
+      "source": "arstechnica",
+      "source_name": "Ars Technica",
+      "published_at": "2026-12-04T12:00:10Z",
+      "category": "أخبار التقنية",
+      "title_ar": "اربح أجهزة ومقتنيات والمزيد في حملة Ars Technica الخيرية لعام 2026",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-04T12:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "يمكن لفيديو الذكاء الاصطناعي الآن إعادة تأطير الواقع، مما يجعل من الصعب أكثر من أي وقت مضى معرفة ما هو حقيقي",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Meta opens up WhatsApp group chats to third-party EU message apps",
+      "url": "https://www.engadget.com/2335812/meta-opens-up-whatsapp-group-chats-to-third-party-eu-message-apps/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-04T11:32:04Z",
+      "category": "أخبار التقنية",
+      "title_ar": "ميتا تفتح دردشات مجموعات واتساب لتطبيقات المراسلة التابعة لجهات خارجية في الاتحاد الأوروبي",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "AI Kids Toys Are Close to Extinction This Christmas",
+      "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+      "source": "wired",
+      "source_name": "WIRED",
+      "published_at": "2026-12-04T11:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "ألعاب الأطفال التي تعمل بالذكاء الاصطناعي على وشك الانقراض هذا الكريسماس",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "NVIDIA CEO Jensen Huang reportedly had high-level US security clearance",
+      "url": "https://www.engadget.com/2335797/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-04T10:31:34Z",
+      "category": "أخبار التقنية",
+      "title_ar": "أفادت التقارير أن الرئيس التنفيذي لشركة إنفيديا، جنسن هوانغ، حصل على تصريح أمني أمريكي رفيع المستوى",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "ملخص الأسبوع الأول ديسمبر ٢٠٢٦: تقنيات الذكاء الاصطناعي والتحديثات الكبرى في عالم التقنية",
+      "url": "https://3arrafni.com/tech-news/weekly-recap-2026-w49",
       "source": "arrafni",
       "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-04T04:21:55Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "Apple Music يصل كتطبيق مدمج في سيارات BMW وMINI دون iPhone",
+      "published_at": "2026-12-04T10:30:17Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "ملخص الأسبوع الأول ديسمبر ٢٠٢٦: تقنيات الذكاء الاصطناعي والتحديثات الكبرى في عالم التقنية",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+      "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+      "source": "wired",
+      "source_name": "WIRED",
+      "published_at": "2026-12-04T10:30:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "الرياضيات التي تولدها الذكاء الاصطناعي مليئة بالمشاكل. يحاول البشر إصلاحها بالذكاء الاصطناعي",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Microsoft تؤكد خلل PxHlpa64.sys الذي يسبب حلقة إقلاع في Windows 11",
+      "url": "https://3arrafni.com/tech-news/windows-11-pxhlpa64-sys-boot-loop-fix",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-04T09:51:55Z",
+      "category": "البرامج والإنترنت",
+      "title_ar": "Microsoft تؤكد خلل PxHlpa64.sys الذي يسبب حلقة إقلاع في Windows 11",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "DoorDash confirms user data was lost in AI-enabled data breach",
+      "url": "https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-04T09:20:18Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تؤكد DoorDash فقدان بيانات المستخدمين في خرق للبيانات مدعوم بالذكاء الاصطناعي",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "DirectX 12 Shader Model 6.10 يفتح الباب للعرض العصبي في ألعاب PC",
+      "url": "https://3arrafni.com/tech-news/directx-12-shader-model-6-10-linalg-matrix",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-04T08:56:55Z",
+      "category": "أخبار التقنية",
+      "title_ar": "DirectX 12 Shader Model 6.10 يفتح الباب للعرض العصبي في ألعاب PC",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+      "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-04T08:50:43Z",
+      "category": "أخبار التقنية",
+      "title_ar": "يهدف مصنع نسيج سابق في ليتوانيا إلى أن يصبح أكبر مجمع تكنولوجي في أوروبا",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "عمالقة التكنولوجيا يحذرون من خطر يهدد التشفير.. وبيتكوين تخسر 12% في أسبوع",
+      "url": "https://techvoicearabia.com/%d8%b9%d9%85%d8%a7%d9%84%d9%82%d8%a9-%d8%a7%d9%84%d8%aa%d9%83%d9%86%d9%88%d9%84%d9%88%d8%ac%d9%8a%d8%a7-%d9%8a%d8%ad%d8%b0%d8%b1%d9%88%d9%86-%d9%85%d9%86-%d8%ae%d8%b7%d8%b1-%d9%8a%d9%87%d8%af%d8%af/",
+      "source": "techvoice",
+      "source_name": "تيك فويس عربية",
+      "published_at": "2026-12-04T08:29:29Z",
+      "category": "أخبار التقنية",
+      "title_ar": "عمالقة التكنولوجيا يحذرون من خطر يهدد التشفير.. وبيتكوين تخسر 12% في أسبوع",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Instagram يحدّ من وصول منشورات الذكاء الاصطناعي غير الموسومة",
+      "url": "https://3arrafni.com/tech-news/instagram-ai-label-rule-reach",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-04T08:01:55Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "Instagram يحدّ من وصول منشورات الذكاء الاصطناعي غير الموسومة",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Perplexity تتصدى لوكيل ذكاء اصطناعي حاول سرقة مفاتيح سحابية",
+      "url": "https://3arrafni.com/tech-news/perplexity-autonomous-ai-hacker-cloud-keys",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-04T07:06:55Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "Perplexity تتصدى لوكيل ذكاء اصطناعي حاول سرقة مفاتيح سحابية",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "GTA 6: جميع النهايات الـ13 وكيفية فتحها",
+      "url": "https://techvoicearabia.com/gta-6-all-13-endings-how-to-unlock/",
+      "source": "techvoice",
+      "source_name": "تيك فويس عربية",
+      "published_at": "2026-12-04T06:54:05Z",
+      "category": "أخبار التقنية",
+      "title_ar": "GTA 6: جميع النهايات الـ13 وكيفية فتحها",
       "translation_status": "original_ar"
     },
     {
@@ -43,26 +321,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "Google Meet يضيف شارة Capturing لتنبيه المشاركين بالتسجيل والنسخ",
-      "url": "https://3arrafni.com/tech-news/google-meet-capturing-badge",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-04T03:26:55Z",
-      "category": "أخبار التقنية",
-      "title_ar": "Google Meet يضيف شارة Capturing لتنبيه المشاركين بالتسجيل والنسخ",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "مليون دولار وختم رئاسي.. هل فتحت واشنطن باب الحرب السيبرانية للقطاع الخاص؟",
-      "url": "https://www.aljazeera.net/politics/2026/12/4/%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%88%d8%ae%d8%aa%d9%85-%d8%b1%d8%a6%d8%a7%d8%b3%d9%8a-%d9%87%d9%84-%d9%81%d8%aa%d8%ad%d8%aa-%d9%88%d8%a7%d8%b4%d9%86%d8%b7%d9%86?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-04T02:27:46Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "مليون دولار وختم رئاسي.. هل فتحت واشنطن باب الحرب السيبرانية للقطاع الخاص؟",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "الصين تسعى إلى تنظيم العلاقات بين البشر والروبوتات",
       "url": "https://www.bbc.com/arabic/articles/cx30g1vl8e04o?at_medium=RSS&at_campaign=rss",
       "source": "bbc",
@@ -83,27 +341,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "جوجل تطلق MedGemma 2 لبناء وكلاء طبيين يعملون محليًا",
-      "url": "https://aitnews.com/2026/12/04/%d8%ac%d9%88%d8%ac%d9%84-%d9%88%d9%83%d9%84%d8%a7%d8%a1-%d8%b7%d8%a8%d9%8a%d9%88%d9%86-%d8%af%d9%88%d9%86-%d8%a5%d9%86%d8%aa%d8%b1%d9%86%d8%aa/",
-      "source": "aitnews",
-      "source_name": "البوابة التقنية",
-      "published_at": "2026-12-04T01:00:30Z",
-      "category": "البرامج والإنترنت",
-      "title_ar": "جوجل تطلق MedGemma 2 لبناء وكلاء طبيين يعملون محليًا",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "T. Rowe Price raises $880M for late-stage startups",
-      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-04T00:38:56Z",
-      "category": "أخبار التقنية",
-      "title_ar": "تي. رو برايس تجمع 880 مليون دولار للشركات الناشئة في مرحلة متأخرة",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
       "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
       "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
       "source": "techcrunch",
@@ -111,82 +348,6 @@
       "published_at": "2026-12-04T00:35:52Z",
       "category": "أخبار التقنية",
       "title_ar": "مصداقية الرئيس التنفيذي لشركة إنفيديا، جنسن هوانغ، تتلقى ضربة في مجلس الشيوخ",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-04T00:14:12Z",
-      "category": "أخبار التقنية",
-      "title_ar": "تقول وارن إن جنسن هوانغ كذب على الكونغرس ويجب مقاضاته",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "ميسترال تكشف نموذج Crashtral لمحاكاة حوادث السيارات بالذكاء الاصطناعي",
-      "url": "https://aitnews.com/2026/12/04/%d9%85%d9%8a%d8%b3%d8%aa%d8%b1%d8%a7%d9%84-%d9%86%d9%85%d9%88%d8%b0%d8%ac-%d9%85%d8%ad%d8%a7%d9%83%d8%a7%d8%a9-%d8%ad%d9%88%d8%a7%d8%af%d8%ab-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa/",
-      "source": "aitnews",
-      "source_name": "البوابة التقنية",
-      "published_at": "2026-12-04T00:11:19Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "ميسترال تكشف نموذج Crashtral لمحاكاة حوادث السيارات بالذكاء الاصطناعي",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
-      "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-04T00:06:25Z",
-      "category": "أخبار التقنية",
-      "title_ar": "مساهمو تسلا يثنون كثيرًا على إيلون ماسك وروبوتاته — ويتجنبون محادثات اندماج سبيس إكس",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Sony will now let you pre-order a refurbished PlayStation 5",
-      "url": "https://www.engadget.com/2335689/sony-will-now-let-you-pre-order-a-refurbished-playstation-5/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-03T23:54:54Z",
-      "category": "أخبار التقنية",
-      "title_ar": "ستتيح لك سوني الآن طلب جهاز بلاي ستيشن 5 المُجدَّد مسبقًا",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Inference startup Baseten raises $3B at $30B valuation",
-      "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-03T23:49:46Z",
-      "category": "أخبار التقنية",
-      "title_ar": "شركة ناشئة متخصصة في الاستدلال تجمع 3 مليارات دولار بتقييم 30 مليار دولار",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Silicon Valley, is this your king?",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-03T23:15:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "وادي السيليكون، هل هذا ملكك؟",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Rumors of the encryption AI apocalypse keep coming",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-03T22:59:14Z",
-      "category": "أخبار التقنية",
-      "title_ar": "تستمر الشائعات حول نهاية العالم بسبب الذكاء الاصطناعي للتشفير",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
@@ -202,123 +363,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
-      "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-03T22:46:02Z",
-      "category": "أخبار التقنية",
-      "title_ar": "ترامب يؤيد تحقيق الكونغرس في شأن الرئيس التنفيذي لشركة إنفيديا جينسن هوانغ",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
-      "url": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
-      "source": "arstechnica",
-      "source_name": "Ars Technica",
-      "published_at": "2026-12-03T22:27:30Z",
-      "category": "أخبار التقنية",
-      "title_ar": "وفاة رجل بعد تناوله شطيرة تشيز ستيك، مما يزيد من غموض الحساسية المرتبطة بالقراد",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Jensen Huang’s Story Keeps Changing",
-      "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
-      "source": "wired",
-      "source_name": "WIRED",
-      "published_at": "2026-12-03T22:13:08Z",
-      "category": "أخبار التقنية",
-      "title_ar": "قصة جنسن هوانغ تستمر في التغير",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Dune 3 is getting an IMAX projector-shaped popcorn bucket",
-      "url": "https://www.engadget.com/2335582/dune-3-is-getting-an-imax-projector-shaped-popcorn-bucket/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-03T21:58:26Z",
-      "category": "أخبار التقنية",
-      "title_ar": "سيحصل فيلم \"ديون 3\" على دلو فشار على شكل جهاز عرض آيماكس",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "إطلاق هاتف nubia S3 الاقتصادي بمزايا لمتابعة الأطفال وتنبيهات للاحتيال",
-      "url": "https://arabhardware.net/post-55300",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-03T21:55:51Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "إطلاق هاتف nubia S3 الاقتصادي بمزايا لمتابعة الأطفال وتنبيهات للاحتيال",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "9 big moments from Jensen Huang’s hearing",
-      "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-03T21:47:18Z",
-      "category": "أخبار التقنية",
-      "title_ar": "9 لحظات مهمة من جلسة استماع جينسن هوانغ",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-      "source": "arstechnica",
-      "source_name": "Ars Technica",
-      "published_at": "2026-12-03T21:38:30Z",
-      "category": "أخبار التقنية",
-      "title_ar": "أمازون تشدد قواعد السلامة بعد أن علّمت ألعاب الذكاء الاصطناعي الأطفال عن السكاكين والجنس",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Congress to Jensen: Seriously?",
-      "url": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-03T21:36:56Z",
-      "category": "أخبار التقنية",
-      "title_ar": "الكونغرس إلى جنسن: هل أنت جاد؟",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "تطبيق Gemini قد يعرض المحادثات دون إنترنت والردود في فقاعات عائمة",
-      "url": "https://arabhardware.net/post-55299",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-03T21:29:35Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "تطبيق Gemini قد يعرض المحادثات دون إنترنت والردود في فقاعات عائمة",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "وكالات أمنية وشركات تقنية تدعو لاعتماد تشفير مقاوم للحوسبة الكمية",
-      "url": "https://arabhardware.net/post-55298",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-03T21:06:05Z",
-      "category": "أخبار التقنية",
-      "title_ar": "وكالات أمنية وشركات تقنية تدعو لاعتماد تشفير مقاوم للحوسبة الكمية",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Google تطلق Gemini 4 Live الأسرع للمحادثات والترجمة الصوتية",
-      "url": "https://3arrafni.com/tech-news/gemini-4-live-voice-translation",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-03T20:26:38Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "Google تطلق Gemini 4 Live الأسرع للمحادثات والترجمة الصوتية",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "Google gives Googlebook OS some much-needed attention in big December update",
       "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
       "source": "arstechnica",
@@ -330,28 +374,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "Meta won't rule out a phone-like device for Muse AI",
-      "url": "https://www.engadget.com/2335192/meta-wont-rule-out-a-phone-like-device-for-muse-ai/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-03T18:40:11Z",
-      "category": "أخبار التقنية",
-      "title_ar": "ميتا لن تستبعد جهازًا يشبه الهاتف لـ Muse AI",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
-      "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
-      "source": "wired",
-      "source_name": "WIRED",
-      "published_at": "2026-12-03T14:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "خدمة الانفصال التي يقدمها الذكاء الاصطناعي البائس هي في الواقع حيلة تسويقية",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
       "title": "Jensen Huang testimony: Live updates from the NVIDIA CEO's Senate hearing",
       "url": "https://www.engadget.com/2334274/nvidia-ceo-jensen-huang-senate-testimony-live-blog/",
       "source": "engadget",
@@ -359,28 +381,6 @@
       "published_at": "2026-12-03T11:00:00Z",
       "category": "أخبار التقنية",
       "title_ar": "شهادة جينسن هوانغ: تحديثات مباشرة من جلسة استماع الرئيس التنفيذي لشركة إنفيديا في مجلس الشيوخ",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Amazon just broke its own record for the largest launch contract in history",
-      "url": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/",
-      "source": "arstechnica",
-      "source_name": "Ars Technica",
-      "published_at": "2026-12-03T10:31:08Z",
-      "category": "أخبار التقنية",
-      "title_ar": "حطّمت أمازون للتوّ رقمها القياسي الخاص لأكبر عقد إطلاق في التاريخ",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
-      "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
-      "source": "wired",
-      "source_name": "WIRED",
-      "published_at": "2026-12-03T00:00:00Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "شكوى جديدة تتعلق بحقوق الإنسان تستهدف انبعاثات OpenAI",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     }

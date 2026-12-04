@@ -1,10 +1,23 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T05:55:51Z",
+  "generated_at": "2026-12-04T16:26:44Z",
   "topics": {
     "ai": {
       "title": "الذكاء الاصطناعي",
       "articles": [
+        {
+          "title": "Expanding AI access for California’s public servants",
+          "url": "https://openai.com/index/expanding-ai-access-california-government",
+          "source": "openai",
+          "source_name": "OpenAI · ChatGPT",
+          "published_at": "2026-12-04T16:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": "توسيع نطاق الوصول إلى الذكاء الاصطناعي للموظفين العموميين في كاليفورنيا",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
         {
           "title": "Introducing mid-conversation instructions in the Gemini API",
           "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
@@ -106,19 +119,6 @@
           "official": true,
           "topic": "ai",
           "title_ar": "الطلب على المعلومات الاستخباراتية الحدودية",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-          "url": "https://openai.com/business/customer-stories/leave-a-nest",
-          "source": "openai",
-          "source_name": "OpenAI · ChatGPT",
-          "published_at": "2026-12-02T20:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "كيف اكتشف مدير المعلومات في Leave a Nest شريحة عرض قديمة باستخدام دوت",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
@@ -484,6 +484,19 @@
       "title": "السيارات والتقنيات الحديثة",
       "articles": [
         {
+          "title": "Toyota West Virginia Hosts Girls in STEM Discovery Day for Local Students",
+          "url": "https://pressroom.toyota.com/toyota-west-virginia-hosts-girls-in-stem-discovery-day-for-local-students/",
+          "source": "toyota",
+          "source_name": "Toyota USA",
+          "published_at": "2026-12-04T14:58:24Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "تستضيف تويوتا في ولاية فرجينيا الغربية يوم اكتشاف العلوم والتكنولوجيا والهندسة والرياضيات للفتيات للطالبات المحليّات",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
           "title": "Toyota celebra los momentos que importan esta temporada navideña",
           "url": "https://pressroom.toyota.com/toyota-celebra-los-momentos-que-importan-esta-temporada-navidena/",
           "source": "toyota",
@@ -536,17 +549,119 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "2027 Toyota Mirai: Hydrogen Innovation Meets Refined Performance",
-          "url": "https://pressroom.toyota.com/2027-toyota-mirai-hydrogen-innovation-meets-refined-performance/",
-          "source": "toyota",
-          "source_name": "Toyota USA",
-          "published_at": "2026-12-01T14:58:57Z",
+          "title": "Notice Regarding the Status of Share Repurchase",
+          "url": "https://www.subaru.co.jp/news-en/2026_12_01_151829/",
+          "source": "subaru",
+          "source_name": "Subaru",
+          "published_at": "2026-12-01T06:30:00Z",
           "language": "en",
           "official": true,
           "topic": "cars",
-          "title_ar": "تويوتا ميراي 2027: الابتكار في مجال الهيدروجين يلتقي بالأداء المتطور",
+          "title_ar": "إشعار بشأن حالة إعادة شراء الأسهم",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Subaru Corporation Announces Production, Japan Sales and Export Results for October 2026",
+          "url": "https://www.subaru.co.jp/news-en/2026_11_27_134928/",
+          "source": "subaru",
+          "source_name": "Subaru",
+          "published_at": "2026-11-27T06:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "تعلن شركة سوبارو عن نتائج الإنتاج والمبيعات في اليابان والصادرات لشهر أكتوبر 2026",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Sales, Production, and Export Results for October 2026",
+          "url": "https://global.toyota/en/company/profile/production-sales-figures/202610.html",
+          "source": "toyotaglobal",
+          "source_name": "Toyota Global",
+          "published_at": "2026-11-27T04:30:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "نتائج المبيعات والإنتاج والتصدير لشهر أكتوبر 2026",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Launch of the New Camry in Japan",
+          "url": "https://global.toyota/en/newsroom/toyota/44987481.html",
+          "source": "toyotaglobal",
+          "source_name": "Toyota Global",
+          "published_at": "2026-11-25T04:30:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "إطلاق سيارة كامري الجديدة في اليابان",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Kevin Estre completes TOYOTA RACING's 2027 driver line-up",
+          "url": "https://global.toyota/en/newsroom/corporate/45024788.html",
+          "source": "toyotaglobal",
+          "source_name": "Toyota Global",
+          "published_at": "2026-11-20T08:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "كيفن إستر يكمل تشكيلة سائقي تويوتا ريسينغ لعام 2027",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Subaru Corporation Announces Consolidated Financial Results for the First Half of FYE 2027",
+          "url": "https://www.subaru.co.jp/en/ir/library/results.html",
+          "source": "subaru",
+          "source_name": "Subaru",
+          "published_at": "2026-11-10T04:00:01Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "تعلن شركة سوبارو عن النتائج المالية الموحدة للنصف الأول من السنة المالية المنتهية في عام 2027",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Notice Regarding Disposal of Treasury Shares in Connection with Introduction of Stock Benefit Trust (J-ESOP-RS)",
+          "url": "https://www.subaru.co.jp/news-en/2026_11_10_125854/",
+          "source": "subaru",
+          "source_name": "Subaru",
+          "published_at": "2026-11-10T04:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "إشعار بشأن التصرف في أسهم الخزينة فيما يتعلق بإدخال صندوق استئماني لفوائد الأسهم (J-ESOP-RS)",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Live Now: TMC's FY2027 2Q Financial Results Press Briefing",
+          "url": "https://global.toyota/en/newsroom/corporate/44911706.html",
+          "source": "toyotaglobal",
+          "source_name": "Toyota Global",
+          "published_at": "2026-11-05T08:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": null,
+          "translation_status": "unavailable"
+        },
+        {
+          "title": "FY2027 2Q Financial Results Overview",
+          "url": "https://global.toyota/en/ir/financial-results/index.html",
+          "source": "toyotaglobal",
+          "source_name": "Toyota Global",
+          "published_at": "2026-11-05T04:55:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": null,
+          "translation_status": "unavailable"
         },
         {
           "title": "HONDA SHOWCASES ITS MOBILITY AND TECHNOLOGY STRENGTH AT EICMA 2026",
@@ -557,8 +672,22 @@
           "language": "en",
           "official": true,
           "topic": "cars",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "هوندا تعرض قوتها في مجال التنقل والتكنولوجيا في معرض إيكما 2026",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Notice Regarding the Status of Share Repurchase",
+          "url": "https://www.subaru.co.jp/news-en/2026_11_02_181354/",
+          "source": "subaru",
+          "source_name": "Subaru",
+          "published_at": "2026-11-02T06:30:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "إشعار بشأن حالة إعادة شراء الأسهم",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         },
         {
           "title": "Porsche Engineering and Porsche Digital combine their expertise",
@@ -569,8 +698,9 @@
           "language": "en",
           "official": true,
           "topic": "cars",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "تجمع بورش للهندسة وبورش الرقمية خبراتهما معًا",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         }
       ]
     }
@@ -703,8 +833,8 @@
       "topics": [
         "cars"
       ],
-      "feed_available": false,
-      "directory_only": true
+      "feed_available": true,
+      "directory_only": false
     },
     {
       "id": "honda",
@@ -733,8 +863,8 @@
       "topics": [
         "cars"
       ],
-      "feed_available": false,
-      "directory_only": true
+      "feed_available": true,
+      "directory_only": false
     },
     {
       "id": "tesla",
