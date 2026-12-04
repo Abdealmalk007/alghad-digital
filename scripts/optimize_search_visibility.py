@@ -26,6 +26,13 @@ EN_DESCRIPTION = (
     "with clearly labeled Windows and Android preview downloads."
 )
 AR_HERO_IDENTITY = "الغد الرقمي يعرض برامج برو تك (ProTech). "
+# Significant public content/identity changes, not build timestamps.
+# Published in 1fdc730f93b84e7ee96823d77e59ec9d88534189 on 2026-12-04.
+BRAND_CONTENT_LASTMOD = {
+    "/": "2026-12-04",
+    "/programs/": "2026-12-04",
+    "/protech/": "2026-12-04",
+}
 EN_HERO_NOTE = (
     "Alghad Digital (Jil Al Ghad / جيل الغد) showcases ProTech applications "
     "with clearly labeled previews and official GitHub downloads."
@@ -171,6 +178,10 @@ def topical_sitemap_lastmod() -> None:
     # The homepage shows a dynamic news digest, so it also changes on new articles.
     topic_dates["/"] = newest_date(general["articles"] + all_official)
     topic_dates["/en/"] = newest_date(all_official)
+
+    # The home page can also get a newer, real date from its news digest.
+    for route, date in BRAND_CONTENT_LASTMOD.items():
+        topic_dates[route] = max(date, topic_dates.get(route) or date)
 
     sitemap = ROOT / "sitemap.xml"
     ET.register_namespace("", "http://www.sitemaps.org/schemas/sitemap/0.9")

@@ -51,10 +51,16 @@ assert.equal(new Set(locs).size,50);
 const sections=[...sitemap.matchAll(/<url>\s*<loc>(.*?)<\/loc>(?:\s*<lastmod>(\d{4}-\d{2}-\d{2})<\/lastmod>)?\s*<\/url>/g)];
 assert.equal(sections.length,50);
 const recency=sections.filter(s=>s[2]);
-assert.equal(recency.length,10,"News pages and both homes have verified lastmod dates");
+const changedBrandRoutes=new Set([base+"programs/",base+"protech/"]);
+assert.equal(recency.length,12,"News and explicitly updated brand pages have verified lastmod dates");
+for(const url of changedBrandRoutes) {
+  const entry=sections.find(e=>e[1]===url);
+  assert.equal(entry?.[2],"2026-12-04",url+" actual brand update timestamp");
+}
+assert.ok(sections.find(e=>e[1]===base)?.[2]>="2026-12-04","Homepage reflects the brand change or a more recent digest");
 const now=Date.now()+86400000;
 for(const [,url,date] of recency){
- assert.ok(url===base||url===base+"en/"||/\/(news|ai-news|tech-companies|cars)\/$/.test(url),"Do not invent static content lastmod");
+ assert.ok(changedBrandRoutes.has(url)||url===base||url===base+"en/"||/\/(news|ai-news|tech-companies|cars)\/$/.test(url),"Do not invent static content lastmod");
  assert.ok(Date.parse(date+"T00:00:00Z")<=now,"Future publication date");
 }
 assert.ok(read("robots.txt").includes("Sitemap: https://alghad.digital/sitemap.xml"));
