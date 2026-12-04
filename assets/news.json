@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T05:25:26Z",
+  "generated_at": "2026-12-04T05:55:48Z",
   "articles": [
     {
       "title": "Gemini Tasks تصبح مجانية في 190 دولة وتصل إلى العالم العربي",
@@ -50,6 +50,16 @@
       "published_at": "2026-12-04T03:26:55Z",
       "category": "أخبار التقنية",
       "title_ar": "Google Meet يضيف شارة Capturing لتنبيه المشاركين بالتسجيل والنسخ",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "مليون دولار وختم رئاسي.. هل فتحت واشنطن باب الحرب السيبرانية للقطاع الخاص؟",
+      "url": "https://www.aljazeera.net/politics/2026/12/4/%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%88%d8%ae%d8%aa%d9%85-%d8%b1%d8%a6%d8%a7%d8%b3%d9%8a-%d9%87%d9%84-%d9%81%d8%aa%d8%ad%d8%aa-%d9%88%d8%a7%d8%b4%d9%86%d8%b7%d9%86?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-04T02:27:46Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "مليون دولار وختم رئاسي.. هل فتحت واشنطن باب الحرب السيبرانية للقطاع الخاص؟",
       "translation_status": "original_ar"
     },
     {
@@ -236,6 +246,16 @@
       "translation_provider": "MyMemory"
     },
     {
+      "title": "إطلاق هاتف nubia S3 الاقتصادي بمزايا لمتابعة الأطفال وتنبيهات للاحتيال",
+      "url": "https://arabhardware.net/post-55300",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-03T21:55:51Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "إطلاق هاتف nubia S3 الاقتصادي بمزايا لمتابعة الأطفال وتنبيهات للاحتيال",
+      "translation_status": "original_ar"
+    },
+    {
       "title": "9 big moments from Jensen Huang’s hearing",
       "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
       "source": "theverge",
@@ -269,6 +289,26 @@
       "translation_provider": "MyMemory"
     },
     {
+      "title": "تطبيق Gemini قد يعرض المحادثات دون إنترنت والردود في فقاعات عائمة",
+      "url": "https://arabhardware.net/post-55299",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-03T21:29:35Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "تطبيق Gemini قد يعرض المحادثات دون إنترنت والردود في فقاعات عائمة",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "وكالات أمنية وشركات تقنية تدعو لاعتماد تشفير مقاوم للحوسبة الكمية",
+      "url": "https://arabhardware.net/post-55298",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-03T21:06:05Z",
+      "category": "أخبار التقنية",
+      "title_ar": "وكالات أمنية وشركات تقنية تدعو لاعتماد تشفير مقاوم للحوسبة الكمية",
+      "translation_status": "original_ar"
+    },
+    {
       "title": "Google تطلق Gemini 4 Live الأسرع للمحادثات والترجمة الصوتية",
       "url": "https://3arrafni.com/tech-news/gemini-4-live-voice-translation",
       "source": "arrafni",
@@ -277,17 +317,6 @@
       "category": "الذكاء الاصطناعي",
       "title_ar": "Google تطلق Gemini 4 Live الأسرع للمحادثات والترجمة الصوتية",
       "translation_status": "original_ar"
-    },
-    {
-      "title": "6 key takeaways from Jensen Huang's Senate Banking Committee testimony",
-      "url": "https://www.engadget.com/2335404/6-key-takeaways-from-jensen-huangs-senate-banking-committee-testimony/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-03T20:22:20Z",
-      "category": "أخبار التقنية",
-      "title_ar": "6 نقاط رئيسية من شهادة جينسن هوانغ أمام لجنة الخدمات المصرفية في مجلس الشيوخ",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
     },
     {
       "title": "Google gives Googlebook OS some much-needed attention in big December update",
@@ -299,36 +328,6 @@
       "title_ar": "تولي غوغل اهتمامًا كبيرًا بنظام التشغيل Googlebook OS في تحديث ديسمبر الكبير",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
-    },
-    {
-      "title": "هل يمكن أن تدمن روبوت دردشة؟ هؤلاء يبحثون عن علاج",
-      "url": "https://www.aljazeera.net/tech/2026/12/4/%d9%87%d9%84-%d9%8a%d9%85%d9%83%d9%86-%d8%a3%d9%86-%d8%aa%d8%af%d9%85%d9%86-%d8%b1%d9%88%d8%a8%d9%88%d8%aa-%d8%af%d8%b1%d8%af%d8%b4%d8%a9-%d9%87%d8%a4%d9%84%d8%a7%d8%a1?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-03T19:53:43Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "هل يمكن أن تدمن روبوت دردشة؟ هؤلاء يبحثون عن علاج",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "3300 ملياردير حول العالم والفضل لمشاريع الذكاء الاصطناعي",
-      "url": "https://www.aljazeera.net/news/2026/12/4/3300-%d9%85%d9%84%d9%8a%d8%a7%d8%b1%d8%af%d9%8a%d8%b1-%d8%ad%d9%88%d9%84-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85-%d9%88%d8%a7%d9%84%d9%81%d8%b6%d9%84-%d9%84%d9%85%d8%b4%d8%a7%d8%b1%d9%8a%d8%b9?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-03T19:49:20Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "3300 ملياردير حول العالم والفضل لمشاريع الذكاء الاصطناعي",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "ناسا تطلق BridgeRNA لدراسة السرطان والجينات وصحة رواد الفضاء",
-      "url": "https://techvoicearabia.com/nasa-bridgerna-ai-model-cancer-space-health-research/",
-      "source": "techvoice",
-      "source_name": "تيك فويس عربية",
-      "published_at": "2026-12-03T19:39:30Z",
-      "category": "أخبار التقنية",
-      "title_ar": "ناسا تطلق BridgeRNA لدراسة السرطان والجينات وصحة رواد الفضاء",
-      "translation_status": "original_ar"
     },
     {
       "title": "Meta won't rule out a phone-like device for Muse AI",
@@ -403,7 +402,7 @@
       "id": "hardware",
       "name": "عرب هاردوير",
       "url": "https://arabhardware.net/",
-      "active": false
+      "active": true
     },
     {
       "id": "techvoice",
