@@ -14,14 +14,16 @@
 
 ## الإصدار والمنصات
 
-- الإصدار المعلن: 0.1.0-beta.6.
+- الإصدار المعلن: 0.1.0-beta.8.
 - المنصات المعلنة: Windows.
 - حالة الإتاحة: Beta / Preview — إصدار تجريبي.
 - الحد الأدنى لإصدار النظام والذاكرة: غير متحقق؛ راجع ملاحظات الإصدار.
 
 ## التثبيت والتشغيل
 
-- [تحميل أسطول — ZIP](https://github.com/Abdealmalk007/ProTechFleetManager/releases/download/v0.1.0-beta.6/ASTOOL-0.1.0-beta.6-Windows-x64.zip)
+- [تنزيل أسطول Beta 8 — Setup.exe](https://github.com/Abdealmalk007/ProTechFleetManager/releases/download/v0.1.0-beta.8/ASTOOL-0.1.0-beta.8-Setup-Windows-11-x64.exe)
+- [Beta 8 المحمولة — ZIP](https://github.com/Abdealmalk007/ProTechFleetManager/releases/download/v0.1.0-beta.8/ASTOOL-0.1.0-beta.8-Portable-Windows-11-x64.zip)
+- [Beta 6 السابقة — ZIP](https://github.com/Abdealmalk007/ProTechFleetManager/releases/download/v0.1.0-beta.6/ASTOOL-0.1.0-beta.6-Windows-x64.zip)
 
 اختر الملف الموافق لمنصتك من الروابط الرسمية. راجع تعليمات الإصدار، واحتفظ بنسخة من بياناتك قبل التحديث. قارن SHA-256 عند نشره؛ لا تعطّل حماية النظام لمعالجة تحذيرات التوقيع. لا توجد أوامر بناء أو تثبيت dependencies عامة تنطبق على جميع البرامج.
 

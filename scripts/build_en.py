@@ -152,7 +152,9 @@ def release_info(product:dict,download:dict,facts:dict)->str:
         listings.append(f'<div class="en-download-item"><div><strong>{esc(display_label)}</strong><p>{size:.1f} MiB · Preview / Beta</p>{sha}</div>{external(item["url"],"Get file","en-btn en-btn-primary")}</div>')
     if not listings:return ""
     checksum=external(entry.get("checksum",""),"Official checksums") if seo.safe_release(entry.get("checksum",""),repo) else ""
-    return f'<section class="en-detail-block"><h2>Official preview downloads</h2><p>These are preview releases, not guaranteed stable versions. Verify file hashes when provided. A release file does not imply code-signing or malware certification.</p>{"".join(listings)}{checksum}</section>'
+    anchor=' id="setup-beta8"' if slug=="astool" else ""
+    options=seo.astool_download_options(entry, english=True) if slug=="astool" else ""
+    return f'<section{anchor} class="en-detail-block"><h2>Official preview downloads</h2><p>These are preview releases, not guaranteed stable versions. Verify file hashes when provided. A release file does not imply code-signing or malware certification.</p>{"".join(listings)}{checksum}</section>{options}'
 
 def page(path:str,title:str,description:str,content:str,structured:dict|None=None)->None:
     assert path in PAGES,path
@@ -362,7 +364,7 @@ def render_product(product:dict,downloads:dict,facts:dict)->None:
     features_html="".join(f"<li>{esc(v)}</li>" for v in features)
     entry=downloads.get(slug,{})
     preferred=next((f for f in entry.get("files",[]) if f.get("recommended") and seo.safe_release(f.get("url",""),entry.get("repository",""))),None)
-    direct=external(preferred["url"],"Download Beta (UNSIGNED)" if slug in ("stone","quotes") else "Download Portable EXE" if slug=="care" else "Download","en-btn en-btn-primary") if preferred else '<span class="en-download-unavailable">Download coming soon</span>'
+    direct=external(preferred["url"],"Download Beta (UNSIGNED)" if slug in ("stone","quotes") else "Download Portable EXE" if slug=="care" else "Direct download (Setup.exe)" if slug=="astool" else "Download","en-btn en-btn-primary") if preferred else '<span class="en-download-unavailable">Download coming soon</span>'
     content=f"""
       <div class="en-breadcrumbs">{internal("/en/","Home")} / {internal("/en/programs/","Software")} / {esc(product['title'])}</div>
       <div class="en-detail-layout"><div>{hero("PROTECH SOFTWARE · "+", ".join(product["platforms"]),product["title"],summary)}

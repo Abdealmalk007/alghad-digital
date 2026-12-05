@@ -168,17 +168,24 @@
     },
     "astool": {
       "repository": "ProTechFleetManager",
-      "version": "0.1.0-beta.6",
-      "published_at": "2026-11-25T10:08:05Z",
-      "tag_url": "https://github.com/Abdealmalk007/ProTechFleetManager/releases/tag/v0.1.0-beta.6",
+      "version": "0.1.0-beta.8",
+      "published_at": "2026-12-05T07:58:06Z",
+      "tag_url": "https://github.com/Abdealmalk007/ProTechFleetManager/releases/tag/v0.1.0-beta.8",
       "prerelease": true,
       "assets": [
         {
-          "name": "ASTOOL-0.1.0-beta.6-Windows-x64.zip",
-          "url": "https://github.com/Abdealmalk007/ProTechFleetManager/releases/download/v0.1.0-beta.6/ASTOOL-0.1.0-beta.6-Windows-x64.zip",
-          "bytes": 57265551,
-          "sha256": "457763ffa363f17fa24e0c362dae30a62930ad222b5bf128b0b63e5f28ba5509",
+          "name": "ASTOOL-0.1.0-beta.8-Setup-Windows-11-x64.exe",
+          "url": "https://github.com/Abdealmalk007/ProTechFleetManager/releases/download/v0.1.0-beta.8/ASTOOL-0.1.0-beta.8-Setup-Windows-11-x64.exe",
+          "bytes": 42383852,
+          "sha256": "b54fda9e5287534184e0ba29bbeec8bf1ce59e9dbe81fe5e510ba0e80fb7c822",
           "recommended": true
+        },
+        {
+          "name": "ASTOOL-0.1.0-beta.8-Portable-Windows-11-x64.zip",
+          "url": "https://github.com/Abdealmalk007/ProTechFleetManager/releases/download/v0.1.0-beta.8/ASTOOL-0.1.0-beta.8-Portable-Windows-11-x64.zip",
+          "bytes": 59878724,
+          "sha256": "6836e4a030f47cace2b704ece78be2b9a94f336e757bb9ce9e10348c4b2cf8f2",
+          "recommended": false
         }
       ]
     }

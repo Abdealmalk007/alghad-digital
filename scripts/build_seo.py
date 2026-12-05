@@ -104,6 +104,26 @@ def safe_release(url: str, repository: str) -> bool:
     ))
 
 
+def astool_download_options(entry, english=False):
+    repo=entry.get("repository","")
+    legacy=entry.get("legacy_url")
+    options=[]
+    if not english:
+        for f in entry.get("files",[]):
+            url=f.get("url","")
+            if not f.get("recommended") and safe_release(url,repo):
+                options.append('<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">Beta 8 المحمولة (ZIP)</a>')
+    if safe_release(legacy,repo):
+        options.append('<a href="'+esc(legacy)+'" target="_blank" rel="noopener noreferrer">'+
+                       ('Previous Beta 6 ZIP' if english else 'Beta 6 السابقة (ZIP)')+'</a>')
+    title='Other versions' if english else 'خيارات أخرى'
+    warning=('Unsigned Windows 11 x64 preview. Keep a backup and try it in a separate account or VM. '
+             'Upgrades from older databases are not certified.' if english else
+             'نسخة تجريبية غير موقّعة لويندوز 11 بنواة 64 بت. خذ نسخة احتياطية وجرّبها في حساب مستقل أو محاكي. لم تُعتمد ترقية قواعد البيانات من الإصدارات السابقة.')
+    return ('<span id="portable-beta7" aria-hidden="true"></span><section id="portable-beta8" class="more release-facts">'
+            '<h2>'+title+'</h2><p>'+' · '.join(options)+'</p><p>'+warning+'</p></section>')
+
+
 def schema_script(data: dict | list) -> str:
     encoded = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
     encoded = encoded.replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
@@ -243,6 +263,11 @@ def render_product(product: dict, downloads: dict) -> None:
         release_details='<section class="more"><h2>معلومات الإصدار</h2><p>النسخة Beta متاحة عبر GitHub، ولم نتحقق من بصمة SHA-256 رقمية لعرضها حاليًا.</p></section>'
     else:
         release_details='<section class="more"><h2>حالة الإتاحة</h2><p>لا يتوفر ملف تثبيت عام مؤكَّد لهذا البرنامج حاليًا؛ تابع حالة المشروع في مستودعه عند نشره.</p></section>'
+
+    if slug=="astool" and preferred:
+        links+='<span class="muted">Setup.exe · ويندوز 11 (64 بت) · إصدار تجريبي غير موقّع</span>'
+        release_details=release_details.replace('<section class=', '<section id="setup-beta8" class=', 1)
+        release_details+=astool_download_options(item)
 
     intent = PROGRAM_SEARCH_INTENTS[slug]
     info = "Beta / Preview" if preferred else "مستودع منشور بلا تنزيل" if status else "قريبًا"
