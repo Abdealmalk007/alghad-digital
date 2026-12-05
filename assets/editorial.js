@@ -46,14 +46,6 @@
   let selectedNews="الكل",newsVisible=9;
   function makeStory(item,index){
     const card=node("article","editorial-story"+(index===0?" editorial-lead":""));
-    const art=node("div","editorial-story-art");
-    art.setAttribute("aria-hidden","true");
-    const number=node("span","editorial-issue",String(index+1).padStart(2,"0"));
-    const symbol=node("span","editorial-symbol",{
-      "الذكاء الاصطناعي":"AI","الأمن السيبراني":"<>","الهواتف والأجهزة":"▣",
-      "البرامج والإنترنت":"{ }","أخبار التقنية":"✦"
-    }[item.category]||"✦");
-    art.append(number,symbol,node("span","editorial-art-label","ALGHAD  /  TECH NEWS"));
     const content=node("div","editorial-story-content");
     const meta=node("div","editorial-story-meta");
     meta.append(node("span","editorial-source",item.source_name),node("span","editorial-dot","•"));
@@ -80,7 +72,7 @@
     footer.append(node("span","editorial-category",item.category),
       externalLink("اقرأ الخبر من المصدر ↗",item.url,"editorial-read"));
     content.append(meta,headline,footer);
-    card.append(art,content);return card;
+    card.append(content);return card;
   }
   const categoryButtons=[...document.querySelectorAll("[data-news-category]")];
   function renderNews(){

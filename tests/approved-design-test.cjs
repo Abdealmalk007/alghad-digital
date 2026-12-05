@@ -24,12 +24,12 @@ for(const prefix of ["","en/"]){
  assert.equal((next.match(/<a href=/g)||[]).length,3);
  const faq=home.indexOf(prefix?'id="approved-english-faq"':'id="faq"'),end=home.indexOf('</main>');
  assert.ok(faq>home.indexOf('id="contact"')&&faq<end);
- for(const route of ["news/","top-5/"]){
+ for(const route of ["","news/","top-5/","ai-news/","tech-companies/","cars/"]){
    const h=read(prefix+route+"index.html");
    const images=[...h.matchAll(/class="editorial-art" src="([^"]+)"/g)].map(m=>m[1]);
-   assert.ok(images.length>=10,prefix+route);
-   assert.ok(images.every(i=>existsSync(path.join(root,i.slice(1)))));
-   assert.ok(h.includes('/assets/approved-design.css?v=1'));
+   assert.doesNotMatch(h,/src="\/assets\/editorial\/|class="editorial-story-art"/,prefix+route);
+   assert.ok(images.every(i=>i.startsWith("/assets/news-photos/")&&existsSync(path.join(root,i.slice(1)))));
+   assert.ok(h.includes('/assets/approved-design.css?v=2'));
  }
 }
-console.log("APPROVED_DESIGN_PASS RTL LTR shortcuts, contacts, FAQ order and offline news art");
+console.log("APPROVED_DESIGN_PASS RTL LTR shortcuts, contacts, FAQ order and original-or-no-photo news");

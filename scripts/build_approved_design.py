@@ -11,7 +11,7 @@ from catalog_platforms import ranked as catalog_ranked
 from build_v8 import ITEMS, MORE, svg_icon, tiles as category_tiles
 
 ROOT=Path(__file__).resolve().parents[1]
-CSS='<link rel="stylesheet" href="/assets/approved-design.css?v=1">'
+CSS='<link rel="stylesheet" href="/assets/approved-design.css?v=2">'
 ABOUT_CSS='<link rel="stylesheet" href="/assets/approved-about.css?v=2">'
 EMAIL='protech.2025.2026@gmail.com'
 BILINGUAL={
@@ -211,7 +211,7 @@ def apply_home(path,en):
     t=re.sub(r'<!-- V8_PORTAL_BEGIN -->.*?<!-- V8_PORTAL_END -->',lambda _:quick_panel(en),t,count=1,flags=re.S)
     if 'approved-quick-title' not in t:raise ValueError(f'Missing portal in {path}')
     t=t.replace('>Giming</a>','>الألعاب</a>').replace('>protech.2025.2026@gmail.com</a>', '>'+('Email ProTech' if en else 'أرسل بريدًا')+'</a>')
-    t=t.replace('assets/editorial.js?v=24','assets/editorial.js?v=25')
+    t=re.sub(r'assets/editorial\.js\?v=\d+', 'assets/editorial.js?v=26', t)
     t=order_home(t,en)
     a,b=span(t,'details','v8-more')
     all_label='All sections' if en else 'كل الأقسام'
@@ -287,7 +287,7 @@ def apply_home(path,en):
     return re.sub(r'(?m)^[ \t]+$', '', t)
 
 def with_css(t):
-    t=t.replace(CSS,'')
+    t=re.sub(r'<link rel="stylesheet" href="/assets/approved-design\.css\?v=\d+">','',t)
     return t.replace('</head>',CSS+'</head>',1)
 
 def main():

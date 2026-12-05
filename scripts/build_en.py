@@ -268,7 +268,7 @@ def news_cards(items:list[dict],limit:int=18,heading:str="h3")->str:
         seen.add(url)
         source=item.get("source_name","Original publisher")
         date=str(item.get("published_at",""))[:10]
-        entries.append(f'<article class="en-news-card">{news_art(item)}<div class="en-product-meta"><span>{esc(source)}</span><time datetime="{esc(date)}">{esc(date)}</time></div><{heading}>{external(url,title)}</{heading}><p>Read the original article on the publisher’s website.</p></article>')
+        entries.append(f'<article class="en-news-card">{news_art(item,en=True)}<div class="en-product-meta"><span>{esc(source)}</span><time datetime="{esc(date)}">{esc(date)}</time></div><{heading}>{external(url,title)}</{heading}><p>Read the original article on the publisher’s website.</p></article>')
         if len(entries)>=limit:break
     return '<div class="en-news-grid">' + "".join(entries) + '</div>' if entries else "<p>No recent English headlines from verified sources are available at the moment.</p>"
 

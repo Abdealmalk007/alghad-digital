@@ -2,6 +2,13 @@
 from datetime import datetime, timezone
 from html import escape
 from math import isfinite
+from pathlib import Path
+from functools import lru_cache
+from urllib.parse import urlsplit
+import json
+import re
+
+ROOT = Path(__file__).resolve().parents[1]
 
 PRODUCT_PRIORITY = ('masareef','hr','download','reports','astool','smart-excel','marble',
                     'protech-music','care','google-maps-reviews-tracker','stone','quotes','kitchen')
@@ -47,13 +54,36 @@ def rank_news(articles, generated_at='', topics=None):
         return age_hours >= 48, -score, -date, str(a.get('url') or '')
     return sorted(rows, key=key)
 
-def news_art(item, topic=''):
-    category = str(item.get('category','')).lower()
-    key = {'ai':'ai','security':'security','android':'devices','smartphones':'devices',
-           'computers':'devices','windows':'devices','apple':'devices','cars':'mobility'}.get(topic)
-    if not key:
-        key = ('ai' if 'الذكاء الاصطناعي' in category or 'artificial intelligence' in category
-               else 'security' if 'الأمن' in category or 'security' in category
-               else 'devices' if 'الهواتف' in category or 'device' in category else 'tech')
-    return (f'<img class="editorial-art" src="/assets/editorial/{key}.svg" width="640" height="320" '
-            'loading="lazy" decoding="async" alt="">')
+@lru_cache(maxsize=1)
+def approved_news_photos():
+    """Manually cleared publisher images; feeds and OG images are never permissions."""
+    return json.loads((ROOT / "config/news-original-photos.json").read_text(encoding="utf8"))
+
+
+def news_art(item, *, en=False):
+    photo = approved_news_photos().get(item.get("url"))
+    if not isinstance(photo, dict):
+        return ""
+    src = photo.get("src", "")
+    if not isinstance(src, str) or not re.fullmatch(r"/assets/news-photos/[a-z0-9-]+\.(webp|jpe?g|png|avif)", src):
+        return ""
+    if not (ROOT / src.lstrip("/")).is_file():
+        return ""
+    credit, permission = photo.get("credit"), photo.get("permission_url")
+    if not isinstance(credit, str) or not credit.strip() or not isinstance(permission, str):
+        return ""
+    try:
+        url = urlsplit(permission)
+        if url.scheme != "https" or not url.hostname or url.username or url.password:
+            return ""
+    except ValueError:
+        return ""
+    width, height = photo.get("width"), photo.get("height")
+    if not all(type(x) is int and 0 < x <= 10000 for x in (width, height)):
+        return ""
+    label = "Photo" if en else "الصورة"
+    alt = str(photo.get("alt_en" if en else "alt_ar") or "")
+    return (f'<figure class="news-original-photo"><img class="editorial-art" src="{escape(src)}" '
+            f'width="{width}" height="{height}" loading="lazy" decoding="async" alt="{escape(alt)}">'
+            f'<figcaption>{label}: <a href="{escape(permission)}" target="_blank" rel="noopener noreferrer">'
+            f'{escape(credit)}</a></figcaption></figure>')

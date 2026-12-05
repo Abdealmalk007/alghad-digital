@@ -299,7 +299,7 @@ def render_body(locale: str, cfg: dict, data: dict) -> str:
             if not untrans and a.get("translation_status_"+locale):
                 badge='<span class="top5-original">' + ("ترجمة آلية" if ar else "Machine translated") + '</span>'
             rows.append(f'<article class="top5-story"><div class="top5-story-num" aria-hidden="true">{icon(cat["icon"])}</div>'
-                f'<div class="top5-story-body">{news_art(a,cid)}<div class="top5-story-meta"><span class="top5-story-rank">#{a["rank"]}</span><span>{esc(a["source_name"])}</span>'
+                f'<div class="top5-story-body">{news_art(a,en=not ar)}<div class="top5-story-meta"><span class="top5-story-rank">#{a["rank"]}</span><span>{esc(a["source_name"])}</span>'
                 f'<time datetime="{esc(a["published_at"])}">{date_visible}</time>{badge}</div>'
                 f'<h3 lang="{source_lang}" dir="{"rtl" if text_ar else "ltr"}">{esc(title)}</h3>'
                 +(f'<p>{esc(summary)}</p>' if summary else "")
