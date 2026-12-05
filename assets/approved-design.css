@@ -23,7 +23,8 @@ html[data-v7-theme] .approved-quick p{margin:0;color:#c5deeb;font-size:.88rem}
 .approved-categories{padding-block:20px;scroll-margin-top:150px}.approved-categories .v8-portal{max-width:none}
 .approved-categories .v8-tiles{grid-template-columns:repeat(auto-fit,minmax(110px,1fr))}
 #home :is(.v5-clean-experience,.hero-proofs),body[data-ui-page="home"] .en-hero :is(.v5-clean-experience,.en-hero-note){display:none}
-body[data-ui-page="home"] :is(#catalog,#en-catalog)>article:nth-of-type(n+5){display:none!important}
+body[data-ui-page="home"] :is(#catalog,#en-catalog)>article:nth-of-type(n+7){display:none!important}
+@media(max-width:680px){body[data-ui-page="home"] :is(#catalog,#en-catalog)>article:nth-of-type(n+5){display:none!important}}
 body[data-ui-page="home"] :is(#products .catalog-toolbar,#products .toolbar,#products .products-toolbar,#programs .en-toolbar){display:none}
 body[data-ui-page="home"] :is(#products,#free-tools,#approved-windows,#news,#contact,#faq){scroll-margin-top:145px}
 .approved-contact{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:20px;border:1px solid var(--v8-line);border-radius:16px;background:var(--v8-surface);margin-block:20px}

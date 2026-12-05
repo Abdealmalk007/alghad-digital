@@ -40,7 +40,9 @@
     return !preview ? 0 : state==="مكتمل" ? 1 : 2;
   };
   const position = p => priority.includes(p.id) ? priority.indexOf(p.id) : 999;
-  const ordered = data.slice().sort((a,b)=>readiness(a)-readiness(b)||position(a)-position(b)||a.id.localeCompare(b.id));
+  const featuredIds = (catalog.dataset.homeFeatured || "").trim().split(/\s+/).filter(Boolean);
+  const featuredRank = id => featuredIds.includes(id) ? featuredIds.indexOf(id) : featuredIds.length;
+  const ordered = data.slice().sort((a,b)=>featuredRank(a.id)-featuredRank(b.id)||readiness(a)-readiness(b)||position(a)-position(b)||a.id.localeCompare(b.id));
   const publicPreview = p => {
     const item = releases[p.id];
     return p.status==="public" && item?.channel==="preview" &&

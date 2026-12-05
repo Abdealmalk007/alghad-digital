@@ -13,7 +13,7 @@ import html
 import json
 import re
 import subprocess
-from editorial_order import rank_products, rank_news, news_art
+from editorial_order import rank_home_products, rank_news, news_art
 
 ROOT=Path(__file__).resolve().parents[1]
 PAGE=ROOT/"index.html"
@@ -32,7 +32,7 @@ res=subprocess.run(["node","-e",node_script,str(ROOT)],capture_output=True,
 manifest=json.loads(res.stdout)
 products=manifest["products"]
 downloads=manifest["downloads"]
-products=rank_products(products, downloads)
+products=rank_home_products(products, downloads)
 news=json.loads((ROOT/"assets"/"news.json").read_text(encoding="utf-8"))
 release_facts=json.loads((ROOT/"assets"/"release-facts.json").read_text(encoding="utf-8"))
 assert release_facts["version"]==1 and set(release_facts["releases"])=={"stone","marble","hr","reports","download","quotes","care","protech-music","astool"}

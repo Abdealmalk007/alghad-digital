@@ -13,6 +13,12 @@ for(const prefix of ["","en/"]){
  assert.ok(!/>(?:[^<]*@gmail\.com)[^<]*</.test(contact));
  const wa=contact.match(/href="(https:\/\/wa.me\/[^"]+)"/)[1];
  assert.match(new URL(wa).searchParams.get('text'),prefix?/contact you about/:/أرغب بالتواصل معكم بخصوص/);
+ const ids=prefix
+   ? [...home.matchAll(/<article class="en-product-card" data-product="([a-z0-9-]+)"/g)].map(m=>m[1])
+   : [...home.matchAll(/data-prerender-product="([a-z0-9-]+)"/g)].map(m=>m[1]);
+ assert.deepEqual(ids.slice(0,6),["masareef","hr","download","reports","astool","smart-excel"]);
+ assert.equal(new Set(ids).size,ids.length);
+ assert.ok(home.includes('/assets/approved-design.css?v=3'));
  const about=home.match(/<section id="about" class="approved-about.*?<\/section>/s)?.[0];
  assert.ok(about&&about.includes(`href="/${prefix}programs/"`));
  assert.equal((about.match(/<li>/g)||[]).length,4);
@@ -34,7 +40,7 @@ for(const prefix of ["","en/"]){
    const images=[...h.matchAll(/class="editorial-art" src="([^"]+)"/g)].map(m=>m[1]);
    assert.doesNotMatch(h,/src="\/assets\/editorial\/|class="editorial-story-art"/,prefix+route);
    assert.ok(images.every(i=>i.startsWith("/assets/news-photos/")&&existsSync(path.join(root,i.slice(1)))));
-   assert.ok(h.includes('/assets/approved-design.css?v=2'));
+   assert.ok(h.includes('/assets/approved-design.css?v='+(route?2:3)));
  }
 }
 console.log("APPROVED_DESIGN_PASS RTL LTR shortcuts, contacts, FAQ order and original-or-no-photo news");

@@ -13,6 +13,18 @@ ROOT = Path(__file__).resolve().parents[1]
 PRODUCT_PRIORITY = ('masareef','hr','download','reports','astool','smart-excel','marble',
                     'protech-music','care','google-maps-reviews-tracker','stone','quotes','kitchen')
 
+# Editorial selection for the homepage only; directory ranking is unchanged.
+HOME_FEATURED_IDS = ("masareef", "hr", "download", "reports", "astool", "smart-excel")
+
+
+def rank_home_products(products, downloads):
+    ranked = rank_products(products, downloads)
+    by_id = {item["id"]: item for item in ranked}
+    return [by_id[key] for key in HOME_FEATURED_IDS if key in by_id] + [
+        item for item in ranked if item["id"] not in HOME_FEATURED_IDS
+    ]
+
+
 def rank_products(products, downloads):
     positions = {slug: i for i, slug in enumerate(PRODUCT_PRIORITY)}
     def key(row):

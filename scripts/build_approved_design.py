@@ -3,7 +3,7 @@ from pathlib import Path
 from urllib.parse import quote
 from html import escape
 import re,json
-from editorial_order import rank_products,rank_news
+from editorial_order import HOME_FEATURED_IDS,rank_home_products,rank_products,rank_news
 from build_seo import read_javascript_data
 from news_fragments import FragmentSpans
 from build_contact_security import BASE, SVG
@@ -93,16 +93,17 @@ def add_action(text, selector, markup, key):
     end=text.index('>',a)+1
     return text[:end]+f'<!-- APPROVED_{key}_BEGIN -->{markup}<!-- APPROVED_{key}_END -->'+text[end:]
 
-def ordered_ids():
-    return {p['id']:i for i,p in enumerate(rank_products(
+def ordered_ids(home=False):
+    rank=rank_home_products if home else rank_products
+    return {p['id']:i for i,p in enumerate(rank(
         read_javascript_data("assets/products.js","AL_GHAD_PRODUCTS"),
         read_javascript_data("assets/downloads.js","AL_GHAD_DOWNLOADS")))}
 
-def order_cards(text,selector,en=False):
+def order_cards(text,selector,en=False,home=False):
     spans=sorted(FragmentSpans(text,("article",selector)).spans)
     if not spans:return text
     cards=[text[a:b] for a,b in spans]
-    positions=ordered_ids()
+    positions=ordered_ids(home)
     def key(card):
         m=re.search(r'data-(?:prerender-)?product="([a-z0-9-]+)"',card)
         if not m:m=re.search(r'<h2><a href="([a-z0-9-]+)/"',card)
@@ -235,7 +236,10 @@ def apply_home(path,en):
     a,b=span(t,'details','v8-more')
     all_label='All sections' if en else 'كل الأقسام'
     t=t[:a]+f'<details class="v8-more"><summary>{all_label}</summary><div class="v8-more-panel approved-directory-panel">{directory(en)}</div></details>'+t[b:]
-    if en: t=english_home_news(order_cards(include_masareef(t,'#en-catalog'),'en-product-card',en=True))
+    if en: t=english_home_news(order_cards(include_masareef(t,'#en-catalog'),'en-product-card',en=True,home=True))
+    else:
+        t=re.sub(r'(id="catalog")(?: data-home-featured="[^"]*")?',lambda m:m[1]+' data-home-featured="'+' '.join(HOME_FEATURED_IDS)+'"',t,count=1)
+        t=re.sub(r'src="assets/app\.js(?:\?v=[^"]*)?"','src="assets/app.js?v=featured-1"',t,count=1)
     pre='/en/' if en else '/'
     main_programs='programs' if en else 'products'
     cta=(('View all software','View all news','Windows software','View all Windows apps')
@@ -310,15 +314,15 @@ def apply_home(path,en):
         t=t.replace('</main>',beg+original+end+'</main>',1)
     return re.sub(r'(?m)^[ \t]+$', '', t)
 
-def with_css(t):
+def with_css(t,home=False):
     t=re.sub(r'<link rel="stylesheet" href="/assets/approved-design\.css\?v=\d+">','',t)
-    return t.replace('</head>',CSS+'</head>',1)
+    return t.replace('</head>',(CSS.replace('?v=2','?v=3') if home else CSS)+'</head>',1)
 
 def main():
     for en in (False,True):
         prefix=ROOT/'en' if en else ROOT
         p=prefix/'index.html'
-        home=re.sub(r'<link rel="stylesheet" href="/assets/approved-about\.css\?v=[0-9]+">',"",with_css(clean_social(apply_home(p,en),en))).replace("</head>",ABOUT_CSS+"</head>",1)
+        home=re.sub(r'<link rel="stylesheet" href="/assets/approved-about\.css\?v=[0-9]+">',"",with_css(clean_social(apply_home(p,en),en),home=True)).replace("</head>",ABOUT_CSS+"</head>",1)
         p.write_text(home,encoding='utf8',newline='\n')
         catalog=prefix/'programs'/'index.html'
         base=catalog.read_text(encoding='utf8')
