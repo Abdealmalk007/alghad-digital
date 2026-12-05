@@ -6,3 +6,12 @@
 .alghad-social-links a:hover{background:var(--quality-panel,#14243D);text-decoration:underline}
 .alghad-social-links a:focus-visible{outline:3px solid var(--quality-focus,#F9C76A);outline-offset:3px}
 .alghad-social-links svg{flex:none}
+
+/* Follow links stay separate from item sharing and keep their accessible names. */
+.alghad-social .alghad-social-links>a{width:46px;height:46px;min-height:46px;padding:0;gap:0;border:0;border-radius:50%;color:#fff;background:#304c63}
+.alghad-social-links>a span{display:none}
+.alghad-social .alghad-social-links>a[href*="facebook.com"]{background:#0866e7}
+.alghad-social .alghad-social-links>a[href*="x.com/"]{background:#111}
+.alghad-social .alghad-social-links>a[href*="instagram.com"]{background:#a52b66}
+.alghad-social .alghad-social-links>a[href*="tiktok.com"]{background:#17171f}
+.alghad-social .alghad-social-links>a:hover{filter:brightness(1.2)}

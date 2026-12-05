@@ -30,7 +30,7 @@ const server=http.createServer((req,res)=>{
   const call=(method,params={})=>new Promise((r,j)=>{const id=++seq;pending.set(id,[r,j]);ws.send(JSON.stringify({id,method,params}));setTimeout(()=>{if(pending.delete(id))j(Error("CDP timeout "+method))},20000).unref()});
   const ev=async expression=>{const v=await call("Runtime.evaluate",{expression,returnByValue:true,awaitPromise:true});if(v.exceptionDetails)throw Error(JSON.stringify(v.exceptionDetails));return v.result.value};
   await call("Page.enable");await call("Runtime.enable");
-  const checks=[["/free-windows-tools/",".tool-card"],["/en/free-windows-tools/",".en-product-card"],["/software/",".hub-card"],["/en/software/",".hub-card"],["/software/courses/",".hub-card"],["/en/software/courses/",".hub-card"],["/articles/",".hub-card"],["/en/articles/",".hub-card"],["/top-5/",".top5-story"],["/en/top-5/",".top5-story"],["/news/",".news-article"],["/en/news/",".en-news-card"],["/cars/",".news-article"],["/windows-office/",".microsoft-direct-source"],["/software/windows/",".hub-ms-row"],["/programs/",".directory-card"],["/programs/hr/",null],["/",".v6-card"],["/en/",".v6-card"],["/en/",".en-release-card"],["/",".pre-release-card,.showcase-release[data-release-id]"]];
+  const checks=[["/free-windows-tools/",".tool-card"],["/en/free-windows-tools/",".en-product-card"],["/software/",".hub-card"],["/en/software/",".hub-card"],["/software/courses/",".hub-card"],["/en/software/courses/",".hub-card"],["/articles/",".hub-card"],["/en/articles/",".hub-card"],["/top-5/",".top5-story"],["/en/top-5/",".top5-story"],["/news/",".news-stream-row"],["/en/news/",".news-stream-row"],["/cars/",".news-article"],["/windows-office/",".microsoft-direct-source"],["/software/windows/",".hub-ms-row"],["/programs/",".directory-card"],["/programs/hr/",null],["/en/programs/astool/",null],["/software/windows/apps/7zip/",null],["/",".v6-card"],["/en/",".v6-card"],["/en/",".en-release-card"],["/",".pre-release-card,.showcase-release[data-release-id]"]];
   let cases=0,total=0;
   for(const [route,selector] of checks){
    await call("Page.navigate",{url:base+route});
@@ -43,8 +43,24 @@ const server=http.createServer((req,res)=>{
     await call("Emulation.setDeviceMetricsOverride",{width,height:850,deviceScaleFactor:1,mobile:width===390});
     await ev("window.AlghadTheme?.set("+JSON.stringify(theme)+")");
     const target=selector?selector+" .alghad-share-button":".alghad-page-share";
-    const d=await ev("(()=>{const b=document.querySelector("+JSON.stringify(target)+");b.click();const d=document.querySelector('dialog.alghad-share-panel'),r=d.getBoundingClientRect();return {open:d.open,titleDir:d.querySelector('.alghad-share-title').getAttribute('dir'),links:[...d.querySelectorAll('a')].map(a=>a.href),focus:d.contains(document.activeElement),within:r.left>=-1&&r.right<=innerWidth+1&&r.top>=-1&&r.bottom<=innerHeight+1,url:b.dataset.shareUrl,expanded:b.getAttribute('aria-expanded')}})()");
-    assert.ok(d.open&&d.focus&&d.within,route+" modal "+width+" "+JSON.stringify(d));assert.equal(d.links.length,12);assert.equal(d.titleDir,"auto",route+" share title direction");assert.equal(d.expanded,"true");assert.ok(d.links.find(x=>x.includes("facebook.com/sharer")&&x.includes(encodeURIComponent(d.url))));assert.ok(d.links.find(x=>x.includes("linkedin.com/sharing")&&x.includes(encodeURIComponent(d.url))));assert.ok(d.links.find(x=>x.startsWith("mailto:")));
+    if(selector===".news-stream-row"){
+      const news=await ev(`(()=>{const n=document.querySelector(".news-stream-row"), b=n.querySelector(".alghad-share-button"), h=n.querySelector(".news-stream-headline a"), c=getComputedStyle(h).color.match(/\\d+/g).slice(0,3).map(Number);return {link:h.href,share:b.dataset.shareUrl,name:b.getAttribute("aria-label"),label:getComputedStyle(b.querySelector("span")).display,width:b.getBoundingClientRect().width,color:c,rows:document.querySelectorAll(".news-stream-row").length}})()`);
+      assert.equal(news.link,news.share);assert.ok(news.name&&news.rows>=30&&news.width>=44);
+      if(width===390)assert.equal(news.label,"none");
+      assert.ok(theme==="light"?news.color[0]<100:news.color[0]>150);
+    }
+
+    const rail=await ev(`(()=>{const n=document.querySelector(".alghad-share-dock");if(!n)return null;const r=n.getBoundingClientRect();return {links:[...n.querySelectorAll("a")].map(x=>[x.getAttribute("aria-label"),x.href]),visible:getComputedStyle(n).display!=="none",base:n.querySelector("button").dataset.shareUrl,bottom:r.bottom,inner:innerHeight,icons:n.querySelectorAll("svg").length}})()`);
+    const isApp=["/programs/hr/","/en/programs/astool/","/software/windows/apps/7zip/"].includes(route);
+    if(isApp){
+      assert.ok(rail,route+" app share rail");assert.equal(rail.icons,5);assert.equal(rail.visible,width===390);
+      assert.equal(rail.base,q.page);assert.deepEqual(rail.links.map(x=>x[0]),["Facebook","X","WhatsApp","Telegram"]);
+      assert.ok(rail.links.every(x=>decodeURIComponent(x[1]).includes(rail.base)));
+      if(width===390)assert.ok(Math.abs(rail.bottom-rail.inner)<=2);
+    }else assert.equal(rail,null,route+" must not pin a page-wide rail");
+
+    const d=await ev("(()=>{const b=document.querySelector("+JSON.stringify(target)+");b.click();const d=document.querySelector('dialog.alghad-share-panel'),r=d.getBoundingClientRect();return {open:d.open,featured:d.querySelectorAll('.alghad-share-primary svg').length,titleDir:d.querySelector('.alghad-share-title').getAttribute('dir'),links:[...d.querySelectorAll('a')].map(a=>a.href),focus:d.contains(document.activeElement),within:r.left>=-1&&r.right<=innerWidth+1&&r.top>=-1&&r.bottom<=innerHeight+1,url:b.dataset.shareUrl,expanded:b.getAttribute('aria-expanded')}})()");
+    assert.ok(d.open&&d.focus&&d.within,route+" modal "+width+" "+JSON.stringify(d));assert.equal(d.links.length,12);assert.equal(d.featured,5);assert.equal(d.titleDir,"auto",route+" share title direction");assert.equal(d.expanded,"true");assert.ok(d.links.find(x=>x.includes("facebook.com/sharer")&&x.includes(encodeURIComponent(d.url))));assert.ok(d.links.find(x=>x.includes("linkedin.com/sharing")&&x.includes(encodeURIComponent(d.url))));assert.ok(d.links.find(x=>x.startsWith("mailto:")));
     await call("Input.dispatchKeyEvent",{type:"keyDown",key:"Escape",code:"Escape",windowsVirtualKeyCode:27,nativeVirtualKeyCode:27});
     await call("Input.dispatchKeyEvent",{type:"keyUp",key:"Escape",code:"Escape",windowsVirtualKeyCode:27,nativeVirtualKeyCode:27});
     assert.ok(await ev("!document.querySelector('dialog.alghad-share-panel').open"),route+" Escape");

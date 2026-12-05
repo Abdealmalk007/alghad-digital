@@ -3,6 +3,7 @@ from html import escape
 from pathlib import Path
 from xml.etree import ElementTree as ET
 import re
+from social_links import render as render_social
 
 ROOT=Path(__file__).resolve().parents[1]
 DOMAIN='https://alghad.digital'
@@ -120,7 +121,7 @@ def player(lang,g):
 <meta property="og:title" content="{escape(heading)}"><meta property="og:description" content="{escape(desc)}"><meta property="og:url" content="{here}"><meta property="og:type" content="website">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'">
 <link rel="icon" href="/favicon.ico"><script src="/assets/v7-theme.js"></script><link rel="stylesheet" href="/assets/fonts/plex.css?v=5.3.1"><link rel="stylesheet" href="/assets/software-hub/hub.css?v=3">{CSS}
-<link rel="stylesheet" href="/assets/arcade-play.css?v=1"><script defer src="/assets/arcade-play.js?v=1"></script></head>
+<link rel="stylesheet" href="/assets/arcade-play.css?v=1"><script defer src="/assets/arcade-play.js?v=1"></script><link rel="stylesheet" href="/assets/share.css?v=2"><script defer src="/assets/share.js?v=2"></script><link rel="stylesheet" href="/assets/social-links.css?v=1"></head>
 <body class="arc-game-page"><a class="hub-skip" href="#main">{tr("انتقل إلى المحتوى","Skip to content")}</a>
 <header class="arc-player-header hub-shell"><a class="hub-brand" href="{p}"><img width="42" height="42" src="/assets/brand/dawn-g.svg" alt=""> {tr("الغد الرقمي","Alghad Digital")}</a>
 <nav aria-label="{tr("التنقّل","Navigation")}"><a href="{route(lang)}">{tr("كل الألعاب","All games")}</a><a href="{other}" hreflang="{tr("en","ar")}" lang="{tr("en","ar")}">{tr("English","العربية")}</a></nav></header>
@@ -131,7 +132,7 @@ def player(lang,g):
 <noscript><p>{tr("فعّل JavaScript في متصفحك لتشغيل اللعبة.","Enable JavaScript in your browser to play.")}</p></noscript>
 <div data-arcade-stage hidden></div></section>
 <section class="arc-other" aria-labelledby="arc-other-title"><h2 id="arc-other-title">{tr("جرّب لعبة ثانية","Try another game")}</h2><div>{links}</div></section></main>
-<footer class="hub-shell"><a href="{p}privacy/">{tr("الخصوصية","Privacy")}</a> · <a href="{route(lang)}">{tr("قسم الألعاب","Arcade")}</a> · ALGHAD DIGITAL</footer></body></html>
+{render_social(lang=="en")}<footer class="hub-shell"><a href="{p}privacy/">{tr("الخصوصية","Privacy")}</a> · <a href="{route(lang)}">{tr("قسم الألعاب","Arcade")}</a> · ALGHAD DIGITAL</footer></body></html>
 '''
 
 def main():

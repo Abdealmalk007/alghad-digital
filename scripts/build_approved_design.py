@@ -327,5 +327,7 @@ def main():
         for k in ('news','top-5','ai-news','tech-companies','cars'):
             page=prefix/k/'index.html'
             page.write_text(with_css(clean_social(page.read_text(encoding='utf8'),en)),encoding='utf8',newline='\n')
+    from build_news_stream import apply as apply_news_stream
+    apply_news_stream(ROOT)
     print('APPROVED_DESIGN_APPLIED')
 if __name__=='__main__': main()

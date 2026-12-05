@@ -10,7 +10,8 @@ from shutil import copyfile
 import build_en as en
 import build_seo as ar
 from build_top5 import render_body
-from news_fragments import bounds, replace_fragment
+from news_fragments import replace_fragment
+from build_news_stream import SOURCES, STREAM, apply_page
 
 ROOT = Path(__file__).resolve().parents[1]
 TOPICS = {"ai": "ai-news", "companies": "tech-companies", "cars": "cars"}
@@ -45,9 +46,15 @@ def build():
         for route, (first, last) in specs.items():
             relative = Path(route) / "index.html"
             live = ROOT / relative
-            outputs[live] = replace_fragment(live.read_text(encoding="utf8"),
-                                               (tmp / relative).read_text(encoding="utf8"),
-                                               first, last)
+            current = live.read_text(encoding="utf8")
+            generated = (tmp / relative).read_text(encoding="utf8")
+            if route in {"news", "en/news"} and f'id="{STREAM[1][1:]}"' in current:
+                current = replace_fragment(current, generated, SOURCES, SOURCES)
+                if route == "news":
+                    current = replace_fragment(current, generated, ("p", "updated"), ("p", "updated"))
+                outputs[live] = apply_page(current, general, industry, route.startswith("en/"))
+            else:
+                outputs[live] = replace_fragment(current, generated, first, last)
     for locale, route in (("ar", "top-5"), ("en", "en/top-5")):
         target = ROOT / route / "index.html"
         marker = ("div", "#top5-hub")

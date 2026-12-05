@@ -54,6 +54,8 @@ def tiles(en):
   cards.append(f'<a class="v8-tile" href="{path(x[0],en)}"><span class="v8-tile-icon" aria-hidden="true">{svg_icon(x[3])}</span><strong>{esc(x[idx])}</strong>'+ (f'<small>{n}</small>' if n is not None else '')+'</a>')
  return '<!-- V8_PORTAL_BEGIN --><div class="v8-portal"><div class="v8-portal-kicker">ALGHAD DIGITAL / TECHNOLOGY HUB</div><h2>'+('Explore the technology hub' if en else 'استكشف عالم التقنية')+'</h2><p>'+('Free software, apps and tools by platform and specialty.' if en else 'برامج وتطبيقات وأدوات مجانية حسب النظام والتخصص.')+'</p><button type="button" class="v8-search-button v8-portal-search">'+('Search software, tools and news…' if en else 'ابحث عن برنامج أو تطبيق أو خبر…')+' <span aria-hidden="true">⌕</span></button><div class="v8-tiles">'+''.join(cards)+'</div><div class="v8-portal-footer"><a href="'+path('software/',en)+'">'+('Explore all software' if en else 'استكشف مكتبة البرامج كاملة')+' ↗</a><span>'+str(len(catalog))+' '+('apps & distributions' if en else 'برنامجًا وتوزيعة')+'</span></div></div><!-- V8_PORTAL_END -->'
 def apply(s,route):
+ # The arcade player generator owns its lightweight shell and local-only CSP.
+ if re.fullmatch(r"/(?:en/)?software/gaming/play/[a-z-]+/",route):return s
  from search_identity import apply as refine_search
  en=route.startswith('/en/')
  s=re.sub(r'<!-- SOCIAL_LINKS_BEGIN -->.*?<!-- SOCIAL_LINKS_END -->','',s,flags=re.S)

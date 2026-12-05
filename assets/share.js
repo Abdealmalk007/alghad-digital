@@ -7,11 +7,11 @@
   const L = en ? {
     share:"Share", page:"Share this page", news:"Share news", options:"Sharing options",
     copy:"Copy link", copied:"Link copied", copyManual:"Select and copy the link",
-    close:"Close", native:"Share on device", other:"Instagram, TikTok, Snapchat and Messenger: use device sharing or copy the link."
+    close:"Close", more:"More options", rail:"Share this app", native:"Share on device", other:"Instagram, TikTok, Snapchat and Messenger: use device sharing or copy the link."
   } : {
     share:"مشاركة", page:"مشاركة هذه الصفحة", news:"مشاركة الخبر", options:"خيارات المشاركة",
     copy:"نسخ الرابط", copied:"تم نسخ الرابط", copyManual:"حدد الرابط وانسخه",
-    close:"إغلاق", native:"المشاركة عبر الجهاز", other:"Instagram وTikTok وSnapchat وMessenger: استخدم مشاركة الجهاز أو انسخ الرابط."
+    close:"إغلاق", more:"خيارات إضافية", rail:"مشاركة هذا التطبيق", native:"المشاركة عبر الجهاز", other:"Instagram وTikTok وSnapchat وMessenger: استخدم مشاركة الجهاز أو انسخ الرابط."
   };
   const origin = "https://alghad.digital";
   let dialog, active, status, copyField;
@@ -19,15 +19,62 @@
     ".product-card[data-id]",".pre-product-card[data-prerender-product]",
     ".en-product-card",".pre-release-card",".en-release-card",".showcase-release[data-release-id]",".v6-card",".v6-release-row",
     ".directory-card",".tool-card",".hub-card",".hub-ms-row",".external-software-source",
-    ".editorial-story",".news-article",".en-news-card",".pre-news-row",".top5-story"
+    ".news-stream-row",".editorial-story",".news-article",".en-news-card",".pre-news-row",".top5-story"
   ].join(",");
-  const newsSelector=".editorial-story,.news-article,.en-news-card,.pre-news-row,.top5-story";
-  const headingSelector=".card-title,.pre-product-title,h2,h3,.v6-release-name,.hub-ms-row strong";
+  const newsSelector=".news-stream-row,.editorial-story,.news-article,.en-news-card,.pre-news-row,.top5-story";
+  const headingSelector=".news-stream-headline,.card-title,.pre-product-title,h2,h3,.v6-release-name,.hub-ms-row strong";
   function node(tag, cls, title) {
     const el=document.createElement(tag);
     if(cls)el.className=cls;
     if(title!==undefined)el.textContent=title;
     return el;
+  }
+  const svgParts = {
+    facebook:[["path","M14 22v-8h3l.5-3H14V9c0-1 .4-1.5 1.8-1.5h2V4.3a23 23 0 0 0-2.7-.2c-2.9 0-4.8 1.7-4.8 4.8V11H7v3h3.3v8Z"]],
+    x:[["path","M3 3h4.7l5 7L19 3h2l-7.4 8.5L21.5 21h-4.7l-5.6-7.4L4.6 21H2.5l7.7-8.9L3 3Zm3 1.6 11.7 14.8h1.5L7 4.6H6Z"]],
+    telegram:[["path","M21.2 3.1 2.6 10.5c-.9.3-1 1.1-.1 1.4l4.7 1.5 1.9 5.7c.3.8.9 1 1.5.4l2.7-2.6 4.6 3.5c.8.6 1.6.3 1.8-.8l3.1-15.4c.2-1.1-.4-1.6-1.6-1.1ZM8.3 13l10.4-6.4-8.6 8-.7 3.1Z"]],
+    whatsapp:[["path","M12 2.3a9.4 9.4 0 0 0-8.1 14.1L2.5 21.6l5.3-1.4A9.4 9.4 0 1 0 12 2.3Zm0 17.2a7.7 7.7 0 0 1-3.8-1l-.3-.1-3.1.8.8-3-.2-.4A7.7 7.7 0 1 1 12 19.5Zm4.1-5.7-1.6-.8c-.3-.1-.5-.1-.7.2l-.7.9c-.1.2-.3.2-.6.1a6.7 6.7 0 0 1-3-2.6c-.2-.3-.1-.4.1-.6l.5-.6c.2-.3.2-.5.1-.7L9.5 8c-.1-.4-.3-.5-.6-.5h-.5c-.3 0-.6.2-.8.5-.3.3-.7.9-.7 1.9 0 1.2.8 2.5 1 2.7 1.4 2 3.2 3.3 5.4 4 .7.2 1.4.2 2 .1.6-.1 1.4-.6 1.5-1.2.2-.6.2-1 .1-1.1 0-.2-.3-.3-.8-.6Z"]],
+    share:[["path","M8.5 10.5l7-4m-7 7 7 4"],["circle","5 12 3"],["circle","18.5 5 3"],["circle","18.5 19 3"]],
+    copy:[["path","M9 8h10v12H9zM5 16H3V4h12v2"]]
+  };
+  const rails=[["Facebook","facebook"],["X","x"],["WhatsApp","whatsapp"],["Telegram","telegram"]];
+  function icon(key) {
+    const ns="http://www.w3.org/2000/svg", svg=document.createElementNS(ns,"svg");
+    svg.setAttribute("viewBox","0 0 24 24");svg.setAttribute("aria-hidden","true");
+    svg.setAttribute("focusable","false");svg.classList.add("alghad-share-icon");
+    const outline=key==="share"||key==="copy";
+    svg.setAttribute("fill",outline?"none":"currentColor");
+    if(outline){svg.setAttribute("stroke","currentColor");svg.setAttribute("stroke-width","1.75");svg.setAttribute("stroke-linecap","round");svg.setAttribute("stroke-linejoin","round")}
+    for(const [tag,data] of svgParts[key]){
+      const part=document.createElementNS(ns,tag);
+      if(tag==="path"){part.setAttribute("d",data);part.setAttribute("fill-rule","evenodd")}
+      else{const [cx,cy,r]=data.split(" ");part.setAttribute("cx",cx);part.setAttribute("cy",cy);part.setAttribute("r",r)}
+      svg.append(part);
+    }
+    return svg;
+  }
+  function circle(key){const shape=node("span","alghad-share-circle alghad-share-"+key);shape.append(icon(key));return shape}
+  function optionLink(label,destination,key) {
+    const a=node("a","alghad-share-option");
+    if(key)a.append(circle(key),node("span","alghad-share-name",label));else a.textContent=label;
+    a.href=destination;
+    if(destination.startsWith("https:")){a.target="_blank";a.rel="noopener noreferrer"}
+    return a;
+  }
+  function addAppRail(h,title,url){
+    if(!h||document.querySelector(".alghad-share-dock"))return;
+    const u=new URL(url);
+    if(u.origin!==origin||!/^\/(?:en\/)?(?:programs\/[a-z0-9-]+|software\/windows\/apps\/[a-z0-9-]+)\/$/.test(u.pathname))return;
+    const dock=node("nav","alghad-share-dock");dock.setAttribute("aria-label",L.rail);
+    const items=Object.fromEntries(platforms(title,url));
+    for(const [label,key] of rails){
+      const a=optionLink(label,items[label],key);a.setAttribute("aria-label",label);a.title=label;dock.append(a);
+    }
+    const b=node("button","alghad-share-button alghad-dock-more");
+    b.type="button";b.dataset.shareUrl=url;b.dataset.shareTitle=title;b.title=L.options;
+    b.setAttribute("aria-label",L.options);b.setAttribute("aria-haspopup","dialog");b.setAttribute("aria-expanded","false");
+    b.append(circle("share"));dock.append(b);
+    document.body.classList.add("has-app-share-dock");document.body.append(dock);
   }
   function safeUrl(value) {
     if(!value || typeof value!=="string")return "";
@@ -64,7 +111,7 @@
     if(!title)return null;
     const news=card.matches(newsSelector);
     if(news){
-      const link=card.querySelector(".top5-read[href],.editorial-headline-link[href],.pre-news-link[href],h2 a[href],h3 a[href],a[href]");
+      const link=card.querySelector(".top5-read[href],.editorial-headline-link[href],.pre-news-link[href],.news-stream-headline a[href],h2 a[href],h3 a[href],a[href]");
       const url=safeUrl(link?.getAttribute("href"));
       return url?{title,url,label:L.news}:null;
     }
@@ -91,7 +138,8 @@
     if(!target||!details?.title||!details.url)return;
     let button=after?target.nextElementSibling:target.querySelector(":scope > .alghad-share-button");
     if(!button?.matches(".alghad-share-button")){
-      button=node("button","alghad-share-button",details.label);
+      button=node("button","alghad-share-button");
+      button.append(icon("share"),node("span","",details.label));
       button.type="button";button.setAttribute("aria-haspopup","dialog");
       button.setAttribute("aria-expanded","false");
       if(after){button.classList.add("alghad-page-share");target.after(button)}else target.append(button);
@@ -110,7 +158,7 @@
       if(card.matches("a"))register(card,meta(card),true);else register(target,meta(card));
     });
     const h=document.querySelector("main h1,h1");
-    if(h)register(h,{title:h.textContent.trim()||document.title,url:pageUrl(),label:L.page},true);
+    if(h){const title=h.textContent.trim()||document.title,url=pageUrl();register(h,{title,url,label:L.page},true);addAppRail(h,title,url);}
     const modal=document.querySelector("#product-modal");
     const productId=modal?.dataset.currentProduct;
     if(productId&&/^[a-z0-9-]+$/.test(productId))
@@ -173,22 +221,25 @@
     const shareTitle=node("p","alghad-share-title",title);
     shareTitle.dir="auto";
     head.append(h,close);box.append(head,shareTitle);
-    const grid=node("div","alghad-share-grid");
-    for(const [label,destination] of platforms(title,url)){
-      const a=node("a","alghad-share-option",label);a.href=destination;
-      if(destination.startsWith("https:")){a.target="_blank";a.rel="noopener noreferrer"}
-      grid.append(a);
-    }
-    const cp=node("button","alghad-share-option alghad-share-copy",L.copy);cp.type="button";
+    const grid=node("div","alghad-share-grid alghad-share-primary");
+    const opts=platforms(title,url), targets=Object.fromEntries(opts);
+    for(const [label,key] of rails) grid.append(optionLink(label,targets[label],key));
+    const cp=node("button","alghad-share-option alghad-share-copy");cp.type="button";
+    cp.append(circle("copy"),node("span","alghad-share-name",L.copy));
     cp.addEventListener("click",()=>copy(url));grid.append(cp);
+    const more=node("details","alghad-share-more"), moreGrid=node("div","alghad-share-grid");
+    more.append(node("summary","",L.more),moreGrid);
+    const featured=new Set(rails.map(x=>x[0]));
+    for(const [label,destination] of opts)if(!featured.has(label))moreGrid.append(optionLink(label,destination));
     if(typeof navigator.share==="function"){
       const native=node("button","alghad-share-option",L.native);native.type="button";
       native.addEventListener("click",async()=>{try{await navigator.share({title,url});hide()}catch(err){if(err?.name!=="AbortError")status.textContent=L.copyManual}});
-      grid.append(native);
+      moreGrid.prepend(native);
     }
     copyField=node("input","alghad-share-link");copyField.type="text";copyField.readOnly=true;copyField.hidden=true;copyField.setAttribute("aria-label",L.copy);
     status=node("div","alghad-share-status");status.setAttribute("role","status");status.setAttribute("aria-live","polite");
-    box.append(grid,node("p","alghad-share-help",L.other),copyField,status);
+    more.append(node("p","alghad-share-help",L.other));
+    box.append(grid,more,copyField,status);
     dialog.replaceChildren(box);
     if(typeof dialog.showModal==="function")dialog.showModal();else dialog.setAttribute("open","");
     close.focus({preventScroll:true});
