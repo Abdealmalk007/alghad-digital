@@ -24,7 +24,15 @@ count=0
 for u in urls:
  route=u.removeprefix('https://alghad.digital')
  f=R/route.strip('/')/'index.html';s=f.read_text(encoding='utf8')
- assert s.count('/assets/v8-quality.css?v=8.4.0')==1,route
+ player=re.fullmatch(r"/(?:en/)?software/gaming/play/([a-z-]+)/",route)
+ if player:
+  assert '/assets/v8-quality.css' not in s,route
+  assert s.count('/assets/arcade.css?v=1')==1 and s.count('/assets/arcade-play.css?v=1')==1,route
+  assert s.count('/assets/arcade-play.js?v=1')==1,route
+  assert f'data-arcade-game="{player[1]}"' in s and 'data-arcade-stage hidden' in s,route
+  assert "connect-src 'none'" in s,route
+ else:
+  assert s.count('/assets/v8-quality.css?v=8.4.0')==1,route
  assert apply(apply(s,route),route)==apply(s,route),route
  parser=Tiles();parser.feed(s)
  for href,n in parser.tiles:
