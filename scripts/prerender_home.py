@@ -13,6 +13,7 @@ import html
 import json
 import re
 import subprocess
+from editorial_order import rank_products, rank_news, news_art
 
 ROOT=Path(__file__).resolve().parents[1]
 PAGE=ROOT/"index.html"
@@ -31,6 +32,7 @@ res=subprocess.run(["node","-e",node_script,str(ROOT)],capture_output=True,
 manifest=json.loads(res.stdout)
 products=manifest["products"]
 downloads=manifest["downloads"]
+products=rank_products(products, downloads)
 news=json.loads((ROOT/"assets"/"news.json").read_text(encoding="utf-8"))
 release_facts=json.loads((ROOT/"assets"/"release-facts.json").read_text(encoding="utf-8"))
 assert release_facts["version"]==1 and set(release_facts["releases"])=={"stone","marble","hr","reports","download","quotes","care","protech-music","astool"}
@@ -71,12 +73,12 @@ catalog=[]
 for i,id in enumerate(ids):
     p=byid[id]
     entry,featured=recommended(id)
-    status=("Beta · نسخة عامة للتجربة" if featured else
+    status=("متاح للتنزيل" if p.get("status")=="published" else "Beta · نسخة عامة للتجربة" if featured else
             "مستودع منشور · التنزيل غير متاح" if p["status"]=="public" else "قريبًا")
-    label=(f"الإصدار {entry['version']} · تجريبي" if featured else
+    label=("راجع إصدار التطبيق في صفحة التفاصيل" if p.get("status")=="published" else f"الإصدار {entry['version']} · تجريبي" if featured else
            "المستودع منشور على GitHub" if p["status"]=="public" else "قيد التطوير")
     links=(anchor(featured["url"],"↓ تنزيل مباشر" if id not in ("stone","quotes","care") else "↓ تنزيل مباشر (Beta · غير موقّع)","pre-product-download",True)
-           if featured else '<span class="pre-product-unavailable">التنزيل قريبًا</span>')
+           if featured else '' if p.get('status')=='published' else '<span class="pre-product-unavailable">التنزيل قريبًا</span>')
     links=anchor(f"programs/{id}/", "تفاصيل", "program-details")+links
     card=f'''<article class="pre-product-card" data-prerender-product="{esc(id)}">
       <div class="pre-product-cover">
@@ -120,7 +122,7 @@ for id in ["reports","hr","download","stone","marble","quotes","care","protech-m
       +'</div></article>')
 assert len(release_cards)==9
 
-trusted=["aitnews.com","tech-wd.com","arabhardware.net","techvoicearabia.com",
+trusted=["theverge.com","techcrunch.com","arstechnica.com","wired.com","engadget.com","aitnews.com","tech-wd.com","arabhardware.net","techvoicearabia.com",
          "technologyarabia.com","3arrafni.com","th3professional.com",
          "aljazeera.net","bbc.com","bbc.co.uk","unlimit-tech.com"]
 def safe_news(url):
@@ -129,7 +131,8 @@ def safe_news(url):
         return u.scheme=="https" and bool(u.hostname) and any(u.hostname==base or u.hostname.endswith("."+base) for base in trusted)
     except (ValueError,TypeError):return False
 
-items=[p for p in news["articles"] if isinstance(p.get("title"),str)
+top=json.loads((ROOT/"assets"/"top5-news.json").read_text(encoding="utf8"))
+items=[p for p in rank_news(news["articles"],news.get("generated_at"),top.get("topics")) if isinstance(p.get("title"),str)
        and safe_news(p.get("url")) and re.fullmatch(r"\d{4}-\d{2}-\d{2}.*",p.get("published_at",""))][:4]
 assert len(items)==4
 brief=[]
@@ -139,7 +142,7 @@ for item in items:
     name=item["title_ar"] if translated else item["title"]
     original=(f'<small lang="en" dir="ltr" class="pre-news-original">{esc(item["title"])}</small>'
               if translated else "")
-    brief.append('<article class="pre-news-row"><span class="pre-news-date">'
+    brief.append('<article class="pre-news-row">'+news_art(item)+'<span class="pre-news-date">'
         +esc(item.get("source_name","المصدر الأصلي"))+" · "+esc(item["published_at"][:10])
         +'</span><h3>'+anchor(item["url"],name,"pre-news-link",True)
         +'</h3>'+original+'</article>')

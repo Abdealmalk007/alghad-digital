@@ -31,3 +31,7 @@ if "--restore" not in sys.argv:
   s=s.replace(original,f'<!-- CSS_BUNDLE_{name}_BEGIN --><link rel="stylesheet" href="/assets/{target.name}?v={digest}"><!-- CSS_BUNDLE_{name}_END -->',1)
 P.write_text(s,encoding="utf8",newline="\n")
 print("HOME_CSS_"+("RESTORED" if "--restore" in sys.argv else "BUNDLED"),s.count('rel="stylesheet"'))
+
+if "--restore" not in sys.argv:
+ from build_approved_design import main as apply_approved_design
+ apply_approved_design()

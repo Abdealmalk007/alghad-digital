@@ -1,6 +1,7 @@
 "use strict";
 /* Alghad Digital v3.5 — Arabic editorial UI; no third-party scripts or news scraping in browsers. */
 (() => {
+  const approvedHome=Boolean(document.querySelector(".approved-quick"));
   const newsRoot=document.getElementById("technology-news-grid");
   const toolsRoot=document.getElementById("windows-tools-grid");
   const newsData=window.AL_GHAD_NEWS;
@@ -107,7 +108,7 @@
   }));
   const moreNews=document.getElementById("news-more");
   if(moreNews)moreNews.addEventListener("click",()=>{newsVisible+=9;renderNews();});
-  if(newsRoot)renderNews();
+  if(newsRoot&&!approvedHome)renderNews();
 
   if(newsData?.generated_at){
     setStatus("news-last-updated","آخر تحديث للمصادر: "+localizedDate(newsData.generated_at));
@@ -164,8 +165,12 @@
   }
   function renderTools(){
     if(!toolsRoot)return;
-    const values=tools.filter(t=>(activeGroup==="الكل"||t.category===activeGroup)&&
+    let values=tools.filter(t=>(activeGroup==="الكل"||t.category===activeGroup)&&
       (!search||[t.name,t.english,t.description,t.category,...(t.features||[])].join(" ").toLocaleLowerCase().includes(search)));
+    if(approvedHome){
+      const picks=["VLC media player","7-Zip","LibreOffice","GIMP"];
+      values=picks.map(name=>values.find(t=>t.name===name)).filter(Boolean);
+    }
     toolsRoot.replaceChildren();
     if(values.length){
       const frag=document.createDocumentFragment();

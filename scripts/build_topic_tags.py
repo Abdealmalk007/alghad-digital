@@ -90,7 +90,7 @@ def load_products()->list[dict]:
     text=CATALOG.read_text(encoding="utf-8")
     match=re.search(r"window\.AL_GHAD_PRODUCTS\s*=\s*(\[[\s\S]*?\]);",text)
     if not match:raise ValueError("Cannot parse product catalog")
-    products=json.loads(match.group(1))
+    products=[p for p in json.loads(match.group(1)) if p["id"]!="masareef"]
     ids={p["id"] for p in products}
     if ids!=set(PER_PRODUCT):raise ValueError(f"Catalog/topic mismatch: {ids}")
     return products

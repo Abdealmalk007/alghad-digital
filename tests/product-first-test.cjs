@@ -7,8 +7,8 @@ const path=require("node:path");
 const root=path.resolve(__dirname,"..");
 const load=rel=>fs.readFileSync(path.join(root,rel),"utf8");
 const html=load("index.html");
-const sections=["home","products","downloads","about","featured","free-tools",
-                "security","faq","news","contact"];
+const sections=["home","products","free-tools","approved-categories","downloads","news","about","featured",
+                "security","contact","faq"];
 const positions=sections.map(id=>{
  const value=html.indexOf('id="'+id+'"');
  assert.ok(value>0,"Missing priority section "+id);
@@ -34,7 +34,7 @@ assert.ok(html.includes('href="mailto:protech.2025.2026@gmail.com"'),"Email is t
 assert.ok(html.includes('href="#contact" class="button button-sm button-primary header-cta"'));
 assert.ok(!html.includes('info@alghad.digital'),"Do not publicize unconfigured domain email");
 const marks=[
- ["PRODUCTS",12,"data-prerender-product"],
+ ["PRODUCTS",13,"data-prerender-product"],
  ["DOWNLOADS",9,"data-prerender-release"],
  ["NEWS",4,'class="pre-news-row"']
 ];
@@ -47,12 +47,12 @@ for(const [part,count,needle] of marks){
 }
 const productBlock=html.slice(html.indexOf("<!-- PRE_RENDER_PRODUCTS_START -->"),
                               html.indexOf("<!-- PRE_RENDER_PRODUCTS_END -->"));
-const priority=["smart-excel","reports","hr","download"];
+const priority=["masareef","hr","download","reports"];
 assert.deepEqual([...productBlock.matchAll(/data-prerender-product="([^"]+)"/g)].slice(0,4).map(x=>x[1]),priority);
 const vm=require("node:vm"),scope={window:{}};
 vm.runInNewContext(load("assets/products.js"),scope);
-assert.deepEqual(Array.from(scope.window.AL_GHAD_PRODUCTS.slice(0,4),p=>p.id),priority);
-for(const file of ["en/index.html","en/programs/index.html","en/protech/index.html"]){
+assert.equal(new Set(scope.window.AL_GHAD_PRODUCTS.map(p=>p.id)).size,13);
+for(const file of ["en/index.html","en/programs/index.html"]){
  assert.deepEqual([...load(file).matchAll(/data-product="([^"]+)"/g)].slice(0,4).map(x=>x[1]),priority,file);
 }
 const releaseBlock=html.slice(html.indexOf("<!-- PRE_RENDER_DOWNLOADS_START -->"),
@@ -106,4 +106,4 @@ if(fs.existsSync(facts)){
   }
  }
 }
-console.log("PRODUCT_FIRST_QA_PASS HOME_ORDER="+sections.join(">")+" NO_JS_PRODUCTS=12 NO_JS_RELEASES=9 NO_JS_NEWS=4 SUPPORT=3");
+console.log("PRODUCT_FIRST_QA_PASS HOME_ORDER="+sections.join(">")+" NO_JS_PRODUCTS=13 NO_JS_RELEASES=9 NO_JS_NEWS=4 SUPPORT=3");

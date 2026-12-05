@@ -1,0 +1,26 @@
+"use strict";
+const {readFileSync,existsSync}=require("node:fs");
+const assert=require("node:assert/strict");
+const path=require("node:path");
+const root=path.resolve(__dirname,".."),read=p=>readFileSync(path.join(root,p),"utf8");
+for(const prefix of ["","en/"]){
+ const home=read(prefix+"index.html");
+ const quick=home.match(/<!-- V8_PORTAL_BEGIN -->.*?<!-- V8_PORTAL_END -->/s)?.[0];
+ assert.equal((quick.match(/class="approved-shortcut"/g)||[]).length,8);
+ assert.ok(quick.includes('class="approved-emblem"')&&quick.includes('class="approved-quick-directory"'));
+ const contact=home.match(/<section class="approved-contact.*?<\/section>/s)?.[0];
+ assert.ok(contact.includes('href="mailto:')&&contact.includes('https://wa.me/')&&!contact.includes('+966 '));
+ assert.ok(!/>(?:[^<]*@gmail\.com)[^<]*</.test(contact));
+ const wa=contact.match(/href="(https:\/\/wa.me\/[^"]+)"/)[1];
+ assert.match(new URL(wa).searchParams.get('text'),prefix?/contact you about/:/أرغب بالتواصل معكم بخصوص/);
+ const faq=home.indexOf(prefix?'id="approved-english-faq"':'id="faq"'),end=home.indexOf('</main>');
+ assert.ok(faq>home.indexOf('id="contact"')&&faq<end);
+ for(const route of ["news/","top-5/"]){
+   const h=read(prefix+route+"index.html");
+   const images=[...h.matchAll(/class="editorial-art" src="([^"]+)"/g)].map(m=>m[1]);
+   assert.ok(images.length>=10,prefix+route);
+   assert.ok(images.every(i=>existsSync(path.join(root,i.slice(1)))));
+   assert.ok(h.includes('/assets/approved-design.css?v=1'));
+ }
+}
+console.log("APPROVED_DESIGN_PASS RTL LTR shortcuts, contacts, FAQ order and offline news art");

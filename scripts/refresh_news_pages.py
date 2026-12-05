@@ -60,3 +60,5 @@ def build():
 
 if __name__ == "__main__":
     build()
+    from build_approved_design import main as apply_approved_design
+    apply_approved_design()

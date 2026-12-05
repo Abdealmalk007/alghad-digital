@@ -145,7 +145,7 @@ def load_catalog()->list[dict]:
     s=(ROOT/"assets/products.js").read_text(encoding="utf-8")
     m=re.search(r"window\.AL_GHAD_PRODUCTS\s*=\s*(\[[\s\S]*?\]);",s)
     if not m:raise RuntimeError("Missing product source")
-    records=json.loads(m.group(1))
+    records=[p for p in json.loads(m.group(1)) if p["id"]!="masareef"]
     assert len(records)==len(BENEFITS) and {p["id"] for p in records}==set(BENEFITS)
     return records
 

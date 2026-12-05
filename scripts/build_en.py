@@ -18,6 +18,7 @@ from build_software_hub import nav as software_hub_nav
 from build_top5 import render_body as render_top5_body
 from global_tech_editorial import publisher_highlights
 from datetime import datetime, timezone
+from editorial_order import rank_products, rank_news, news_art
 from pathlib import Path
 from xml.etree import ElementTree as ET
 
@@ -97,6 +98,13 @@ def external(url:str,label:str,css:str="")->str:
 
 def brand_card(product:dict,download:dict,wide:bool=False)->str:
     slug=product["id"]
+    if slug=="masareef":
+        # The existing canonical Arabic page is hand-maintained; never replace its signed-download content.
+        return ('<article class="en-product-card" data-product="masareef" data-category="public" data-search="Masareef Plus Android budget expenses">'
+                '<a class="en-product-image" href="/programs/masareef/" hreflang="ar"><img src="/assets/previews/masareef.svg" alt="Masareef Plus" width="960" height="540" loading="lazy" decoding="async"></a>'
+                '<div class="en-product-meta"><span class="en-state">Published</span><span>Android</span></div>'
+                '<h3><a href="/programs/masareef/" hreflang="ar">Masareef Plus</a></h3><p>Manage family expenses, bills and shopping lists on Android.</p>'
+                '<div class="en-product-actions"><a class="program-details" href="/programs/masareef/" hreflang="ar">Details and download (Arabic)</a></div></article>')
     tagline,summary,features=CATALOG[slug]
     release=download.get(slug,{})
     repo=release.get("repository","")
@@ -251,7 +259,7 @@ def news_cards(items:list[dict],limit:int=18,heading:str="h3")->str:
     assert heading in {"h2","h3"}
     entries=[]
     seen=set()
-    for item in items:
+    for item in rank_news(items):
         url=item.get("url","")
         title=item.get("title","")
         if not safe(url) or not title or url in seen:continue
@@ -260,11 +268,12 @@ def news_cards(items:list[dict],limit:int=18,heading:str="h3")->str:
         seen.add(url)
         source=item.get("source_name","Original publisher")
         date=str(item.get("published_at",""))[:10]
-        entries.append(f'<article class="en-news-card"><div class="en-product-meta"><span>{esc(source)}</span><time datetime="{esc(date)}">{esc(date)}</time></div><{heading}>{external(url,title)}</{heading}><p>Read the original article on the publisher’s website.</p></article>')
+        entries.append(f'<article class="en-news-card">{news_art(item)}<div class="en-product-meta"><span>{esc(source)}</span><time datetime="{esc(date)}">{esc(date)}</time></div><{heading}>{external(url,title)}</{heading}><p>Read the original article on the publisher’s website.</p></article>')
         if len(entries)>=limit:break
     return '<div class="en-news-grid">' + "".join(entries) + '</div>' if entries else "<p>No recent English headlines from verified sources are available at the moment.</p>"
 
 def render_home(products:list[dict],downloads:dict,industry:dict,tools:dict)->None:
+    products=rank_products(products,downloads)
     cards=''.join(brand_card(p,downloads) for p in products)
     releases=[]
     for p in products:
@@ -331,6 +340,7 @@ def render_top5_page()->None:
     page("/top-5/",title,desc,body,schema)
 
 def render_catalog(products:list[dict],downloads:dict)->None:
+    products=rank_products(products,downloads)
     body=hero("OUR SOFTWARE / PROTECH","Software library","Explore ProTech applications across the full catalog. Published preview downloads are distinguished from projects still under development.")
     body+='<div class="en-grid">' + ''.join(brand_card(p,downloads) for p in products)+'</div>'
     page("/programs/","ProTech Software Library | Alghad Digital","Explore ProTech Windows and Android products, download availability and development status.",body,{"@context":"https://schema.org","@type":"CollectionPage","name":"ProTech Software Library","url":DOMAIN+"/en/programs/"})
@@ -413,7 +423,7 @@ def render_news(industry:dict)->None:
             top_stories=publisher_highlights(general.get("articles",[]),each=2)
             if top_stories:
                 body+='<section class="global-tech-headlines"><h2>Top stories from global technology publishers</h2><p>Headlines with publisher, publication date and direct links to the original reports. Arabic translations are available in the Arabic edition.</p>'+news_cards(top_stories,limit=10)+'</section>'
-        body+=f'<p class="en-explainer">{esc(note)}</p>'+news_cards(articles,heading="h3" if key=="general" else "h2")
+        body+=f'<p class="en-explainer">{esc(note)}</p>'+news_cards(articles,limit=len(articles),heading="h3" if key=="general" else "h2")
         body+='<div class="en-news-links">'+''.join(internal("/en/"+s+"/",name) for s,name in [("ai-news","AI news"),("tech-companies","Tech companies"),("cars","Automotive news"),("news","All news")])+'</div>'
         page("/"+slug+"/",title+" | Alghad Digital",desc+" Latest original English-language headlines and official sources.",body,{"@context":"https://schema.org","@type":"CollectionPage","name":title,"url":DOMAIN+"/en/"+slug+"/","inLanguage":"en"})
 
@@ -495,9 +505,9 @@ def main()->None:
     global products,downloads
     products=seo.read_javascript_data("assets/products.js","AL_GHAD_PRODUCTS")
     downloads=seo.read_javascript_data("assets/downloads.js","AL_GHAD_DOWNLOADS")
-    assert set(p["id"] for p in products)==set(CATALOG)
+    assert set(p["id"] for p in products)-{"masareef"}==set(CATALOG)
     product_ids = {product["id"] for product in products}
-    assert len(products) == len(CATALOG) and len(product_ids) == len(CATALOG)
+    assert len(products)==len(product_ids)
     assert set(downloads).issubset(product_ids), "Release entries must reference known products"
     industry=json.loads((ROOT/"assets/industry-news.json").read_text(encoding="utf8"))
     tools=json.loads((ROOT/"assets/tools.json").read_text(encoding="utf8"))
@@ -505,7 +515,8 @@ def main()->None:
     render_home(products,downloads,industry,tools)
     render_catalog(products,downloads)
     render_windows_office()
-    for product in products:render_product(product,downloads,facts)
+    for product in products:
+        if product["id"] in CATALOG:render_product(product,downloads,facts)
     render_news(industry)
     render_top5_page()
     render_tools(tools)

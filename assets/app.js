@@ -32,6 +32,15 @@
   };
   const isComplete = p => p.status === "public" && !!urlFor(p.github);
   const releases = window.AL_GHAD_DOWNLOADS || {};
+  const priority = ["masareef","hr","download","reports","astool","smart-excel","marble","protech-music","care","google-maps-reviews-tracker","stone","quotes","kitchen"];
+  const readiness = p => {
+    const entry=releases[p.id]||{}, state=String(p.displayStatus||"");
+    if (!((entry.files||[]).length || String(p.release||entry.release||"").startsWith("https://github.com/"))) return 3;
+    const preview=entry.channel==="preview" || /beta|preview|تجريب/i.test(state+" "+(p.releaseLabel||""));
+    return !preview ? 0 : state==="مكتمل" ? 1 : 2;
+  };
+  const position = p => priority.includes(p.id) ? priority.indexOf(p.id) : 999;
+  const ordered = data.slice().sort((a,b)=>readiness(a)-readiness(b)||position(a)-position(b)||a.id.localeCompare(b.id));
   const publicPreview = p => {
     const item = releases[p.id];
     return p.status==="public" && item?.channel==="preview" &&
@@ -79,7 +88,7 @@
     catalogReady = true;
     if (catalogObserver) { catalogObserver.disconnect(); catalogObserver = null; }
     const term=(search.value||"").trim().toLocaleLowerCase();
-    const subset=data.filter(p=>matches(p,term));
+    const subset=ordered.filter(p=>matches(p,term));
     catalog.innerHTML=subset.map(card).join("");
     get("visible-count").textContent=subset.length.toLocaleString("ar-SA");
     get("empty-state").hidden=subset.length>0;
@@ -201,7 +210,7 @@
   const deepLink = new URLSearchParams(location.search).has("app");
   if (!prerendered || deepLink || typeof IntersectionObserver !== "function" || search.value) {
     render();
-  } else {
+  } else if (!document.querySelector(".approved-quick")) {
     catalogObserver = new IntersectionObserver(entries => {
       if (catalogReady || !entries.some(entry => entry.isIntersecting)) return;
       // Never replace the static link currently focused by a keyboard user.

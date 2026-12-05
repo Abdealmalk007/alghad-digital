@@ -9,6 +9,7 @@ import html
 import json
 import re
 import subprocess
+from editorial_order import rank_products, rank_news, news_art
 from pathlib import Path
 from html import unescape
 from software_sources import render as render_software_sources
@@ -349,16 +350,17 @@ def catalog_artwork(product: dict) -> str:
 
 def render_catalog(products: list, downloads: dict) -> None:
     items = []
+    products=rank_products(products,downloads)
     for product in products:
         slug = product["id"]
         name = product["title"]
         category = product.get("category", "")
-        state = "منشور" if product["status"] == "public" else "قريبًا جدًا"
+        state = ("متاح للتنزيل" if product["status"] == "published" else "منشور" if product["status"] == "public" else "قريبًا جدًا")
         item=downloads.get(slug,{})
         preferred=next((x for x in item.get("files",[]) if x.get("recommended") and
                         safe_release(x.get("url",""),item.get("repository",""))),None)
         link=('<a class="button" href="'+esc(preferred["url"])+'" rel="noopener noreferrer" target="_blank">↓ تنزيل مباشر</a>'
-              if preferred else '<span class="muted">التنزيل قريبًا</span>')
+              if preferred else '' if product['status']=='published' else '<span class="muted">التنزيل قريبًا</span>')
         link='<div class="directory-actions"><a class="program-details" href="'+esc(slug)+'/">تفاصيل</a>'+link+'</div>'
         if slug in ("stone","quotes","care") and preferred:
             link+='<p class="muted">Beta · مُثبّت Windows غير موقّع رقميًا. تحقق من SHA-256 قبل الاستخدام.</p>'
@@ -436,7 +438,9 @@ def translated_article_html(item: dict, url: str) -> str:
 
 def render_news(news: dict) -> None:
     # Show a source-balanced selection before the mixed news stream; no duplicates.
-    all_articles = news.get("articles", [])
+    top_path=Path(__file__).resolve().parents[1]/"assets/top5-news.json"
+    topics=json.loads(top_path.read_text(encoding="utf8")).get("topics",{})
+    all_articles = rank_news(news.get("articles", []),news.get("generated_at"),topics)
     top_five_articles = publisher_highlights(all_articles, each=2)
     priority_urls = {item["url"] for item in top_five_articles}
 
@@ -445,7 +449,7 @@ def render_news(news: dict) -> None:
         if not title or not re.fullmatch(r"https://[^\s<>\"']+", url or ""):
             return ""
         return (
-            '<article class="directory-card news-article"><span>'
+            '<article class="directory-card news-article">' + news_art(item) + '<span>'
             + esc(item.get("source_name", "")) + " · "
             + esc(item.get("published_at", "")[:10]) + " · "
             + esc(item.get("category", "")) + "</span>"
@@ -509,7 +513,7 @@ def render_industry(data: dict, topic: str) -> None:
         link=item["url"]
         assert link.startswith("https://") and item["official"] is True
         news.append(
-            '<article class="directory-card news-article"><span>'
+            '<article class="directory-card news-article">' + news_art(item) + '<span>'
             + esc(item["source_name"]) + " · "
             + esc(item["published_at"][:10]) + " · "
             + "مصدر رسمي</span>"
@@ -932,17 +936,18 @@ def main() -> None:
     industry=read_json("assets/industry-news.json")
     assert len(products)>=10 and len(set(x["id"] for x in products))==len(products)
     assert not {"recorder","omar","reem"} & {x["id"] for x in products}
-    write_program_guides(products, downloads)
-    for product in products:render_product(product,downloads)
+    generated=[p for p in products if p["id"]!="masareef"]
+    write_program_guides(generated, downloads)
+    for product in generated:render_product(product,downloads)
     render_catalog(products,downloads)
     render_windows_office()
-    render_brand(products,downloads)
+    render_brand(generated,downloads)
     render_news(news)
     for topic in ("ai","companies","cars"):
         render_industry(industry,topic)
     render_tools(tools)
     update_home(products)
-    update_sitemap(products)
+    update_sitemap(generated)
     print("SEO_PAGES="+str(10+len(products))+" PROGRAMS="+str(len(products)))
 
 

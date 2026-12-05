@@ -52,12 +52,12 @@ def contact(lang: str, product_name: str | None) -> str:
     is_en = lang == "en"
     if is_en:
         message = (f"Hello ProTech, I would like to ask about {product_name}."
-                   if product_name else "Hello ProTech, I have a question about Alghad Digital.")
+                   if product_name else "Hello, I would like to contact you about …")
         label = "Chat via WhatsApp"
         title = f"Ask about {product_name} on WhatsApp" if product_name else label
     else:
         message = (f"السلام عليكم، لدي استفسار عن برنامج {product_name} على موقع جيل الغد."
-                   if product_name else "السلام عليكم، لدي استفسار عن موقع الغد الرقمي وبرامج ProTech.")
+                   if product_name else "السلام عليكم، أرغب بالتواصل معكم بخصوص …")
         label = "واتساب"
         title = f"الاستفسار عن {product_name} عبر واتساب" if product_name else "التواصل عبر واتساب"
     href = BASE + "?text=" + quote(message, safe="")
@@ -144,7 +144,7 @@ def patch(route: str, products: dict[str,str]) -> None:
 def main() -> None:
     urls = SITEMAP_RE.findall((ROOT / "sitemap.xml").read_text(encoding="utf-8"))
     products = catalog()
-    expected_routes = 2 * (13 + len(products))
+    expected_routes = 2 * (13 + len(set(products)-{"/programs/masareef/"}))
     if len(urls) != expected_routes or len(urls) != len(set(urls)):
         raise ValueError(f"Expected {expected_routes} unique bilingual canonical URLs, got {len(urls)}")
     for url in urls:

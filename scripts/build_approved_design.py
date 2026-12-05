@@ -1,0 +1,236 @@
+"""Apply the approved responsive layout to canonical pages, not a static preview copy."""
+from pathlib import Path
+from urllib.parse import quote
+from html import escape
+import re,json
+from editorial_order import rank_products,rank_news
+from build_seo import read_javascript_data
+from news_fragments import FragmentSpans
+from build_contact_security import BASE, SVG
+from catalog_platforms import ranked as catalog_ranked
+from build_v8 import ITEMS, MORE, svg_icon, tiles as category_tiles
+
+ROOT=Path(__file__).resolve().parents[1]
+CSS='<link rel="stylesheet" href="/assets/approved-design.css?v=1">'
+EMAIL='protech.2025.2026@gmail.com'
+BILINGUAL={
+'programs/':('برامجنا','Our software','مكتبة برو تك','ProTech catalog','layers'),
+'software/windows/':('برامج ويندوز','Windows apps','المكتبة الكاملة','Full catalog','monitor'),
+'software/android/':('أندرويد','Android','تطبيقات الجوال','Mobile apps','phone'),
+'software/linux/':('لينكس','Linux','توزيعات وأدوات','Distros and tools','terminal'),
+'news/':('أخبار التقنية','Technology news','كل العناوين','All headlines','news'),
+'top-5/':('مختارات TOP 5','TOP 5 picks','حسب التخصص','By topic','spark'),
+'software/courses/':('الدورات المجانية','Free courses','مصادر للتعلّم','Learning resources','file'),
+'#contact':('تواصل معنا','Contact us','واتساب والبريد','WhatsApp and email','mail')
+}
+
+def directory(en):
+    idx=2 if en else 1
+    pre='/en/' if en else '/'
+    source={item[0]:item[idx] for item in ITEMS+MORE}
+    source.update({
+     'software/gaming/':'Gaming' if en else 'الألعاب',
+     'ai-news/':'AI news' if en else 'أخبار الذكاء الاصطناعي',
+     'tech-companies/':'Tech companies' if en else 'شركات التقنية',
+     'cars/':'Automotive news' if en else 'أخبار السيارات',
+     '#faq':'FAQ' if en else 'الأسئلة الشائعة',
+     '#approved-categories':'Explore categories' if en else 'استكشف الفئات',
+    })
+    groups=[
+     ('البرامج والتنزيلات','Programs and downloads',('','programs/','protech/','#downloads','windows-office/','software/')),
+     ('الأنظمة والأدوات','Platforms and tools',('software/windows/','software/android/','software/linux/','software/macos/','software/security/','software/gaming/','software/developers/','software/github/','software/ai/')),
+     ('الأخبار والتعلّم','News and learning',('news/','top-5/','ai-news/','tech-companies/','cars/','articles/','software/courses/')),
+     ('المساعدة والموقع','Site and help',('about/','security/','privacy/','#faq','#contact','#approved-categories')),
+    ]
+    def href(slug):
+        if slug=='#faq' and en: return pre+'#approved-english-faq'
+        return pre+slug
+    return ''.join(f'<div class="approved-directory-group"><strong>{b if en else a}</strong>'+
+        ''.join(f'<a href="{href(slug)}">{escape(source[slug])}</a>' for slug in items)+'</div>'
+        for a,b,items in groups)
+
+def quick_panel(en):
+    idx=int(en)
+    pre='/en/' if en else '/'
+    actions=''.join(f'<a class="approved-shortcut" href="{slug if slug.startswith("#") else pre+slug}">{svg_icon(rec[4])}'
+                    f'<span><strong>{rec[idx]}</strong><small>{rec[idx+2]}</small></span></a>'
+                    for slug,rec in BILINGUAL.items())
+    label='Quick access' if en else 'وصول سريع'
+    hint='Go straight to the section you need.' if en else 'اختصر الطريق للقسم اللي تحتاجه.'
+    all_sections='All sections' if en else 'كل الأقسام'
+    return ('<!-- V8_PORTAL_BEGIN --><div class="v8-portal approved-quick" aria-labelledby="approved-quick-title">'
+            f'<div class="approved-quick-head"><div><h2 id="approved-quick-title">{label}</h2><p>{hint}</p></div>'
+            '<img class="approved-emblem" src="/assets/brand/dawn-g.svg" width="44" height="44" alt=""></div>'
+            f'<nav class="approved-shortcuts" aria-label="{label}">{actions}</nav>'
+            f'<details class="approved-quick-directory"><summary class="approved-all">{svg_icon("grid")}{all_sections}</summary><div class="approved-directory-panel">{directory(en)}</div></details></div><!-- V8_PORTAL_END -->')
+
+def span(markup,tag,selector):
+    spans=FragmentSpans(markup,(tag,selector)).spans
+    if len(spans)!=1: raise ValueError(f'Expected one {selector}; got {len(spans)}')
+    return spans[0]
+
+def order_home(text,en):
+    if en:
+        order=('programs','downloads','news','trust','contact')
+        spans=sorted((span(text,'section','#'+name),name) for name in order)
+        blocks={name:text[a:b] for (a,b),name in spans}
+        for ((a,b),_),name in reversed(list(zip(spans,order))):
+            text=text[:a]+blocks[name]+text[b:]
+        return text
+    order=('home','products','free-tools','downloads','news','about','featured','security','contact','faq')
+    spans=sorted((span(text,'section','#'+name),name) for name in order)
+    blocks={name:text[a:b] for (a,b),name in spans}
+    # Distribute the existing between-section markup unchanged, without detaching generator comments.
+    edits=[(coords,blocks[name]) for (coords,_),name in zip(spans,order)]
+    for (a,b),replacement in reversed(edits):
+        text=text[:a]+replacement+text[b:]
+    return text
+
+def add_action(text, selector, markup, key):
+    text=re.sub(f'<!-- APPROVED_{key}_BEGIN -->.*?<!-- APPROVED_{key}_END -->','',text,flags=re.S)
+    a,_=span(text,'section','#'+selector)
+    end=text.index('>',a)+1
+    return text[:end]+f'<!-- APPROVED_{key}_BEGIN -->{markup}<!-- APPROVED_{key}_END -->'+text[end:]
+
+def ordered_ids():
+    return {p['id']:i for i,p in enumerate(rank_products(
+        read_javascript_data("assets/products.js","AL_GHAD_PRODUCTS"),
+        read_javascript_data("assets/downloads.js","AL_GHAD_DOWNLOADS")))}
+
+def order_cards(text,selector,en=False):
+    spans=sorted(FragmentSpans(text,("article",selector)).spans)
+    if not spans:return text
+    cards=[text[a:b] for a,b in spans]
+    positions=ordered_ids()
+    def key(card):
+        m=re.search(r'data-(?:prerender-)?product="([a-z0-9-]+)"',card)
+        if not m:m=re.search(r'<h2><a href="([a-z0-9-]+)/"',card)
+        return positions.get(m[1],999) if m else 999
+    for (a,b),card in reversed(list(zip(spans,sorted(cards,key=key)))):
+        text=text[:a]+card+text[b:]
+    return text
+
+def clean_social(t,en):
+    labels={'Facebook':'فيسبوك','X':'إكس','Instagram':'إنستغرام','TikTok':'تيك توك'}
+    def block(m):
+        def anchor(a):
+            before,name,svg=a.groups()
+            name=escape(name if en else labels.get(name,name),quote=True)
+            return f'{before}aria-label="{name}" title="{name}">{svg}</a>'
+        return re.sub(r'(<a[^>]*? )aria-label="([^"]+)"(?: title="[^"]+")?>(<svg.*?</svg>)(?:<span>.*?</span>)?</a>',anchor,m[0],flags=re.S)
+    return re.sub(r'<!-- SOCIAL_LINKS_BEGIN -->.*?<!-- SOCIAL_LINKS_END -->',block,t,flags=re.S)
+
+def include_masareef(text,grid_selector):
+    if 'data-product="masareef"' in text:
+        return text
+    rows=read_javascript_data("assets/products.js","AL_GHAD_PRODUCTS")
+    product=next((p for p in rows if p['id']=='masareef' and p['status']=='published'),None)
+    if not product or not (ROOT/'programs/masareef/index.html').is_file():
+        return text
+    from build_en import brand_card
+    a,_=span(text,'div',grid_selector)
+    start=text.index('>',a)+1
+    return text[:start]+brand_card(product,{})+text[start:]
+
+def english_home_news(text):
+    from build_en import news_cards
+    general=json.loads((ROOT/'assets/news.json').read_text(encoding='utf8'))
+    top=json.loads((ROOT/'assets/top5-news.json').read_text(encoding='utf8'))
+    articles=rank_news(general.get('articles',[]),general.get('generated_at'),top.get('topics'))
+    a,b=span(text,'section','#news')
+    body=text[a:b]
+    grids=FragmentSpans(body,('div','en-news-grid')).spans
+    if len(grids)==1:
+        lo,hi=grids[0]; body=body[:lo]+news_cards(articles,limit=4)+body[hi:]
+    return text[:a]+body+text[b:]
+
+def apply_home(path,en):
+    t=path.read_text(encoding='utf8')
+    t=re.sub(r'<!-- APPROVED_CATEGORIES_BEGIN -->.*?<!-- APPROVED_CATEGORIES_END -->','',t,flags=re.S)
+    t=re.sub(r'<!-- V8_PORTAL_BEGIN -->.*?<!-- V8_PORTAL_END -->',lambda _:quick_panel(en),t,count=1,flags=re.S)
+    if 'approved-quick-title' not in t:raise ValueError(f'Missing portal in {path}')
+    t=t.replace('>Giming</a>','>الألعاب</a>').replace('>protech.2025.2026@gmail.com</a>', '>'+('Email ProTech' if en else 'أرسل بريدًا')+'</a>')
+    t=t.replace('assets/editorial.js?v=24','assets/editorial.js?v=25')
+    t=order_home(t,en)
+    a,b=span(t,'details','v8-more')
+    all_label='All sections' if en else 'كل الأقسام'
+    t=t[:a]+f'<details class="v8-more"><summary>{all_label}</summary><div class="v8-more-panel approved-directory-panel">{directory(en)}</div></details>'+t[b:]
+    if en: t=english_home_news(order_cards(include_masareef(t,'#en-catalog'),'en-product-card',en=True))
+    pre='/en/' if en else '/'
+    main_programs='programs' if en else 'products'
+    cta=(('View all software','View all news','Windows software','View all Windows apps')
+         if en else ('عرض كل برامجنا','عرض كل الأخبار','برامج ويندوز','عرض كل برامج ويندوز'))
+    t=t.replace('الغد <em>ديجتال</em>','الغد <em>الرقمي</em>',1)
+    if en:
+        a,b=span(t,'section','en-hero')
+        hero=re.sub(r'<h1>.*?</h1>','<h1>Software for work.<br><span>Tools for every day.</span></h1>',t[a:b],count=1,flags=re.S)
+    else:
+        a,b=span(t,'section','#home')
+        hero=re.sub(r'<h1 id="hero-title">.*?</h1>','<h1 id="hero-title">برامج عملك.<br><span>أدوات يومك.</span></h1>',t[a:b],count=1,flags=re.S)
+    hero=re.sub(r'(href=")(?:/en)?/top-5/(">(?:أحدث الأخبار|Latest news))',lambda m:m[1]+pre+'news/'+m[2],hero,count=1)
+    t=t[:a]+hero+t[b:]
+    beg,end=span(t,'section','#'+main_programs)
+    sec=t[beg:end]
+    for old,new in [('استكشف برامجنا','مختارات من برامجنا'),('Explore ProTech software','Highlights from ProTech'),('All available projects, clearly labeled by release status.','Selected programs, with release status shown.')]:
+        sec=sec.replace(old,new)
+    sec=sec.replace('اكتشف <span class="accent-text">برامجنا</span>','مختارات من <span class="accent-text">برامجنا</span>')
+    t=t[:beg]+sec+t[end:]
+    t=add_action(t,main_programs,f'<a class="approved-list-link" href="{pre}programs/">{cta[0]}</a>','PROGRAMS')
+    t=add_action(t,'news',f'<a class="approved-list-link" href="{pre}news/">{cta[1]}</a>','NEWS')
+    if not en:
+        t=add_action(t,'free-tools',f'<a class="approved-list-link" href="/software/windows/">{cta[3]}</a>','WINDOWS')
+    _,end=span(t,'section','#'+('programs' if en else 'free-tools'))
+    windows=(f'<section id="approved-windows" class="en-section approved-windows"><h2>{cta[2]}</h2><a class="approved-list-link" href="{pre}software/windows/">{cta[3]}</a></section>' if en else '')
+    if en:
+        catalog=json.loads((ROOT/'assets/software-hub/catalog.json').read_text(encoding='utf8'))["items"]
+        chosen=catalog_ranked([d for d in catalog if 'windows' in d['sections']], 'windows')[:4]
+        cards=''.join(f'<article><strong>{escape(d["name"])}</strong><a href="{escape(d["url"],quote=True)}" rel="noopener noreferrer" target="_blank">Official source</a></article>' for d in chosen)
+        windows=windows.replace('</section>',f'<div class="approved-tool-list">{cards}</div></section>')
+    cats=category_tiles(en).replace('Giming','Gaming' if en else 'الألعاب').replace('<!-- V8_PORTAL_BEGIN -->','').replace('<!-- V8_PORTAL_END -->','')
+    cats=re.sub(r'<button type="button" class="v8-search-button v8-portal-search">.*?</button>','',cats,flags=re.S)
+    section=(f'<!-- APPROVED_CATEGORIES_BEGIN -->{windows}<section id="approved-categories" class="approved-categories {"en-shell" if en else "shell"}">{cats}</section><!-- APPROVED_CATEGORIES_END -->')
+    t=t[:end]+section+t[end:]
+    a,b=span(t,'section','#contact')
+    raw=f'Hello, I would like to contact you about …' if en else 'السلام عليكم، أرغب بالتواصل معكم بخصوص …'
+    mail='Send an email' if en else 'أرسل بريدًا'
+    wa='Chat via WhatsApp' if en else 'راسلنا على واتساب'
+    title='Contact us' if en else 'تواصل معنا'
+    desc='Questions about software, the site, or a new idea?' if en else 'استفسار عن برنامج، ملاحظة على الموقع، أو اقتراح؟'
+    body=(f'<section class="approved-contact {"en-section" if en else "shell"}" id="contact" aria-labelledby="contact-title">'
+          f'<div><h2 id="contact-title">{title}</h2><p>{desc}</p></div><div class="approved-contact-actions">'
+          f'<a class="approved-mail" href="mailto:{EMAIL}">{svg_icon("mail")}{mail}</a>'
+          f'<a class="approved-wa" href="{BASE}?text={quote(raw,safe="")}" target="_blank" rel="noopener noreferrer">{SVG}{wa}</a></div></section>')
+    t=t[:a]+body+t[b:]
+    # FAQ ends the content in both languages. Keep original Arabic answers and SEO markers.
+    if en and 'id="approved-english-faq"' not in t:
+        faq='<section id="approved-english-faq" class="en-section approved-faq"><h2>Frequently asked questions</h2><details><summary>Where do I download the applications?</summary><p>Open the product page and choose its official download link. Preview builds are identified before you download.</p></details><details><summary>Can I use Windows and Android apps on the same device?</summary><p>Each program lists its supported systems. The Windows and Android libraries are separate.</p></details></section>'
+        t=t.replace('</main>',faq+'</main>',1)
+    if not en:
+        a,b=span(t,'section','#faq')
+        t=t[:a]+t[b:]
+        beg='<!-- APPROVED_FINAL_FAQ_BEGIN -->'; end='<!-- APPROVED_FINAL_FAQ_END -->'
+        # Read the original block before moving it; escaped copy is not generated.
+        original=path.read_text(encoding='utf8')
+        a0,b0=span(original,'section','#faq')
+        t=t.replace(beg,'').replace(end,'')
+        t=t.replace('</main>',beg+original[a0:b0]+end+'</main>',1)
+    return re.sub(r'(?m)^[ \t]+$', '', t)
+
+def with_css(t):
+    t=t.replace(CSS,'')
+    return t.replace('</head>',CSS+'</head>',1)
+
+def main():
+    for en in (False,True):
+        prefix=ROOT/'en' if en else ROOT
+        p=prefix/'index.html'
+        p.write_text(with_css(clean_social(apply_home(p,en),en)),encoding='utf8',newline='\n')
+        catalog=prefix/'programs'/'index.html'
+        base=catalog.read_text(encoding='utf8')
+        if en:base=include_masareef(base,'en-grid')
+        catalog.write_text(order_cards(base,'en-product-card' if en else 'directory-card',en),encoding='utf8',newline='\n')
+        for k in ('news','top-5','ai-news','tech-companies','cars'):
+            page=prefix/k/'index.html'
+            page.write_text(with_css(clean_social(page.read_text(encoding='utf8'),en)),encoding='utf8',newline='\n')
+    print('APPROVED_DESIGN_APPLIED')
+if __name__=='__main__': main()

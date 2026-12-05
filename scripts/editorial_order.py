@@ -1,0 +1,59 @@
+"""Consistent editorial priority, preserving original product and publisher URLs."""
+from datetime import datetime, timezone
+from html import escape
+from math import isfinite
+
+PRODUCT_PRIORITY = ('masareef','hr','download','reports','astool','smart-excel','marble',
+                    'protech-music','care','google-maps-reviews-tracker','stone','quotes','kitchen')
+
+def rank_products(products, downloads):
+    positions = {slug: i for i, slug in enumerate(PRODUCT_PRIORITY)}
+    def key(row):
+        slug = row['id']
+        entry = downloads.get(slug, {})
+        release = str(row.get('release') or entry.get('release') or '')
+        files = entry.get('files') or ()
+        available = release.startswith('https://github.com/') or bool(files)
+        status = str(row.get('displayStatus') or '')
+        terms = (status + ' ' + str(row.get('releaseLabel') or '')).casefold()
+        preview = entry.get('channel') == 'preview' or any(s in terms for s in ('beta','preview','تجريب'))
+        stage = 3 if not available else 0 if not preview else 1 if status == 'مكتمل' else 2
+        return stage, positions.get(slug, 999), slug
+    return sorted(products, key=key)
+
+def timestamp(value):
+    try:
+        d = datetime.fromisoformat(str(value).replace('Z','+00:00'))
+        return (d if d.tzinfo else d.replace(tzinfo=timezone.utc)).timestamp()
+    except (ValueError, TypeError, OverflowError):
+        return 0
+
+def rank_news(articles, generated_at='', topics=None):
+    rows = list(articles)
+    now = timestamp(generated_at) or max((timestamp(x.get('published_at')) for x in rows), default=0)
+    editorial = {}
+    for stories in (topics or {}).values():
+        for item in stories:
+            try: n = float(item.get('ranking_score') or 0)
+            except (TypeError, ValueError): continue
+            if isfinite(n):
+                href = item.get('url','')
+                editorial[href] = max(editorial.get(href, 0), n)
+    def key(a):
+        date = timestamp(a.get('published_at'))
+        age_hours = max(0, (now-date)/3600)
+        score = min(10, editorial.get(a.get('url'),0)/10) + max(0,8-age_hours/6)
+        if a.get('category') in {'الأمن السيبراني','Cybersecurity'}: score += 2
+        return age_hours >= 48, -score, -date, str(a.get('url') or '')
+    return sorted(rows, key=key)
+
+def news_art(item, topic=''):
+    category = str(item.get('category','')).lower()
+    key = {'ai':'ai','security':'security','android':'devices','smartphones':'devices',
+           'computers':'devices','windows':'devices','apple':'devices','cars':'mobility'}.get(topic)
+    if not key:
+        key = ('ai' if 'الذكاء الاصطناعي' in category or 'artificial intelligence' in category
+               else 'security' if 'الأمن' in category or 'security' in category
+               else 'devices' if 'الهواتف' in category or 'device' in category else 'tech')
+    return (f'<img class="editorial-art" src="/assets/editorial/{key}.svg" width="640" height="320" '
+            'loading="lazy" decoding="async" alt="">')
