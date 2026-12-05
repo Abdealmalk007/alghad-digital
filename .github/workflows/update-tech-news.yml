@@ -175,6 +175,8 @@ jobs:
           node tests/industry-news-test.cjs
           node tests/translation-test.cjs
           python tests/test_top5.py
+      - name: Check priority SEO and structured data
+        run: python scripts/check_priority_seo.py
       - name: Validate generated news data
         run: |
           python - <<'PY'

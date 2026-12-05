@@ -20,6 +20,8 @@ jobs:
       - run: python tests/test_v83.py
       - run: python tests/test_social_links.py
       - run: python tests/test_program_catalog_art.py
+      - name: Check priority SEO and structured data
+        run: python scripts/check_priority_seo.py
       - name: Browser interaction and contrast
         run: |
           export CHROME_PATH="$(command -v google-chrome || command -v chromium)"
