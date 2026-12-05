@@ -12,7 +12,7 @@ from build_v8 import ITEMS, MORE, svg_icon, tiles as category_tiles
 
 ROOT=Path(__file__).resolve().parents[1]
 CSS='<link rel="stylesheet" href="/assets/approved-design.css?v=2">'
-ABOUT_CSS='<link rel="stylesheet" href="/assets/approved-about.css?v=2">'
+ABOUT_CSS='<link rel="stylesheet" href="/assets/approved-about.css?v=3">'
 EMAIL='protech.2025.2026@gmail.com'
 BILINGUAL={
 'programs/':('برامجنا','Our software','مكتبة برو تك','ProTech catalog','layers'),
@@ -204,6 +204,25 @@ def explore_next(en):
     return (f'<!-- APPROVED_NEXT_BEGIN --><nav class="{"en-shell" if en else "shell"} approved-next" aria-labelledby="approved-next-title">'
             f'<h2 id="approved-next-title">{title}</h2><div>{links}</div></nav><!-- APPROVED_NEXT_END -->')
 
+def english_faq():
+    qa=(
+        ('Where do I download the applications?',
+         'Open the program page to see the available releases, or use its direct download button. If there is no public release yet, the program page will say so.'),
+        ('Why might Windows or Android show an installation warning?',
+         'Windows SmartScreen or Android can warn about unsigned files or unfamiliar publishers. Keep your security settings enabled. Verify the publisher and check the signature or SHA-256 checksum if provided.'),
+        ('Is every program free and open source?',
+         'No. Licensing and release status vary by project. Check the program page and the license and release notes in its GitHub repository.'),
+        ('Which programs work on Windows or Android?',
+         'The program card lists its supported platform. Open the program page to see operating system requirements and release notes.'),
+    )
+    rows=''.join(f'<details><summary>{escape(q)} <span aria-hidden="true">+</span></summary><p>{escape(a)}</p></details>'
+                 for q,a in qa)
+    return ('<section class="en-section approved-faq" id="approved-english-faq" aria-labelledby="english-faq-title">'
+            '<div class="en-shell faq-layout"><div class="approved-faq-header"><h2 id="english-faq-title">Frequently asked questions</h2>'
+            '<p>Downloads, safety, licenses and compatibility.</p></div>'
+            f'<div class="faq-list">{rows}</div></div></section>')
+
+
 def apply_home(path,en):
     t=path.read_text(encoding='utf8')
     t=re.sub(r'<!-- APPROVED_NEXT_BEGIN -->.*?<!-- APPROVED_NEXT_END -->','',t,flags=re.S)
@@ -271,19 +290,24 @@ def apply_home(path,en):
         t=t[:a]+compact_about(True)+t[a:]
     a,b=span(t,'section','#trust' if en else '#security')
     t=t[:a]+compact_trust(en)+explore_next(en)+t[b:]
-    # FAQ ends the content in both languages. Keep original Arabic answers and SEO markers.
-    if en and 'id="approved-english-faq"' not in t:
-        faq='<section id="approved-english-faq" class="en-section approved-faq"><h2>Frequently asked questions</h2><details><summary>Where do I download the applications?</summary><p>Open the product page and choose its official download link. Preview builds are identified before you download.</p></details><details><summary>Can I use Windows and Android apps on the same device?</summary><p>Each program lists its supported systems. The Windows and Android libraries are separate.</p></details></section>'
-        t=t.replace('</main>',faq+'</main>',1)
-    if not en:
+    # Keep the Arabic question text intact for its existing FAQ schema.
+    if en:
+        current=FragmentSpans(t,('section','#approved-english-faq')).spans
+        if current:
+            a,b=current[0]
+            t=t[:a]+t[b:]
+        t=t.replace('</main>',english_faq()+'</main>',1)
+    else:
         a,b=span(t,'section','#faq')
+        original=t[a:b]
+        original=original.replace('class="faq-section section"', 'class="faq-section section approved-faq"')
+        original=original.replace('<div><span class="section-kicker">03 / FAQ</span>', '<div class="approved-faq-header">')
+        original=original.replace('معلومات سريعة قبل استعراض أي برنامج.', 'التنزيل، تحذيرات التثبيت، الترخيص والتوافق.')
+        original=original.replace('<span>+</span>', '<span aria-hidden="true">+</span>')
         t=t[:a]+t[b:]
         beg='<!-- APPROVED_FINAL_FAQ_BEGIN -->'; end='<!-- APPROVED_FINAL_FAQ_END -->'
-        # Read the original block before moving it; escaped copy is not generated.
-        original=path.read_text(encoding='utf8')
-        a0,b0=span(original,'section','#faq')
         t=t.replace(beg,'').replace(end,'')
-        t=t.replace('</main>',beg+original[a0:b0]+end+'</main>',1)
+        t=t.replace('</main>',beg+original+end+'</main>',1)
     return re.sub(r'(?m)^[ \t]+$', '', t)
 
 def with_css(t):

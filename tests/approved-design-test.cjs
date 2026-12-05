@@ -16,7 +16,7 @@ for(const prefix of ["","en/"]){
  const about=home.match(/<section id="about" class="approved-about.*?<\/section>/s)?.[0];
  assert.ok(about&&about.includes(`href="/${prefix}programs/"`));
  assert.equal((about.match(/<li>/g)||[]).length,4);
- assert.ok(home.includes('/assets/approved-about.css?v=2'));
+ assert.ok(home.includes('/assets/approved-about.css?v=3'));
  const trust=home.match(/<section id="(?:security|trust)" class="approved-trust".*?<\/section>/s)?.[0];
  const next=home.match(/<!-- APPROVED_NEXT_BEGIN -->.*?<!-- APPROVED_NEXT_END -->/s)?.[0];
  assert.equal((trust.match(/<li>/g)||[]).length,3);
@@ -24,6 +24,11 @@ for(const prefix of ["","en/"]){
  assert.equal((next.match(/<a href=/g)||[]).length,3);
  const faq=home.indexOf(prefix?'id="approved-english-faq"':'id="faq"'),end=home.indexOf('</main>');
  assert.ok(faq>home.indexOf('id="contact"')&&faq<end);
+ const faqBlock=home.slice(faq,end);
+ assert.equal((faqBlock.match(/<details>/g)||[]).length,4);
+ assert.match(faqBlock,/class="approved-faq-header"/);
+ assert.equal((faqBlock.match(/<span aria-hidden="true">\+<\/span>/g)||[]).length,4);
+ assert.doesNotMatch(faqBlock,/03 \/ FAQ/);
  for(const route of ["","news/","top-5/","ai-news/","tech-companies/","cars/"]){
    const h=read(prefix+route+"index.html");
    const images=[...h.matchAll(/class="editorial-art" src="([^"]+)"/g)].map(m=>m[1]);
