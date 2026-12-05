@@ -4,7 +4,7 @@ import html,json,re,xml.etree.ElementTree as ET
 R=Path(__file__).resolve().parents[1]
 DOMAIN='https://alghad.digital'
 ITEMS=[
-('','الرئيسية','Home','home'),('programs/','برامجنا','Our software','layers'),('software/windows/','ويندوز','Windows','monitor'),('software/linux/','لينكس','Linux','terminal'),('software/android/','أندرويد','Android','phone'),('software/security/','الأمان','Security','shield'),('software/gaming/','Giming','Gaming','gamepad'),('software/github/','GitHub','GitHub','github'),('software/ai/','الذكاء الاصطناعي','AI Tools','spark'),('software/courses/','الدورات المجانية','Free courses','file'),('articles/','المقالات التقنية','Articles','news')]
+('','الرئيسية','Home','home'),('programs/','برامجنا','Our software','layers'),('software/windows/','ويندوز','Windows','monitor'),('software/linux/','لينكس','Linux','terminal'),('software/android/','أندرويد','Android','phone'),('software/security/','الأمان','Security','shield'),('software/gaming/','الألعاب','Gaming','gamepad'),('software/github/','GitHub','GitHub','github'),('software/ai/','الذكاء الاصطناعي','AI Tools','spark'),('software/courses/','الدورات المجانية','Free courses','file'),('articles/','المقالات التقنية','Articles','news')]
 MORE=[('windows-office/','تحميل ويندوز وأوفيس','Windows & Office downloads','file'),('software/macos/','ماك','macOS','apple'),('software/developers/','المطورون','Developers','code'),('software/','مكتبة البرامج','Software Hub','grid'),('#downloads','التحميلات','Downloads','download'),('top-5/','TOP 5','TOP 5','news'),('news/','أخبار التقنية','Technology news','news'),('about/','من نحن','About','info'),('security/','أمان التحميلات','Download safety','shield'),('protech/','عن ProTech','About ProTech','layers'),('privacy/','الخصوصية','Privacy','shield'),('#contact','تواصل معنا','Contact','mail')]
 # Original, self-contained 24px line icons; no external font or runtime dependency.
 ICONS={
@@ -135,6 +135,8 @@ def main():
  (R/'assets/software-hub/search-data.js').write_text('window.AL_GHAD_HUB_SEARCH = '+payload+';\n',encoding='utf8',newline='\n')
  from build_item_share import apply_all as apply_item_share
  apply_item_share()
+ from build_arcade import main as build_arcade
+ build_arcade()
  print('V8_BUILD_PASS',len(set(urls)),len(records))
 
 if __name__=='__main__':main()
