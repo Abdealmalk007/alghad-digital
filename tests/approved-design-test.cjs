@@ -16,7 +16,12 @@ for(const prefix of ["","en/"]){
  const about=home.match(/<section id="about" class="approved-about.*?<\/section>/s)?.[0];
  assert.ok(about&&about.includes(`href="/${prefix}programs/"`));
  assert.equal((about.match(/<li>/g)||[]).length,4);
- assert.ok(home.includes('/assets/approved-about.css?v=1'));
+ assert.ok(home.includes('/assets/approved-about.css?v=2'));
+ const trust=home.match(/<section id="(?:security|trust)" class="approved-trust".*?<\/section>/s)?.[0];
+ const next=home.match(/<!-- APPROVED_NEXT_BEGIN -->.*?<!-- APPROVED_NEXT_END -->/s)?.[0];
+ assert.equal((trust.match(/<li>/g)||[]).length,3);
+ assert.ok(trust.includes(`href="/${prefix}articles/verify-download-sha256/"`));
+ assert.equal((next.match(/<a href=/g)||[]).length,3);
  const faq=home.indexOf(prefix?'id="approved-english-faq"':'id="faq"'),end=home.indexOf('</main>');
  assert.ok(faq>home.indexOf('id="contact"')&&faq<end);
  for(const route of ["news/","top-5/"]){

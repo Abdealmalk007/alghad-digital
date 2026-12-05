@@ -12,7 +12,7 @@ from build_v8 import ITEMS, MORE, svg_icon, tiles as category_tiles
 
 ROOT=Path(__file__).resolve().parents[1]
 CSS='<link rel="stylesheet" href="/assets/approved-design.css?v=1">'
-ABOUT_CSS='<link rel="stylesheet" href="/assets/approved-about.css?v=1">'
+ABOUT_CSS='<link rel="stylesheet" href="/assets/approved-about.css?v=2">'
 EMAIL='protech.2025.2026@gmail.com'
 BILINGUAL={
 'programs/':('برامجنا','Our software','مكتبة برو تك','ProTech catalog','layers'),
@@ -169,8 +169,44 @@ def compact_about(en):
             f'<p>{desc}</p><a class="approved-about-link" href="{href}">{cta}</a></div>'
             f'<ul class="approved-about-list">{items}</ul></div></section>')
 
+def compact_trust(en):
+    pre='/en/' if en else '/'
+    title='Download with confidence' if en else 'حمّل من المصدر، وتحقّق قبل التثبيت'
+    summary=('A secure connection does not mean an installer is digitally signed.' if en
+             else 'اتصال الموقع آمن، لكن هذا لا يعني أن كل ملف تثبيت موقّع رقميًا.')
+    rows=(
+      [('Check the site','Use the official website and never enter a password to download.','shield','security/'),
+       ('Open the official download','Choose the release from GitHub or its original publisher.','download','programs/'),
+       ('Verify the file','Compare its SHA-256 checksum when available.','file','articles/verify-download-sha256/')] if en else
+      [('تأكّد من الموقع','استخدم النطاق الرسمي. لا تحتاج كلمة مرور لتنزيل البرامج.','shield','security/'),
+       ('افتح التنزيل الرسمي','اختر الإصدار من GitHub أو من موقع ناشره الأصلي.','download','programs/'),
+       ('تحقّق من الملف','قارن بصمة SHA-256 قبل التثبيت عند توفرها.','file','articles/verify-download-sha256/')]
+    )
+    section_id='trust' if en else 'security'
+    heading='trust-title' if en else 'security-title'
+    parts=''.join(f'<li><a href="{pre+href}"><span class="approved-about-icon">{svg_icon(icon)}</span><span><strong>{label}</strong><small>{detail}</small></span></a></li>' for label,detail,icon,href in rows)
+    return (f'<section id="{section_id}" class="approved-trust" aria-labelledby="{heading}"><div class="{"en-shell" if en else "shell"} approved-trust-inner">'
+            f'<div><p class="approved-about-label">{"Safety and transparency" if en else "الأمان والشفافية"}</p><h2 id="{heading}">{title}</h2><p>{summary}</p></div>'
+            f'<ul class="approved-trust-links">{parts}</ul></div></section>')
+
+def explore_next(en):
+    pre='/en/' if en else '/'
+    title='What would you like to explore next?' if en else 'وش تحب تستكشف بعد؟'
+    rows=(
+      [('Find a program','Browse ProTech by task.','layers','programs/'),
+       ('Catch up on technology','Open TOP 5 by topic.','news','top-5/'),
+       ('Learn something new','Explore free courses.','file','software/courses/')] if en else
+      [('اختر برنامجًا لمهمتك','تصفّح برامج برو تك حسب احتياجك.','layers','programs/'),
+       ('تابع أهم أخبار تخصصك','تصفّح مختارات TOP 5.','news','top-5/'),
+       ('تعلّم مهارة جديدة','استكشف الدورات المجانية.','file','software/courses/')]
+    )
+    links=''.join(f'<a href="{pre+href}"><span class="approved-about-icon">{svg_icon(icon)}</span><span><strong>{label}</strong><small>{detail}</small></span></a>' for label,detail,icon,href in rows)
+    return (f'<!-- APPROVED_NEXT_BEGIN --><nav class="{"en-shell" if en else "shell"} approved-next" aria-labelledby="approved-next-title">'
+            f'<h2 id="approved-next-title">{title}</h2><div>{links}</div></nav><!-- APPROVED_NEXT_END -->')
+
 def apply_home(path,en):
     t=path.read_text(encoding='utf8')
+    t=re.sub(r'<!-- APPROVED_NEXT_BEGIN -->.*?<!-- APPROVED_NEXT_END -->','',t,flags=re.S)
     t=re.sub(r'<!-- APPROVED_CATEGORIES_BEGIN -->.*?<!-- APPROVED_CATEGORIES_END -->','',t,flags=re.S)
     t=re.sub(r'<!-- V8_PORTAL_BEGIN -->.*?<!-- V8_PORTAL_END -->',lambda _:quick_panel(en),t,count=1,flags=re.S)
     if 'approved-quick-title' not in t:raise ValueError(f'Missing portal in {path}')
@@ -233,6 +269,8 @@ def apply_home(path,en):
     elif en:
         a,_=span(t,'section','#trust')
         t=t[:a]+compact_about(True)+t[a:]
+    a,b=span(t,'section','#trust' if en else '#security')
+    t=t[:a]+compact_trust(en)+explore_next(en)+t[b:]
     # FAQ ends the content in both languages. Keep original Arabic answers and SEO markers.
     if en and 'id="approved-english-faq"' not in t:
         faq='<section id="approved-english-faq" class="en-section approved-faq"><h2>Frequently asked questions</h2><details><summary>Where do I download the applications?</summary><p>Open the product page and choose its official download link. Preview builds are identified before you download.</p></details><details><summary>Can I use Windows and Android apps on the same device?</summary><p>Each program lists its supported systems. The Windows and Android libraries are separate.</p></details></section>'
@@ -256,7 +294,7 @@ def main():
     for en in (False,True):
         prefix=ROOT/'en' if en else ROOT
         p=prefix/'index.html'
-        home=with_css(clean_social(apply_home(p,en),en)).replace(ABOUT_CSS,"").replace("</head>",ABOUT_CSS+"</head>",1)
+        home=re.sub(r'<link rel="stylesheet" href="/assets/approved-about\.css\?v=[0-9]+">',"",with_css(clean_social(apply_home(p,en),en))).replace("</head>",ABOUT_CSS+"</head>",1)
         p.write_text(home,encoding='utf8',newline='\n')
         catalog=prefix/'programs'/'index.html'
         base=catalog.read_text(encoding='utf8')

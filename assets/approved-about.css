@@ -15,3 +15,20 @@
 .approved-about-list h3{margin:0 0 2px;font-size:.94rem;line-height:1.35}
 .approved-about-list p{margin:0;color:var(--ink-muted,#435d72);font-size:.85rem;line-height:1.45;overflow-wrap:anywhere}
 @media(max-width:680px){.approved-about-inner{grid-template-columns:1fr;gap:14px}.approved-about-summary p:not(.approved-about-label){margin-bottom:4px}}
+
+.approved-trust{scroll-margin-top:145px;padding-block:clamp(20px,3vw,36px);border-block:1px solid var(--surface-line,var(--v8-line,#d3e2e9));background:var(--v8-surface,#f2f7fa)}
+.approved-trust-inner h2{font-size:clamp(1.3rem,2.6vw,2.05rem);line-height:1.3;margin:0 0 5px}
+.approved-trust-inner>div:first-child>p:last-child{color:var(--ink-muted,#435d72);margin:0 0 13px}
+.approved-trust-links,.approved-next>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.approved-trust-links{list-style:none;margin:0;padding:0}
+.approved-trust-links a,.approved-next a{display:grid;grid-template-columns:34px minmax(0,1fr);gap:9px;align-items:center;height:100%;min-height:68px;padding:8px 10px;color:inherit;text-decoration:none;border:1px solid var(--surface-line,var(--v8-line,#d3e2e9));border-radius:10px;background:var(--surface,var(--v8-surface,#fbfdff))}
+.approved-trust-links a:hover,.approved-trust-links a:focus-visible,.approved-next a:hover,.approved-next a:focus-visible{border-color:var(--primary,#087e70);outline-offset:3px}
+.approved-trust-links strong,.approved-next strong{display:block;line-height:1.25;font-size:.94rem}
+.approved-trust-links small,.approved-next small{display:block;line-height:1.4;font-size:.84rem;margin-block-start:3px;color:var(--ink-muted,#435d72)}
+.approved-next{margin-block:18px 5px;padding:14px;border-radius:15px;background:#102c44;color:#f1fdff}
+.approved-next h2{font-size:clamp(1.17rem,2vw,1.5rem);margin:0 0 10px}
+.approved-next a{background:#173c53;border-color:#3b6773}
+.approved-next a:hover,.approved-next a:focus-visible{background:#1d4e61;border-color:#65e8d5}
+.approved-next .approved-about-icon{color:#91f4e4;background:#234e61}
+.approved-next small{color:#c8e1ee}
+@media(max-width:680px){.approved-trust-links,.approved-next>div{grid-template-columns:1fr}.approved-trust-links a,.approved-next a{min-height:59px}}
