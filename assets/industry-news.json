@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T19:41:10Z",
+  "generated_at": "2026-12-05T04:30:47Z",
   "topics": {
     "ai": {
       "title": "الذكاء الاصطناعي",
@@ -17,6 +17,18 @@
           "title_ar": "توسيع نطاق الوصول إلى الذكاء الاصطناعي للموظفين العموميين في كاليفورنيا",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Sierra completes 3 months of work in 2 days with Codex",
+          "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+          "source": "openai",
+          "source_name": "OpenAI · ChatGPT",
+          "published_at": "2026-12-04T00:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": null,
+          "translation_status": "unavailable"
         },
         {
           "title": "Introducing mid-conversation instructions in the Gemini API",
@@ -106,19 +118,6 @@
           "official": true,
           "topic": "ai",
           "title_ar": "تعيد بيلسبري التفكير في الوصول إلى معرفتها القانونية الجماعية",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "The demand for frontier intelligence",
-          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-          "source": "openai",
-          "source_name": "OpenAI · ChatGPT",
-          "published_at": "2026-12-02T20:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "الطلب على المعلومات الاستخباراتية الحدودية",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
@@ -484,6 +483,19 @@
       "title": "السيارات والتقنيات الحديثة",
       "articles": [
         {
+          "title": "Toyota Supports Southern California Flooding Relief Efforts",
+          "url": "https://pressroom.toyota.com/toyota-supports-southern-california-flooding-relief-efforts/",
+          "source": "toyota",
+          "source_name": "Toyota USA",
+          "published_at": "2026-12-04T19:58:35Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "تويوتا تدعم جهود الإغاثة من الفيضانات في جنوب كاليفورنيا",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
           "title": "Toyota West Virginia Hosts Girls in STEM Discovery Day for Local Students",
           "url": "https://pressroom.toyota.com/toyota-west-virginia-hosts-girls-in-stem-discovery-day-for-local-students/",
           "source": "toyota",
@@ -532,19 +544,6 @@
           "official": true,
           "topic": "cars",
           "title_ar": "توفر مؤسسة تويوتا للبحث والتطوير للطلاب الزائرين لمحة عن العالم الطبيعي",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Toyota Full-Line Pricing",
-          "url": "https://pressroom.toyota.com/toyota-full-line-pricing/",
-          "source": "toyota",
-          "source_name": "Toyota USA",
-          "published_at": "2026-12-02T12:00:18Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": "أسعار المجموعة الكاملة من تويوتا",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
