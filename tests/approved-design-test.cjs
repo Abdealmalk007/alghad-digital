@@ -13,6 +13,10 @@ for(const prefix of ["","en/"]){
  assert.ok(!/>(?:[^<]*@gmail\.com)[^<]*</.test(contact));
  const wa=contact.match(/href="(https:\/\/wa.me\/[^"]+)"/)[1];
  assert.match(new URL(wa).searchParams.get('text'),prefix?/contact you about/:/أرغب بالتواصل معكم بخصوص/);
+ const about=home.match(/<section id="about" class="approved-about.*?<\/section>/s)?.[0];
+ assert.ok(about&&about.includes(`href="/${prefix}programs/"`));
+ assert.equal((about.match(/<li>/g)||[]).length,4);
+ assert.ok(home.includes('/assets/approved-about.css?v=1'));
  const faq=home.indexOf(prefix?'id="approved-english-faq"':'id="faq"'),end=home.indexOf('</main>');
  assert.ok(faq>home.indexOf('id="contact"')&&faq<end);
  for(const route of ["news/","top-5/"]){

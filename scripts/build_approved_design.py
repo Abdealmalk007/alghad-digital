@@ -12,6 +12,7 @@ from build_v8 import ITEMS, MORE, svg_icon, tiles as category_tiles
 
 ROOT=Path(__file__).resolve().parents[1]
 CSS='<link rel="stylesheet" href="/assets/approved-design.css?v=1">'
+ABOUT_CSS='<link rel="stylesheet" href="/assets/approved-about.css?v=1">'
 EMAIL='protech.2025.2026@gmail.com'
 BILINGUAL={
 'programs/':('برامجنا','Our software','مكتبة برو تك','ProTech catalog','layers'),
@@ -144,6 +145,30 @@ def english_home_news(text):
         lo,hi=grids[0]; body=body[:lo]+news_cards(articles,limit=4)+body[hi:]
     return text[:a]+body+text[b:]
 
+def compact_about(en):
+    if en:
+        intro='Practical software for real work'
+        desc='Alghad Digital brings together ProTech tools for productivity, business and design.'
+        cta='Browse our software'; href='/en/programs/'
+        rows=[('Practical solutions','Tools for everyday tasks.','layers'),
+              ('Continuous improvement','Updates follow testing.','spark'),
+              ('Windows and Android','Check the platform on each product page.','monitor'),
+              ('Clear release status','See what is available and what is still in preview.','shield')]
+    else:
+        intro='التقنية ليست مجرد كود.<br><em>إنها حل لمشكلة حقيقية.</em>'
+        desc='الغد الرقمي يجمع برامج برو تك للإنتاجية وإدارة الأعمال والتصميم.'
+        cta='شاهد مجموعة البرامج'; href='/programs/'
+        rows=[('حلول عملية','أدوات لمهام العمل اليومية.','layers'),
+              ('تطوير متواصل','تحسينات تُنشر بعد الاختبار.','spark'),
+              ('ويندوز وأندرويد','النظام المدعوم موضّح بجانب كل برنامج.','monitor'),
+              ('شفافية الإصدار','تعرف من البداية إن كانت النسخة متاحة أو تجريبية.','shield')]
+    items=''.join(f'<li><span class="approved-about-icon">{svg_icon(icon)}</span><div><h3>{title}</h3><p>{detail}</p></div></li>' for title,detail,icon in rows)
+    return (f'<section id="about" class="approved-about {"en-section" if en else "section"}" aria-labelledby="about-title">'
+            f'<div class="{"en-shell" if en else "shell"} approved-about-inner"><div class="approved-about-summary">'
+            f'<p class="approved-about-label">{"About Alghad Digital" if en else "عن الغد الرقمي"}</p><h2 id="about-title">{intro}</h2>'
+            f'<p>{desc}</p><a class="approved-about-link" href="{href}">{cta}</a></div>'
+            f'<ul class="approved-about-list">{items}</ul></div></section>')
+
 def apply_home(path,en):
     t=path.read_text(encoding='utf8')
     t=re.sub(r'<!-- APPROVED_CATEGORIES_BEGIN -->.*?<!-- APPROVED_CATEGORIES_END -->','',t,flags=re.S)
@@ -201,6 +226,13 @@ def apply_home(path,en):
           f'<a class="approved-mail" href="mailto:{EMAIL}">{svg_icon("mail")}{mail}</a>'
           f'<a class="approved-wa" href="{BASE}?text={quote(raw,safe="")}" target="_blank" rel="noopener noreferrer">{SVG}{wa}</a></div></section>')
     t=t[:a]+body+t[b:]
+    target=FragmentSpans(t,('section','#about')).spans
+    if target:
+        a,b=span(t,'section','#about')
+        t=t[:a]+compact_about(en)+t[b:]
+    elif en:
+        a,_=span(t,'section','#trust')
+        t=t[:a]+compact_about(True)+t[a:]
     # FAQ ends the content in both languages. Keep original Arabic answers and SEO markers.
     if en and 'id="approved-english-faq"' not in t:
         faq='<section id="approved-english-faq" class="en-section approved-faq"><h2>Frequently asked questions</h2><details><summary>Where do I download the applications?</summary><p>Open the product page and choose its official download link. Preview builds are identified before you download.</p></details><details><summary>Can I use Windows and Android apps on the same device?</summary><p>Each program lists its supported systems. The Windows and Android libraries are separate.</p></details></section>'
@@ -224,7 +256,8 @@ def main():
     for en in (False,True):
         prefix=ROOT/'en' if en else ROOT
         p=prefix/'index.html'
-        p.write_text(with_css(clean_social(apply_home(p,en),en)),encoding='utf8',newline='\n')
+        home=with_css(clean_social(apply_home(p,en),en)).replace(ABOUT_CSS,"").replace("</head>",ABOUT_CSS+"</head>",1)
+        p.write_text(home,encoding='utf8',newline='\n')
         catalog=prefix/'programs'/'index.html'
         base=catalog.read_text(encoding='utf8')
         if en:base=include_masareef(base,'en-grid')
