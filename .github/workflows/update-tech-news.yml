@@ -220,7 +220,14 @@ jobs:
           git add -- assets/news.json assets/news-data.js assets/top5-news.json assets/top5-translation-cache.json
           git add -- assets/industry-news.json assets/industry-news-data.js assets/translation-cache.json
           git add -- assets/site-search-index.js index.html news/index.html top-5/index.html ai-news/index.html tech-companies/index.html cars/index.html
-          git add -- en/news/index.html en/top-5/index.html en/ai-news/index.html en/tech-companies/index.html en/cars/index.html
+          # The news-only generator also refreshes the English homepage digest.
+          git add -- en/index.html en/news/index.html en/top-5/index.html en/ai-news/index.html en/tech-companies/index.html en/cars/index.html
+          # Fail closed if a later generator starts writing outside this allowlist.
+          if ! git diff --quiet; then
+            echo "::error::News refresh changed tracked files outside the publishing allowlist."
+            git diff --name-only
+            exit 1
+          fi
           if ! git diff --cached --quiet; then
             git commit -m "content: refresh Arabic and English technology news"
             git pull --rebase origin main

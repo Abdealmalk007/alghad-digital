@@ -23,6 +23,14 @@ const steps=[
 ];
 for(const x of steps)assert.ok(workflow.includes(x),"Missing workflow step "+x);
 for(let i=1;i<steps.length;i++)assert.ok(workflow.indexOf(steps[i])>workflow.indexOf(steps[i-1]),"Incorrect workflow order "+steps[i]);
+const publish=workflow.split("- name: Commit only news data and page fragments")[1]
+  .split("- name: Request production Pages rebuild")[0];
+const allowed=new Set([...publish.matchAll(/^\s+git add -- (.+)$/gm)]
+  .flatMap(match=>match[1].split(/\s+/)));
+for(const home of ["index.html","en/index.html"]){
+  assert.ok(allowed.has(home),"Publishing allowlist omitted "+home);
+}
+assert.ok(publish.includes("git diff --quiet"),"Report unstaged tracked output before rebase");
 const general=JSON.parse(read("assets/news.json"));
 const industry=JSON.parse(read("assets/industry-news.json"));
 assert.ok(general.articles.length>=5);
