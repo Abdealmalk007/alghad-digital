@@ -1,7 +1,154 @@
 {
   "version": 1,
-  "generated_at": "2026-12-06T14:22:40Z",
+  "generated_at": "2026-12-06T16:37:31Z",
   "articles": [
+    {
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-06T16:32:36Z",
+      "category": "أخبار التقنية",
+      "title_ar": "يقول الرئيس التنفيذي لشركة بانغرام إنه يجب علينا \"عدم التظاهر\" بأن كاشف الذكاء الاصطناعي الخاص بها \"معصوم من الخطأ\"",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Watch China's Tianwen-2 space probe pluck a sample from the surface of an asteroid",
+      "url": "https://www.engadget.com/2337303/watch-chinas-tianwen-2-space-probe-pluck-a-sample-from-the-surface-of-an-asteroid/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-06T16:20:16Z",
+      "category": "أخبار التقنية",
+      "title_ar": "شاهدوا المسبار الفضائي الصيني تيان ون-2 وهو يأخذ عينة من سطح كويكب",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "What your old Android phone is actually worth (and where to sell it)",
+      "url": "https://www.engadget.com/2333701/android-phone-how-much-its-worth-where-to-sell/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-06T16:15:00Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "ما هي القيمة الفعلية لهاتفك القديم الذي يعمل بنظام التشغيل أندرويد (وأين يمكنك بيعه)",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "قمة جيتكس 2026 تجمع قادة التكنولوجيا لبحث مستقبل الذكاء الاصطناعي",
+      "url": "https://arabhardware.net/news/gitex-summit-global-technology",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-06T16:03:34Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "قمة جيتكس 2026 تجمع قادة التكنولوجيا لبحث مستقبل الذكاء الاصطناعي",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+      "url": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-06T16:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "هل انتهيت من الانشغال بـ Spotify Wrapped؟ تعرّف على المقلدين",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "You can keep your private pictures hidden with Google Photos' Locked Folder",
+      "url": "https://www.engadget.com/2333688/hide-private-pictures-with-google-photos-locked-folder/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-06T16:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "يمكنك إبقاء صورك الخاصة مخفية باستخدام المجلد المقفل في Google Photos",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Think your Mac has been hacked? Take these steps immediately",
+      "url": "https://www.engadget.com/2333660/think-mac-hacked-take-these-steps-immediately/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-06T15:45:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "هل تعتقد أن جهاز Mac الخاص بك قد تعرض للاختراق؟ اتخذ هذه الخطوات على الفور",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "YouTube تحرم الأغاني المُنتجة بالكامل بالذكاء الاصطناعي من عائدات الاشتراكات",
+      "url": "https://3arrafni.com/tech-news/youtube-ai-music-subscription-payouts",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-06T15:31:49Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "YouTube تحرم الأغاني المُنتجة بالكامل بالذكاء الاصطناعي من عائدات الاشتراكات",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "How to use one-handed mode on your smartphone",
+      "url": "https://www.engadget.com/2333653/how-to-use-one-handed-mode-smartphone/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-06T15:30:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "كيفية استخدام وضع الاستخدام بيد واحدة على هاتفك الذكي",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "هاتف itel Nano Pro ينطلق بحجم بطاقة مع إطار معدني واتصال بلوتوث",
+      "url": "https://arabhardware.net/news/itel-nano-pro-phone-launch",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-06T15:20:55Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "هاتف itel Nano Pro ينطلق بحجم بطاقة مع إطار معدني واتصال بلوتوث",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "مدير الاستخبارات المركزية الأمريكية يطلع الكونغرس على مخاوف بشأن إنفيديا",
+      "url": "https://aitnews.com/2026/12/06/%d9%85%d8%af%d9%8a%d8%b1-%d8%a7%d9%84%d8%a7%d8%b3%d8%aa%d8%ae%d8%a8%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%b1%d9%83%d8%b2%d9%8a%d8%a9-%d8%a5%d9%86%d9%81%d9%8a%d8%af%d9%8a%d8%a7/",
+      "source": "aitnews",
+      "source_name": "البوابة التقنية",
+      "published_at": "2026-12-06T15:12:12Z",
+      "category": "أخبار التقنية",
+      "title_ar": "مدير الاستخبارات المركزية الأمريكية يطلع الكونغرس على مخاوف بشأن إنفيديا",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "TCL تطلق شاشة Thunderbird 32U8B بتقنية QD-Mini LED ووحدة NPU لتحسين دقة 1080p",
+      "url": "https://www.tech-wd.com/wd/2026/12/06/tcl-%d8%aa%d8%b7%d9%84%d9%82-%d8%b4%d8%a7%d8%b4%d8%a9-thunderbird-32u8b-%d8%a8%d8%aa%d9%82%d9%86%d9%8a%d8%a9-qd-mini-led-%d9%88%d9%88%d8%ad%d8%af%d8%a9-npu-%d9%84%d8%aa%d8%ad%d8%b3%d9%8a%d9%86-%d8%af/",
+      "source": "techwd",
+      "source_name": "عالم التقنية",
+      "published_at": "2026-12-06T14:56:29Z",
+      "category": "أخبار التقنية",
+      "title_ar": "TCL تطلق شاشة Thunderbird 32U8B بتقنية QD-Mini LED ووحدة NPU لتحسين دقة 1080p",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "جوجل تطلق النسخة التجريبية الأولى من نظام Android 18 لأجهزة Pixel",
+      "url": "https://arabhardware.net/news/google-release-android-18-beta",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-06T14:45:52Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "جوجل تطلق النسخة التجريبية الأولى من نظام Android 18 لأجهزة Pixel",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "خلل Hyper-Threading في معالجات Intel Core: الطرز المتأثرة وهل يستدعي القلق",
+      "url": "https://3arrafni.com/tech-news/intel-hyper-threading-bug-affected-core-cpus",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-06T14:36:49Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "خلل Hyper-Threading في معالجات Intel Core: الطرز المتأثرة وهل يستدعي القلق",
+      "translation_status": "original_ar"
+    },
     {
       "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
       "url": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
@@ -14,15 +161,14 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "Four reasons why you might want to rethink building your own server",
-      "url": "https://www.engadget.com/2333508/disadvantages-of-building-own-home-server/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-06T14:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "أربعة أسباب قد تدفعك إلى إعادة التفكير في إنشاء خادمك الخاص",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
+      "title": "Gemini 4 Live يصل بصوت أسرع وترجمة فورية لأكثر من 70 لغة",
+      "url": "https://arabhardware.net/news/gemini-4-live-translate-launch",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-06T13:56:35Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "Gemini 4 Live يصل بصوت أسرع وترجمة فورية لأكثر من 70 لغة",
+      "translation_status": "original_ar"
     },
     {
       "title": "إطلاق سلسلة Vivo S70 في الصين يوم 14 ديسمبر بكاميرا مقربة 64MP",
@@ -35,37 +181,24 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "How to stop Outlook from syncing your personal data to Microsoft Cloud",
-      "url": "https://www.engadget.com/2333475/stop-outlook-from-syncing-to-microsoft-cloud/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-06T13:45:00Z",
+      "title": "Grok Bot يدعم Apple Health ويضيف ميزة الاتصال من رقمك",
+      "url": "https://3arrafni.com/tech-news/grok-bot-apple-health-calling-feature",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-06T13:41:49Z",
       "category": "أخبار التقنية",
-      "title_ar": "كيفية منع Outlook من مزامنة بياناتك الشخصية مع Microsoft Cloud",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
+      "title_ar": "Grok Bot يدعم Apple Health ويضيف ميزة الاتصال من رقمك",
+      "translation_status": "original_ar"
     },
     {
-      "title": "How to cast any device to your Google TV",
-      "url": "https://www.engadget.com/2333320/how-to-cast-devices-google-tv/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-06T13:30:00Z",
+      "title": "إليك أبرز ألعاب شهر ديسمبر 2026| وداعية سنة ألعاب أيقونية",
+      "url": "https://arabhardware.net/articles/december%202026%20game%20list",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-06T13:40:42Z",
       "category": "أخبار التقنية",
-      "title_ar": "كيفية بث أي جهاز إلى تلفزيون Google TV الخاص بك",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "11 iOS features that will help you get the most out of your iPhone",
-      "url": "https://www.engadget.com/2330836/ios-features-get-most-out-of-iphone/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-06T13:15:00Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "11 ميزة من نظام التشغيل iOS ستساعدك على تحقيق أقصى استفادة من جهازك الآيفون",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
+      "title_ar": "إليك أبرز ألعاب شهر ديسمبر 2026| وداعية سنة ألعاب أيقونية",
+      "translation_status": "original_ar"
     },
     {
       "title": "النسخة التجريبية الأولى من Android 18 تضيف شاشة مستقلة لإعدادات Private DNS",
@@ -119,6 +252,16 @@
       "translation_status": "original_ar"
     },
     {
+      "title": "شركتان رائدتان للرقائق في آسيا تسعيان لتقليل الاعتماد على إنفيديا",
+      "url": "https://www.aljazeera.net/ebusiness/2026/12/6/%d8%b4%d8%b1%d9%83%d8%aa%d8%a7%d9%86-%d8%b1%d8%a7%d8%a6%d8%af%d8%aa%d8%a7%d9%86-%d9%84%d9%84%d8%b1%d9%82%d8%a7%d8%a6%d9%82-%d9%81%d9%8a-%d8%a2%d8%b3%d9%8a%d8%a7-%d8%aa%d8%b3%d8%b9%d9%8a%d8%a7%d9%86?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-06T12:38:41Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "شركتان رائدتان للرقائق في آسيا تسعيان لتقليل الاعتماد على إنفيديا",
+      "translation_status": "original_ar"
+    },
+    {
       "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
       "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
       "source": "arstechnica",
@@ -151,26 +294,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "جوجل تطرح Gemini 4 Neon في وضع AI Mode في محرك البحث",
-      "url": "https://www.tech-wd.com/wd/2026/12/06/%d8%ac%d9%88%d8%ac%d9%84-%d8%aa%d8%b7%d8%b1%d8%ad-gemini-4-neon-%d9%81%d9%8a-%d9%88%d8%b6%d8%b9-ai-mode-%d9%81%d9%8a-%d9%85%d8%ad%d8%b1%d9%83-%d8%a7%d9%84%d8%a8%d8%ad%d8%ab/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-06T11:40:16Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "جوجل تطرح Gemini 4 Neon في وضع AI Mode في محرك البحث",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "تحديثات تعريفات Windows 11 قد تنتظر شهراً قبل التثبيت",
-      "url": "https://3arrafni.com/tech-news/windows-11-driver-updates-monthly-restart",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-06T10:56:49Z",
-      "category": "البرامج والإنترنت",
-      "title_ar": "تحديثات تعريفات Windows 11 قد تنتظر شهراً قبل التثبيت",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "سلاح الجو الأمريكي يستعد لتوظيف روبوتات بشرية في صيانة الطائرات",
       "url": "https://techvoicearabia.com/us-air-force-humanoid-robot-asset-maintenance/",
       "source": "techvoice",
@@ -191,26 +314,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "شاهد.. روبوت صيني مقاتل يزحف ويزرع عبوة متفجرة ويقود كلابا روبوتية",
-      "url": "https://www.aljazeera.net/tech/2026/12/6/%d8%b4%d8%a7%d9%87%d8%af-%d8%b1%d9%88%d8%a8%d9%88%d8%aa-%d8%b5%d9%8a%d9%86%d9%8a-%d9%85%d9%82%d8%a7%d8%aa%d9%84-%d9%8a%d8%b2%d8%ad%d9%81-%d9%88%d9%8a%d8%b2%d8%b1%d8%b9-%d8%b9%d8%a8%d9%88%d8%a9?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-06T10:12:24Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "شاهد.. روبوت صيني مقاتل يزحف ويزرع عبوة متفجرة ويقود كلابا روبوتية",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "برمجيات خبيثة عبر YouTube تستهدف لاعبي Roblox وتسرق كلمات المرور",
-      "url": "https://3arrafni.com/tech-news/roblox-youtube-malware-password-theft",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-06T10:01:49Z",
-      "category": "البرامج والإنترنت",
-      "title_ar": "برمجيات خبيثة عبر YouTube تستهدف لاعبي Roblox وتسرق كلمات المرور",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "شريحة دماغية تخفف الاكتئاب لدى 6 مرضى في الصين.. كيف تعمل؟",
       "url": "https://techvoicearabia.com/china-brain-implant-depression-deepaxtiv/",
       "source": "techvoice",
@@ -219,108 +322,6 @@
       "category": "أخبار التقنية",
       "title_ar": "شريحة دماغية تخفف الاكتئاب لدى 6 مرضى في الصين.. كيف تعمل؟",
       "translation_status": "original_ar"
-    },
-    {
-      "title": "الحرب السيبرانية.. من اختراق الأنظمة إلى شل البنى التحتية",
-      "url": "https://www.aljazeera.net/encyclopedia/2026/12/6/%d8%a7%d9%84%d8%ad%d8%b1%d8%a8-%d8%a7%d9%84%d8%b3%d9%8a%d8%a8%d8%b1%d8%a7%d9%86%d9%8a%d8%a9-%d9%85%d9%86-%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%a7%d9%84%d8%a3%d9%86%d8%b8%d9%85%d8%a9?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-06T09:21:16Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "الحرب السيبرانية.. من اختراق الأنظمة إلى شل البنى التحتية",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "أسرع طائرة مدنية منذ كونكورد.. بومباردييه تحطم رقمين قياسيين",
-      "url": "https://techvoicearabia.com/bombardier-global-8000-fastest-private-jet/",
-      "source": "techvoice",
-      "source_name": "تيك فويس عربية",
-      "published_at": "2026-12-06T09:17:25Z",
-      "category": "أخبار التقنية",
-      "title_ar": "أسرع طائرة مدنية منذ كونكورد.. بومباردييه تحطم رقمين قياسيين",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "إعادة تصميم تطبيق ChatGPT: أبرز التغييرات وطريقة تفعيلها",
-      "url": "https://3arrafni.com/tech-news/chatgpt-app-redesign-new-design",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-06T09:06:49Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "إعادة تصميم تطبيق ChatGPT: أبرز التغييرات وطريقة تفعيلها",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "ترند الفواكه بالذكاء الاصطناعي: لماذا نتابع مسلسلات أبطالها من الفراولة والموز؟",
-      "url": "https://www.bbc.com/arabic/articles/cqkg53w1yjw1o?at_medium=RSS&at_campaign=rss",
-      "source": "bbc",
-      "source_name": "BBC عربي",
-      "published_at": "2026-12-06T08:14:07Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "ترند الفواكه بالذكاء الاصطناعي: لماذا نتابع مسلسلات أبطالها من الفراولة والموز؟",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "رئيسة الاستخبارات البريطانية تدعو لاختبار نماذج الذكاء الاصطناعي قبل طرحها",
-      "url": "https://aitnews.com/2026/12/06/%d8%b1%d8%a6%d9%8a%d8%b3%d8%a9-%d8%a7%d9%84%d8%a7%d8%b3%d8%aa%d8%ae%d8%a8%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%a8%d8%b1%d9%8a%d8%b7%d8%a7%d9%86%d9%8a%d8%a9/",
-      "source": "aitnews",
-      "source_name": "البوابة التقنية",
-      "published_at": "2026-12-06T01:46:48Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "رئيسة الاستخبارات البريطانية تدعو لاختبار نماذج الذكاء الاصطناعي قبل طرحها",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "OpenAI وأنثروبيك تؤكدان اكتشاف نقاط ضعف في تشفير الإنترنت دون خطر فوري",
-      "url": "https://aitnews.com/2026/12/06/%d9%86%d9%82%d8%a7%d8%b7-%d8%b6%d8%b9%d9%81-%d8%aa%d8%b4%d9%81%d9%8a%d8%b1-%d8%a7%d9%84%d8%a5%d9%86%d8%aa%d8%b1%d9%86%d8%aa/",
-      "source": "aitnews",
-      "source_name": "البوابة التقنية",
-      "published_at": "2026-12-06T01:40:05Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "OpenAI وأنثروبيك تؤكدان اكتشاف نقاط ضعف في تشفير الإنترنت دون خطر فوري",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "يوتيوب تستبعد الأغاني المولّدة كليًا بالذكاء الاصطناعي من عائدات الاشتراكات",
-      "url": "https://aitnews.com/2026/12/06/%d8%a3%d8%ba%d8%a7%d9%86%d9%8a-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%81%d9%8a-%d9%8a%d9%88%d8%aa%d9%8a%d9%88%d8%a8/",
-      "source": "aitnews",
-      "source_name": "البوابة التقنية",
-      "published_at": "2026-12-06T01:36:46Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "يوتيوب تستبعد الأغاني المولّدة كليًا بالذكاء الاصطناعي من عائدات الاشتراكات",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "وزارة الطاقة الأمريكية تلغي التصريح الأمني لجنسن هوانغ ولا خطط لإعادته",
-      "url": "https://aitnews.com/2026/12/06/%d8%a5%d9%84%d8%ba%d8%a7%d8%a1-%d8%a7%d9%84%d8%aa%d8%b5%d8%b1%d9%8a%d8%ad-%d8%a7%d9%84%d8%a3%d9%85%d9%86%d9%8a-%d9%84%d8%ac%d9%86%d8%b3%d9%86-%d9%87%d9%88%d8%a7%d9%86%d8%ba/",
-      "source": "aitnews",
-      "source_name": "البوابة التقنية",
-      "published_at": "2026-12-06T01:31:07Z",
-      "category": "أخبار التقنية",
-      "title_ar": "وزارة الطاقة الأمريكية تلغي التصريح الأمني لجنسن هوانغ ولا خطط لإعادته",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "5 Android phones that outlast the iPhone 18 Pro on battery life",
-      "url": "https://www.engadget.com/2332127/androids-with-better-battery-life-than-iphone-18-pro/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-06T00:30:00Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "5 هواتف أندرويد تفوق عمر بطارية آيفون 18 برو",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-05T22:46:47Z",
-      "category": "أخبار التقنية",
-      "title_ar": "يواجه مركز فني في بروكلين رد فعل عنيفًا بعد استضافته لحفلة عطلة بالانتير",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
     },
     {
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
@@ -407,7 +408,7 @@
       "id": "technologyarabia",
       "name": "مجلة التقنية العربية",
       "url": "https://technologyarabia.com/",
-      "active": false
+      "active": true
     },
     {
       "id": "arrafni",
