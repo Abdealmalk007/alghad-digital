@@ -1,5 +1,26 @@
 """Apply the user's single program-directory presentation without losing legacy data."""
 import re
+from html import escape
+from pathlib import Path
+
+
+def annotate_platforms(source):
+    """Use catalog facts, never infer platforms from translated card copy."""
+    from build_seo import read_javascript_data
+    platforms = {p['id']: ' '.join(x.lower() for x in p.get('platforms', []))
+                 for p in read_javascript_data('assets/products.js', 'AL_GHAD_PRODUCTS')}
+
+    def annotate(match):
+        card = match[0]
+        ident = re.search(r'data-product="([a-z0-9-]+)"', card)
+        if not ident:
+            ident = re.search(r'<h2><a href="([a-z0-9-]+)/"', card)
+        if not ident or ident[1] not in platforms:
+            raise ValueError('Program card has no matching catalog platform data')
+        card = re.sub(r' data-platforms="[^"]*"', '', card)
+        return card.replace('<article ', '<article data-platforms="' + escape(platforms[ident[1]], quote=True) + '" ', 1)
+
+    return re.sub(r'<article\b[^>]*class="(?:directory-card|en-product-card)"[^>]*>.*?</article>', annotate, source, flags=re.DOTALL)
 
 
 def apply(source, route):
@@ -12,6 +33,9 @@ def apply(source, route):
     source = re.sub(r' data-ui-page="[^"]*"', '', source)
     page = 'home' if home else 'programs' if directory else 'brand' if brand else 'content'
     source = source.replace('<body', '<body data-ui-page="' + page + '"', 1)
+    if home or directory:
+        source = re.sub(r'<link rel="stylesheet" href="/assets/home-programs.css\?v=\d+">', '', source)
+        source = source.replace('</head>', '<link rel="stylesheet" href="/assets/home-programs.css?v=1"></head>', 1)
     if home:
         # Existing generators retain their source markers; the shared style removes
         # repeated program panels from presentation and keyboard navigation.
@@ -24,14 +48,29 @@ def apply(source, route):
         if marker not in source:
             raise ValueError('Missing homepage program insertion point')
         source = source.replace(marker, '<!-- UI_REFINEMENT_BEGIN -->' + block + '<!-- UI_REFINEMENT_END -->' + marker, 1)
-        source = re.sub(r'href="(?:/en/|/)?#(?:products|programs|downloads|featured)"', f'href="{prefix}/programs/"', source)
     if directory:
         grid = '<div class="en-grid">' if en else '<div class="directory-grid">'
         if grid not in source:
             raise ValueError('Missing program directory grid')
         toolbar = f'''<div class="ui-program-toolbar" hidden><label for="program-query">{'Search our programs' if en else 'ابحث في برامجنا'}</label><div class="ui-program-search"><input id="program-query" type="search" placeholder="{'Name or task…' if en else 'اسم البرنامج أو المهمة…'}"><button id="program-reset" type="button">{'Clear' if en else 'مسح'}</button></div><label class="ui-program-availability"><input id="program-downloadable" type="checkbox">{'Available downloads only' if en else 'البرامج المتاحة للتنزيل فقط'}</label><p id="program-results" role="status" aria-live="polite"></p><p id="program-empty" hidden>{'No matches. Try another word or clear the filters.' if en else 'لا توجد نتائج. جرّب كلمة أخرى أو امسح المرشحات.'}</p></div><script defer src="/assets/program-directory.js?v=1"></script>'''
+        platform_filter = (f'<div class="ui-program-platform"><label for="program-platform">'
+                           f'{"Platform" if en else "النظام"}</label><select id="program-platform">'
+                           f'<option value="all">{"All platforms" if en else "كل الأنظمة"}</option>'
+                           f'<option value="windows">{"Windows" if en else "ويندوز"}</option>'
+                           f'<option value="android">{"Android" if en else "أندرويد"}</option></select></div>')
+        toolbar = toolbar.replace('<label class="ui-program-availability">', platform_filter + '<label class="ui-program-availability">')
+        toolbar = toolbar.replace('program-directory.js?v=1', 'program-directory.js?v=2')
         source = source.replace(grid, '<!-- UI_REFINEMENT_BEGIN -->' + toolbar + '<!-- UI_REFINEMENT_END -->' + grid, 1)
+        source = annotate_platforms(source)
     if brand:
         label = 'Browse all our software' if en else 'تصفح جميع برامجنا'
         source = source.replace('</main>', f'<!-- UI_REFINEMENT_BEGIN --><p class="ui-brand-directory"><a href="{prefix}/programs/">{label} ↗</a></p><!-- UI_REFINEMENT_END --></main>', 1)
     return source
+
+
+if __name__ == '__main__':
+    root = Path(__file__).resolve().parents[1]
+    for route in ('/', '/en/', '/programs/', '/en/programs/'):
+        path = root / route.strip('/') / 'index.html'
+        path.write_text(apply(path.read_text(encoding='utf8'), route), encoding='utf8', newline='\n')
+    print('HOME_PROGRAMS_UI_APPLIED pages=4')

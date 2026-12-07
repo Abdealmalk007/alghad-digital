@@ -10,7 +10,7 @@ allowed={'index.html','en/index.html','news/index.html','en/news/index.html',
  'tech-companies/index.html','en/tech-companies/index.html','cars/index.html','en/cars/index.html'}
 
 def hashes(path):
- return {str(p.relative_to(path)):hashlib.sha256(p.read_bytes()).digest()
+ return {p.relative_to(path).as_posix():hashlib.sha256(p.read_bytes()).digest()
          for p in path.rglob('*') if p.is_file() and '__pycache__' not in p.parts}
 
 with TemporaryDirectory() as target:

@@ -1,0 +1,166 @@
+/* Home and ProTech directory only. Keep the existing brand and section order. */
+html[data-v7-theme] body:is([data-ui-page="home"], [data-ui-page="programs"]) {
+  font-size: 17px;
+  line-height: 1.7;
+}
+html[data-v7-theme] body:is([data-ui-page="home"], [data-ui-page="programs"]) :is(.content, .en-main) {
+  padding-block: 16px 32px;
+}
+html[data-v7-theme] body[data-ui-page="home"] :is(.section, .en-section) {
+  padding-block: 28px;
+}
+html[data-v7-theme] body[data-ui-page="home"] #home.hero { padding-block: 12px; }
+html[data-v7-theme] body[data-ui-page="home"] #home .hero-layout { padding-block: 8px; }
+html[data-v7-theme] body[data-ui-page="home"] .en-hero { padding: 24px; }
+html[data-v7-theme] body[data-ui-page="home"] :is(.hero-description, .en-hero-copy > p) {
+  line-height: 1.7;
+  margin-block: 12px;
+}
+/* Retain these navigation links in their existing position, on a compact row. */
+html[data-v7-theme] body[data-ui-page="home"] .hub-legacy-nav {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  gap: 8px;
+  margin-block: 0 12px;
+  padding-block: 4px;
+}
+html[data-v7-theme] body[data-ui-page="home"] .hub-legacy-nav a {
+  flex: none;
+  min-height: 44px;
+  padding: 6px 12px;
+}
+html[data-v7-theme] body[data-ui-page="home"] .approved-categories { padding-block: 12px; }
+html[data-v7-theme] body[data-ui-page="home"] .approved-categories .v8-tiles {
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 8px;
+}
+html[data-v7-theme] body[data-ui-page="home"] .approved-categories .v8-tile {
+  min-height: 88px;
+  padding: 12px;
+}
+html[data-v7-theme] body[data-ui-page="programs"] :is(h1, .en-main > h1) {
+  font-size: clamp(26px, 2.6vw, 36px);
+  line-height: 1.45;
+  margin-block: 8px 12px;
+}
+html[data-v7-theme] body[data-ui-page="programs"] :is(.hero-desc, .en-lead) {
+  margin-block: 12px;
+  line-height: 1.7;
+}
+html[data-v7-theme] .ui-program-toolbar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 8px 16px;
+  padding: 16px;
+  margin-block: 16px;
+}
+html[data-v7-theme] .ui-program-toolbar[hidden] { display: none; }
+.ui-program-toolbar > label:first-child, .ui-program-search { grid-column: 1 / -1; }
+html[data-v7-theme] .ui-program-search { margin: 0; }
+.ui-program-platform { display: flex; align-items: center; gap: 12px; }
+.ui-program-platform select {
+  min-height: 44px;
+  padding: 6px 12px;
+  border: 1px solid var(--surface-line);
+  border-radius: 8px;
+  color: var(--ink);
+  background: var(--surface);
+}
+html[data-v7-theme] .ui-program-availability { margin: 0; align-self: center; }
+html[data-v7-theme] #program-results { margin: 0; }
+#program-empty { grid-column: 1 / -1; }
+html[data-v7-theme] body:is([data-ui-page="home"], [data-ui-page="programs"]) :is(.directory-grid, .en-grid, #catalog, #en-catalog) {
+  gap: 16px;
+  align-items: stretch;
+}
+html[data-v7-theme] body:is([data-ui-page="home"], [data-ui-page="programs"]) :is(.directory-card, .en-product-card, .pre-product-card) {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 16px;
+  gap: 8px;
+}
+html[data-v7-theme] body[data-ui-page="programs"] :is(.directory-card, .en-product-card)[hidden] { display: none; }
+html[data-v7-theme] body:is([data-ui-page="home"], [data-ui-page="programs"]) :is(.directory-program-art, .en-product-image, .pre-product-cover) {
+  margin: 0;
+  height: 160px;
+  min-height: 0;
+  flex: none;
+  overflow: hidden;
+  border-radius: 10px;
+}
+html[data-v7-theme] body:is([data-ui-page="home"], [data-ui-page="programs"]) :is(.directory-program-art, .en-product-image, .pre-product-cover) img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+html[data-v7-theme] body[data-ui-page="home"] .pre-product-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 0;
+  gap: 8px;
+}
+html[data-v7-theme] body:is([data-ui-page="home"], [data-ui-page="programs"]) :is(.directory-card, .en-product-card, .pre-product-card) :is(h2, h3) {
+  font-size: 21px;
+  line-height: 1.45;
+  margin: 4px 0;
+}
+html[data-v7-theme] body:is([data-ui-page="home"], [data-ui-page="programs"]) :is(.directory-card, .en-product-card, .pre-product-card) p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--ink-muted);
+  margin: 4px 0 12px;
+  min-height: 0;
+}
+/* Keep release notes above the action row; every download ends at the card foot. */
+html[data-v7-theme] body:is([data-ui-page="home"], [data-ui-page="programs"]) :is(.directory-actions, .en-product-actions, .pre-product-actions) {
+  order: 10;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 8px;
+  margin-block-start: auto;
+  padding-block-start: 12px;
+}
+html[data-v7-theme] body:is([data-ui-page="home"], [data-ui-page="programs"]) :is(.directory-actions, .en-product-actions, .pre-product-actions) > * {
+  min-height: 44px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+html[data-v7-theme] body:is([data-ui-page="home"], [data-ui-page="programs"]) :is(.directory-actions, .en-product-actions, .pre-product-actions) > a[href*="/releases/download/"] {
+  flex: 1 0 100%;
+  order: -1;
+  color: var(--on-primary);
+  background: var(--primary);
+  border: 1px solid var(--primary);
+  text-align: center;
+  justify-content: center;
+}
+html[data-v7-theme] body:is([data-ui-page="home"], [data-ui-page="programs"]) :is(.directory-actions, .en-product-actions, .pre-product-actions) > :is(.program-details, .alghad-share-button) {
+  flex: 1 1 auto;
+  color: var(--ink);
+  background: transparent;
+  border: 1px solid var(--surface-line);
+  justify-content: center;
+}
+html[data-v7-theme] body:is([data-ui-page="home"], [data-ui-page="programs"]) .alghad-page-share {
+  margin-block: 8px;
+  background: transparent;
+  color: var(--ink-muted);
+  border-color: var(--surface-line);
+  min-height: 44px;
+}
+html[data-v7-theme] body[data-ui-page="home"] :is(.hero, .en-hero) .alghad-page-share {
+  color: #c5deeb;
+  border-color: #4c8d85;
+}
+@media (max-width: 600px) {
+  html[data-v7-theme] .ui-program-toolbar { grid-template-columns: minmax(0, 1fr); }
+  html[data-v7-theme] body[data-ui-page="home"] .en-hero { padding: 16px; }
+  html[data-v7-theme] body[data-ui-page="home"] :is(.section, .en-section) { padding-block: 20px; }
+  html[data-v7-theme] body[data-ui-page="home"] .approved-categories .v8-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

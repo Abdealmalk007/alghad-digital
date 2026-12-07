@@ -3,6 +3,7 @@
   if (!toolbar) return;
   const query = document.getElementById('program-query');
   const available = document.getElementById('program-downloadable');
+  const platform = document.getElementById('program-platform');
   const reset = document.getElementById('program-reset');
   const results = document.getElementById('program-results');
   const empty = document.getElementById('program-empty');
@@ -13,12 +14,14 @@
     card,
     text: normalize(card.textContent),
     downloadable: Boolean(card.querySelector('a[href*="/releases/download/"]')),
+    platforms: (card.dataset.platforms || '').split(/\s+/),
   }));
   const render = () => {
     const terms = normalize(query.value).split(/\s+/).filter(Boolean);
     let count = 0;
     for (const entry of entries) {
       const visible = (!available.checked || entry.downloadable)
+        && (!platform || platform.value === 'all' || entry.platforms.includes(platform.value))
         && terms.every(term => entry.text.includes(term));
       entry.card.hidden = !visible;
       count += Number(visible);
@@ -28,9 +31,11 @@
   };
   query.addEventListener('input', render);
   available.addEventListener('change', render);
+  platform?.addEventListener('change', render);
   reset.addEventListener('click', () => {
     query.value = '';
     available.checked = false;
+    if (platform) platform.value = 'all';
     render();
     query.focus();
   });
