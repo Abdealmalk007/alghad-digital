@@ -18,6 +18,13 @@ class Guards(unittest.TestCase):
             self.assertIn(entry['portable_checksum'],astool_download_options(entry,english))
             self.assertNotIn('javascript:',astool_download_options(dict(entry,portable_checksum='javascript:bad'),english))
 
+    def test_masareef_download_is_in_shared_manifest(self):
+        from build_seo import read_javascript_data
+        entry=read_javascript_data('assets/downloads.js','AL_GHAD_DOWNLOADS')['masareef']
+        self.assertEqual(entry['files'][0]['url'],
+            'https://github.com/Abdealmalk007/MasareefPlus/releases/download/v2.0.1/MasareefPlus.apk')
+        self.assertTrue(entry['files'][0]['recommended'])
+
     def test_valid_and_broken_internal_links(self):
         with TemporaryDirectory() as directory:
             root=Path(directory)

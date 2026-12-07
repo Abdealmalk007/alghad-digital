@@ -107,4 +107,6 @@ with TemporaryDirectory() as directory:
         before_ids=re.findall(pattern,original_page)
         after_ids=re.findall(pattern,(work/p).read_text(encoding='utf8'))
         assert [i for i in after_ids if 'qa-product-fixture' not in i]==before_ids,p
+        downloads=r'https://github\.com/Abdealmalk007/[^"\s<>]+/releases/download/[^"\s<>]+'
+        assert set(re.findall(downloads,original_page)) <= set(re.findall(downloads,(work/p).read_text(encoding='utf8'))),p
     print('PROTECH_ADD_ISOLATION_PASS 6 outputs; existing order preserved; broken news ignored')
