@@ -45,12 +45,18 @@ for(const route of routes){
 }
 assert.equal(english.length,25);
 const homepage=english[0];
+function assertCompleteProductCards(html, label){
+  const ids=[...html.matchAll(/class="en-product-card" data-product="([^"]+)"/g)].map(m=>m[1]);
+  assert.equal(ids.length,releaseFacts.productCount,label+" count");
+  assert.equal(new Set(ids).size,ids.length,label+" duplicate IDs");
+  assert.deepEqual([...ids].sort(),[...releaseFacts.productIds].sort(),label+" approved ID inventory");
+}
 assert.ok(homepage.indexOf('id="programs"')<homepage.indexOf('id="news"'),"Product-first English homepage");
 assert.ok(homepage.includes('id="downloads"'));
 assert.ok(homepage.indexOf('id="downloads"')<homepage.indexOf('id="news"'),"Downloads before news");
-assert.equal((homepage.match(/class="en-product-card" data-product=/g)||[]).length,12,"11 full English product cards");
+assertCompleteProductCards(homepage,"English homepage");
 assert.equal((homepage.match(/class="en-release-card"/g)||[] ).length,releaseFacts.recommendedProducts,"Only approved recommended preview download choices");
-assert.equal((english[10].match(/class="en-product-card" data-product=/g)||[]).length,12,"All programs on EN ProTech profile");
+assertCompleteProductCards(english[10],"English ProTech profile");
 assert.ok(homepage.includes('id="en-search"'),"English search");
 assert.ok(homepage.includes('data-en-filter="public"'),"English filter");
 assert.ok(homepage.includes('href="/en/programs/"') && !homepage.includes('href="#downloads"'), "Homepage directs downloads to the program directory");
@@ -87,4 +93,4 @@ const css=read("assets/en.css");
 assert.ok(css.includes(".en-lang-switch"));
 const src=read("assets/en.js");
 assert.ok(src.includes('data-en-filter')||src.includes("dataset.enFilter"));
-console.log("BILINGUAL_QA_PASS AR=24 EN=24 TOTAL_SITEMAP=48 REAL_DOWNLOADS=10 ARABIC_DEFAULT=yes");
+console.log(`BILINGUAL_QA_PASS AR=${routes.length} EN=${routes.length} TOTAL_SITEMAP=${routes.length*2} REAL_DOWNLOADS=${releaseFacts.recommendedProducts} ARABIC_DEFAULT=yes`);

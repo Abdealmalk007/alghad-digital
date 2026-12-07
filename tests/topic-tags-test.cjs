@@ -61,7 +61,7 @@ for(const name of ["index.html","en/index.html","programs/index.html","en/progra
  assert.ok(title&&desc&&desc[1].length>=100);
  assert.ok(title[1].length<95,"Title should be concise");
 }
-assert.match(read("index.html"),/<title>[^<]*أخبار التقنية[^<]*Pro Tech[^<]*<\/title>/);
+assert.match(read("index.html"),/<title>[^<]*أخبار التقنية[^<]*برو تك[^<]*ProTech[^<]*<\/title>/);
 assert.match(read("en/index.html"),/<title>[^<]*Tech News[^<]*ProTech Software[^<]*<\/title>/);
 assert.match(read("index.html"),/<meta name="description" content="[^"]*ويندوز[^"]*أندرويد/);
 assert.ok(read(".github/workflows/update-tech-news.yml").includes('cron: "30 4 * * *"'));

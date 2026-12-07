@@ -32,6 +32,8 @@ def load_catalog():
   z=provenance[x['id']]
   out.append(dict(id=x['id'],name=x['name'],sections=['windows']+cross.get(x['id'],[]),category=catmap.get(x['category'],'productivity'),url=x['url'],description_ar=x['description'],description_en=x.get('description_en') or en.get(x['id']) or x['name']+' — see publisher for details.',license=x['license'],license_en=x.get('license_en') or ('Open source' if 'مفتوح' in x['license'] else 'Free edition; see publisher terms'),license_source=x['url'],source_verified=True,icon='/'+z['asset'],icon_source=z['publisher_art_url'],icon_sha256=z['sha256'],checked_at='2026-11-30',legacy_windows=True))
  new=read(A/'seed-verified.json')+read(A/'distros-v82.json')
+ from validate_content import validate_software
+ validate_software(new, SECTIONS, CATS)
  for d in new:
   if not d['source_verified']:continue
   if d.get('archived'):d['maintenance_note']='archived'
@@ -126,6 +128,11 @@ def main():
  write(R/'software/sitemap.xml',ET.tostring(root,encoding='unicode',xml_declaration=True)+'\n')
  print('SOFTWARE_HUB_BUILD_PASS',len(items),{k:sum(k in d['sections'] for d in items) for k in SECTIONS},'icons',sum(bool(d.get('icon')) for d in items))
 if __name__=='__main__':
- main()
- from build_v8 import main as build_v8_main
- build_v8_main()
+ import sys
+ if '--full-site' in sys.argv:
+  main()
+  from build_v8 import main as build_v8_main
+  build_v8_main()
+ else:
+  from refresh_catalog import main as refresh
+  refresh()

@@ -38,6 +38,6 @@ function releaseFacts(root){
   }
   assert.ok(recommendedProducts<=products.length);
   assert.ok(publicReleases<=products.length);
-  return {recommendedProducts,publicReleases,knownFiles,recommendedUrls,productCount:products.length};
+  return {recommendedProducts,publicReleases,knownFiles,recommendedUrls,productCount:products.length,productIds:products.map(p=>p.id)};
 }
 module.exports=releaseFacts;

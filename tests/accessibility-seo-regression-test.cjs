@@ -52,7 +52,9 @@ assert.ok(!editorial.includes('headlineLink.lang=translated?"ar":"auto"'));
 const css=read("assets/refinement.css");
 assert.match(css,/\.footer a\.accent-text\s*\{[^}]*text-decoration:\s*underline/);
 const home=read("index.html");
-assert.ok(home.includes('class="contact-email-link"'));
+// The current approved design uses approved-mail rather than the retired contact wrapper.
+const contactLink=home.match(/<a\b(?=[^>]*\bclass="(?:approved-mail|contact-email-link)")(?=[^>]*\bhref="mailto:[^"]+")[^>]*>([\s\S]*?)<\/a>/i);
+assert.ok(contactLink&&contactLink[1].replace(/<svg\b[\s\S]*?<\/svg>|<[^>]+>/gi,"").trim(),"A visible, named email link remains present");
 assert.ok(home.includes('class="lang-toggle"'));
 const workflow=read(".github/workflows/update-tech-news.yml");
 assert.ok(workflow.includes("node tests/accessibility-seo-regression-test.cjs"));

@@ -81,7 +81,9 @@ def _meta(source, attribute, key, value):
 
 
 def apply(source, route):
-    source = re.sub(r'<!-- SEARCH_IDENTITY_BEGIN -->.*?<!-- SEARCH_IDENTITY_END -->', '', source, flags=re.DOTALL)
+    identity = re.compile(r'<!-- SEARCH_IDENTITY_BEGIN -->.*?<!-- SEARCH_IDENTITY_END -->', re.DOTALL)
+    if len(identity.findall(source)) > 1:
+        raise ValueError(f'Duplicate search identity block in {route}')
     if source.count('</head>') != 1:
         raise ValueError(f'Expected one head in {route}')
     source = _meta(source, 'property', 'og:site_name', BRAND_EN if route.startswith('/en/') else BRAND_AR)
@@ -108,6 +110,10 @@ def apply(source, route):
              '<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">'
              '<link rel="sitemap" type="application/xml" href="/sitemap-index.xml">'
              '<!-- SEARCH_IDENTITY_END -->')
+    # Later generators may append styles after this block. Preserve its position
+    # so an unrelated catalog/article build does not reorder the existing head.
+    if identity.search(source):
+        return identity.sub(lambda _: block, source, count=1)
     return source.replace('</head>', block + '</head>', 1)
 
 

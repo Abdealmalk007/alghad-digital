@@ -1,5 +1,7 @@
 name: Site interaction and contrast regression
 on:
+  pull_request:
+    branches: [main]
   push:
     branches: [main]
   workflow_dispatch:
@@ -11,6 +13,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -19,6 +23,14 @@ jobs:
           node-version: '22'
       - run: python tests/test_v83.py
       - run: python tests/test_news_catalog_isolation.py
+      - run: python scripts/validate_content.py
+      - run: python tests/test_catalog_refresh.py
+      - run: python tests/test_top5_shell_refresh.py
+      - run: python tests/test_search_identity.py
+      - run: python tests/test_news_original_photos.py
+      - run: python tests/test_content_guards.py
+      - name: Preserve existing routes and essential downloads
+        run: python scripts/check_content_links.py --base "${{ github.event.pull_request.base.sha || github.event.before }}"
       - run: python tests/test_social_links.py
       - run: python tests/test_program_catalog_art.py
       - name: Check priority SEO and structured data

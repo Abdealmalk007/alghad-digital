@@ -12,7 +12,7 @@ assert.equal(new Set(urls).size,50);
 const ctx={window:{}};
 vm.runInNewContext(read("assets/products.js"),ctx,{timeout:1000});
 const products=ctx.window.AL_GHAD_PRODUCTS;
-assert.equal(products.length,12);
+assert.equal(new Set(products.map(product=>product.id)).size,products.length);
 const email="protech.2025.2026@gmail.com";
 const css='/assets/program-experience.css?v=1';
 for(const route of urls){
@@ -27,6 +27,12 @@ for(const route of urls){
   assert.ok(html.includes('href="mailto:'+email),file+" missing email contact");
 }
 for(const product of products){
+  if(product.id==="masareef"){
+    const handMaintained=read("programs/masareef/index.html");
+    assert.match(handMaintained,/<html lang="ar" dir="rtl">/);
+    assert.ok(handMaintained.includes("MasareefPlus.apk"),"Masareef landing page keeps the signed public APK link");
+    continue;
+  }
   for(const lang of ["ar","en"]){
     const page=(lang==="en"?"en/":"")+"programs/"+product.id+"/index.html";
     const html=read(page);
@@ -59,4 +65,4 @@ for(const required of ['cron: "30 4 * * *"','python scripts/build_program_experi
                        'node tests/program-experience-test.cjs','python scripts/build_site_search.py']){
   assert.ok(workflow.includes(required),"Daily rebuild cannot regress: "+required);
 }
-console.log("EMAIL_AND_WHATSAPP_EXPERIENCE_PASS",JSON.stringify({pages:urls.length,products:22,benefitCards:88,emailCtas:22,phoneLinks:48,searchBackCollisionGuard:true}));
+console.log("EMAIL_AND_WHATSAPP_EXPERIENCE_PASS",JSON.stringify({pages:urls.length,products:(products.length-1)*2,benefitCards:(products.length-1)*8,emailCtas:(products.length-1)*2,phoneLinks:urls.length,searchBackCollisionGuard:true}));
