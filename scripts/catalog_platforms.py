@@ -25,7 +25,11 @@ def enrich(items):
  ids={d['id'] for d in items}
  assert all(set(v.split())<=ids for v in PLATFORMS.values())
  for d in items:
-  old=d['sections'];d['platforms']=[p for p,v in PLATFORMS.items() if d['id'] in v.split()]
+  old=d['sections']
+  # Keep audited overrides for existing entries; new verified entries declare
+  # their platforms in the manifest instead of silently losing membership.
+  audited=any(d['id'] in v.split() for v in PLATFORMS.values())
+  d['platforms']=[p for p,v in PLATFORMS.items() if d['id'] in v.split()] if audited else [p for p in old if p in PLATFORMS]
   d['sections']=d['platforms']+[s for s in old if s not in PLATFORMS]
   if d['id'] in snapshots:
    d.update(snapshots[d['id']])

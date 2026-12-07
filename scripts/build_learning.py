@@ -86,7 +86,7 @@ def main():
         raise ValueError('Main sitemap declaration is missing')
     robots.write_text(text.replace(main_directive, directive + '\n' + main_directive).rstrip() + '\n', encoding='utf8')
     from build_v8 import main as navigation
-    navigation()
+    navigation(routes=routes + ['/software/courses/', '/en/software/courses/'])
     print('LEARNING_BUILD_PASS', len(rows), 'articles', len(routes), 'article routes')
 
 

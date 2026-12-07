@@ -44,9 +44,10 @@ def existing_products():
 def social_meta(url, name, description, art, en):
     locale = 'en_US' if en else 'ar_SA'
     image = DOMAIN + art
+    image_type = 'image/png' if art.endswith('.png') else 'image/jpeg'
     og = {'og:type':'website','og:site_name':'Alghad Digital','og:locale':locale,'og:url':DOMAIN+url,
           'og:title':name,'og:description':description,'og:image':image,
-          'og:image:secure_url':image,'og:image:type':'image/jpeg',
+          'og:image:secure_url':image,'og:image:type':image_type,
           'og:image:width':'1200','og:image:height':'630','og:image:alt':name}
     twitter = {'twitter:card':'summary_large_image','twitter:title':name,
                'twitter:description':description,'twitter:image':image,'twitter:image:alt':name}
@@ -62,6 +63,8 @@ def page(item, en):
     u = urlsplit(source)
     assert u.scheme == 'https' and u.hostname and not u.username and not u.password
     art = f'/assets/social/items/windows-{item["id"]}.jpg'
+    if not (R / art.lstrip('/')).is_file():
+        art = '/assets/social/alghad-digital.png'
     icon = item.get('icon')
     icon_markup = f'<img src="{esc(icon)}" width="64" height="64" alt="">' if icon else ''
     publisher = 'Third-party software. Download from the official publisher.' if en else 'برنامج من ناشر خارجي. التحميل من المصدر الرسمي.'

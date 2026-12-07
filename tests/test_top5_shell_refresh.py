@@ -9,7 +9,7 @@ from unittest.mock import patch
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import build_top5
-from refresh_news_pages import bounds, replace_fragment
+from news_fragments import bounds, replace_fragment
 
 cfg = json.loads((ROOT / "config/top5_categories.json").read_text(encoding="utf8"))
 data = json.loads((ROOT / "assets/top5-news.json").read_text(encoding="utf8"))

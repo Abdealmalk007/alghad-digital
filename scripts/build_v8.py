@@ -107,13 +107,14 @@ def apply(s,route):
  else:s=s.replace('</body>',social+'</body>',1)
  from ui_refinement import apply as refine_ui
  return refine_search(refine_ui(s,route),route)
-def main():
+def main(routes=None):
  from search_identity import SITEMAPS, write_sitemaps
- write_sitemaps(R)
+ if routes is None:write_sitemaps(R)
  urls=[]
- for f in SITEMAPS:
+ for f in (SITEMAPS if routes is None else []):
   if not (R/f).exists():continue
   urls.extend(e.text for e in ET.parse(R/f).getroot().iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc'))
+ if routes is not None:urls=[DOMAIN+route for route in routes]
  for u in dict.fromkeys(urls):
   route=u.removeprefix(DOMAIN);p=R/route.strip('/')/'index.html'
   s=p.read_text(encoding='utf8');p.write_text(apply(s,route),encoding='utf8',newline='\n')
@@ -136,9 +137,9 @@ def main():
  payload=json.dumps(records,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c').replace('>','\\u003e')
  (R/'assets/software-hub/search-data.js').write_text('window.AL_GHAD_HUB_SEARCH = '+payload+';\n',encoding='utf8',newline='\n')
  from build_item_share import apply_all as apply_item_share
- apply_item_share()
+ if routes is None:apply_item_share()
  from build_arcade import main as build_arcade
- build_arcade()
+ if routes is None:build_arcade()
  print('V8_BUILD_PASS',len(set(urls)),len(records))
 
 if __name__=='__main__':main()

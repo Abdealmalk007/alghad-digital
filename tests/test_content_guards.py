@@ -1,0 +1,45 @@
+import sys
+import unittest
+from pathlib import Path
+from unittest.mock import patch
+from tempfile import TemporaryDirectory
+
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'scripts'))
+from check_news_boundary import validate
+import verify_news_deployment as deploy
+from check_content_links import internal_links
+
+
+class Guards(unittest.TestCase):
+    def test_valid_and_broken_internal_links(self):
+        with TemporaryDirectory() as directory:
+            root=Path(directory)
+            page=root/'index.html'
+            page.write_text('<a href="/index.html">Home</a>',encoding='utf8')
+            internal_links(root)
+            page.write_text('<a href="/missing/">Broken</a>',encoding='utf8')
+            with self.assertRaises(ValueError):internal_links(root)
+
+    def test_boundary_accepts_news_rejects_catalog_and_new_files(self):
+        validate(['assets/news.json','en/news/index.html'])
+        for name in ('assets/products.js','software/index.html','unexpected-new.html'):
+            with self.assertRaises(ValueError):
+                validate(['assets/news.json',name])
+
+    def test_public_success_requires_matching_bytes(self):
+        class Response:
+            status=200
+            def __init__(self,body):self.body=body
+            def __enter__(self):return self
+            def __exit__(self,*args):pass
+            def read(self,*args):return self.body
+        def fetch(request,**kwargs):
+            path=request.full_url.split('alghad.digital/',1)[1].split('?',1)[0]
+            return Response((deploy.ROOT/path).read_bytes())
+        with patch('urllib.request.urlopen',side_effect=fetch):
+            deploy.verify(attempts=1)
+        with patch('urllib.request.urlopen',return_value=Response(b'stale successful HTTP 200')):
+            with self.assertRaises(RuntimeError):deploy.verify(attempts=1)
+
+
+if __name__=='__main__':unittest.main()
