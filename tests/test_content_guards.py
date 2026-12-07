@@ -11,6 +11,13 @@ from check_content_links import internal_links
 
 
 class Guards(unittest.TestCase):
+    def test_astool_checksum_survives_both_generators(self):
+        from build_seo import astool_download_options, read_javascript_data
+        entry=read_javascript_data('assets/downloads.js','AL_GHAD_DOWNLOADS')['astool']
+        for english in (False,True):
+            self.assertIn(entry['portable_checksum'],astool_download_options(entry,english))
+            self.assertNotIn('javascript:',astool_download_options(dict(entry,portable_checksum='javascript:bad'),english))
+
     def test_valid_and_broken_internal_links(self):
         with TemporaryDirectory() as directory:
             root=Path(directory)
