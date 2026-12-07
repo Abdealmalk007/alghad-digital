@@ -81,6 +81,18 @@ def render_portal(lang):
         return (f'<article class="arc-card arc-memory"><div class="arc-symbol" aria-hidden="true">{sig}</div>'
                 f'<div class="arc-card-body"><span class="arc-tag">{tr(genre_ar,genre_en)}</span><h3 dir="auto">{name}</h3>'
                 f'<a class="arc-link" href="{url}" rel="noopener noreferrer">{tr("العب على بوكي","Play on Poki")} <span aria-hidden="true">↗</span></a></div></article>')
+    featured_url='https://poki.com/'+('en' if lang=='en' else 'ar')+'/g/level-devil'
+    featured_desc=tr('الوصول إلى الباب يبدو سهلًا، إلى أن تتحرّك المنصّات وتظهر الفخاخ في طريقك.', 'Getting to the door sounds easy until the platforms move and traps spring up in your path.')
+    featured=(f'<article class="arc-featured" id="featured-game" aria-labelledby="featured-game-title">'
+              f'<div><span class="arc-kicker">{tr("اللعبة المميّزة","FEATURED GAME")}</span>'
+              '<h3 id="featured-game-title" lang="en" dir="ltr">Level Devil</h3>'
+              f'<p>{featured_desc}</p><p class="arc-note">{tr("لعبة منصّات مجانية من Unept · اللعب على Poki","Free platformer by Unept · Play on Poki")}</p>'
+              f'<a class="arc-button" href="{featured_url}" rel="noopener noreferrer">{tr("العب الآن على بوكي","Play now on Poki")} <span aria-hidden="true">↗</span></a></div>'
+              '<svg width="135" height="105" viewBox="0 0 135 105" fill="none" aria-hidden="true" focusable="false">'
+              '<rect x="81" y="15" width="34" height="54" rx="3" stroke="#65e8d5" stroke-width="3"/>'
+              '<circle cx="104" cy="43" r="2.5" fill="#65e8d5"/>'
+              '<path d="M11 82h30m12 0h18m11-13h40M19 75l6-12 6 12m21-21 5-9 5 9m-34-13 7-10 8 7" stroke="#f9c76a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>'
+              '</svg></article>')
     def download_card(d):
         ident,name,url,version,size,systems,ar,en,note_ar,note_en,genre=d
         ext=(f'<a class="arc-secondary" href="{VOX}" rel="noopener noreferrer">{tr("صفحة VoxeLibre الرسمية","Official VoxeLibre listing")}</a>'
@@ -105,6 +117,7 @@ def render_portal(lang):
             '<circle cx="105" cy="59" r="4" fill="#fbd082"/><circle cx="115" cy="69" r="4" fill="#65e8d5"/></svg></div></div>'
             f'<section class="arc-region" id="play-now" aria-labelledby="play-now-title"><span class="arc-kicker">{tr("٠١ / ألعاب المتصفح","01 / PLAY IN YOUR BROWSER")}</span>'
             f'<h2 id="play-now-title">{tr("العب الآن","Play now")}</h2><p>{tr("ألعاب مجانية معروفة. يفتح اللعب مباشرة على موقع Poki.","Popular free games. Play opens on Poki.")}</p>'
+            f'{featured}'
             f'<div class="arc-grid arc-play-grid">{"".join(game_card(g) for g in OFFICIAL_BROWSER_GAMES)}</div></section>'
             f'<section class="arc-region" id="gaming-news"><h2>{tr("أخبار الألعاب","Gaming news")}</h2><p>{tr("تابع الإصدارات وتحديثات المنصات من مصادرها.","Follow releases and platform updates from their sources.")}</p>'
             '<a class="arc-link" href="https://store.steampowered.com/news/">Steam News ↗</a> · '
