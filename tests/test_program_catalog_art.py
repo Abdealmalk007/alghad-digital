@@ -7,7 +7,7 @@ import build_seo as seo
 products=seo.read_javascript_data('assets/products.js','AL_GHAD_PRODUCTS')
 downloads=seo.read_javascript_data('assets/downloads.js','AL_GHAD_DOWNLOADS')
 def check(s):
- cards=re.findall(r'<article class="directory-card">.*?</article>',s,re.S)
+ cards=re.findall(r'<article\b[^>]*class="directory-card"[^>]*>.*?</article>',s,re.S)
  assert len(cards)==len(products)
  seen=set()
  for c in cards:

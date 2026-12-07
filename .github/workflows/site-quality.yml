@@ -33,6 +33,8 @@ jobs:
         run: python scripts/check_content_links.py --base "${{ github.event.pull_request.base.sha || github.event.before }}"
       - run: python tests/test_social_links.py
       - run: python tests/test_program_catalog_art.py
+      - run: python tests/test_home_programs_ui.py
+      - run: node tests/program-directory-filter-test.cjs
       - name: Check priority SEO and structured data
         run: python scripts/check_priority_seo.py
       - name: Browser interaction and contrast

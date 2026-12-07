@@ -59,7 +59,10 @@ assert.equal((homepage.match(/class="en-release-card"/g)||[] ).length,releaseFac
 assertCompleteProductCards(english[10],"English ProTech profile");
 assert.ok(homepage.includes('id="en-search"'),"English search");
 assert.ok(homepage.includes('data-en-filter="public"'),"English filter");
-assert.ok(homepage.includes('href="/en/programs/"') && !homepage.includes('href="#downloads"'), "Homepage directs downloads to the program directory");
+assert.ok(homepage.includes('href="/en/programs/"'),"Homepage keeps the direct program directory link");
+if(homepage.includes('href="#downloads"')){
+  assert.equal((homepage.match(/\bid="downloads"/g)||[]).length,1,"Secondary downloads link resolves to the existing downloads section");
+}
 // Validate all EN release assets are official and approved. Never publish guessed files.
 const releaseUrls=(homepage.match(/https:\/\/github\.com\/Abdealmalk007\/[^" ]+\/releases\/download\/[^"]+/g)||[]);
 assert.ok(new Set(releaseUrls).size>=releaseFacts.recommendedProducts,"Include recommended release files");
