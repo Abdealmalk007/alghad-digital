@@ -95,3 +95,14 @@ unstaged changes`. Current daily workflow already stages a constrained set; the 
 guard additionally rejects untracked writes before commit, and the post-Pages check
 verifies the public files rather than treating a rebuild request as deployment proof.
 All four cron expressions remain unchanged.
+
+## PR CI follow-up
+
+Initial PR run `47781198769` passed all data/isolation/route/download/SEO steps.
+The legacy V7 run `47781198764` exposed a hardcoded preservation baseline
+`7c1fb109...`: it demanded the retired ASTOOL beta.5 URL after the approved
+beta.8 update already on main. The preservation check now compares generated output
+with immutable `HEAD` (the checked-out input), optionally overridden by
+`PRESERVATION_BASE`. It still checks route equality, all release link occurrences,
+source manifests and brand assets. Local verification passes 50 canonical pages,
+124 preserved download occurrences and zero new broken links.
