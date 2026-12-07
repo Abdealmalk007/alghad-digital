@@ -106,3 +106,28 @@ with immutable `HEAD` (the checked-out input), optionally overridden by
 `PRESERVATION_BASE`. It still checks route equality, all release link occurrences,
 source manifests and brand assets. Local verification passes 50 canonical pages,
 124 preserved download occurrences and zero new broken links.
+
+Final code check: `d96f4d9`. Site-quality CI run `47782369605` PASSED, including
+the standalone browser suites on Linux. Earlier CI browser evidence includes
+`SHARE_BROWSER_PASS cases=92 cards=608 runtimeErrors=0` and
+`PROGRAM_ART_BROWSER_PASS 78 images`. Thus the local CDP failure above is retained
+as local evidence, while the CI browser result is explicitly successful.
+
+The corrected preservation baseline exposed two real generator regressions:
+ASTOOL's existing Portable ZIP `.sha256` link was lost, and the existing Masareef
+Plus APK link disappeared from the Arabic program directory. Both are now backed
+by shared download metadata. The checksum returned HTTP 200; Masareef's public
+GitHub release API confirmed a non-draft v2.0.1 release, `MasareefPlus.apk`,
+8,910,637 bytes. No binaries were fetched. There are now 13 recommended download
+records, all checked by the successful CI link step. Guard unit tests now total 5.
+The ProTech addition test also verifies preservation of ALL existing directory
+release links, in addition to card order and file hashes.
+
+Remaining failure: V7 run `47782369581` now passes the preservation stage but
+fails `tests/bilingual-test.cjs:51`: expected 12 English product cards, actual 13.
+`git show origin/main:assets/products.js` independently confirms 13 products on the
+baseline. Local `tests/two-actions-test.cjs:13` has the same stale expected count.
+These historical full-template suites have not been migrated as part of the scoped
+content update path; the draft PR is not represented as an all-green release.
+Serena/Open Code Review/protech-quality/CodeView remain unavailable. No generated
+HTML or news snapshots changed in the delivered branch.
