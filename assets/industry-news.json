@@ -1,10 +1,23 @@
 {
   "version": 1,
-  "generated_at": "2026-12-07T16:56:04Z",
+  "generated_at": "2026-12-07T21:02:19Z",
   "topics": {
     "ai": {
       "title": "الذكاء الاصطناعي",
       "articles": [
+        {
+          "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+          "source": "googleai",
+          "source_name": "Google AI · Gemini",
+          "published_at": "2026-12-07T18:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": "انضم إلى برنامج Google وKaggle المكثف الجديد لتقييم الذكاء الاصطناعي",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
         {
           "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
           "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
@@ -213,19 +226,6 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "We're rolling out a new model training control for Search Services History.",
-          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-          "source": "googleai",
-          "source_name": "Google AI · Gemini",
-          "published_at": "2026-11-30T15:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "نحن نطرح عنصر تحكم جديدًا لتدريب النموذج لسجل خدمات البحث.",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
           "title": "AMD-Powered Lux Supercomputer Opens to Scientific Users at Oak Ridge, Becoming First AI Factory for DOE’s Genesis Mission",
           "url": "https://ir.amd.com/news-events/press-releases/detail/1307/amd-powered-lux-supercomputer-opens-to-scientific-users-at-oak-ridge-becoming-first-ai-factory-for-does-genesis-mission",
           "source": "amd",
@@ -243,6 +243,45 @@
     "companies": {
       "title": "الشركات التقنية الكبرى",
       "articles": [
+        {
+          "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+          "source": "google",
+          "source_name": "Google",
+          "published_at": "2026-12-07T18:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": "انضم إلى برنامج Google وKaggle المكثف الجديد لتقييم الذكاء الاصطناعي",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Fitbit Edge adds smarter workout controls, automatic bedtime mode, and more.",
+          "url": "https://blog.google/products-and-platforms/devices/fitbit/fitbit-edge-december-2026-update/",
+          "source": "google",
+          "source_name": "Google",
+          "published_at": "2026-12-07T18:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": "يضيف Fitbit Edge عناصر تحكم أكثر ذكاءً في التمرين، ووضع النوم التلقائي، والمزيد.",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Pomelli can now turn your photos and video clips into short promo videos.",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/",
+          "source": "google",
+          "source_name": "Google",
+          "published_at": "2026-12-07T18:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": "يمكن لـ Pomelli الآن تحويل صورك ومقاطع الفيديو الخاصة بك إلى مقاطع فيديو ترويجية قصيرة.",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
         {
           "title": "Relive your favorite 2026 moments with Google Photos Recap",
           "url": "https://blog.google/products-and-platforms/products/photos/google-photos-recap-2026/",
@@ -296,32 +335,6 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "Try Pillowfort, an experimental game creation tool built with game creators",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
-          "source": "google",
-          "source_name": "Google",
-          "published_at": "2026-12-03T18:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "جرّب Pillowfort، وهي أداة تجريبية لإنشاء الألعاب تم إنشاؤها مع منشئي الألعاب",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Introducing mid-conversation instructions in the Gemini API",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-          "source": "google",
-          "source_name": "Google",
-          "published_at": "2026-12-03T18:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "نقدم لكم التعليمات أثناء المحادثة في واجهة برمجة تطبيقات Gemini",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
           "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
           "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
           "source": "nvidia",
@@ -331,19 +344,6 @@
           "official": true,
           "topic": "companies",
           "title_ar": "سام ستانوِك من NVIDIA: الابتكارات في مجال الذكاء الفائق والمحاكاة وتصحيح الأخطاء تُسرّع الجدول الزمني الكمي",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "The latest AI news we announced in November 2026",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-          "source": "google",
-          "source_name": "Google",
-          "published_at": "2026-12-03T17:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "أحدث أخبار الذكاء الاصطناعي التي أعلناها في نوفمبر 2026",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
@@ -483,6 +483,19 @@
       "title": "السيارات والتقنيات الحديثة",
       "articles": [
         {
+          "title": "Toyota Financial Services Announces Leadership Transition",
+          "url": "https://pressroom.toyota.com/toyota-financial-services-announces-leadership-transition-2/",
+          "source": "toyota",
+          "source_name": "Toyota USA",
+          "published_at": "2026-12-07T14:28:21Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "تعلن شركة تويوتا للخدمات المالية عن تغيير في القيادة",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
           "title": "2027 SUBARU Motorsport Activities",
           "url": "https://www.subaru.co.jp/news-en/2026_12_06_195055/",
           "source": "subaru",
@@ -492,6 +505,58 @@
           "official": true,
           "topic": "cars",
           "title_ar": "أنشطة سباقات السيارات لشركة SUBARU لعام 2027",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Toyota Supports Southern California Flooding Relief Efforts",
+          "url": "https://pressroom.toyota.com/toyota-supports-southern-california-flooding-relief-efforts/",
+          "source": "toyota",
+          "source_name": "Toyota USA",
+          "published_at": "2026-12-04T19:58:35Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "تويوتا تدعم جهود الإغاثة من الفيضانات في جنوب كاليفورنيا",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Toyota West Virginia Hosts Girls in STEM Discovery Day for Local Students",
+          "url": "https://pressroom.toyota.com/toyota-west-virginia-hosts-girls-in-stem-discovery-day-for-local-students/",
+          "source": "toyota",
+          "source_name": "Toyota USA",
+          "published_at": "2026-12-04T14:58:24Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "تستضيف تويوتا فيرجينيا الغربية يوم اكتشاف العلوم والتكنولوجيا والهندسة والرياضيات للفتيات للطالبات المحليّات",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Toyota celebra los momentos que importan esta temporada navideña",
+          "url": "https://pressroom.toyota.com/toyota-celebra-los-momentos-que-importan-esta-temporada-navidena/",
+          "source": "toyota",
+          "source_name": "Toyota USA",
+          "published_at": "2026-12-03T13:58:57Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "تحتفل تويوتا باللحظات المهمة في موسم الأعياد هذا العام",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Toyota Celebrates the Moments That Matter This Holiday Season",
+          "url": "https://pressroom.toyota.com/toyota-celebrates-the-moments-that-matter-this-holiday-season/",
+          "source": "toyota",
+          "source_name": "Toyota USA",
+          "published_at": "2026-12-03T13:58:12Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "تحتفل تويوتا باللحظات المهمة في موسم الأعياد هذا",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
@@ -650,43 +715,6 @@
           "title_ar": "إشعار بشأن التصرف في أسهم الخزينة فيما يتعلق بإدخال صندوق استئماني لفوائد الأسهم (J-ESOP-RS)",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Live Now: TMC's FY2027 2Q Financial Results Press Briefing",
-          "url": "https://global.toyota/en/newsroom/corporate/44911706.html",
-          "source": "toyotaglobal",
-          "source_name": "Toyota Global",
-          "published_at": "2026-11-05T08:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": null,
-          "translation_status": "unavailable"
-        },
-        {
-          "title": "FY2027 2Q Financial Results Overview",
-          "url": "https://global.toyota/en/ir/financial-results/index.html",
-          "source": "toyotaglobal",
-          "source_name": "Toyota Global",
-          "published_at": "2026-11-05T04:55:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": null,
-          "translation_status": "unavailable"
-        },
-        {
-          "title": "HONDA SHOWCASES ITS MOBILITY AND TECHNOLOGY STRENGTH AT EICMA 2026",
-          "url": "https://hondanews.eu/eu/en/cars/media/pressreleases/598538/honda-showcases-its-mobility-and-technology-strength-at-eicma-2026",
-          "source": "honda",
-          "source_name": "Honda",
-          "published_at": "2026-11-03T16:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": "هوندا تعرض قوتها في مجال التنقل والتكنولوجيا في معرض إيكما 2026",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
         }
       ]
     }
@@ -809,8 +837,8 @@
       "topics": [
         "cars"
       ],
-      "feed_available": false,
-      "directory_only": true
+      "feed_available": true,
+      "directory_only": false
     },
     {
       "id": "toyotaglobal",
