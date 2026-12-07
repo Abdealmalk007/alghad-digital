@@ -117,6 +117,10 @@ def astool_download_options(entry, english=False):
     if safe_release(legacy,repo):
         options.append('<a href="'+esc(legacy)+'" target="_blank" rel="noopener noreferrer">'+
                        ('Previous Beta 6 ZIP' if english else 'Beta 6 السابقة (ZIP)')+'</a>')
+    checksum=entry.get('portable_checksum')
+    if safe_release(checksum,repo):
+        options.append('<a href="'+esc(checksum)+'" target="_blank" rel="noopener noreferrer">'+
+                       ('Portable ZIP checksum' if english else 'بصمة النسخة المحمولة ZIP')+'</a>')
     title='Other versions' if english else 'خيارات أخرى'
     warning=('Unsigned Windows 11 x64 preview. Keep a backup and try it in a separate account or VM. '
              'Upgrades from older databases are not certified.' if english else

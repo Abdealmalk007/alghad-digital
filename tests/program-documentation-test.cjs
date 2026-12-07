@@ -8,6 +8,15 @@ const read = file => fs.readFileSync(path.join(root, file), "utf8");
 const context = {window:{}};
 vm.runInNewContext(read("assets/products.js"), context, {timeout:1000});
 for (const product of context.window.AL_GHAD_PRODUCTS) {
+  if(product.id==="masareef"){
+    // This launch has a hand-maintained Arabic landing page instead of generator output.
+    const page=read("programs/masareef/index.html");
+    const recommended=require("./release-facts.cjs")(root).recommendedUrls.get(product.id);
+    assert.ok(recommended&&page.includes(recommended),"Masareef manual release instructions link the approved APK");
+    assert.match(page, /<html lang="ar" dir="rtl">/);
+    assert.doesNotMatch(page, /Build-Passing|MCP-Compatible/);
+    continue;
+  }
   const guide = read(`docs/programs/${product.id}/README.md`);
   assert.ok(guide.includes(product.title));
   assert.ok(guide.includes("All Rights Reserved"));
@@ -23,4 +32,4 @@ for (const product of context.window.AL_GHAD_PRODUCTS) {
 }
 assert.ok(read("LICENSE").startsWith("ProTech Proprietary License"));
 assert.ok(read("LICENSE").includes("does not revoke previously granted"));
-console.log("PROGRAM_DOCUMENTATION_PASS: 10 guides, 20 detail pages, 50 features, rights and MCP transparency");
+console.log("PROGRAM_DOCUMENTATION_PASS generated bilingual guides, separately maintained Masareef release, rights and MCP transparency");

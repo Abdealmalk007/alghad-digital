@@ -1,8 +1,21 @@
 /* Alghad Digital v3.2.0 — public GitHub release assets verified on 2026-11-07.
    Only public published assets. No draft URLs, no debug-only APKs. */
 window.AL_GHAD_DOWNLOADS = Object.freeze({
+  "masareef": {
+    "repository": "MasareefPlus",
+    "version": "2.0.1",
+    "release": "https://github.com/Abdealmalk007/MasareefPlus/releases/tag/v2.0.1",
+    "files": [{
+      "label": "تنزيل Masareef Plus APK",
+      "name": "MasareefPlus.apk",
+      "platform": "Android",
+      "recommended": true,
+      "bytes": 8910637,
+      "url": "https://github.com/Abdealmalk007/MasareefPlus/releases/download/v2.0.1/MasareefPlus.apk"
+    }]
+  },
   /* ASTOOL_DOWNLOAD_BEGIN */
-  "astool": {"repository": "ProTechFleetManager", "version": "0.1.0-beta.8", "channel": "preview", "release": "https://github.com/Abdealmalk007/ProTechFleetManager/releases/tag/v0.1.0-beta.8", "checksum": "https://github.com/Abdealmalk007/ProTechFleetManager/releases/download/v0.1.0-beta.8/ASTOOL-0.1.0-beta.8-Setup-Windows-11-x64.exe.sha256", "files": [{"label": "تنزيل مباشر — Setup.exe", "name": "Setup.exe installer", "platform": "Windows 11 x64 / unsigned Beta", "recommended": true, "bytes": 42383852, "url": "https://github.com/Abdealmalk007/ProTechFleetManager/releases/download/v0.1.0-beta.8/ASTOOL-0.1.0-beta.8-Setup-Windows-11-x64.exe"}, {"label": "النسخة المحمولة — ZIP", "name": "Portable ZIP", "platform": "Windows 11 x64 / unsigned Beta", "recommended": false, "bytes": 59878724, "url": "https://github.com/Abdealmalk007/ProTechFleetManager/releases/download/v0.1.0-beta.8/ASTOOL-0.1.0-beta.8-Portable-Windows-11-x64.zip"}], "legacy_url": "https://github.com/Abdealmalk007/ProTechFleetManager/releases/download/v0.1.0-beta.6/ASTOOL-0.1.0-beta.6-Windows-x64.zip", "note": "مثبّت ونسخة محمولة لويندوز 11 بنواة 64 بت. إصدار غير موقّع؛ جرّبه على بيانات اختبارية."},
+  "astool": {"repository": "ProTechFleetManager", "version": "0.1.0-beta.8", "channel": "preview", "release": "https://github.com/Abdealmalk007/ProTechFleetManager/releases/tag/v0.1.0-beta.8", "checksum": "https://github.com/Abdealmalk007/ProTechFleetManager/releases/download/v0.1.0-beta.8/ASTOOL-0.1.0-beta.8-Setup-Windows-11-x64.exe.sha256", "files": [{"label": "تنزيل مباشر — Setup.exe", "name": "Setup.exe installer", "platform": "Windows 11 x64 / unsigned Beta", "recommended": true, "bytes": 42383852, "url": "https://github.com/Abdealmalk007/ProTechFleetManager/releases/download/v0.1.0-beta.8/ASTOOL-0.1.0-beta.8-Setup-Windows-11-x64.exe"}, {"label": "النسخة المحمولة — ZIP", "name": "Portable ZIP", "platform": "Windows 11 x64 / unsigned Beta", "recommended": false, "bytes": 59878724, "url": "https://github.com/Abdealmalk007/ProTechFleetManager/releases/download/v0.1.0-beta.8/ASTOOL-0.1.0-beta.8-Portable-Windows-11-x64.zip"}], "portable_checksum": "https://github.com/Abdealmalk007/ProTechFleetManager/releases/download/v0.1.0-beta.8/ASTOOL-0.1.0-beta.8-Portable-Windows-11-x64.zip.sha256", "legacy_url": "https://github.com/Abdealmalk007/ProTechFleetManager/releases/download/v0.1.0-beta.6/ASTOOL-0.1.0-beta.6-Windows-x64.zip", "note": "مثبّت ونسخة محمولة لويندوز 11 بنواة 64 بت. إصدار غير موقّع؛ جرّبه على بيانات اختبارية."},
   /* ASTOOL_DOWNLOAD_END */
 
   "google-maps-reviews-tracker": {
