@@ -7,7 +7,7 @@ from social_links import render as render_social
 
 ROOT=Path(__file__).resolve().parents[1]
 DOMAIN='https://alghad.digital'
-CSS='<link rel="stylesheet" href="/assets/arcade.css?v=1">'
+CSS='<link rel="stylesheet" href="/assets/arcade.css?v=2">'
 ARCADE='software/gaming/'
 GAMES=(
  ('sprint', 'سباق الفجر', 'Dawn Sprint', 'سباق', 'Racing',
@@ -73,6 +73,26 @@ OFFICIAL_BROWSER_GAMES=(
  ('master-chess','Master Chess','شطرنج وتفكير','Chess and strategy','♟'),
 )
 
+# Only photographs/screenshots for which reuse and attribution were verified.
+GAME_PHOTOS = {
+    'supertuxkart': ('QwertyChouskie', 'SuperTuxKart_in-race_(2018).png', '4.0', 405,
+                     'سباق في حلبة معبد الكاكاو', 'A race on the Cocoa Temple track'),
+    'openttd': ('Writeroscar · OpenTTD / OpenGFX', 'OpenTTD-1.2.0-nl.png', '3.0', 441,
+                'شبكة قطارات وطرق في لعبة OpenTTD', 'Train and road networks in OpenTTD'),
+}
+
+
+def game_photo(key, lang):
+    if key not in GAME_PHOTOS:
+        return ''
+    author, source, version, height, ar, en = GAME_PHOTOS[key]
+    credit = labels(lang, 'لقطة لعب · صُغّرت', 'Gameplay screenshot · resized')
+    return (f'<figure class="arc-photo"><img src="/assets/game-photos/{key}.webp" alt="{escape(labels(lang, ar, en))}" '
+            f'width="720" height="{height}" loading="lazy" decoding="async">'
+            f'<figcaption>{credit} · <a href="https://commons.wikimedia.org/wiki/File:{source}">{escape(author)}</a>'
+            f' · <a href="https://creativecommons.org/licenses/by-sa/{version}/">CC BY-SA {version}</a></figcaption></figure>')
+
+
 def render_portal(lang):
     tr=lambda ar,en:labels(lang,ar,en)
     def game_card(g):
@@ -97,7 +117,7 @@ def render_portal(lang):
         ident,name,url,version,size,systems,ar,en,note_ar,note_en,genre=d
         ext=(f'<a class="arc-secondary" href="{VOX}" rel="noopener noreferrer">{tr("صفحة VoxeLibre الرسمية","Official VoxeLibre listing")}</a>'
              if ident=='voxelibre' else '')
-        return (f'<article class="arc-card arc-download" id="game-{ident}"><div class="arc-card-body">'
+        return (f'<article class="arc-card arc-download" id="game-{ident}">{game_photo(ident, lang)}<div class="arc-card-body">'
                 f'<span class="arc-tag">{tr("مجانية","Free")}</span><h3 dir="auto">{name}</h3><p>{tr(ar,en)}</p>'
                 f'<dl><div><dt>{tr("الأنظمة","Systems")}</dt><dd dir="ltr">{systems}</dd></div>'
                 f'<div><dt>{tr("مثال ويندوز 64 بت","Windows x64 example")}</dt><dd dir="ltr">{version} · {size} MiB</dd></div></dl>'

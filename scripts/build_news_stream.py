@@ -1,5 +1,5 @@
 """Build chronological Arabic and English headlines without replacing the site shell."""
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 from itertools import groupby
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -8,7 +8,7 @@ import html
 import json
 import re
 
-from editorial_order import news_art, rank_news
+from editorial_order import approved_news_photos, news_art, rank_news
 from global_tech_editorial import publisher_highlights
 from news_fragments import bounds
 
@@ -49,6 +49,17 @@ def edition(general, industry, en):
         articles = rank_news(featured) + rank_news([
             row for key in TOPICS for row in industry.get("topics", {}).get(key, {}).get("articles", [])[:8]
         ])
+    # A small, optional selection of original publisher reports with cleared art.
+    # It never modifies the fetched news feed or its reported update time.
+    latest = parse_time(general.get("generated_at"))
+    if latest:
+        for url, photo in approved_news_photos().items():
+            row = photo.get("editorial_article") if isinstance(photo, dict) else None
+            if not isinstance(row, dict):
+                continue
+            date = parse_time(row.get("published_at"))
+            if date and timedelta(0) <= latest - date < timedelta(days=10) and news_art({"url": url}, en=en):
+                articles = [*articles, {**row, "url": url, "date_only": True}]
     items = {}
     for row in articles:
         title, url, date = row.get("title"), row.get("url"), parse_time(row.get("published_at"))
@@ -90,11 +101,16 @@ def report(general, industry, en):
             original = article["title"]
             translated = not en and article.get("translation_status") == "machine" and isinstance(article.get("title_ar"), str) and len(article["title_ar"]) >= 4
             language = "ar" if translated else "en" if en or article.get("language") == "en" else "ar"
-            headline = article["title_ar"] if translated else original
+            editorial_ar = not en and article.get("date_only") and article.get("title_ar")
+            if editorial_ar:
+                language = "ar"
+            headline = article["title_ar"] if translated or editorial_ar else original
             category = ({"ai": "AI", "companies": "Tech companies", "cars": "Automotive"}.get(article.get("topic"), "Technology")
                         if en else article.get("category", "التقنية"))
             source = article.get("source_name") or ("Original publisher" if en else "الناشر الأصلي")
             stamp = date_time.isoformat()
+            clock = (f'<span class="news-stream-time" aria-hidden="true"></span>' if article.get("date_only")
+                     else f'<time class="news-stream-time" datetime="{stamp}">{date_time:%H:%M}</time>')
             detail = ""
             if translated:
                 detail = (f'<p class="news-stream-original original-news-title" lang="en" dir="ltr">{esc(original)}</p>'
@@ -104,7 +120,7 @@ def report(general, industry, en):
             lead_class = " news-stream-lead" if lead else ""
             lead = False
             parts.append(
-                f'<li><article class="news-stream-row{lead_class}"><time class="news-stream-time" datetime="{stamp}">{date_time:%H:%M}</time>'
+                f'<li><article class="news-stream-row{lead_class}">{clock}'
                 f'<div class="news-stream-copy"><p class="news-stream-meta"><span>{esc(source)}</span><span>{esc(category)}</span></p>'
                 f'<h4 class="news-stream-headline"><a href="{esc(article["url"])}" lang="{language}" dir="auto" target="_blank" rel="noopener noreferrer">{esc(headline)}</a></h4>'
                 f'{detail}{news_art(article, en=en)}</div></article></li>')

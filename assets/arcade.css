@@ -52,3 +52,8 @@
 .arc-other{margin-block-start:16px}
 @media(max-width:850px){.arc-play-grid,.arc-download-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.arc-emblem{display:none}.arc-hero{grid-template-columns:1fr}.arc-download-grid{grid-template-columns:1fr}.arc-featured{grid-template-columns:minmax(0,1fr) minmax(0,.38fr)}.arc-card-body{padding:9px}.arc-player-intro .arc-symbol{width:42px;height:42px;font-size:1.25rem}}
+
+.arc-photo{margin:0;padding:0;background:var(--surface);border-block-end:1px solid var(--line)}
+.arc-photo img{display:block;inline-size:100%;block-size:auto;aspect-ratio:16/10;object-fit:contain;background:var(--surface)}
+.arc-photo figcaption{padding:6px 12px;font-size:.76rem;line-height:1.5;color:var(--muted)}
+.arc-photo figcaption a{color:inherit;text-decoration:underline;text-underline-offset:.15em}

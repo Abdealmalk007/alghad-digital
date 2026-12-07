@@ -17,7 +17,9 @@ class NewsStreamTest(unittest.TestCase):
             with self.subTest(filename=filename):
                 page = (ROOT / filename).read_text()
                 rows = edition(general, industry, en)
-                count = len(rows) if en else len(general["articles"])
+                count = len(rows)
+                if not en:
+                    self.assertTrue({row["url"] for row in general["articles"]} <= {row["url"] for _, row in rows})
                 self.assertEqual(len(re.findall(r'class="news-stream-row\b', page)), count)
                 self.assertEqual(page.count("news-stream-row news-stream-lead"), 1)
                 self.assertIn('class="global-tech-sources"', page)
@@ -25,6 +27,15 @@ class NewsStreamTest(unittest.TestCase):
                 self.assertEqual(apply_page(page, general, industry, en), page)
                 dates = [t for t in re.findall(r'<time class="news-stream-time" datetime="([^"]+)"', page)]
                 self.assertEqual(dates, sorted(dates, reverse=True))
+
+    def test_cleared_publisher_story_with_original_photo_expires(self):
+        for en in (False, True):
+            result = edition({"generated_at": "2026-12-07T12:00:00Z", "articles": []}, {}, en)
+            self.assertEqual(len(result), 1)
+            self.assertTrue(result[0][1]["date_only"])
+            self.assertIn("nasa.gov", result[0][1]["url"])
+            result = edition({"generated_at": "2026-12-20T12:00:00Z", "articles": []}, {}, en)
+            self.assertEqual(result, [])
 
     def test_riyadh_day_boundary_and_duplicates(self):
         stories = [

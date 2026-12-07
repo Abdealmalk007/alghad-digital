@@ -1,1 +1,19 @@
-{}
+{
+  "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/": {
+    "src": "/assets/news-photos/nasa-hytec-team.webp",
+    "credit": "NASA/Jordan Cochran",
+    "permission_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "width": 720,
+    "height": 480,
+    "alt_ar": "فريق مشروع المحرك الهجين أمام حظيرة مركز غلين للأبحاث",
+    "alt_en": "NASA’s hybrid engine project team outside the Glenn Research Center hangar",
+    "editorial_article": {
+      "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
+      "title_ar": "ناسا تُكمل المرحلة الأولى من مشروع المحرك النفاث الهجين",
+      "published_at": "2026-12-03",
+      "source_name": "NASA",
+      "language": "en",
+      "category": "تقنيات الطيران"
+    }
+  }
+}
