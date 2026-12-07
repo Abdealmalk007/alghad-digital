@@ -16,6 +16,8 @@ const pause=ms=>new Promise(r=>setTimeout(r,ms));
 
 
 
+  // The new directory deliberately uses a 160px-wide-screen media slot.
+  // Keep checking 16:9 on the legacy layout and contain/no clipping on both.
   const route='/programs/';
   await call('Page.navigate',{url:base+route});
   for(let i=0;i<100;i++){await pause(100);if(await ev('document.readyState==="complete" && !!document.querySelector(".directory-program-art")'))break}
@@ -24,8 +26,8 @@ const pause=ms=>new Promise(r=>setTimeout(r,ms));
   for(const width of [1440,768,390])for(const theme of ['light','dark']){
    await call('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:width===390});
    await ev('window.AlghadTheme.set('+JSON.stringify(theme)+')');
-   const rows=await ev('(async()=>{const a=[...document.querySelectorAll(".directory-program-art")];for(const x of a){const im=x.querySelector("img");im.loading="eager";await im.decode()}return a.map(x=>{const im=x.querySelector("img"),r=im.getBoundingClientRect();return {src:im.getAttribute("src"),w:r.width,h:r.height,natural:im.naturalWidth,fit:getComputedStyle(im).objectFit,link:x.getAttribute("href"),visible:r.width>0&&r.height>0}})})()');
-   for(const r of rows){assert.ok(r.visible&&r.natural>0&&r.fit==='contain'&&r.link.endsWith('/'),JSON.stringify(r));assert.ok(Math.abs(r.w/r.h-16/9)<.06,JSON.stringify(r))}
+   const rows=await ev('(async()=>{const a=[...document.querySelectorAll(".directory-program-art")];for(const x of a){const im=x.querySelector("img");im.loading="eager";await im.decode()}return a.map(x=>{const im=x.querySelector("img"),r=im.getBoundingClientRect();const frame=x.getBoundingClientRect();return {compact:document.body.dataset.uiPage==="programs",fw:frame.width,fh:frame.height,src:im.getAttribute("src"),w:r.width,h:r.height,natural:im.naturalWidth,fit:getComputedStyle(im).objectFit,link:x.getAttribute("href"),visible:r.width>0&&r.height>0}})})()');
+   for(const r of rows){assert.ok(r.visible&&r.natural>0&&r.fit==='contain'&&r.link.endsWith('/'),JSON.stringify(r));if(r.compact){assert.ok(Math.abs(r.h-160)<1&&Math.abs(r.h-r.fh)<1&&Math.abs(r.w-r.fw)<1,JSON.stringify(r))}else{assert.ok(Math.abs(r.w/r.h-16/9)<.06,JSON.stringify(r))}}
    console.log('CATALOG_BROWSER_PASS',width,theme,rows.length)
   }
   const urls=await ev('[...document.querySelectorAll(".directory-program-art img")].map(i=>i.getAttribute("src"))');
