@@ -90,7 +90,8 @@
     catalogReady = true;
     if (catalogObserver) { catalogObserver.disconnect(); catalogObserver = null; }
     const term=(search.value||"").trim().toLocaleLowerCase();
-    const subset=ordered.filter(p=>matches(p,term));
+    const matched=ordered.filter(p=>matches(p,term));
+    const subset=featuredIds.length && !term && filter==="all" ? matched.slice(0,10) : matched;
     catalog.innerHTML=subset.map(card).join("");
     get("visible-count").textContent=subset.length.toLocaleString("ar-SA");
     get("empty-state").hidden=subset.length>0;

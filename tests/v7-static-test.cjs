@@ -27,6 +27,6 @@ for(const w of [400,500,600,700])for(const s of ["arabic","latin","latin-ext"]){
 assert.equal(JSON.parse(read("site.webmanifest")).display,"standalone");
 assert.ok(read("sw.js").includes('r.method!=="GET"'));assert.ok(read("sw.js").includes('u.origin!==self.location.origin'));assert.ok(read("sw.js").includes('authorization'));
 assert.ok(read("offline.html").includes('content="noindex"'));
-assert.ok(read("index.html").includes("تقنيات اليوم.")&&read("en/index.html").includes("Tomorrow’s solutions."));
+assert.ok(read("index.html").includes("برامج عملك.")&&read("en/index.html").includes("Software for work."));
 for(const f of ["index.html","en/index.html"]){const h=read(f);assert.ok(h.indexOf("V6_FEATURED_BEGIN")<h.indexOf("PROTECH_TOPIC_TAGS_BEGIN"));assert.ok(h.indexOf("PROTECH_TOPIC_TAGS_END")<h.indexOf("V6_RELEASES_BEGIN"))}
 console.log("V7_STATIC_PASS pages="+refs.length+" fontWeights=4 offline=bounded");

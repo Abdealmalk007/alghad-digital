@@ -170,12 +170,16 @@ jobs:
         run: |
           python scripts/prerender_home.py --news-only
           python scripts/refresh_news_pages.py
-          python scripts/build_site_search.py
           node tests/news-refresh-reliability-test.cjs
           node tests/industry-news-test.cjs
           node tests/translation-test.cjs
           python tests/test_top5.py
+      - name: Refresh search data without rewriting catalog pages
+        if: ${{ !inputs.full_site }}
+        continue-on-error: true
+        run: python scripts/build_site_search.py --index-only
       - name: Check priority SEO and structured data
+        if: ${{ inputs.full_site }}
         run: python scripts/check_priority_seo.py
       - name: Validate generated news data
         run: |

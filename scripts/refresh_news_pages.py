@@ -12,6 +12,9 @@ import build_seo as ar
 from build_top5 import render_body
 from news_fragments import replace_fragment
 from build_news_stream import SOURCES, STREAM, apply_page
+from editorial_order import rank_news
+from news_fragments import FragmentSpans
+from home_hub import refresh_top
 
 ROOT = Path(__file__).resolve().parents[1]
 TOPICS = {"ai": "ai-news", "companies": "tech-companies", "cars": "cars"}
@@ -60,6 +63,26 @@ def build():
         marker = ("div", "#top5-hub")
         outputs[target] = replace_fragment(target.read_text(encoding="utf8"),
                                           render_body(locale, config, top), marker, marker)
+    # Update only the English homepage news grid. Do not touch catalog, hero or search.
+    home = ROOT / "en/index.html"
+    markup = home.read_text(encoding="utf8")
+    section = FragmentSpans(markup, ("section", "#news")).spans
+    if len(section) != 1:
+        raise ValueError("Expected exactly one English homepage news section")
+    a, b = section[0]
+    body = markup[a:b]
+    grids = FragmentSpans(body, ("div", "en-news-grid")).spans
+    if len(grids) != 1:
+        raise ValueError("Expected exactly one English homepage news grid")
+    n, m = grids[0]
+    ranked = rank_news(general["articles"], general.get("generated_at"), top.get("topics"))
+    cards = en.news_cards(ranked, limit=10)
+    if not cards.startswith('<div class="en-news-grid">'):
+        cards = '<div class="en-news-grid">' + cards + "</div>"
+    outputs[home] = markup[:a] + body[:n] + cards + body[m:] + markup[b:]
+    outputs[home] = refresh_top(outputs[home], True, top)
+    ar_home=ROOT/"index.html"
+    outputs[ar_home]=refresh_top(ar_home.read_text(encoding="utf8"), False, top)
     for path, html in outputs.items():
         path.write_text(html, encoding="utf8", newline="\n")
     print(f"NEWS_PAGE_FRAGMENTS_PASS {len(outputs)}")
@@ -67,5 +90,3 @@ def build():
 
 if __name__ == "__main__":
     build()
-    from build_approved_design import main as apply_approved_design
-    apply_approved_design()

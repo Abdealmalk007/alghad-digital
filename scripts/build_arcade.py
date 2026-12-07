@@ -64,16 +64,23 @@ def labels(lang,ar,en):
 def assets(text):
     return text.replace(CSS,'').replace('</head>',CSS+'</head>',1)
 
+OFFICIAL_BROWSER_GAMES=(
+ ('subway-surfers','Subway Surfers','ركض ومهارة','Running and reflexes','◆'),
+ ('drift-boss','Drift Boss','سيارات وانجراف','Driving and drifting','⚑'),
+ ('ludo-king','Ludo King','لعبة لوحية','Board game','▦'),
+ ('stickman-hook','Stickman Hook','قفز ومهارة','Jumping and skill','✦'),
+ ('drive-mad','Drive Mad','سيارات وتوازن','Driving and balance','△'),
+ ('master-chess','Master Chess','شطرنج وتفكير','Chess and strategy','♟'),
+)
+
 def render_portal(lang):
     tr=lambda ar,en:labels(lang,ar,en)
-    featured=GAMES[0]
     def game_card(g):
-        ident,ar,en,genre_ar,genre_en,desc_ar,desc_en,_,_,sig=g
-        name=tr(ar,en)
-        return (f'<article class="arc-card arc-{ident}"><div class="arc-symbol" aria-hidden="true">{sig}</div>'
-                f'<div class="arc-card-body"><span class="arc-tag">{tr(genre_ar,genre_en)}</span><h3>{name}</h3>'
-                f'<p>{tr(desc_ar,desc_en)}</p><a class="arc-link" href="{route(lang,ident)}" aria-label="{tr("العب ","Play ")}{name}">'
-                f'{tr("العب","Play")} <span aria-hidden="true">›</span></a></div></article>')
+        ident,name,genre_ar,genre_en,sig=g
+        url='https://poki.com/'+('en' if lang=='en' else 'ar')+'/g/'+ident
+        return (f'<article class="arc-card arc-memory"><div class="arc-symbol" aria-hidden="true">{sig}</div>'
+                f'<div class="arc-card-body"><span class="arc-tag">{tr(genre_ar,genre_en)}</span><h3 dir="auto">{name}</h3>'
+                f'<a class="arc-link" href="{url}" rel="noopener noreferrer">{tr("العب على بوكي","Play on Poki")} <span aria-hidden="true">↗</span></a></div></article>')
     def download_card(d):
         ident,name,url,version,size,systems,ar,en,note_ar,note_en,genre=d
         ext=(f'<a class="arc-secondary" href="{VOX}" rel="noopener noreferrer">{tr("صفحة VoxeLibre الرسمية","Official VoxeLibre listing")}</a>'
@@ -84,24 +91,24 @@ def render_portal(lang):
                 f'<div><dt>{tr("مثال ويندوز 64 بت","Windows x64 example")}</dt><dd dir="ltr">{version} · {size} MiB</dd></div></dl>'
                 f'<p class="arc-note">{tr(note_ar,note_en)}</p><a class="arc-link" href="{url}" rel="noopener noreferrer" '
                 f'aria-label="{tr("تنزيل رسمي: ","Official download: ")}{name}">{tr("التحميل الرسمي","Official download")} <span aria-hidden="true">↗</span></a>{ext}</div></article>')
-    game_id,ar,en,*_=featured
     return (f'<section class="arc-portal" aria-label="{tr("قسم الألعاب","Games portal")}">'
-            f'<div class="arc-hero"><div><p class="arc-kicker">{tr("استراحة ممتعة من الغد الرقمي","THE ALGHAD DIGITAL ARCADE")}</p>'
-            f'<h1>{tr("ألعاب الغد الرقمي","Alghad Digital Arcade")}</h1>'
+            f'<div class="arc-hero"><div><p class="arc-kicker">{tr("استراحة ممتعة من الغد الرقمي","ALGHAD DIGITAL GAMES")}</p>'
+            f'<h1>{tr("بوابة الألعاب","Games hub")}</h1>'
             f'<p>{tr("العب مباشرةً في المتصفح، أو اختر لعبة مجانية لتحميلها من مصدرها الرسمي.","Play in your browser or find a free game to download from its official source.")}</p>'
             f'<nav class="arc-jump" aria-label="{tr("أقسام الألعاب","Games sections")}"><a class="arc-button" href="#play-now">{tr("العب الآن","Play now")}</a>'
             f'<a class="arc-ghost" href="#free-games">{tr("حمّل مجانًا","Free downloads")}</a>'
+            f'<a class="arc-ghost" href="#gaming-news">{tr("أخبار الألعاب","Gaming news")}</a>'
             f'<a class="arc-ghost" href="#gaming-tools">{tr("أدوات الألعاب","Gaming utilities")}</a></nav></div>'
             '<div class="arc-emblem" aria-hidden="true"><svg width="150" height="120" viewBox="0 0 150 120" fill="none">'
             '<path d="M40 40h70c13 0 22 11 25 28l4 21c2 10-9 16-16 9l-17-17H44L27 98c-7 7-18 1-16-9l4-21c3-17 12-28 25-28Z" stroke="currentColor" stroke-width="4"/>'
             '<path d="M33 62h21M43.5 52v21M68 65h14M75 9v17M67 17h16" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>'
             '<circle cx="105" cy="59" r="4" fill="#fbd082"/><circle cx="115" cy="69" r="4" fill="#65e8d5"/></svg></div></div>'
             f'<section class="arc-region" id="play-now" aria-labelledby="play-now-title"><span class="arc-kicker">{tr("٠١ / ألعاب المتصفح","01 / PLAY IN YOUR BROWSER")}</span>'
-            f'<h2 id="play-now-title">{tr("العب الآن","Play now")}</h2><p>{tr("ألعاب فردية خفيفة، بدون حساب أو تنزيل أو إعلانات داخل اللعبة.","Lightweight solo games with no account, installation or in-game ads.")}</p>'
-            f'<article class="arc-featured"><div><span class="arc-kicker">{tr("اللعبة المميزة","FEATURED GAME")}</span><h3>{tr(ar,en)}</h3>'
-            f'<p>{tr(featured[5],featured[6])}</p><a class="arc-button" href="{route(lang,game_id)}">{tr("ابدأ السباق","Start racing")} <span aria-hidden="true">›</span></a></div>'
-            '<div class="arc-track" aria-hidden="true"><i></i><i></i><i></i><b>◆</b></div></article>'
-            f'<div class="arc-grid arc-play-grid">{"".join(game_card(g) for g in GAMES[1:])}</div></section>'
+            f'<h2 id="play-now-title">{tr("العب الآن","Play now")}</h2><p>{tr("ألعاب مجانية معروفة. يفتح اللعب مباشرة على موقع Poki.","Popular free games. Play opens on Poki.")}</p>'
+            f'<div class="arc-grid arc-play-grid">{"".join(game_card(g) for g in OFFICIAL_BROWSER_GAMES)}</div></section>'
+            f'<section class="arc-region" id="gaming-news"><h2>{tr("أخبار الألعاب","Gaming news")}</h2><p>{tr("تابع الإصدارات وتحديثات المنصات من مصادرها.","Follow releases and platform updates from their sources.")}</p>'
+            '<a class="arc-link" href="https://store.steampowered.com/news/">Steam News ↗</a> · '
+            '<a class="arc-link" href="https://news.xbox.com/">Xbox Wire ↗</a></section>'
             f'<section class="arc-region" id="free-games" aria-labelledby="free-games-title"><span class="arc-kicker">{tr("٠٢ / تنزيلات رسمية","02 / OFFICIAL DOWNLOADS")}</span>'
             f'<h2 id="free-games-title">{tr("حمّل مجانًا","Free downloads")}</h2>'
             f'<p>{tr("ستنتقل إلى الناشر أو مستودعه الرسمي. حجم الملف تقريبي للإصدار الموضّح ويختلف حسب النظام.","Links go to the publisher or its official repository. Sizes are approximate for the listed build and vary by platform.")}</p>'
@@ -115,7 +122,7 @@ def player(lang,g):
     return f'''<!doctype html>
 <html lang="{lang}" dir="{tr("rtl","ltr")}">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101D35">
-<title>{escape(heading)} | {tr("ألعاب الغد الرقمي","Alghad Digital Arcade")}</title>
+<title>{escape(heading)} | {tr("بوابة الألعاب","Games hub")}</title>
 <meta name="description" content="{escape(desc)}"><link rel="canonical" href="{here}">
 <link rel="alternate" hreflang="ar" href="{DOMAIN+route("ar",ident)}"><link rel="alternate" hreflang="en" href="{DOMAIN+route("en",ident)}"><link rel="alternate" hreflang="x-default" href="{DOMAIN+route("ar",ident)}">
 <meta property="og:title" content="{escape(heading)}"><meta property="og:description" content="{escape(desc)}"><meta property="og:url" content="{here}"><meta property="og:type" content="website">
@@ -138,7 +145,6 @@ def player(lang,g):
 def main():
     ns='http://www.sitemaps.org/schemas/sitemap/0.9'; ET.register_namespace('',ns); q='{'+ns+'}'
     sitemap=ROOT/'software/sitemap.xml'; root=ET.parse(sitemap).getroot()
-    existing={node.text for node in root.iter(q+'loc')}
     for lang in ('ar','en'):
         parent=ROOT/route(lang).strip('/')
         p=parent/'index.html'; source=p.read_text(encoding='utf-8')
@@ -150,7 +156,7 @@ def main():
         if 'id="gaming-tools"' not in source:
             source=source.replace('<nav class="hub-sections"',f'<h2 id="gaming-tools" class="arc-tools-title">{labels(lang,"أدوات الألعاب","Gaming utilities")}</h2><nav class="hub-sections"',1)
         title=labels(lang,'ألعاب مجانية للمتصفح والتحميل | الغد الرقمي','Free Browser Games & Downloads | Alghad Digital')
-        summary=labels(lang,'العب خمس ألعاب مجانية في متصفحك بدون حساب أو تثبيت، واعثر على ألعاب مجانية للتحميل من مصادرها الرسمية.','Play five free browser games with no account or install, or find free games to download from their official sources.')
+        summary=labels(lang,'العب ألعابًا مجانية على بوكي، وتابع أخبار الألعاب، واعثر على تنزيلات رسمية.','Play free browser games on Poki, read gaming news, and find official free downloads.')
         source=re.sub(r'<title>[^<]+</title>',f'<title>{title}</title>',source,count=1)
         for prop,key,value in [('name','description',summary),('property','og:description',summary),('property','og:title',title),('property','og:url',DOMAIN+route(lang))]:
             tag=f'<meta {prop}="{key}" content="{escape(value)}">'
@@ -159,10 +165,9 @@ def main():
             else:source=source.replace('</head>',tag+'</head>',1)
         source=source.replace('>Giming</a>', '>الألعاب</a>').replace('>أدوات الألعاب</strong>', '>الألعاب</strong>')
         p.write_text(assets(source),encoding='utf-8',newline='\n')
-        for g in GAMES:
-            local=route(lang,g[0]); folder=ROOT/local.strip('/'); folder.mkdir(parents=True,exist_ok=True)
-            (folder/'index.html').write_text(player(lang,g),encoding='utf-8',newline='\n')
-            if DOMAIN+local not in existing:ET.SubElement(ET.SubElement(root,q+'url'),q+'loc').text=DOMAIN+local
+        legacy={DOMAIN+route(lang,g[0]) for g in GAMES}
+        for item in list(root):
+            if item.findtext(q+'loc') in legacy:root.remove(item)
     ET.indent(root)
     sitemap.write_text(ET.tostring(root,encoding='unicode',xml_declaration=True)+'\n',encoding='utf-8',newline='\n')
 

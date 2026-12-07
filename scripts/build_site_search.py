@@ -9,6 +9,7 @@ from html.parser import HTMLParser
 from urllib.parse import urlparse
 import json
 import re
+import sys
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -242,7 +243,7 @@ def main() -> None:
     index_path.write_text("window.AL_GHAD_SITE_SEARCH = " + json_payload + ";\n", encoding="utf-8", newline="\n")
 
     patched = 0
-    for file in page_files:
+    for file in ([] if "--index-only" in sys.argv else page_files):
         html = file.read_text(encoding="utf-8")
         original = html
         if STYLE_TAG not in html:

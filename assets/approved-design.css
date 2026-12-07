@@ -64,3 +64,17 @@ body[data-ui-page="home"]:has(.approved-quick) :is(.about-section,.trust-section
 body:has(.approved-quick) header:has(:is(.lang-toggle,.en-lang-switch)) .v8-utility>a[hreflang]{display:none}
 body[data-ui-page="home"]:has(.approved-quick) #news .editorial-news-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(max-width:750px){body[data-ui-page="home"]:has(.approved-quick) #news .editorial-news-grid{grid-template-columns:1fr}}
+
+/* Expanded bilingual home sections. Links retain the canonical pages. */
+.home-hub-block{margin-block:18px;padding:clamp(14px,2.2vw,24px);border:1px solid var(--v8-line,#cedbe6);border-radius:16px;background:var(--v8-surface,var(--card,#fff))}
+.home-hub-head{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-block-end:12px}.home-hub-head h2{margin:0;font-size:clamp(20px,2.1vw,28px)}.home-hub-head>a{font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.home-hub-tools,.home-hub-articles,.home-hub-top{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.home-hub-tools article,.home-hub-articles article,.home-hub-top li{border:1px solid var(--v8-line,#cedbe6);border-radius:12px;padding:12px;overflow-wrap:anywhere}
+.home-hub-tools a,.home-hub-top-copy{display:flex;align-items:start;gap:10px}.home-hub-tools img{object-fit:contain;flex:none}.home-hub-tools small{display:block}
+.home-hub-articles h3,.home-hub-top h3{font-size:1rem;margin:.2em 0}.home-hub-articles p{margin:.3em 0 0}.home-hub-top{list-style:none;padding:0;margin:0}
+.home-hub-num{display:grid;place-items:center;width:34px;height:34px;flex:none;background:#101d35;color:#65e8d5;border-radius:8px;font-weight:700}
+.home-hub-block a:hover{text-decoration:underline}.logo:is(:hover,:focus-visible) .logo-mark,.en-brand:is(:hover,:focus-visible) .logo-mark{filter:drop-shadow(0 0 9px #65e8d5)}
+@media(max-width:650px){.home-hub-tools,.home-hub-articles,.home-hub-top{grid-template-columns:1fr}}
+/* Only the homepage preview is capped. Category pages still include all items. */
+#catalog[data-home-featured] > [data-prerender-product]:nth-of-type(n+11),
+#en-catalog > .en-product-card:nth-of-type(n+11){display:none}

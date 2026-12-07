@@ -7,7 +7,7 @@ const path=require("node:path");
 const root=path.resolve(__dirname,"..");
 const load=rel=>fs.readFileSync(path.join(root,rel),"utf8");
 const html=load("index.html");
-const sections=["home","products","free-tools","approved-categories","downloads","news","about","featured",
+const sections=["home","approved-categories","products","free-tools","downloads","news","about","featured",
                 "security","contact","faq"];
 const positions=sections.map(id=>{
  const value=html.indexOf('id="'+id+'"');
@@ -36,7 +36,7 @@ assert.ok(!html.includes('info@alghad.digital'),"Do not publicize unconfigured d
 const marks=[
  ["PRODUCTS",13,"data-prerender-product"],
  ["DOWNLOADS",9,"data-prerender-release"],
- ["NEWS",4,'class="pre-news-row"']
+ ["NEWS",10,'class="pre-news-row"']
 ];
 for(const [part,count,needle] of marks){
  const start='<!-- PRE_RENDER_'+part+'_START -->',end='<!-- PRE_RENDER_'+part+'_END -->';
@@ -106,4 +106,4 @@ if(fs.existsSync(facts)){
   }
  }
 }
-console.log("PRODUCT_FIRST_QA_PASS HOME_ORDER="+sections.join(">")+" NO_JS_PRODUCTS=13 NO_JS_RELEASES=9 NO_JS_NEWS=4 SUPPORT=3");
+console.log("PRODUCT_FIRST_QA_PASS HOME_ORDER="+sections.join(">")+" NO_JS_PRODUCTS=13 NO_JS_RELEASES=9 NO_JS_NEWS=10 SUPPORT=3");

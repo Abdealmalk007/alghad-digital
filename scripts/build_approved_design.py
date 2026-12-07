@@ -9,6 +9,7 @@ from news_fragments import FragmentSpans
 from build_contact_security import BASE, SVG
 from catalog_platforms import ranked as catalog_ranked
 from build_v8 import ITEMS, MORE, svg_icon, tiles as category_tiles
+from home_hub import add_blocks
 
 ROOT=Path(__file__).resolve().parents[1]
 CSS='<link rel="stylesheet" href="/assets/approved-design.css?v=2">'
@@ -143,7 +144,7 @@ def english_home_news(text):
     body=text[a:b]
     grids=FragmentSpans(body,('div','en-news-grid')).spans
     if len(grids)==1:
-        lo,hi=grids[0]; body=body[:lo]+news_cards(articles,limit=4)+body[hi:]
+        lo,hi=grids[0]; body=body[:lo]+news_cards(articles,limit=10)+body[hi:]
     return text[:a]+body+text[b:]
 
 def compact_about(en):
@@ -231,15 +232,23 @@ def apply_home(path,en):
     t=re.sub(r'<!-- V8_PORTAL_BEGIN -->.*?<!-- V8_PORTAL_END -->',lambda _:quick_panel(en),t,count=1,flags=re.S)
     if 'approved-quick-title' not in t:raise ValueError(f'Missing portal in {path}')
     t=t.replace('>Giming</a>','>الألعاب</a>').replace('>protech.2025.2026@gmail.com</a>', '>'+('Email ProTech' if en else 'أرسل بريدًا')+'</a>')
-    t=re.sub(r'assets/editorial\.js\?v=\d+', 'assets/editorial.js?v=26', t)
+    t=re.sub(r'assets/editorial\.js\?v=\d+', 'assets/editorial.js?v=27', t)
     t=order_home(t,en)
     a,b=span(t,'details','v8-more')
     all_label='All sections' if en else 'كل الأقسام'
     t=t[:a]+f'<details class="v8-more"><summary>{all_label}</summary><div class="v8-more-panel approved-directory-panel">{directory(en)}</div></details>'+t[b:]
+    # Preserve the accessible navigation toggle and directory, reorder only primary links.
+    nav_a,nav_b=span(t,'nav','#v8-nav-list')
+    nav=t[nav_a:nav_b]
+    head=nav[:nav.index('>')+1]
+    main_links=('programs/','software/windows/','software/linux/','software/android/','software/gaming/','top-5/','news/')
+    names={r[0]:r[int(en)+1] for r in ITEMS+MORE}
+    names['news/']='News' if en else 'الأخبار'
+    t=t[:nav_a]+head+''.join(f'<a class="v8-link" href="/{"en/" if en else ""}{route}">{names[route]}</a>' for route in main_links)+nav[nav.index('<details'):]+t[nav_b:]
     if en: t=english_home_news(order_cards(include_masareef(t,'#en-catalog'),'en-product-card',en=True,home=True))
     else:
         t=re.sub(r'(id="catalog")(?: data-home-featured="[^"]*")?',lambda m:m[1]+' data-home-featured="'+' '.join(HOME_FEATURED_IDS)+'"',t,count=1)
-        t=re.sub(r'src="assets/app\.js(?:\?v=[^"]*)?"','src="assets/app.js?v=featured-1"',t,count=1)
+        t=re.sub(r'src="assets/app\.js(?:\?v=[^"]*)?"','src="assets/app.js?v=featured-2"',t,count=1)
     pre='/en/' if en else '/'
     main_programs='programs' if en else 'products'
     cta=(('View all software','View all news','Windows software','View all Windows apps')
@@ -273,6 +282,7 @@ def apply_home(path,en):
     cats=category_tiles(en).replace('Giming','Gaming' if en else 'الألعاب').replace('<!-- V8_PORTAL_BEGIN -->','').replace('<!-- V8_PORTAL_END -->','')
     cats=re.sub(r'<button type="button" class="v8-search-button v8-portal-search">.*?</button>','',cats,flags=re.S)
     section=(f'<!-- APPROVED_CATEGORIES_BEGIN -->{windows}<section id="approved-categories" class="approved-categories {"en-shell" if en else "shell"}">{cats}</section><!-- APPROVED_CATEGORIES_END -->')
+    _,end=span(t,"section","en-hero" if en else "#home")
     t=t[:end]+section+t[end:]
     a,b=span(t,'section','#contact')
     raw=f'Hello, I would like to contact you about …' if en else 'السلام عليكم، أرغب بالتواصل معكم بخصوص …'
@@ -323,6 +333,7 @@ def main():
         prefix=ROOT/'en' if en else ROOT
         p=prefix/'index.html'
         home=re.sub(r'<link rel="stylesheet" href="/assets/approved-about\.css\?v=[0-9]+">',"",with_css(clean_social(apply_home(p,en),en),home=True)).replace("</head>",ABOUT_CSS+"</head>",1)
+        home=add_blocks(home,en)
         p.write_text(home,encoding='utf8',newline='\n')
         catalog=prefix/'programs'/'index.html'
         base=catalog.read_text(encoding='utf8')

@@ -76,7 +76,7 @@ async function main(){
   };
   assert.equal(counts.preRenderedProducts,10,JSON.stringify(counts));
   assert.equal(counts.preRenderedDownloads,7,JSON.stringify(counts));
-  assert.equal(counts.preRenderedNews,4,JSON.stringify(counts));
+  assert.equal(counts.preRenderedNews,10,JSON.stringify(counts));
   assert.equal(counts.dynamicProductCards,0,JSON.stringify(counts));
   assert.ok(outer.indexOf('id="products"')<outer.indexOf('id="news"'));
   assert.ok(outer.indexOf('id="downloads"')<outer.indexOf('id="news"'));

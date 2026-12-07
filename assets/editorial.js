@@ -43,7 +43,7 @@
     ?newsData.articles.filter(a=>a&&typeof a.title==="string"&&a.title.length>=12&&
       isAllowed(a.url,NEWS_HOSTS)&&Number.isFinite(Date.parse(a.published_at)))
     :[];
-  let selectedNews="الكل",newsVisible=9;
+  let selectedNews="الكل",newsVisible=10;
   function makeStory(item,index){
     const card=node("article","editorial-story"+(index===0?" editorial-lead":""));
     const content=node("div","editorial-story-content");
@@ -96,7 +96,7 @@
     setStatus("news-count-label",newsItems.length+" عنوانًا من مصادر مستقلة");
   }
   categoryButtons.forEach(button=>button.addEventListener("click",()=>{
-    selectedNews=button.dataset.newsCategory||"الكل";newsVisible=9;renderNews();
+    selectedNews=button.dataset.newsCategory||"الكل";newsVisible=10;renderNews();
   }));
   const moreNews=document.getElementById("news-more");
   if(moreNews)moreNews.addEventListener("click",()=>{newsVisible+=9;renderNews();});

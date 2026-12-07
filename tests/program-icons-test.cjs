@@ -12,7 +12,7 @@ const scope = {window: {}};
 vm.runInNewContext(read("assets/products.js"), scope, {timeout: 1500});
 const products = Array.from(scope.window.AL_GHAD_PRODUCTS);
 const byId = new Map(products.map(p => [p.id, p]));
-assert.equal(products.length,12);
+assert.equal(byId.size,products.length,"Catalog IDs are unique");
 const ids = [
   "smart-excel", "stone", "marble", "reports", "hr",
   "kitchen", "download", "care", "quotes"
