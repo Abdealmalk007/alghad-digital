@@ -219,6 +219,7 @@ jobs:
       - name: Commit only news data and page fragments
         if: ${{ !inputs.full_site }}
         run: |
+          python scripts/check_news_boundary.py
           git config user.name "alghad-news-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -- assets/news.json assets/news-data.js assets/top5-news.json assets/top5-translation-cache.json
@@ -242,3 +243,5 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh api --method POST "repos/${{ github.repository }}/pages/builds" --jq '.status'
+      - name: Verify actual public news snapshot after Pages rebuild
+        run: python scripts/verify_news_deployment.py

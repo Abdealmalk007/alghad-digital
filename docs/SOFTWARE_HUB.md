@@ -1,5 +1,7 @@
 # ALGHAD DIGITAL Free Software Hub
 Offline build: python scripts/build_software_hub.py
+The default now refreshes only changed catalog fragments. `--full-site` explicitly
+opts into the legacy broad rebuild. See [the content guide](ADDING_CONTENT_AR.md).
 Validation: python tests/test_software_hub.py
 Sources: assets/tools.json + assets/tools/vendor/SOURCES.json (legacy Windows, unchanged), assets/software-hub/seed-verified.json (additional entries). The single generated catalog.json is the normalized public index. Existing Windows route remains canonical.
 The hub has its own sitemap /software/sitemap.xml, declared in robots.txt and preserved by the old SEO generator. It is deliberately outside the daily news generation pipeline; no news fetch, translation, cron or publishing settings were modified.
