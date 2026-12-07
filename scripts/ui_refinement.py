@@ -35,7 +35,7 @@ def apply(source, route):
     source = source.replace('<body', '<body data-ui-page="' + page + '"', 1)
     if home or directory:
         source = re.sub(r'<link rel="stylesheet" href="/assets/home-programs.css\?v=\d+">', '', source)
-        source = source.replace('</head>', '<link rel="stylesheet" href="/assets/home-programs.css?v=1"></head>', 1)
+        source = source.replace('</head>', '<link rel="stylesheet" href="/assets/home-programs.css?v=2"></head>', 1)
     if home:
         # Existing generators retain their source markers; the shared style removes
         # repeated program panels from presentation and keyboard navigation.
