@@ -376,6 +376,11 @@ def render_product(product:dict,downloads:dict,facts:dict)->None:
     entry=downloads.get(slug,{})
     preferred=next((f for f in entry.get("files",[]) if f.get("recommended") and seo.safe_release(f.get("url",""),entry.get("repository",""))),None)
     direct=external(preferred["url"],"Download Beta (UNSIGNED)" if slug in ("stone","quotes") else "Download Portable EXE" if slug=="care" else "Direct download (Setup.exe)" if slug=="astool" else "Download","en-btn en-btn-primary") if preferred else '<span class="en-download-unavailable">Download coming soon</span>'
+    if slug == 'windows-ready' and preferred:
+        direct=external(preferred['url'],'Download portable ZIP','en-btn en-btn-primary')
+        checksum_url=entry.get('checksum','')
+        if seo.safe_release(checksum_url,entry.get('repository','')):
+            direct+=' '+external(checksum_url,'Official SHA-256 checksum')
     content=f"""
       <div class="en-breadcrumbs">{internal("/en/","Home")} / {internal("/en/programs/","Software")} / {esc(product['title'])}</div>
       <div class="en-detail-layout"><div>{hero("PROTECH SOFTWARE · "+", ".join(product["platforms"]),product["title"],summary)}
