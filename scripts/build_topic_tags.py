@@ -46,6 +46,7 @@ TAGS={
  "cars":("السيارات","Cars","/cars/"),
 }
 PER_PRODUCT={
+    'windows-ready': ('windows', 'tools', 'software'),
  "astool":("software","windows","business","reports"),
  "protech-music":("software","android","music"),
  "smart-excel":("software","windows","excel","analytics","reports"),

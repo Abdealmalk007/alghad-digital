@@ -27,6 +27,7 @@ FOUNDER_NAME = "Abdulmalik Ali Hamza"
 FOUNDER_CREDIT = f"{FOUNDER_NAME} — Founder of Alghad Digital (Jeel Alghad) and ProTech."
 FOUNDER_PERSON = {"@type": "Person", "name": FOUNDER_NAME}
 PROGRAM_SEARCH_INTENTS = {
+    'windows-ready': 'تنزيل البرامج الأساسية بعد تثبيت ويندوز',
     "astool": "برنامج إدارة أسطول السيارات والسائقين والصيانة",
     "protech-music": "مشغل موسيقى وصوتيات Android مع قوائم تشغيل وواتساب والتنزيلات",
     "smart-excel": "برنامج تحليل بيانات Excel والإحصاءات",
@@ -42,6 +43,7 @@ PROGRAM_SEARCH_INTENTS = {
 }
 
 PROGRAM_USE_CASES = {
+    'windows-ready': ['تجهيز ويندوز ببرامج أساسية من مصادرها الرسمية', 'معاينة قائمة التنزيل والتثبيت قبل بدء التنفيذ', 'إدارة تنزيل البرامج المختارة من واجهة عربية أو إنجليزية'],
     "astool": ["إدارة السيارات والسائقين", "متابعة الوقود والصيانة", "تقارير المصروفات وتنبيهات المستندات"],
     "protech-music": ["تشغيل الصوتيات بدون إنترنت", "فرز صوتيات واتساب والتنزيلات والتسجيلات", "إنشاء قوائم تشغيل وتخصيص مؤثرات الصوت"],
     "smart-excel": ["تحليل جداول Excel", "مراجعة البيانات والإحصاءات", "إعداد تقارير تحليلية"],
