@@ -434,6 +434,7 @@
     "ar:3d20dbd55dd6fcb5971c76fb06a3c4c89bda2f0ff17a57481023b3808b2a3c2d": "عندما لا توجد تصحيحات: خمس طبقات يحتاجها مزود خدمة مدارة (MSP) ضد هجمات اليوم الصفري",
     "ar:822d8bcabadb49b3e85f269c7fa2336c852abd6badbf9e1c107890257f0447f7": "البريد الأسترالي يكشف عن خرق للبيانات يؤثر على 5 ملايين عميل",
     "en:26efd3944a6b6757473786d90e00c63bf58e57cb052d55ce861b3dc55eee0ad0": "DoorDash data breach using artificial intelligence… How did it happen and what does it mean for users?",
-    "ar:080dbe982e3ac16b03ca24a07eeb3527b7dfa0575b8953ae383c5c88f812a76c": "يُزعم أن ما يقرب من 300 مليون عنوان بريد إلكتروني قد تعرضت للاختراق في عملية اختراق DoorDash"
+    "ar:080dbe982e3ac16b03ca24a07eeb3527b7dfa0575b8953ae383c5c88f812a76c": "يُزعم أن ما يقرب من 300 مليون عنوان بريد إلكتروني قد تعرضت للاختراق في عملية اختراق DoorDash",
+    "en:576f4016b9978491ad70683d998af11f2c100a0b38f46ec612e776b17d4322d4": "AI labs discover a real vulnerability in the \"elliptic curve cryptography\" used for digital signatures."
   }
 }

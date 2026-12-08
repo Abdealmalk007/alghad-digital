@@ -1,10 +1,23 @@
 {
   "version": 1,
-  "generated_at": "2026-12-08T15:44:56Z",
+  "generated_at": "2026-12-08T16:38:57Z",
   "topics": {
     "ai": {
       "title": "الذكاء الاصطناعي",
       "articles": [
+        {
+          "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+          "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+          "source": "nvidia",
+          "source_name": "NVIDIA",
+          "published_at": "2026-12-08T16:12:03Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": "يعمل كمبيوتر Perplexity على حوسبة NVIDIA المعززة، مما يزيد من الإنتاجية في NVIDIA",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
         {
           "title": "AI safety can’t wait—We need bold action now to protect the public",
           "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
@@ -224,25 +237,25 @@
           "title_ar": "كيف يعيد الوكلاء تشكيل هندسة البرمجيات",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
-        },
-        {
-          "title": "AMD-Powered Lux Supercomputer Opens to Scientific Users at Oak Ridge, Becoming First AI Factory for DOE’s Genesis Mission",
-          "url": "https://ir.amd.com/news-events/press-releases/detail/1307/amd-powered-lux-supercomputer-opens-to-scientific-users-at-oak-ridge-becoming-first-ai-factory-for-does-genesis-mission",
-          "source": "amd",
-          "source_name": "AMD",
-          "published_at": "2026-11-16T19:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "الحاسوب العملاق Lux الذي يعمل بمعالجات AMD يفتح أبوابه للمستخدمين العلميين في أوك ريدج، ليصبح أول مصنع للذكاء الاصطناعي لمهمة Genesis التابعة لوزارة الطاقة الأمريكية",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
         }
       ]
     },
     "companies": {
       "title": "الشركات التقنية الكبرى",
       "articles": [
+        {
+          "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+          "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+          "source": "nvidia",
+          "source_name": "NVIDIA",
+          "published_at": "2026-12-08T16:12:03Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": "يعمل كمبيوتر Perplexity على حوسبة NVIDIA المعززة، مما يزيد من الإنتاجية في NVIDIA",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
         {
           "title": "Apple Arcade unwraps a festive holiday surprise for Sneaky Sasquatch",
           "url": "https://www.apple.com/newsroom/2026/12/apple-arcade-unwraps-a-festive-holiday-surprise-for-sneaky-sasquatch/",
@@ -387,19 +400,6 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
-          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
-          "source": "nvidia",
-          "source_name": "NVIDIA",
-          "published_at": "2026-12-03T17:43:50Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "سام ستانوِك من NVIDIA: الابتكارات في مجال الذكاء الفائق والمحاكاة وتصحيح الأخطاء تُسرّع الجدول الزمني الكمي",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
           "title": "Apple reveals the winners of the 2026 App Store Awards",
           "url": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
           "source": "apple",
@@ -483,6 +483,19 @@
       "title": "السيارات والتقنيات الحديثة",
       "articles": [
         {
+          "title": "Where Little Engines Learn: Children’s Learning Center Opens at Toyota Alabama",
+          "url": "https://pressroom.toyota.com/where-little-engines-learn-childrens-learning-center-opens-at-toyota-alabama/",
+          "source": "toyota",
+          "source_name": "Toyota USA",
+          "published_at": "2026-12-08T16:28:19Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "أين يتعلم الأطفال الصغار: افتتاح مركز تعلم للأطفال في تويوتا ألاباما",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
           "title": "Toyota Financial Services Announces Leadership Transition",
           "url": "https://pressroom.toyota.com/toyota-financial-services-announces-leadership-transition-2/",
           "source": "toyota",
@@ -544,19 +557,6 @@
           "official": true,
           "topic": "cars",
           "title_ar": "تحتفل تويوتا باللحظات المهمة في موسم الأعياد هذا العام",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Toyota Celebrates the Moments That Matter This Holiday Season",
-          "url": "https://pressroom.toyota.com/toyota-celebrates-the-moments-that-matter-this-holiday-season/",
-          "source": "toyota",
-          "source_name": "Toyota USA",
-          "published_at": "2026-12-03T13:58:12Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": "تحتفل تويوتا باللحظات المهمة في موسم الأعياد هذا",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },

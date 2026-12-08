@@ -1,7 +1,83 @@
 {
   "version": 1,
-  "generated_at": "2026-12-08T15:44:53Z",
+  "generated_at": "2026-12-08T16:38:55Z",
   "articles": [
+    {
+      "title": "The latest GTA 6 patch fixes that weird heat haze bug, among other things",
+      "url": "https://www.engadget.com/2339410/latest-gta-6-patch-fixes-that-weird-heat-haze-bug/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-08T16:22:36Z",
+      "category": "أخبار التقنية",
+      "title_ar": "أحدث تصحيح لـ GTA 6 يصلح خطأ الضباب الحراري الغريب، من بين أمور أخرى",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "How to reduce the amount of RAM Discord is using",
+      "url": "https://www.engadget.com/2335562/how-to-reduce-ram-amount-discord-usage/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-08T16:15:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "كيفية تقليل مقدار ذاكرة الوصول العشوائي (RAM) التي يستخدمها ديسكورد",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "LG expands its Sound Suite lineup with a more compact soundbar and subwoofer",
+      "url": "https://www.engadget.com/2339380/lg-expands-its-sound-suite-lineup-with-a-more-compact-soundbar-and-subwoofer/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-08T16:14:07Z",
+      "category": "أخبار التقنية",
+      "title_ar": "LG توسّع تشكيلة Sound Suite الخاصة بها من خلال مكبر صوت خطي ومضخم صوت أكثر إحكامًا",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-08T16:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تطلق نوري وكيلًا يعمل بالذكاء الاصطناعي لمساعدة العائلات على إدارة حياتها اليومية",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-08T16:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "سماعات الأذن Nothing بقيمة 199 دولارًا لالتقاط الملاحظات هي أول رهان للشركة على إنتاجية الذكاء الاصطناعي",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "مختبرات الذكاء الاصطناعي تكتشف ثغرة حقيقية في “تشفير المنحنيات البيضاوية” المستخدم في التواقيع الرقمية",
+      "url": "https://www.tech-wd.com/wd/2026/12/08/%d9%85%d8%ae%d8%aa%d8%a8%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%aa%d9%83%d8%aa%d8%b4%d9%81-%d8%ab%d8%ba%d8%b1%d8%a9-%d8%ad/",
+      "source": "techwd",
+      "source_name": "عالم التقنية",
+      "published_at": "2026-12-08T15:57:18Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "مختبرات الذكاء الاصطناعي تكتشف ثغرة حقيقية في “تشفير المنحنيات البيضاوية” المستخدم في التواقيع الرقمية",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Nvidia keeps finding out about chip diversion from journalists",
+      "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-08T15:47:40Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تستمر Nvidia في معرفة تحويل الرقاقات من الصحفيين",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
     {
       "title": "Roblox brings its AI game creation tool Build to the US",
       "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
@@ -12,6 +88,16 @@
       "title_ar": "تقدم روبلوكس أداة إنشاء الألعاب بالذكاء الاصطناعي \"بيلد\" إلى الولايات المتحدة",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
+    },
+    {
+      "title": "ميزة تقدير العمر في Reddit تتوسع عالمياً مع قيود لحسابات المراهقين",
+      "url": "https://3arrafni.com/tech-news/reddit-age-prediction-global-rollout",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-08T15:37:09Z",
+      "category": "أخبار التقنية",
+      "title_ar": "ميزة تقدير العمر في Reddit تتوسع عالمياً مع قيود لحسابات المراهقين",
+      "translation_status": "original_ar"
     },
     {
       "title": "اختراق بيانات DoorDash باستخدام الذكاء الاصطناعي… كيف حدث وماذا يعني للمستخدمين؟",
@@ -32,17 +118,6 @@
       "category": "أخبار التقنية",
       "title_ar": "طموحات ماسك تصطدم بجدران المال: لماذا فشل اندماج تسلا وسبيس إكس؟",
       "translation_status": "original_ar"
-    },
-    {
-      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-08T15:01:22Z",
-      "category": "أخبار التقنية",
-      "title_ar": "صحيفة نيويورك تايمز تقاضي SpaceXAI بزعم تدريب Grok على أعمالها المحمية بحقوق الطبع والنشر",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
     },
     {
       "title": "The EV market isn't getting a fair shake in America",
@@ -119,27 +194,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "انطلاق جيتكس جلوبال 2026: الذكاء الاصطناعي بين طموح الإنسانية ومخاوف المركزية",
-      "url": "https://www.tech-wd.com/wd/2026/12/08/%d8%a7%d9%86%d8%b7%d9%84%d8%a7%d9%82-%d8%ac%d9%8a%d8%aa%d9%83%d8%b3-%d8%ac%d9%84%d9%88%d8%a8%d8%a7%d9%84-2026-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-08T14:30:24Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "انطلاق جيتكس جلوبال 2026: الذكاء الاصطناعي بين طموح الإنسانية ومخاوف المركزية",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "How to use the split screen feature on your iPad",
-      "url": "https://www.engadget.com/2335557/how-to-use-split-screen-on-ipad/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-08T14:15:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "كيفية استخدام ميزة تقسيم الشاشة على جهاز iPad الخاص بك",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
       "title": "Unistellar Envision review: Smart binoculars at a stupid price",
       "url": "https://arstechnica.com/gadgets/2026/12/unistellar-envision-review-smart-binoculars-at-a-stupid-price/",
       "source": "arstechnica",
@@ -162,17 +216,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
-      "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-08T14:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "شركة Bites الناشئة المتخصصة في طلب الطعام باستخدام الذكاء الاصطلي، والمؤسسة من قبل أحد مؤسسي Grubhub، تجمع 6 ملايين دولار",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
       "title": "Apple تحقق في شكاوى وميض شاشة OLED في MacBook Pro الجديدة",
       "url": "https://3arrafni.com/tech-news/apple-macbook-pro-oled-flicker-investigation",
       "source": "arrafni",
@@ -183,17 +226,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "5 Apple Intelligence features you can use across Pages, Keynote and Numbers",
-      "url": "https://www.engadget.com/2331613/apple-ai-assistant-features-use-across-pages-keynotes-numbers/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-08T13:45:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "5 ميزات من Apple Intelligence يمكنك استخدامها عبر Pages وKeynote وNumbers",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
       "title": "The Verge’s 2026 in review",
       "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
       "source": "theverge",
@@ -201,28 +233,6 @@
       "published_at": "2026-12-08T13:35:49Z",
       "category": "أخبار التقنية",
       "title_ar": "استعراض ذا فيرج لعام 2026",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "How to get better results from ChatGPT",
-      "url": "https://www.engadget.com/2335545/how-to-get-better-chatgpt-results/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-08T13:15:00Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "كيفية الحصول على نتائج أفضل من ChatGPT",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "The Commodore Callback is the coolest and most functional flip phone",
-      "url": "https://techcrunch.com/2026/12/08/the-commodore-callback-is-the-coolest-and-most-functional-flip-phone/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-08T13:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "Commodore Callback هو الهاتف القلاب الأروع والأكثر عملية",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
@@ -306,16 +316,6 @@
       "published_at": "2026-12-08T10:26:55Z",
       "category": "الذكاء الاصطناعي",
       "title_ar": "ممتلكات وبروكفيلد تطلقان شراكة للاستثمار في الذكاء الاصطناعي والبنية الرقمية",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "البحرين والاتحاد الدولي للاتصالات يؤسسان مركزاً لتسريع ابتكار الأمن السيبراني",
-      "url": "https://technologyarabia.com/archives/18298/bahrain-itu-cybersecurity-innovation-accelerator/",
-      "source": "technologyarabia",
-      "source_name": "مجلة التقنية العربية",
-      "published_at": "2026-12-08T10:25:56Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "البحرين والاتحاد الدولي للاتصالات يؤسسان مركزاً لتسريع ابتكار الأمن السيبراني",
       "translation_status": "original_ar"
     },
     {
