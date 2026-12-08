@@ -1,17 +1,168 @@
 {
   "version": 1,
-  "generated_at": "2026-12-07T21:02:16Z",
+  "generated_at": "2026-12-08T00:28:28Z",
   "articles": [
     {
-      "title": "Suno wants to redefine what counts as AI-generated music with new label",
-      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-07T20:00:00Z",
+      "title": "The first images from the Nancy Grace Roman Space Telescope are incredible",
+      "url": "https://www.engadget.com/2338864/the-first-images-from-the-nancy-grace-roman-space-telescope-are-incredible/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-08T00:01:40Z",
       "category": "أخبار التقنية",
-      "title_ar": "تسعى Suno إلى إعادة تعريف ما يُعدّ موسيقى مولّدة بالذكاء الاصطناعي من خلال شركة تسجيلات جديدة",
+      "title_ar": "الصور الأولى من التلسكوب الفضائي نانسي غريس رومان مذهلة",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Studio drivers vs. Game Ready drivers for your PC: What's the difference?",
+      "url": "https://www.engadget.com/2335465/studio-drivers-vs-game-ready-drivers-for-pc-differences/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-08T00:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "برامج تشغيل Studio مقابل برامج تشغيل Game Ready لجهاز الكمبيوتر الخاص بك: ما الفرق؟",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "California bill would place third-party safety auditors in major AI companies",
+      "url": "https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-07T23:53:28Z",
+      "category": "أخبار التقنية",
+      "title_ar": "من شأن مشروع قانون كاليفورنيا أن يضع مدققي سلامة من جهات خارجية في شركات الذكاء الاصطناعي الكبرى",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Microsoft تمنح مستخدمي Copilot حتى 31 ديسمبر لحفظ سجل المحادثات",
+      "url": "https://3arrafni.com/tech-news/copilot-chat-history-sign-in-deadline",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-07T23:37:56Z",
+      "category": "أخبار التقنية",
+      "title_ar": "Microsoft تمنح مستخدمي Copilot حتى 31 ديسمبر لحفظ سجل المحادثات",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-07T23:21:34Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تتعاون Instinct مع DoorDash لتقديم خدمات التوصيل التي يديرها ممثلو خدمة العملاء",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "NVIDIA's agreement with a Chinese regulator reportedly ran deeper than Huang's testimony let on",
+      "url": "https://www.engadget.com/2338835/nvidias-agreement-with-a-chinese-regulator-ran-deeper-than-huangs-testimony-let-on/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-07T23:08:48Z",
+      "category": "أخبار التقنية",
+      "title_ar": "يقال إن اتفاقية إنفيديا مع الجهة التنظيمية الصينية كانت أعمق مما أشار إليه شهادة هوانغ",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "You no longer need to brace yourself for a reboot after a Windows 11 update",
+      "url": "https://www.engadget.com/2335263/no-long-brace-yourself-for-windows-11-reboot/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-07T23:00:00Z",
+      "category": "البرامج والإنترنت",
+      "title_ar": "لم تعد بحاجة إلى الاستعداد لإعادة التشغيل بعد تحديث ويندوز 11",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Recovered files expose years of bar exam tampering in Arkansas",
+      "url": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/",
+      "source": "arstechnica",
+      "source_name": "Ars Technica",
+      "published_at": "2026-12-07T22:30:19Z",
+      "category": "أخبار التقنية",
+      "title_ar": "الكشف عن ملفات مستردة عن تزوير امتحانات المحاماة لسنوات في أركنساس",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head",
+      "url": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/",
+      "source": "arstechnica",
+      "source_name": "Ars Technica",
+      "published_at": "2026-12-07T22:07:54Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تم تأكيد أن دواء السمنة الجديد، ريتاترونايد، هو الأقوى حتى الآن في المقارنة المباشرة",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
+      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-07T21:52:18Z",
+      "category": "أخبار التقنية",
+      "title_ar": "الرئيس التنفيذي لشركة Allstate يقول إن الانقطاع التقني واسع النطاق كان \"ضروريًا\" وتم \"عن قصد\"",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "California orders wireless carriers to publish accurate signal strength maps",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/",
+      "source": "arstechnica",
+      "source_name": "Ars Technica",
+      "published_at": "2026-12-07T21:41:12Z",
+      "category": "أخبار التقنية",
+      "title_ar": "كاليفورنيا تأمر شركات الاتصالات اللاسلكية بنشر خرائط دقيقة لقوة الإشارة",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-07T21:23:35Z",
+      "category": "أخبار التقنية",
+      "title_ar": "ساعدت الصفقة السرية التي أبرمتها إنفيديا مع الجهات التنظيمية في بكين مختبرات الذكاء الاصطناعي الصينية على اللحاق بالركب",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "The Fitbit Edge will now automatically turn off its screen when you’re asleep",
+      "url": "https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-07T21:06:34Z",
+      "category": "أخبار التقنية",
+      "title_ar": "سيقوم جهاز Fitbit Edge الآن بإيقاف تشغيل شاشته تلقائيًا عندما تكون نائمًا",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "هيئة الاتصالات السعودية تصدر دليلًا لتفعيل IPv6",
+      "url": "https://aitnews.com/2026/12/08/%d8%af%d9%84%d9%8a%d9%84-%d8%a8%d8%b1%d9%88%d8%aa%d9%88%d9%83%d9%88%d9%84-%d8%a7%d9%84%d8%a5%d9%86%d8%aa%d8%b1%d9%86%d8%aa-%d8%a7%d9%84%d8%b3%d8%a7%d8%af%d8%b3/",
+      "source": "aitnews",
+      "source_name": "البوابة التقنية",
+      "published_at": "2026-12-07T21:02:48Z",
+      "category": "أخبار التقنية",
+      "title_ar": "هيئة الاتصالات السعودية تصدر دليلًا لتفعيل IPv6",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "عاجل.. مسؤول بالخارجية الأمريكية للجزيرة: كشفنا اختراقا لأنظمة الوزارة واتخذنا إجراءات لحماية المعلومات الحساسة",
+      "url": "https://www.aljazeera.net/news/2026/12/8/%d8%b9%d8%a7%d8%ac%d9%84-%d9%85%d8%b3%d8%a4%d9%88%d9%84-%d8%a8%d8%a7%d9%84%d8%ae%d8%a7%d8%b1%d8%ac%d9%8a%d8%a9-%d8%a7%d9%84%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a%d8%a9?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-07T20:40:59Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "عاجل.. مسؤول بالخارجية الأمريكية للجزيرة: كشفنا اختراقا لأنظمة الوزارة واتخذنا إجراءات لحماية المعلومات الحساسة",
+      "translation_status": "original_ar"
     },
     {
       "title": "Kindle books are getting author commentaries",
@@ -25,72 +176,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
-      "url": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-07T19:56:22Z",
-      "category": "أخبار التقنية",
-      "title_ar": "تعرّف على المجهر الماسي الكمومي — قد يتمكن قريبًا من النظر داخل دماغك",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Last week's DoorDash data breach reportedly impacted more than 273 million people",
-      "url": "https://www.engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-07T19:46:55Z",
-      "category": "أخبار التقنية",
-      "title_ar": "أفادت التقارير أن خرق بيانات DoorDash الأسبوع الماضي أثر على أكثر من 273 مليون شخص",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Buying a used GPU? Here's what you should look out for",
-      "url": "https://www.engadget.com/2335305/buying-used-gpu-what-to-look-for/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-07T19:30:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "هل ترغب في شراء وحدة معالجة رسومات مستعملة؟ إليك ما يجب عليك الانتباه إليه",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
-      "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
-      "source": "arstechnica",
-      "source_name": "Ars Technica",
-      "published_at": "2026-12-07T19:02:43Z",
-      "category": "أخبار التقنية",
-      "title_ar": "إيران تدعي أنها استولت على قارب أمريكي بدون طيار أنقذ طيارًا لطائرة F-16 بالقرب من مضيق هرمز",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Intel's rumored 52-core CPU could beat AMD at its own game",
-      "url": "https://www.engadget.com/2338132/intel-new-rumored-52-core-cpu-beat-amd/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-07T19:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "قد تتفوق وحدة المعالجة المركزية من إنتل المكونة من 52 نواة، والتي ترد عنها شائعات، على AMD في مجالها",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
-      "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-07T18:39:09Z",
-      "category": "أخبار التقنية",
-      "title_ar": "تتوسع شركتا Wing وDoorDash مع انتشار خدمات التوصيل باستخدام الطائرات بدون طيار",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
       "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
       "source": "theverge",
@@ -98,17 +183,6 @@
       "published_at": "2026-12-07T18:26:12Z",
       "category": "الذكاء الاصطناعي",
       "title_ar": "تتعاون Nvidia وMicrosoft وOpenAI لربط وكلاء الذكاء الاصطناعي",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Why your gaming monitor's refresh rate matters, and how fast does it need to be?",
-      "url": "https://www.engadget.com/2335210/gaming-monitor-refresh-rate-importance-speed/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-07T18:15:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "لماذا يعتبر معدل تحديث شاشة الألعاب الخاصة بك مهمًا، وما مدى السرعة التي يجب أن تكون عليها؟",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
@@ -162,37 +236,6 @@
       "published_at": "2026-12-07T17:25:48Z",
       "category": "الهواتف والأجهزة",
       "title_ar": "هاتف Xiaomi 18 قادم في 10 ديسمبر بكاميرتين بدقة 200 ميجابكسل",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "F1 in Abu Dhabi: Now no one has to drive these cars again",
-      "url": "https://arstechnica.com/cars/2026/12/f1-in-abu-dhabi-an-unexpectedly-good-race-even-if-the-stakes-were-low/",
-      "source": "arstechnica",
-      "source_name": "Ars Technica",
-      "published_at": "2026-12-07T17:17:43Z",
-      "category": "أخبار التقنية",
-      "title_ar": "الفورمولا 1 في أبوظبي: الآن لا أحد مضطر لقيادة هذه السيارات مرة أخرى",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "الدولار يستعيد قوته بدعم من طفرة الذكاء الاصطناعي وتحولات الفائدة الأمريكية",
-      "url": "https://www.aljazeera.net/ebusiness/2026/12/7/%d8%a7%d9%84%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%8a%d8%b3%d8%aa%d8%b9%d9%8a%d8%af-%d9%82%d9%88%d8%aa%d9%87-%d8%a8%d8%af%d8%b9%d9%85-%d9%85%d9%86-%d8%b7%d9%81%d8%b1%d8%a9?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-07T17:12:44Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "الدولار يستعيد قوته بدعم من طفرة الذكاء الاصطناعي وتحولات الفائدة الأمريكية",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "دول تتسابق على حصة في قطاع الروبوتاكسي مع توسعه",
-      "url": "https://www.aljazeera.net/ebusiness/2026/12/7/%d8%af%d9%88%d9%84-%d8%aa%d8%aa%d8%b3%d8%a7%d8%a8%d9%82-%d8%b9%d9%84%d9%89-%d8%ad%d8%b5%d8%a9-%d9%81%d9%8a-%d9%82%d8%b7%d8%a7%d8%b9-%d8%a7%d9%84%d8%b1%d9%88%d8%a8%d9%88%d8%aa%d8%a7%d9%83%d8%b3%d9%8a?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-07T17:06:31Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "دول تتسابق على حصة في قطاع الروبوتاكسي مع توسعه",
       "translation_status": "original_ar"
     },
     {
@@ -287,38 +330,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "عمر سلطان العلماء يفتتح قمة GITEX Summit في دبي قبيل انطلاق GITEX Global 2026",
-      "url": "https://www.tech-wd.com/wd/2026/12/07/%d8%b9%d9%85%d8%b1-%d8%b3%d9%84%d8%b7%d8%a7%d9%86-%d8%a7%d9%84%d8%b9%d9%84%d9%85%d8%a7%d8%a1-%d9%8a%d9%81%d8%aa%d8%aa%d8%ad-%d9%82%d9%85%d8%a9-gitex-summit-%d9%81%d9%8a-%d8%af%d8%a8%d9%8a-%d9%82%d8%a8/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-07T16:03:42Z",
-      "category": "أخبار التقنية",
-      "title_ar": "عمر سلطان العلماء يفتتح قمة GITEX Summit في دبي قبيل انطلاق GITEX Global 2026",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Ars Live: How to make sure AI benefits society",
-      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-      "source": "arstechnica",
-      "source_name": "Ars Technica",
-      "published_at": "2026-12-07T16:00:39Z",
-      "category": "أخبار التقنية",
-      "title_ar": "آرس لايف: كيف نتأكد من أن الذكاء الاصطناعي يفيد المجتمع",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "The Light Phone is getting its own kind of app store",
-      "url": "https://www.theverge.com/tech/1051256/light-phone-app-store-tool-library",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-07T16:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "سيحصل هاتف Light Phone على متجر تطبيقات خاص به",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
       "title": "DoorDash data breach leaks over 273M users’ addresses",
       "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
       "source": "techcrunch",
@@ -337,17 +348,6 @@
       "published_at": "2026-12-07T14:27:44Z",
       "category": "أخبار التقنية",
       "title_ar": "تتخلص منصة Tidal من 29 مليون أغنية تم إنشاؤها بالذكاء الاصطناعي لم يطلبها أحد",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Why you shouldn't delay your Windows updates (and what can happen if you do)",
-      "url": "https://www.engadget.com/2335143/why-shouldnt-delay-windows-updates/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-07T14:15:00Z",
-      "category": "البرامج والإنترنت",
-      "title_ar": "لماذا يجب عليك عدم تأخير تحديثات نظام التشغيل ويندوز (وما الذي قد يحدث إذا فعلت ذلك)",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },

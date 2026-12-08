@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-07T21:02:19Z",
+  "generated_at": "2026-12-08T00:28:30Z",
   "topics": {
     "ai": {
       "title": "الذكاء الاصطناعي",
@@ -200,19 +200,6 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
-          "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
-          "source": "nvidia",
-          "source_name": "NVIDIA",
-          "published_at": "2026-12-01T10:00:02Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "توفر أنظمة الذكاء الاصطناعي المحلية من NVIDIA لأمريكا وصولاً خاصًا وآمنًا إلى نماذج المصدر المفتوح والوكلاء وأنظمة التشغيل التي تعمل على الجهاز",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
           "title": "How agents are reshaping software engineering",
           "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
           "source": "googleai",
@@ -237,12 +224,51 @@
           "title_ar": "الحاسوب العملاق Lux الذي يعمل بمعالجات AMD يفتح أبوابه للمستخدمين العلميين في أوك ريدج، ليصبح أول مصنع للذكاء الاصطناعي لمهمة Genesis التابعة لوزارة الطاقة الأمريكية",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
+        },
+        {
+          "title": "From AI ambition to business impact",
+          "url": "https://blogs.microsoft.com/blog/2026/11/12/from-ai-ambition-to-business-impact/",
+          "source": "microsoft",
+          "source_name": "Microsoft",
+          "published_at": "2026-11-12T17:00:03Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": "من طموح الذكاء الاصطناعي إلى التأثير على الأعمال",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         }
       ]
     },
     "companies": {
       "title": "الشركات التقنية الكبرى",
       "articles": [
+        {
+          "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+          "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+          "source": "nvidia",
+          "source_name": "NVIDIA",
+          "published_at": "2026-12-07T23:05:46Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": "يقول مورّدو NVIDIA إن الصناعة الأمريكية بحاجة إليك",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+          "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+          "source": "nvidia",
+          "source_name": "NVIDIA",
+          "published_at": "2026-12-07T22:09:17Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": "تدعو نماذج NVIDIA المفتوحة الباحثين إلى إحداث طفرة في مختلف المجالات",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
         {
           "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
           "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
@@ -348,19 +374,6 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
-          "source": "nvidia",
-          "source_name": "NVIDIA",
-          "published_at": "2026-12-03T16:00:33Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "روري كيليهر من NVIDIA: في مجال الرعاية الصحية، تتجه وكالات الذكاء الاصطناعي إلى جانب السرير والمختبر",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
           "title": "Apple reveals the winners of the 2026 App Store Awards",
           "url": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
           "source": "apple",
@@ -396,19 +409,6 @@
           "official": true,
           "topic": "companies",
           "title_ar": "[إنفوجرافيك] روائع أوروبية من متحف تاريخ الفن في فيينا تنتعش على أجهزة تلفزيون سامسونج الفنية",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
-          "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
-          "source": "nvidia",
-          "source_name": "NVIDIA",
-          "published_at": "2026-12-02T21:58:18Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "\"الأهم هو القيام بذلك\": داريو جيل من وزارة الطاقة الأمريكية وإيان باك من NVIDIA عن السنة الأولى من مهمة Genesis Mission",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
