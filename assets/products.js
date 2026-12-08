@@ -464,11 +464,11 @@ window.AL_GHAD_PRODUCTS = [
   "english": "WINDOWS READY",
   "category": "تجهيز ويندوز",
   "description": "حمّل البرامج الأساسية بعد تثبيت ويندوز بضغطة واحدة. اختر البرامج، راجع القائمة، ثم نزّلها من مصادرها الرسمية أو ثبّتها عند الحاجة.",
-  "details": "نسخة محمولة تجريبية لويندوز 11 ‏x64. فك ضغط الحزمة كاملة وشغّل البرنامج مباشرة. يدعم عرض التقدم وتنزيل البرامج أو تثبيتها حسب الاختيار.",
+  "details": "نسخة محمولة تجريبية لويندوز 11 ‏x64. شغّل ملف EXE المحمول مباشرة، دون فك ضغط أو تثبيت. يدعم عرض التقدم وتنزيل البرامج أو تثبيتها حسب الاختيار.",
   "platforms": [
     "Windows"
   ],
-  "version": "0.1.0-preview.12",
+  "version": "0.1.0-preview.14",
   "status": "public",
   "github": "https://github.com/Abdealmalk007/ProTechWindowsReady",
   "features": [
@@ -489,7 +489,7 @@ window.AL_GHAD_PRODUCTS = [
   "preview": "assets/previews/windows-ready.png",
   "previewAlt": "واجهة ProTech Windows Ready بالبترولي والعاجي",
   "displayStatus": "نسخة محمولة تجريبية غير موقّعة",
-  "release": "https://github.com/Abdealmalk007/ProTechWindowsReady/releases/tag/v0.1.0-preview.12",
-  "releaseLabel": "تنزيل ZIP المحمول"
+  "release": "https://github.com/Abdealmalk007/ProTechWindowsReady/releases/tag/v0.1.0-preview.14",
+  "releaseLabel": "تنزيل EXE المحمول"
 }
 ];

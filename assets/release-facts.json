@@ -191,16 +191,16 @@
     },
     "windows-ready": {
       "repository": "ProTechWindowsReady",
-      "version": "0.1.0-preview.12",
-      "published_at": "2026-12-08T07:06:32Z",
-      "tag_url": "https://github.com/Abdealmalk007/ProTechWindowsReady/releases/tag/v0.1.0-preview.12",
+      "version": "0.1.0-preview.14",
+      "published_at": "2026-12-08T07:58:09Z",
+      "tag_url": "https://github.com/Abdealmalk007/ProTechWindowsReady/releases/tag/v0.1.0-preview.14",
       "prerelease": true,
       "assets": [
         {
-          "name": "ProTech-WindowsReady-0.1.0-preview.12-win-x64.zip",
-          "url": "https://github.com/Abdealmalk007/ProTechWindowsReady/releases/download/v0.1.0-preview.12/ProTech-WindowsReady-0.1.0-preview.12-win-x64.zip",
-          "bytes": 12303331,
-          "sha256": "58bfa4ce59098e3917f603a1525e7b5b4bc44af78356a76d9c53ba94232b6fad",
+          "name": "ProTech-WindowsReady-Portable.exe",
+          "url": "https://github.com/Abdealmalk007/ProTechWindowsReady/releases/download/v0.1.0-preview.14/ProTech-WindowsReady-Portable.exe",
+          "bytes": 12177164,
+          "sha256": "87aec53b589b2e6d51ddb1d6555f44d5856918bcae7e6e81031cfc6512103bce",
           "recommended": true
         }
       ]
