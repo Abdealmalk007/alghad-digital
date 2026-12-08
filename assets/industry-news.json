@@ -1,10 +1,36 @@
 {
   "version": 1,
-  "generated_at": "2026-12-08T00:28:30Z",
+  "generated_at": "2026-12-08T15:44:56Z",
   "topics": {
     "ai": {
       "title": "الذكاء الاصطناعي",
       "articles": [
+        {
+          "title": "AI safety can’t wait—We need bold action now to protect the public",
+          "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+          "source": "microsoft",
+          "source_name": "Microsoft",
+          "published_at": "2026-12-08T12:00:02Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": "سلامة الذكاء الاصطناعي لا يمكن أن تنتظر - نحن بحاجة إلى اتخاذ إجراءات جريئة الآن لحماية الجمهور",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Millennium expands access to OpenAI models and expertise",
+          "url": "https://openai.com/index/millennium-expands-openai-access",
+          "source": "openai",
+          "source_name": "OpenAI · ChatGPT",
+          "published_at": "2026-12-08T05:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": "توسّع Millennium نطاق الوصول إلى نماذج OpenAI وخبراتها",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
         {
           "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
           "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
@@ -122,19 +148,6 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "How we measure alignment",
-          "url": "https://openai.com/index/how-we-measure-alignment",
-          "source": "openai",
-          "source_name": "OpenAI · ChatGPT",
-          "published_at": "2026-12-03T12:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "كيف نقيس التوافق",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
           "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
           "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
           "source": "google",
@@ -224,25 +237,38 @@
           "title_ar": "الحاسوب العملاق Lux الذي يعمل بمعالجات AMD يفتح أبوابه للمستخدمين العلميين في أوك ريدج، ليصبح أول مصنع للذكاء الاصطناعي لمهمة Genesis التابعة لوزارة الطاقة الأمريكية",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
-        },
-        {
-          "title": "From AI ambition to business impact",
-          "url": "https://blogs.microsoft.com/blog/2026/11/12/from-ai-ambition-to-business-impact/",
-          "source": "microsoft",
-          "source_name": "Microsoft",
-          "published_at": "2026-11-12T17:00:03Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "من طموح الذكاء الاصطناعي إلى التأثير على الأعمال",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
         }
       ]
     },
     "companies": {
       "title": "الشركات التقنية الكبرى",
       "articles": [
+        {
+          "title": "Apple Arcade unwraps a festive holiday surprise for Sneaky Sasquatch",
+          "url": "https://www.apple.com/newsroom/2026/12/apple-arcade-unwraps-a-festive-holiday-surprise-for-sneaky-sasquatch/",
+          "source": "apple",
+          "source_name": "Apple",
+          "published_at": "2026-12-08T14:59:21.694000Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": "تقدم Apple Arcade مفاجأة احتفالية لعيد Sneaky Sasquatch",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "AI safety can’t wait—We need bold action now to protect the public",
+          "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+          "source": "microsoft",
+          "source_name": "Microsoft",
+          "published_at": "2026-12-08T12:00:02Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": "سلامة الذكاء الاصطناعي لا يمكن أن تنتظر - نحن بحاجة إلى اتخاذ إجراءات جريئة الآن لحماية الجمهور",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
         {
           "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
           "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
@@ -448,32 +474,6 @@
           "official": true,
           "topic": "companies",
           "title_ar": "فازت FläktGroup بجائزة Trailblazer في جوائز Microsoft Supplier Prestige لعام 2026",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Apple Podcasts reveals the top shows of 2026 and introduces Replay",
-          "url": "https://www.apple.com/newsroom/2026/11/apple-podcasts-reveals-the-top-shows-of-2026-and-introduces-replay/",
-          "source": "apple",
-          "source_name": "Apple",
-          "published_at": "2026-11-30T15:59:04.228000Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "تكشف Apple Podcasts عن أفضل البرامج لعام 2026 وتقدّم Replay",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Apple Music Replay launches redesigned highlight reel and all-time view",
-          "url": "https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/",
-          "source": "apple",
-          "source_name": "Apple",
-          "published_at": "2026-11-30T15:29:05.869000Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "تطلق Apple Music Replay عرضًا مميزًا مُعاد تصميمه وعرضًا لكل الأوقات",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         }
