@@ -457,5 +457,38 @@ window.AL_GHAD_PRODUCTS = [
   "displayStatus": "متاح للتنزيل",
   "release": "https://github.com/Abdealmalk007/MasareefPlus/releases/tag/v2.0.1",
   "releaseLabel": "تنزيل APK"
+},
+{
+  "id": "windows-ready",
+  "title": "ProTech Windows Ready",
+  "english": "WINDOWS READY",
+  "category": "تجهيز ويندوز",
+  "description": "حمّل البرامج الأساسية بعد تثبيت ويندوز بضغطة واحدة. اختر البرامج، راجع القائمة، ثم نزّلها من مصادرها الرسمية أو ثبّتها عند الحاجة.",
+  "details": "نسخة محمولة تجريبية لويندوز 11 ‏x64. فك ضغط الحزمة كاملة وشغّل البرنامج مباشرة. يدعم عرض التقدم وتنزيل البرامج أو تثبيتها حسب الاختيار.",
+  "platforms": [
+    "Windows"
+  ],
+  "version": "0.1.0-preview.12",
+  "status": "public",
+  "github": "https://github.com/Abdealmalk007/ProTechWindowsReady",
+  "features": [
+    "نسخة محمولة بدون مثبّت",
+    "معاينة الاختيارات قبل البدء",
+    "تنزيل أو تثبيت البرامج المحددة من مصادرها الرسمية",
+    "واجهة عربية وإنجليزية"
+  ],
+  "emblem": "↓",
+  "colors": [
+    "#17312F",
+    "#20413B",
+    "#A8DFC4"
+  ],
+  "keywords": "ويندوز ريدي برامج بعد الفورمات تثبيت برامج ويندوز Windows Ready",
+  "summary": "تنزيل البرامج الأساسية بعد تثبيت ويندوز، بنسخة محمولة.",
+  "preview": "assets/previews/windows-ready.png",
+  "previewAlt": "واجهة ProTech Windows Ready بالبترولي والعاجي",
+  "displayStatus": "نسخة محمولة تجريبية غير موقّعة",
+  "release": "https://github.com/Abdealmalk007/ProTechWindowsReady/releases/tag/v0.1.0-preview.12",
+  "releaseLabel": "تنزيل ZIP المحمول"
 }
 ];
