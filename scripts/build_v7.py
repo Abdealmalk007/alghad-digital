@@ -52,7 +52,7 @@ for url in urls:
   s=re.sub(r'(<img[^>]*src="assets/previews/[^"]+"[^>]*?)loading="eager"',r'\g<1>loading="lazy"',s)
   if 'data-v7-about' not in s:
    s=s.replace('</nav>','<a data-v7-about class="nav-link" href="/about/">من نحن</a></nav>',1)
-  s,n=re.subn(r'(<h1 id="hero-title">).*?(</h1>)',r'\g<1>الغد الرقمي<br><span class="gradient-text">حلول الغد.</span>\g<2>',s,count=1,flags=re.S);assert n==1
+  s,n=re.subn(r'(<h1 id="hero-title">).*?(</h1>)',r'\g<1>برامج عملك.<br><span class="gradient-text">أدوات يومك.</span>\g<2>',s,count=1,flags=re.S);assert n==1
   s,n=re.subn(r'(<p class="hero-description">).*?(</p>)',r'\g<1>منصة رقمية تجمع الحلول البرمجية والأدوات التقنية المبتكرة وأحدث مستجدات التكنولوجيا في مكان واحد.\g<2>',s,count=1,flags=re.S);assert n==1
   s=s.replace('class="button button-secondary button-lg" href="#contact"','class="button button-secondary button-lg" href="/top-5/"',1)
   s=re.sub(r'(<a class="button button-secondary button-lg" href="/top-5/">).*?(</a>)',r'\g<1>أحدث الأخبار <span aria-hidden="true">←</span>\g<2>',s,count=1)
@@ -60,7 +60,7 @@ for url in urls:
   if 'data-v7-about' not in s:
    s=s.replace('</nav>','<a data-v7-about href="/en/about/">About</a></nav>',1)
   s=s.replace('href="/en/#downloads"','href="#downloads"',1)
-  s,n=re.subn(r'(<div class="en-hero-copy">[\s\S]*?<h1>).*?(</h1>)',r'\g<1>Today’s technology.<br><span>Tomorrow’s solutions.</span>\g<2>',s,count=1);assert n==1
+  s,n=re.subn(r'(<div class="en-hero-copy">[\s\S]*?<h1>).*?(</h1>)',r'\g<1>Software for work.<br><span>Tools for every day.</span>\g<2>',s,count=1);assert n==1
   s=s.replace('class="en-btn en-btn-outline" href="#downloads">Official downloads','class="en-btn en-btn-outline" href="/en/top-5/">Latest news',1)
  if route in ('','en'):
   # Keep product discovery ahead of topic navigation, in actual DOM/tab order.

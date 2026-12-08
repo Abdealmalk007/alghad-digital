@@ -27,7 +27,7 @@ FOUNDER_NAME = "Abdulmalik Ali Hamza"
 FOUNDER_CREDIT = f"{FOUNDER_NAME} — Founder of Alghad Digital (Jeel Alghad) and ProTech."
 FOUNDER_PERSON = {"@type": "Person", "name": FOUNDER_NAME}
 PROGRAM_SEARCH_INTENTS = {
-    'windows-ready': 'تنزيل البرامج الأساسية بعد تثبيت ويندوز',
+    'windows-ready': 'تنزيل برامج ما بعد الفورمات',
     "astool": "برنامج إدارة أسطول السيارات والسائقين والصيانة",
     "protech-music": "مشغل موسيقى وصوتيات Android مع قوائم تشغيل وواتساب والتنزيلات",
     "smart-excel": "برنامج تحليل بيانات Excel والإحصاءات",
@@ -285,6 +285,8 @@ def render_product(product: dict, downloads: dict) -> None:
     info = "Beta / Preview" if preferred else "مستودع منشور بلا تنزيل" if status else "قريبًا"
     keywords = ", ".join([title, "الغد الرقمي", "ProTech", platform, str(product.get("category", ""))])
     meta = f'{title}، {intent} من ProTech (بروتك) على الغد الرقمي. {desc} الحالة: {info}.'
+    if slug == 'windows-ready':
+        meta = 'نسخة محمولة من ProTech لتجهيز ويندوز 11. اختر البرامج الأساسية ونزّلها من مصادرها الرسمية، وراجع قائمة التنزيل قبل البدء.'
     content = f"""
       <div class="breadcrumbs"><a href="../../">الغد الرقمي</a> / <a href="../">برامج ProTech</a> / {esc(title)}</div>
       <div class="product-layout">

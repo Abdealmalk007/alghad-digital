@@ -1,5 +1,5 @@
 "use strict";
-const {canonicalPageCount, generatedCount}=require('./catalog-expectations.cjs');
+const {canonicalPageCount, generatedIds}=require('./catalog-expectations.cjs');
 /* Owner-authorized WhatsApp contact, HTML CSP, and collision constraints. Node 22+. */
 const assert=require("node:assert/strict");
 const fs=require("node:fs");
@@ -24,7 +24,7 @@ const cspRequired=[
   "form-action 'self'",
   "upgrade-insecure-requests",
 ];
-const programs=new Set(["smart-excel","stone","marble","reports","hr","kitchen","download","care","quotes","google-maps-reviews-tracker","protech-music","astool"]);
+const programs=new Set(generatedIds);
 let programContacts=0;
 for(const route of paths){
   const file=route.replace(/^\//,"")+"index.html",html=read(file);
