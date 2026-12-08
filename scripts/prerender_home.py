@@ -58,7 +58,7 @@ def product_fragments():
     downloads=manifest["downloads"]
     products=rank_home_products(products, downloads)
     release_facts=json.loads((ROOT/"assets"/"release-facts.json").read_text(encoding="utf-8"))
-    assert release_facts["version"]==1 and set(release_facts["releases"])=={"stone","marble","hr","reports","download","quotes","care","protech-music","astool"}
+    assert release_facts["version"]==1 and {"stone","marble","hr","reports","download","quotes","care","protech-music","astool"} <= set(release_facts["releases"]) <= set(downloads)
     # The browser only receives already-approved public release information.
     (ROOT/"assets"/"release-facts-data.js").write_text(
         "window.AL_GHAD_RELEASE_FACTS = "+json.dumps(release_facts,ensure_ascii=True,separators=(",",":"))+";\n",

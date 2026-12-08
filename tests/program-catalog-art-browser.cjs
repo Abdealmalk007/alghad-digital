@@ -1,3 +1,4 @@
+const {productCount}=require('./catalog-expectations.cjs');
 const fs=require('node:fs'),path=require('node:path'),http=require('node:http'),cp=require('node:child_process'),assert=require('node:assert/strict');
 const root=path.resolve(__dirname,'..'),chrome=process.env.CHROME_PATH||'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe';
 const mime={'.html':'text/html; charset=utf-8','.css':'text/css','.js':'application/javascript','.svg':'image/svg+xml','.png':'image/png','.woff2':'font/woff2','.json':'application/json'};
@@ -22,7 +23,7 @@ const pause=ms=>new Promise(r=>setTimeout(r,ms));
   await call('Page.navigate',{url:base+route});
   for(let i=0;i<100;i++){await pause(100);if(await ev('document.readyState==="complete" && !!document.querySelector(".directory-program-art")'))break}
   const count=await ev('document.querySelectorAll(".directory-program-art").length');
-  assert.equal(count,13);
+  assert.equal(count,productCount);
   for(const width of [1440,768,390])for(const theme of ['light','dark']){
    await call('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:width===390});
    await ev('window.AlghadTheme.set('+JSON.stringify(theme)+')');
@@ -32,6 +33,6 @@ const pause=ms=>new Promise(r=>setTimeout(r,ms));
   }
   const urls=await ev('[...document.querySelectorAll(".directory-program-art img")].map(i=>i.getAttribute("src"))');
   for(const u of urls)assert.equal((await fetch(base+u)).status,200,u);
-  console.log('PROGRAM_ART_BROWSER_PASS 78 images');
+  console.log('PROGRAM_ART_BROWSER_PASS '+(productCount*6)+' images');
  }finally{if(ws)ws.close();browser.kill();server.close();await pause(400);try{fs.rmSync(profile,{recursive:true,force:true})}catch{}}
 })().catch(e=>{console.error(e);process.exitCode=1;server.close()});

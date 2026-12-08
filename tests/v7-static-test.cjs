@@ -1,8 +1,9 @@
 "use strict";
+const {canonicalPageCount, generatedCount}=require('./catalog-expectations.cjs');
 const assert=require("node:assert/strict"),fs=require("node:fs"),path=require("node:path"),crypto=require("node:crypto"),cp=require("node:child_process");
 const root=path.resolve(__dirname,".."),read=f=>fs.readFileSync(path.join(root,f),"utf8").replace(/\r\n/g,"\n");
 const refs=[...read("sitemap.xml").matchAll(/<loc>https:\/\/alghad\.digital\/([^<]*)<\/loc>/g)].map(m=>m[1]);
-assert.equal(refs.length,50);
+assert.equal(refs.length,canonicalPageCount);
 for(const route of refs){
  const h=read(route+"index.html");
  assert.equal((h.match(/V7_ASSETS_BEGIN/g)||[]).length,1);

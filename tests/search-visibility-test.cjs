@@ -1,4 +1,5 @@
 "use strict";
+const {canonicalPageCount, generatedCount}=require('./catalog-expectations.cjs');
 /* Bilingual SEO, brand identity, XML freshness and crawlability regression. */
 const assert=require("node:assert/strict");
 const fs=require("node:fs");
@@ -46,10 +47,10 @@ assert.equal(enSchema.publisher["@id"],base+"#protech");
 assert.equal(enSchema.url,base+"en/");
 assert.ok(english.includes('Alghad Digital (Jil Al Ghad / جيل الغد)'),"English body names the actual publisher");
 const locs=[...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(x=>x[1]);
-assert.equal(locs.length,50);
-assert.equal(new Set(locs).size,50);
+assert.equal(locs.length,canonicalPageCount);
+assert.equal(new Set(locs).size,canonicalPageCount);
 const sections=[...sitemap.matchAll(/<url>\s*<loc>(.*?)<\/loc>(?:\s*<lastmod>(\d{4}-\d{2}-\d{2})<\/lastmod>)?\s*<\/url>/g)];
-assert.equal(sections.length,50);
+assert.equal(sections.length,canonicalPageCount);
 const recency=sections.filter(s=>s[2]);
 const changedBrandRoutes=new Set([base+"programs/",base+"protech/"]);
 assert.equal(recency.length,12,"News and explicitly updated brand pages have verified lastmod dates");
@@ -67,4 +68,4 @@ assert.ok(read("robots.txt").includes("Sitemap: https://alghad.digital/sitemap.x
 assert.ok(fs.existsSync(path.join(root,"google3f39246447a165d6.html")));
 assert.ok(read(".github/workflows/update-tech-news.yml").includes("python scripts/optimize_search_visibility.py"));
 assert.ok(read(".github/workflows/update-tech-news.yml").includes("node tests/search-visibility-test.cjs"));
-console.log("SEARCH_VISIBILITY_QA_PASS",JSON.stringify({pages:48,arabic:24,english:24,realNewsLastmod:10,brandAliases:website.alternateName.length,canonical:"PASS",structuredData:"PASS"}));
+console.log("SEARCH_VISIBILITY_QA_PASS",JSON.stringify({pages:canonicalPageCount,arabic:canonicalPageCount/2,english:canonicalPageCount/2,realNewsLastmod:10,brandAliases:website.alternateName.length,canonical:"PASS",structuredData:"PASS"}));
