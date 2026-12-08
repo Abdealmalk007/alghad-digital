@@ -15,7 +15,7 @@ window.AL_GHAD_DOWNLOADS = Object.freeze({
     }]
   },
   /* ASTOOL_DOWNLOAD_BEGIN */
-  "astool": {"repository": "ProTechFleetManager", "version": "0.1.0-beta.8", "channel": "preview", "release": "https://github.com/Abdealmalk007/ProTechFleetManager/releases/tag/v0.1.0-beta.8", "checksum": "https://github.com/Abdealmalk007/ProTechFleetManager/releases/download/v0.1.0-beta.8/ASTOOL-0.1.0-beta.8-Setup-Windows-11-x64.exe.sha256", "files": [{"label": "تنزيل مباشر — Setup.exe", "name": "Setup.exe installer", "platform": "Windows 11 x64 / unsigned Beta", "recommended": true, "bytes": 42383852, "url": "https://github.com/Abdealmalk007/ProTechFleetManager/releases/download/v0.1.0-beta.8/ASTOOL-0.1.0-beta.8-Setup-Windows-11-x64.exe"}, {"label": "النسخة المحمولة — ZIP", "name": "Portable ZIP", "platform": "Windows 11 x64 / unsigned Beta", "recommended": false, "bytes": 59878724, "url": "https://github.com/Abdealmalk007/ProTechFleetManager/releases/download/v0.1.0-beta.8/ASTOOL-0.1.0-beta.8-Portable-Windows-11-x64.zip"}], "portable_checksum": "https://github.com/Abdealmalk007/ProTechFleetManager/releases/download/v0.1.0-beta.8/ASTOOL-0.1.0-beta.8-Portable-Windows-11-x64.zip.sha256", "legacy_url": "https://github.com/Abdealmalk007/ProTechFleetManager/releases/download/v0.1.0-beta.6/ASTOOL-0.1.0-beta.6-Windows-x64.zip", "note": "مثبّت ونسخة محمولة لويندوز 11 بنواة 64 بت. إصدار غير موقّع؛ جرّبه على بيانات اختبارية."},
+  "astool": {"repository": "ProTechFleetManager", "version": "0.1.0-beta.8", "channel": "preview", "release": "https://github.com/Abdealmalk007/ProTechFleetManager/releases/tag/v0.1.0-beta.8", "checksum": "https://github.com/Abdealmalk007/ProTechFleetManager/releases/download/v0.1.0-beta.8/ASTOOL-0.1.0-beta.8-Setup-Windows-11-x64.exe.sha256", "files": [{"label": "تنزيل مباشر — Setup.exe", "name": "Setup.exe installer", "platform": "Windows 11 x64 / unsigned Beta", "recommended": true, "bytes": 42383852, "url": "https://github.com/Abdealmalk007/ProTechFleetManager/releases/download/v0.1.0-beta.8/ASTOOL-0.1.0-beta.8-Setup-Windows-11-x64.exe"}, {"label": "النسخة المحمولة — ZIP", "name": "Portable EXE", "platform": "Windows 11 x64 / unsigned Beta", "recommended": false, "bytes": 59878724, "url": "https://github.com/Abdealmalk007/ProTechFleetManager/releases/download/v0.1.0-beta.8/ASTOOL-0.1.0-beta.8-Portable-Windows-11-x64.zip"}], "portable_checksum": "https://github.com/Abdealmalk007/ProTechFleetManager/releases/download/v0.1.0-beta.8/ASTOOL-0.1.0-beta.8-Portable-Windows-11-x64.zip.sha256", "legacy_url": "https://github.com/Abdealmalk007/ProTechFleetManager/releases/download/v0.1.0-beta.6/ASTOOL-0.1.0-beta.6-Windows-x64.zip", "note": "مثبّت ونسخة محمولة لويندوز 11 بنواة 64 بت. إصدار غير موقّع؛ جرّبه على بيانات اختبارية."},
   /* ASTOOL_DOWNLOAD_END */
 
   "google-maps-reviews-tracker": {
@@ -49,7 +49,7 @@ window.AL_GHAD_DOWNLOADS = Object.freeze({
     release: "https://github.com/Abdealmalk007/KitchenCADProV5/releases/tag/v5.0.0-beta-kitchen-design-r3-20261118",
     checksum: "https://github.com/Abdealmalk007/KitchenCADProV5/releases/download/v5.0.0-beta-kitchen-design-r3-20261118/SHA256SUMS_KITCHEN_DESIGN_BETA_R3_20261118.txt",
     files: [
-      {label: "تنزيل Kitchen CAD Pro V5 - Portable ZIP (Beta)",
+      {label: "تنزيل Kitchen CAD Pro V5 - Portable EXE (Beta)",
        platform: "Windows 10/11 x64 • Portable • unsigned Beta",
        recommended: true, bytes: 94639699, url: "https://github.com/Abdealmalk007/KitchenCADProV5/releases/download/v5.0.0-beta-kitchen-design-r3-20261118/KitchenCADProV5_KITCHEN_DESIGN_BETA_R3_20261118_PORTABLE.zip"}
     ],
@@ -63,7 +63,7 @@ window.AL_GHAD_DOWNLOADS = Object.freeze({
     checksum: "https://github.com/Abdealmalk007/SmartExcelAnalyzer-30.7/releases/download/v30.7.11/SHA256SUMS.txt",
     files: [
       {label:"تنزيل برنامج التثبيت Windows EXE",platform:"Windows 10/11 x64 • Setup • UNSIGNED Beta",recommended:true,bytes:268173968,url:"https://github.com/Abdealmalk007/SmartExcelAnalyzer-30.7/releases/download/v30.7.11/SmartExcelAnalyzer_30.7.11_Setup.exe"},
-      {label:"تنزيل النسخة المحمولة Portable ZIP",platform:"Windows 10/11 x64 • Portable • UNSIGNED Beta",recommended:false,bytes:315370146,url:"https://github.com/Abdealmalk007/SmartExcelAnalyzer-30.7/releases/download/v30.7.11/SmartExcelAnalyzer_30.7.11_PORTABLE.zip"}
+      {label:"تنزيل النسخة المحمولة Portable EXE",platform:"Windows 10/11 x64 • Portable • UNSIGNED Beta",recommended:false,bytes:315370146,url:"https://github.com/Abdealmalk007/SmartExcelAnalyzer-30.7/releases/download/v30.7.11/SmartExcelAnalyzer_30.7.11_PORTABLE.zip"}
     ],
     note:"إصدار 30.7.11: واجهة عربية RTL محسّنة ومساحة أوسع للرسوم. أُزيل اختصارا مركز المؤسسة ومنصة المؤسسة، وبقي في أسفل القائمة تسجيل الخروج والنسخ الاحتياطي. يمكن البحث في أي عمود وعرض جميع الموظفين والفروع والألوان عبر زر عرض الكل، مع قائمة قابلة للبحث والتصفح والتصدير الكامل CSV. تم التحقق من دقة التجميعات والحسابات باستخدام بيانات مرجعية ضمن الاختبارات، لكن ذلك لا يضمن معالجة كل ملفات Excel على الإطلاق. Beta غير موقّع رقميًا؛ احتفظ بنسخة احتياطية قبل التحديث.",
   },
@@ -123,7 +123,7 @@ window.AL_GHAD_DOWNLOADS = Object.freeze({
     files: [
       {label:"Portable EXE مباشر — دون تثبيت (v3.3.1)", platform:"Windows 11 x64 • Portable • UNSIGNED Preview", recommended:true, bytes:99328, url:"https://github.com/Abdealmalk007/ProTechWindowsCare/releases/download/v3.3.1-responsive-portable-preview/ProTech_Windows_Care_Setup.exe"},
       {label:"Setup EXE — واجهة التثبيت الاختياري (v3.3.1)", platform:"Windows 11 x64 • Setup • UNSIGNED Preview", recommended:false, bytes:270336, url:"https://github.com/Abdealmalk007/ProTechWindowsCare/releases/download/v3.3.1-responsive-portable-preview/ProTech_Windows_Care_Installer_v3.3.1.exe"},
-      {label:"Portable ZIP — البرنامج والشرح (v3.3.1)", platform:"Windows 11 x64 • Portable ZIP • UNSIGNED Preview", recommended:false, bytes:89461, url:"https://github.com/Abdealmalk007/ProTechWindowsCare/releases/download/v3.3.1-responsive-portable-preview/ProTech_Windows_Care_Portable.zip"}
+      {label:"Portable EXE — البرنامج والشرح (v3.3.1)", platform:"Windows 11 x64 • Portable EXE • UNSIGNED Preview", recommended:false, bytes:89461, url:"https://github.com/Abdealmalk007/ProTechWindowsCare/releases/download/v3.3.1-responsive-portable-preview/ProTech_Windows_Care_Portable.zip"}
     ],
     note:"الإصدار 3.3.1 Responsive Portable Preview. نسخة Portable EXE تعمل مباشرة دون تثبيت؛ وملف Setup المستقل يفتح وضع التثبيت الاختياري (--setup-ui) باستخدام IExpress. اختبارات الواجهة 14/14 ومطالبات GUI 40/40. لم يُختبر التثبيت الفعلي ولا عمليات حذف/تحديث WinGet وAppX على VM اعتمادًا نهائيًا؛ Windows 10 وARM64 غير معتمدين. كلا الملفين غير موقّع رقميًا (NotSigned)، وقد يعرض SmartScreen تحذيرًا. احتفظ بنسخة احتياطية واختبر على جهاز غير إنتاجي. جميع الحقوق محفوظة لـ ProTech."
   },
@@ -168,19 +168,19 @@ window.AL_GHAD_DOWNLOADS = Object.freeze({
   },
   "windows-ready": {
   "repository": "ProTechWindowsReady",
-  "version": "0.1.0-preview.12",
+  "version": "0.1.0-preview.14",
   "channel": "preview",
-  "release": "https://github.com/Abdealmalk007/ProTechWindowsReady/releases/tag/v0.1.0-preview.12",
-  "checksum": "https://github.com/Abdealmalk007/ProTechWindowsReady/releases/download/v0.1.0-preview.12/SHA256SUMS.txt",
+  "release": "https://github.com/Abdealmalk007/ProTechWindowsReady/releases/tag/v0.1.0-preview.14",
+  "checksum": "https://github.com/Abdealmalk007/ProTechWindowsReady/releases/download/v0.1.0-preview.14/SHA256SUMS.txt",
   "files": [
     {
-      "label": "تنزيل ZIP المحمول",
-      "platform": "Windows 11 x64 • Portable ZIP • Unsigned Preview",
+      "label": "تنزيل EXE المحمول",
+      "platform": "Windows 11 x64 • Portable EXE • Unsigned Preview",
       "recommended": true,
-      "bytes": 12303331,
-      "url": "https://github.com/Abdealmalk007/ProTechWindowsReady/releases/download/v0.1.0-preview.12/ProTech-WindowsReady-0.1.0-preview.12-win-x64.zip"
+      "bytes": 12177164,
+      "url": "https://github.com/Abdealmalk007/ProTechWindowsReady/releases/download/v0.1.0-preview.14/ProTech-WindowsReady-Portable.exe"
     }
   ],
-  "note": "فك الضغط بالكامل وشغّل EXE بجانب _internal دون تثبيت. النسخة تجريبية وغير موقّعة رقميًا؛ تحقّق من SHA-256."
+  "note": "شغّل ملف EXE المحمول مباشرةً، دون فك ضغط أو تثبيت. النسخة تجريبية وغير موقّعة رقميًا؛ تحقّق من SHA-256."
 }
 });

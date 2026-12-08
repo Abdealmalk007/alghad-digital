@@ -35,7 +35,7 @@ def esc(v:object)->str:
     return html.escape(str(v if v is not None else ""),quote=True)
 
 CATALOG={
-    'windows-ready': ('Portable app downloads', 'Choose essential apps and queue downloads from official sources after Windows setup. Windows Ready itself is portable, and only installs selected apps after confirmation.', ['Portable ZIP for Windows 11 x64', 'Arabic and English catalog, search and filters', 'Reviewable download and installation queue', 'Official publisher sources and WinGet', 'Office download through Microsoft; a valid license is required']),
+    'windows-ready': ('Portable app downloads', 'Choose essential apps and queue downloads from official sources after Windows setup. Windows Ready itself is portable, and only installs selected apps after confirmation.', ['One portable EXE for Windows 11 x64', 'Arabic and English catalog, search and filters', 'Reviewable download and installation queue', 'Official publisher sources and WinGet', 'Office download through Microsoft; a valid license is required']),
  "astool":("Fleet management for Windows","Manage vehicles, drivers, fuel, maintenance, expenses and reports. Unsigned Beta for test data only; full backup and operating cards remain incomplete.",["Dashboard and analytics","Vehicles and drivers","Fuel and maintenance logs","PDF, Excel and CSV reports","Recorded document expiry alerts"]),
  "protech-music":("Android audio and music player", "Offline audio library, automatic folder categories, customizable playlists, queue/shuffle/repeat and device-supported EQ, bass and bounded loudness. Signed Android Beta; not a final build.",
    ["Accessible audio discovery","WhatsApp, Downloads, Telegram and Recordings categories","Custom playlists and bulk sharing","Queue and repeat controls","Device-supported EQ/BassBoost with safe limits"]),
@@ -377,7 +377,7 @@ def render_product(product:dict,downloads:dict,facts:dict)->None:
     preferred=next((f for f in entry.get("files",[]) if f.get("recommended") and seo.safe_release(f.get("url",""),entry.get("repository",""))),None)
     direct=external(preferred["url"],"Download Beta (UNSIGNED)" if slug in ("stone","quotes") else "Download Portable EXE" if slug=="care" else "Direct download (Setup.exe)" if slug=="astool" else "Download","en-btn en-btn-primary") if preferred else '<span class="en-download-unavailable">Download coming soon</span>'
     if slug == 'windows-ready' and preferred:
-        direct=external(preferred['url'],'Download portable ZIP','en-btn en-btn-primary')
+        direct=external(preferred['url'],'Download portable EXE','en-btn en-btn-primary')
         checksum_url=entry.get('checksum','')
         if seo.safe_release(checksum_url,entry.get('repository','')):
             direct+=' '+external(checksum_url,'Official SHA-256 checksum')
