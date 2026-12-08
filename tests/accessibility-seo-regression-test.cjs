@@ -1,4 +1,5 @@
 "use strict";
+const {canonicalPageCount, generatedCount}=require('./catalog-expectations.cjs');
 /* Guard SEO and a11y improvements against scheduled regeneration. */
 const assert=require("node:assert/strict");
 const fs=require("node:fs");
@@ -7,7 +8,7 @@ const root=path.resolve(__dirname,"..");
 const read=rel=>fs.readFileSync(path.join(root,rel),"utf8");
 const sitemap=read("sitemap.xml");
 const urls=[...sitemap.matchAll(/<loc>(https:\/\/alghad\.digital\/[^<]*)<\/loc>/g)].map(m=>m[1]);
-assert.equal(urls.length,50);
+assert.equal(urls.length,canonicalPageCount);
 assert.equal(new Set(urls).size,urls.length);
 const robots=read("robots.txt");
 assert.match(robots,/^User-agent:\s*\*\s*$/m);

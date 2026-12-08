@@ -1,4 +1,5 @@
 "use strict";
+const {canonicalPageCount, generatedCount}=require('./catalog-expectations.cjs');
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
@@ -54,7 +55,7 @@ for(const [lang,code,url] of [["ar",arabic,"/top-5/"],["en",english,"/en/top-5/"
 }
 assert.ok(arabic.includes("TOP 5")&&english.includes("TOP 5"));
 const sitemap=read("sitemap.xml");
-assert.equal((sitemap.match(/<loc>/g)||[]).length,50);
+assert.equal((sitemap.match(/<loc>/g)||[]).length,canonicalPageCount);
 assert.ok(sitemap.includes("<loc>https://alghad.digital/top-5/</loc>"));
 assert.ok(sitemap.includes("<loc>https://alghad.digital/en/top-5/</loc>"));
 const homepage=read("index.html");

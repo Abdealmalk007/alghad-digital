@@ -1,4 +1,5 @@
 "use strict";
+const {canonicalPageCount, generatedCount}=require('./catalog-expectations.cjs');
 /* Source-backed, crawler-visible SEO topic navigation checks. Node >=22. */
 const assert=require("node:assert/strict");
 const fs=require("node:fs");
@@ -7,8 +8,8 @@ const root=path.resolve(__dirname,"..");
 const read=name=>fs.readFileSync(path.join(root,name),"utf8");
 const sitemap=read("sitemap.xml");
 const pageUrls=[...sitemap.matchAll(/<loc>https:\/\/alghad\.digital(\/[^<]*)<\/loc>/g)].map(m=>m[1]);
-assert.equal(pageUrls.length,50);
-assert.equal(new Set(pageUrls).size,50);
+assert.equal(pageUrls.length,canonicalPageCount);
+assert.equal(new Set(pageUrls).size,canonicalPageCount);
 const featured=["smart-excel","stone","marble","reports","hr","kitchen","download","care","quotes"];
 const news=["news","ai-news","tech-companies","cars"];
 const tagged=new Set(["/","/en/","/programs/","/en/programs/",

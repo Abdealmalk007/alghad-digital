@@ -165,6 +165,22 @@ window.AL_GHAD_DOWNLOADS = Object.freeze({
       }
     ],
     "note": "إصدار Beta. يتطلب السماح بقراءة الصوتيات لفهرسة الملفات المتاحة؛ الحذف النهائي يستدعي موافقتين. لم تُستكمل اختبارات جميع الأجهزة والسماعات، ويُرجى الاحتفاظ بنسخة من الملفات المهمة."
-  }
-
+  },
+  "windows-ready": {
+  "repository": "ProTechWindowsReady",
+  "version": "0.1.0-preview.12",
+  "channel": "preview",
+  "release": "https://github.com/Abdealmalk007/ProTechWindowsReady/releases/tag/v0.1.0-preview.12",
+  "checksum": "https://github.com/Abdealmalk007/ProTechWindowsReady/releases/download/v0.1.0-preview.12/SHA256SUMS.txt",
+  "files": [
+    {
+      "label": "تنزيل ZIP المحمول",
+      "platform": "Windows 11 x64 • Portable ZIP • Unsigned Preview",
+      "recommended": true,
+      "bytes": 12303331,
+      "url": "https://github.com/Abdealmalk007/ProTechWindowsReady/releases/download/v0.1.0-preview.12/ProTech-WindowsReady-0.1.0-preview.12-win-x64.zip"
+    }
+  ],
+  "note": "فك الضغط بالكامل وشغّل EXE بجانب _internal دون تثبيت. النسخة تجريبية وغير موقّعة رقميًا؛ تحقّق من SHA-256."
+}
 });

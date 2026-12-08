@@ -27,6 +27,7 @@ FOUNDER_NAME = "Abdulmalik Ali Hamza"
 FOUNDER_CREDIT = f"{FOUNDER_NAME} — Founder of Alghad Digital (Jeel Alghad) and ProTech."
 FOUNDER_PERSON = {"@type": "Person", "name": FOUNDER_NAME}
 PROGRAM_SEARCH_INTENTS = {
+    'windows-ready': 'تنزيل برامج ما بعد الفورمات',
     "astool": "برنامج إدارة أسطول السيارات والسائقين والصيانة",
     "protech-music": "مشغل موسيقى وصوتيات Android مع قوائم تشغيل وواتساب والتنزيلات",
     "smart-excel": "برنامج تحليل بيانات Excel والإحصاءات",
@@ -42,6 +43,7 @@ PROGRAM_SEARCH_INTENTS = {
 }
 
 PROGRAM_USE_CASES = {
+    'windows-ready': ['تجهيز ويندوز ببرامج أساسية من مصادرها الرسمية', 'معاينة قائمة التنزيل والتثبيت قبل بدء التنفيذ', 'إدارة تنزيل البرامج المختارة من واجهة عربية أو إنجليزية'],
     "astool": ["إدارة السيارات والسائقين", "متابعة الوقود والصيانة", "تقارير المصروفات وتنبيهات المستندات"],
     "protech-music": ["تشغيل الصوتيات بدون إنترنت", "فرز صوتيات واتساب والتنزيلات والتسجيلات", "إنشاء قوائم تشغيل وتخصيص مؤثرات الصوت"],
     "smart-excel": ["تحليل جداول Excel", "مراجعة البيانات والإحصاءات", "إعداد تقارير تحليلية"],
@@ -274,10 +276,17 @@ def render_product(product: dict, downloads: dict) -> None:
         release_details=release_details.replace('<section class=', '<section id="setup-beta8" class=', 1)
         release_details+=astool_download_options(item)
 
+    if slug == 'windows-ready' and preferred:
+        checksum_url=item.get('checksum','')
+        if safe_release(checksum_url,item.get('repository','')):
+            release_details+='<p><a href="'+esc(checksum_url)+'" rel="noopener noreferrer">ملف بصمة SHA-256 الرسمي</a></p>'
+
     intent = PROGRAM_SEARCH_INTENTS[slug]
     info = "Beta / Preview" if preferred else "مستودع منشور بلا تنزيل" if status else "قريبًا"
     keywords = ", ".join([title, "الغد الرقمي", "ProTech", platform, str(product.get("category", ""))])
     meta = f'{title}، {intent} من ProTech (بروتك) على الغد الرقمي. {desc} الحالة: {info}.'
+    if slug == 'windows-ready':
+        meta = 'نسخة محمولة من ProTech لتجهيز ويندوز 11. اختر البرامج الأساسية ونزّلها من مصادرها الرسمية، وراجع قائمة التنزيل قبل البدء.'
     content = f"""
       <div class="breadcrumbs"><a href="../../">الغد الرقمي</a> / <a href="../">برامج ProTech</a> / {esc(title)}</div>
       <div class="product-layout">

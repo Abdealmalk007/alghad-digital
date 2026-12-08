@@ -82,6 +82,7 @@
   <url>
     <loc>https://alghad.digital/windows-office/</loc>
   </url>
+  <url><loc>https://alghad.digital/programs/windows-ready/</loc></url>
   <url>
     <loc>https://alghad.digital/en/</loc>
     <lastmod>2026-11-26</lastmod>
@@ -162,4 +163,5 @@
   <url>
     <loc>https://alghad.digital/en/windows-office/</loc>
   </url>
+  <url><loc>https://alghad.digital/en/programs/windows-ready/</loc></url>
 </urlset>

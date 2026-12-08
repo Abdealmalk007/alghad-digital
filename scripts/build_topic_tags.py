@@ -46,6 +46,7 @@ TAGS={
  "cars":("السيارات","Cars","/cars/"),
 }
 PER_PRODUCT={
+    'windows-ready': ('windows', 'tools', 'software'),
  "astool":("software","windows","business","reports"),
  "protech-music":("software","android","music"),
  "smart-excel":("software","windows","excel","analytics","reports"),
@@ -117,7 +118,8 @@ def section(title:str,description:str,keys:tuple[str,...],lang:str,extra:str="")
 def discover_sections(products:list[dict],lang:str)->str:
     windows=[p for p in products if "Windows" in p["platforms"]]
     android=[p for p in products if any(str(platform).startswith("Android") for platform in p["platforms"])]
-    assert len(windows)==10 and len(android)==3
+    if {p['id'] for p in windows+android}!={p['id'] for p in products}:
+        raise ValueError('Every listed product needs a Windows or Android platform')
     def links(rows):
         out=[]
         for p in rows:

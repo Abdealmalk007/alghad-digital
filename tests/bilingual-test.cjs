@@ -1,4 +1,5 @@
 "use strict";
+const {canonicalPageCount, generatedCount}=require('./catalog-expectations.cjs');
 const assert=require("node:assert/strict");
 const fs=require("node:fs");
 const path=require("node:path");
@@ -78,7 +79,7 @@ for(const slug of ["stone","download","hr","marble","reports","quotes","care"]){
   assert.ok(page.includes('class="en-download-item"'),"Real release variants "+slug);
 }
 const sitemap=read("sitemap.xml");
-assert.equal((sitemap.match(/<loc>/g)||[]).length,50);
+assert.equal((sitemap.match(/<loc>/g)||[]).length,canonicalPageCount);
 for(const route of routes){
   assert.ok(sitemap.includes("<loc>"+domain+route+"</loc>"));
   assert.ok(sitemap.includes("<loc>"+domain+"/en/"+route.slice(1)+"</loc>"));

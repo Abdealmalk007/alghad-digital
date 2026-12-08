@@ -35,6 +35,7 @@ def esc(v:object)->str:
     return html.escape(str(v if v is not None else ""),quote=True)
 
 CATALOG={
+    'windows-ready': ('Portable app downloads', 'Choose essential apps and queue downloads from official sources after Windows setup. Windows Ready itself is portable, and only installs selected apps after confirmation.', ['Portable ZIP for Windows 11 x64', 'Arabic and English catalog, search and filters', 'Reviewable download and installation queue', 'Official publisher sources and WinGet', 'Office download through Microsoft; a valid license is required']),
  "astool":("Fleet management for Windows","Manage vehicles, drivers, fuel, maintenance, expenses and reports. Unsigned Beta for test data only; full backup and operating cards remain incomplete.",["Dashboard and analytics","Vehicles and drivers","Fuel and maintenance logs","PDF, Excel and CSV reports","Recorded document expiry alerts"]),
  "protech-music":("Android audio and music player", "Offline audio library, automatic folder categories, customizable playlists, queue/shuffle/repeat and device-supported EQ, bass and bounded loudness. Signed Android Beta; not a final build.",
    ["Accessible audio discovery","WhatsApp, Downloads, Telegram and Recordings categories","Custom playlists and bulk sharing","Queue and repeat controls","Device-supported EQ/BassBoost with safe limits"]),
@@ -375,6 +376,11 @@ def render_product(product:dict,downloads:dict,facts:dict)->None:
     entry=downloads.get(slug,{})
     preferred=next((f for f in entry.get("files",[]) if f.get("recommended") and seo.safe_release(f.get("url",""),entry.get("repository",""))),None)
     direct=external(preferred["url"],"Download Beta (UNSIGNED)" if slug in ("stone","quotes") else "Download Portable EXE" if slug=="care" else "Direct download (Setup.exe)" if slug=="astool" else "Download","en-btn en-btn-primary") if preferred else '<span class="en-download-unavailable">Download coming soon</span>'
+    if slug == 'windows-ready' and preferred:
+        direct=external(preferred['url'],'Download portable ZIP','en-btn en-btn-primary')
+        checksum_url=entry.get('checksum','')
+        if seo.safe_release(checksum_url,entry.get('repository','')):
+            direct+=' '+external(checksum_url,'Official SHA-256 checksum')
     content=f"""
       <div class="en-breadcrumbs">{internal("/en/","Home")} / {internal("/en/programs/","Software")} / {esc(product['title'])}</div>
       <div class="en-detail-layout"><div>{hero("PROTECH SOFTWARE · "+", ".join(product["platforms"]),product["title"],summary)}
@@ -403,7 +409,8 @@ def render_product(product:dict,downloads:dict,facts:dict)->None:
     preferred=next((x for x in release.get("files",[]) if x.get("recommended") and seo.safe_release(x.get("url",""),release.get("repository",""))),None)
     if preferred:schema["downloadUrl"]=preferred["url"]
     page("/programs/"+slug+"/",product["title"]+" — "+tagline+" | ProTech",
-         f"{product['title']}: {summary} Release status, key features and official download links.",content,schema)
+         ('Portable Windows 11 utility for reviewing and downloading the apps you choose from official sources.' if slug=='windows-ready'
+          else f"{product['title']}: {summary} Release status, key features and official download links."),content,schema)
 
 def render_news(industry:dict)->None:
     for slug,(title,label,key,desc) in TOPICS.items():

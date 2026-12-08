@@ -1,4 +1,5 @@
 "use strict";
+const {canonicalPageCount, generatedIds}=require('./catalog-expectations.cjs');
 /* Owner-authorized WhatsApp contact, HTML CSP, and collision constraints. Node 22+. */
 const assert=require("node:assert/strict");
 const fs=require("node:fs");
@@ -7,8 +8,8 @@ const root=path.resolve(__dirname,"..");
 const read=(p)=>fs.readFileSync(path.join(root,p),"utf8");
 const sitemap=read("sitemap.xml");
 const paths=[...sitemap.matchAll(/<loc>https:\/\/alghad\.digital(\/[^<]*)<\/loc>/g)].map(m=>m[1]);
-assert.equal(paths.length,50);
-assert.equal(new Set(paths).size,50);
+assert.equal(paths.length,canonicalPageCount);
+assert.equal(new Set(paths).size,canonicalPageCount);
 const phone="966503276927",contactBase="https://wa.me/"+phone;
 const cspRequired=[
   "default-src 'self'",
@@ -23,7 +24,7 @@ const cspRequired=[
   "form-action 'self'",
   "upgrade-insecure-requests",
 ];
-const programs=new Set(["smart-excel","stone","marble","reports","hr","kitchen","download","care","quotes","google-maps-reviews-tracker","protech-music","astool"]);
+const programs=new Set(generatedIds);
 let programContacts=0;
 for(const route of paths){
   const file=route.replace(/^\//,"")+"index.html",html=read(file);

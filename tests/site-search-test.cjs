@@ -1,4 +1,5 @@
 "use strict";
+const {canonicalPageCount, generatedCount}=require('./catalog-expectations.cjs');
 /* Verify whole-site search, daily news rebuild, sitemap and bilingual UI.
    Node 22+, no external dependencies. */
 const assert=require("node:assert/strict");
@@ -10,8 +11,8 @@ const root=path.resolve(__dirname,"..");
 const read=name=>fs.readFileSync(path.join(root,name),"utf8");
 const sitemap=read("sitemap.xml");
 const paths=Array.from(sitemap.matchAll(/<loc>https:\/\/alghad\.digital(\/[^<]*)<\/loc>/g),m=>m[1]);
-assert.equal(paths.length,50,"All canonical pages remain in sitemap");
-assert.equal(new Set(paths).size,50);
+assert.equal(paths.length,canonicalPageCount,"All canonical pages remain in sitemap");
+assert.equal(new Set(paths).size,canonicalPageCount);
 const scriptSrc="/assets/site-search.js?v=8.1";
 const stylesheet="/assets/site-search.css?v=1";
 for(const route of paths){
@@ -24,19 +25,19 @@ const sandbox={window:{}};
 vm.runInNewContext(read("assets/site-search-index.js"),sandbox,{timeout:1000});
 const idx=sandbox.window.AL_GHAD_SITE_SEARCH;
 assert.equal(idx.schema,1);
-assert.equal(idx.page_count,50);
-assert.equal(idx.guide_count,12,"Eleven already-public program manuals must be searchable");
+assert.equal(idx.page_count,canonicalPageCount);
+assert.equal(idx.guide_count,generatedCount,"Eleven already-public program manuals must be searchable");
 const nTech=JSON.parse(read("assets/news.json")).articles.length;
 const industry=JSON.parse(read("assets/industry-news.json"));
 const nIndustry=Object.values(industry.topics).reduce((sum,topic)=>sum+topic.articles.length,0);
 const nNews=nTech+nIndustry;
 assert.ok(nNews>=20,"Search index should reflect populated daily news feeds");
 assert.equal(idx.news_count,nNews);
-assert.equal(idx.records.length,50+nNews);
-assert.equal(idx.records.filter(v=>v.kind==="page"||v.kind==="program").length,50);
+assert.equal(idx.records.length,canonicalPageCount+nNews);
+assert.equal(idx.records.filter(v=>v.kind==="page"||v.kind==="program").length,canonicalPageCount);
 assert.equal(idx.records.filter(v=>v.kind==="news").length,nNews);
-assert.equal(idx.records.filter(v=>v.kind==="program").length,24);
-assert.equal(new Set(idx.records.map(v=>v.id)).size,50+nNews,"No duplicate search record ids");
+assert.equal(idx.records.filter(v=>v.kind==="program").length,generatedCount*2);
+assert.equal(new Set(idx.records.map(v=>v.id)).size,canonicalPageCount+nNews,"No duplicate search record ids");
 for(const v of idx.records) {
   assert.match(v.url,/^\/(?:[a-z0-9-]+\/)*$/,"Search results must stay inside our website");
   assert.ok(v.title && v.category && v.content,"Search result missing content: "+v.id);
@@ -76,4 +77,4 @@ assert.ok(workflow.includes("python scripts/build_site_search.py"),"Rebuild the 
 assert.ok(workflow.includes("node tests/site-search-test.cjs"),"Guard site search in CI");
 assert.ok(workflow.includes("assets/site-search-index.js"),"Commit refreshed search data");
 assert.ok(workflow.indexOf("python scripts/build_site_search.py")>workflow.indexOf("python scripts/build_en.py"),"Build after bilingual pages");
-console.log("SITEWIDE_SEARCH_PASS",JSON.stringify({pages:48,software:22,news:nNews,records:50+nNews,cron:"07:30 Asia/Riyadh",languages:["ar","en"]}));
+console.log("SITEWIDE_SEARCH_PASS",JSON.stringify({pages:48,software:22,news:nNews,records:canonicalPageCount+nNews,cron:"07:30 Asia/Riyadh",languages:["ar","en"]}));

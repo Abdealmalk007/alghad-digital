@@ -1,4 +1,5 @@
 "use strict";
+const {productCount}=require('./catalog-expectations.cjs');
 /* Product-first redesign proof: functional no-JS HTML, safe official releases,
  * transparent statuses, editorial news secondary, and crawlable support pages. */
 const assert=require("node:assert/strict");
@@ -34,7 +35,7 @@ assert.ok(html.includes('href="mailto:protech.2025.2026@gmail.com"'),"Email is t
 assert.ok(html.includes('href="#contact" class="button button-sm button-primary header-cta"'));
 assert.ok(!html.includes('info@alghad.digital'),"Do not publicize unconfigured domain email");
 const marks=[
- ["PRODUCTS",13,"data-prerender-product"],
+ ["PRODUCTS",productCount,"data-prerender-product"],
  ["DOWNLOADS",9,"data-prerender-release"],
  ["NEWS",10,'class="pre-news-row"']
 ];
@@ -51,7 +52,7 @@ const priority=["masareef","hr","download","reports"];
 assert.deepEqual([...productBlock.matchAll(/data-prerender-product="([^"]+)"/g)].slice(0,4).map(x=>x[1]),priority);
 const vm=require("node:vm"),scope={window:{}};
 vm.runInNewContext(load("assets/products.js"),scope);
-assert.equal(new Set(scope.window.AL_GHAD_PRODUCTS.map(p=>p.id)).size,13);
+assert.equal(new Set(scope.window.AL_GHAD_PRODUCTS.map(p=>p.id)).size,productCount);
 for(const file of ["en/index.html","en/programs/index.html"]){
  assert.deepEqual([...load(file).matchAll(/data-product="([^"]+)"/g)].slice(0,4).map(x=>x[1]),priority,file);
 }
@@ -97,7 +98,7 @@ if(fs.existsSync(facts)){
  const f=JSON.parse(fs.readFileSync(facts,"utf8"));
  assert.equal(f.version,1);
  for(const [id,entry] of Object.entries(f.releases)){
-  assert.ok(["stone","marble","hr","reports","download","quotes","care","protech-music","astool"].includes(id));
+  assert.ok(["stone","marble","hr","reports","download","quotes","care","protech-music","astool","windows-ready"].includes(id));
   assert.equal(entry.prerelease,true);
   assert.ok(Number.isFinite(Date.parse(entry.published_at)));
   for(const asset of entry.assets){
@@ -106,4 +107,4 @@ if(fs.existsSync(facts)){
   }
  }
 }
-console.log("PRODUCT_FIRST_QA_PASS HOME_ORDER="+sections.join(">")+" NO_JS_PRODUCTS=13 NO_JS_RELEASES=9 NO_JS_NEWS=10 SUPPORT=3");
+console.log("PRODUCT_FIRST_QA_PASS HOME_ORDER="+sections.join(">")+" NO_JS_PRODUCTS="+productCount+" NO_JS_RELEASES=9 NO_JS_NEWS=10 SUPPORT=3");
