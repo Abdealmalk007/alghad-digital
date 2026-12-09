@@ -1,15 +1,98 @@
 {
   "version": 1,
-  "generated_at": "2026-12-09T18:10:22Z",
+  "generated_at": "2026-12-09T18:55:21Z",
   "articles": [
     {
-      "title": "واتساب يطلق ميزة «تنبيه الاحتيال» لكشف الرسائل المشبوهة.. كيف تفعلها؟",
-      "url": "https://www.tech-wd.com/wd/2026/12/09/%d9%88%d8%a7%d8%aa%d8%b3%d8%a7%d8%a8-%d9%8a%d8%b7%d9%84%d9%82-%d9%85%d9%8a%d8%b2%d8%a9-%d8%aa%d9%86%d8%a8%d9%8a%d9%87-%d8%a7%d9%84%d8%a7%d8%ad%d8%aa%d9%8a%d8%a7%d9%84-%d9%84%d9%83%d8%b4/",
+      "title": "هيئة أبوظبي المالية تراجع حوكمة بينانس بعد اختراق بقيمة 6.3 مليار دولار",
+      "url": "https://www.tech-wd.com/wd/2026/12/09/%d9%87%d9%8a%d8%a6%d8%a9-%d8%a3%d8%a8%d9%88%d8%b8%d8%a8%d9%8a-%d8%a7%d9%84%d9%85%d8%a7%d9%84%d9%8a%d8%a9-%d8%aa%d8%b1%d8%a7%d8%ac%d8%b9-%d8%ad%d9%88%d9%83%d9%85%d8%a9-%d8%a8%d9%8a%d9%86%d8%a7%d9%86/",
       "source": "techwd",
       "source_name": "عالم التقنية",
-      "published_at": "2026-12-09T18:08:02Z",
+      "published_at": "2026-12-09T18:41:46Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "هيئة أبوظبي المالية تراجع حوكمة بينانس بعد اختراق بقيمة 6.3 مليار دولار",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "مايكروسوفت تسد 1329 ثغرة في تحديث ديسمبر.. اثنتان منها مستغلة فعليًا",
+      "url": "https://www.tech-wd.com/wd/2026/12/09/%d9%85%d8%a7%d9%8a%d9%83%d8%b1%d9%88%d8%b3%d9%88%d9%81%d8%aa-%d8%aa%d8%b3%d8%af-1329-%d8%ab%d8%ba%d8%b1%d8%a9-%d9%81%d9%8a-%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1-%d8%a7/",
+      "source": "techwd",
+      "source_name": "عالم التقنية",
+      "published_at": "2026-12-09T18:35:14Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "مايكروسوفت تسد 1329 ثغرة في تحديث ديسمبر.. اثنتان منها مستغلة فعليًا",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "اكتمال أول 200 ميجاواط في مجمع الذكاء الاصطناعي الإماراتي الأمريكي بأبوظبي",
+      "url": "https://www.tech-wd.com/wd/2026/12/09/%d8%a7%d9%83%d8%aa%d9%85%d8%a7%d9%84-%d8%a3%d9%88%d9%84-200-%d9%85%d9%8a%d8%ac%d8%a7%d9%88%d8%a7%d8%b7-%d9%81%d9%8a-%d9%85%d8%ac%d9%85%d8%b9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7/",
+      "source": "techwd",
+      "source_name": "عالم التقنية",
+      "published_at": "2026-12-09T18:30:42Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "اكتمال أول 200 ميجاواط في مجمع الذكاء الاصطناعي الإماراتي الأمريكي بأبوظبي",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "إيرادات آيفون تقفز 17% رغم تراجع الشحنات.. والسعر يتجاوز 1000 دولار",
+      "url": "https://www.tech-wd.com/wd/2026/12/09/%d8%a5%d9%8a%d8%b1%d8%a7%d8%af%d8%a7%d8%aa-%d8%a2%d9%8a%d9%81%d9%88%d9%86-%d8%aa%d9%82%d9%81%d8%b2-17-%d8%b1%d8%ba%d9%85-%d8%aa%d8%b1%d8%a7%d8%ac%d8%b9-%d8%a7%d9%84%d8%b4%d8%ad%d9%86%d8%a7%d8%aa/",
+      "source": "techwd",
+      "source_name": "عالم التقنية",
+      "published_at": "2026-12-09T18:27:29Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "إيرادات آيفون تقفز 17% رغم تراجع الشحنات.. والسعر يتجاوز 1000 دولار",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Rivian owners can start using the Point to Point assisted driving system as soon as next week",
+      "url": "https://www.engadget.com/2341192/rivian-owners-can-start-using-the-point-to-point-assisted-driving-system-as-soon-as-next-week/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-09T18:25:58Z",
       "category": "أخبار التقنية",
-      "title_ar": "واتساب يطلق ميزة «تنبيه الاحتيال» لكشف الرسائل المشبوهة.. كيف تفعلها؟",
+      "title_ar": "يستطيع مالكو ريفيان البدء في استخدام نظام القيادة المساعد من نقطة إلى نقطة اعتبارًا من الأسبوع المقبل",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "جوائز The Game Awards 2026: لعبة GTA 6 تتصدر بـ8 ترشيحات وهذا موعد الحفل",
+      "url": "https://www.tech-wd.com/wd/2026/12/09/%d8%ac%d9%88%d8%a7%d8%a6%d8%b2-the-game-awards-2026-%d9%84%d8%b9%d8%a8%d8%a9-gta-6-%d8%aa%d8%aa%d8%b5%d8%af%d8%b1-%d8%a8%d9%808-%d8%aa%d8%b1%d8%b4%d9%8a%d8%ad%d8%a7%d8%aa-%d9%88%d9%87%d8%b0%d8%a7/",
+      "source": "techwd",
+      "source_name": "عالم التقنية",
+      "published_at": "2026-12-09T18:21:37Z",
+      "category": "أخبار التقنية",
+      "title_ar": "جوائز The Game Awards 2026: لعبة GTA 6 تتصدر بـ8 ترشيحات وهذا موعد الحفل",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+      "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-09T18:20:18Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تحول تحذير ماثيو برينس الأمني إلى معركة بين العملات المشفرة وشركة Cloudflare على منصة X",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Kodak brings back microfilm as a backup against digital data loss",
+      "url": "https://www.theverge.com/tech/1053033/kodak-brings-back-microfilm-as-a-backup-against-digital-data-loss",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-09T18:19:40Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تُعيد كوداك الميكروفيلم كوسيلة احتياطية ضد فقدان البيانات الرقمية",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Nothing Ear (note): سماعات بـ199 دولاراً تسجل الاجتماعات وتفرغها",
+      "url": "https://3arrafni.com/tech-news/nothing-ear-note-recording-transcription-earbuds",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-09T18:08:49Z",
+      "category": "أخبار التقنية",
+      "title_ar": "Nothing Ear (note): سماعات بـ199 دولاراً تسجل الاجتماعات وتفرغها",
       "translation_status": "original_ar"
     },
     {
@@ -55,36 +138,6 @@
       "title_ar": "أصبح ChatGPT مرة أخرى تطبيق الآيفون المجاني الأكثر تنزيلًا من آبل في الولايات المتحدة",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
-    },
-    {
-      "title": "هواوي تستعد لإطلاق هاتف Mate Air صغير الحجم فائق النحافة",
-      "url": "https://www.tech-wd.com/wd/2026/12/09/%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d8%aa%d8%b3%d8%aa%d8%b9%d8%af-%d9%84%d8%a5%d8%b7%d9%84%d8%a7%d9%82-%d9%87%d8%a7%d8%aa%d9%81-mate-air-%d8%b5%d8%ba%d9%8a%d8%b1-%d8%a7%d9%84%d8%ad%d8%ac%d9%85-%d9%81/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-09T17:45:00Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "هواوي تستعد لإطلاق هاتف Mate Air صغير الحجم فائق النحافة",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "هواوي تختبر شاشات بأحجام جديدة في سلسلة Mate 100 بمقاسات عريضة",
-      "url": "https://www.tech-wd.com/wd/2026/12/09/%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d8%aa%d8%ae%d8%aa%d8%a8%d8%b1-%d8%b4%d8%a7%d8%b4%d8%a7%d8%aa-%d8%a8%d8%a3%d8%ad%d8%ac%d8%a7%d9%85-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%81%d9%8a-%d8%b3%d9%84%d8%b3%d9%84/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-09T17:40:02Z",
-      "category": "أخبار التقنية",
-      "title_ar": "هواوي تختبر شاشات بأحجام جديدة في سلسلة Mate 100 بمقاسات عريضة",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "مبيعات هواوي Pura 90 تقترب من 2 مليون وحدة في نهاية العام",
-      "url": "https://www.tech-wd.com/wd/2026/12/09/%d9%85%d8%a8%d9%8a%d8%b9%d8%a7%d8%aa-%d9%87%d9%88%d8%a7%d9%88%d9%8a-pura-90-%d8%aa%d9%82%d8%aa%d8%b1%d8%a8-%d9%85%d9%86-2-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d9%88%d8%ad%d8%af%d8%a9-%d9%81%d9%8a-%d9%86/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-09T17:34:44Z",
-      "category": "أخبار التقنية",
-      "title_ar": "مبيعات هواوي Pura 90 تقترب من 2 مليون وحدة في نهاية العام",
-      "translation_status": "original_ar"
     },
     {
       "title": "The transition to post-quantum cryptography is urgent but confusing",
@@ -173,16 +226,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "تسريب جديد يكشف عن بطارية عملاقة لهاتف Huawei Nova Wide بسعة 7800 مللي أمبير",
-      "url": "https://www.tech-wd.com/wd/2026/12/09/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-%d8%ac%d8%af%d9%8a%d8%af-%d9%8a%d9%83%d8%b4%d9%81-%d8%b9%d9%86-%d8%a8%d8%b7%d8%a7%d8%b1%d9%8a%d8%a9-%d8%b9%d9%85%d9%84%d8%a7%d9%82%d8%a9-%d9%84%d9%87%d8%a7%d8%aa%d9%81-h/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-09T16:25:21Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "تسريب جديد يكشف عن بطارية عملاقة لهاتف Huawei Nova Wide بسعة 7800 مللي أمبير",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "كيف تغير رقم واتساب دون فقدان المحادثات على أندرويد و آيفون؟",
       "url": "https://arabhardware.net/how/change-whatsapp-number-keep-chats",
       "source": "hardware",
@@ -222,17 +265,6 @@
       "category": "الأمن السيبراني",
       "title_ar": "لم تتعرض الولايات المتحدة لهجوم سيبراني الأسبوع الماضي… وهنا يكمن التحذير",
       "translation_status": "original_ar"
-    },
-    {
-      "title": "Microsoft is on a mission to improve PC gaming with Windows",
-      "url": "https://www.theverge.com/tech/1052717/microsoft-windows-pc-gaming-improvements-2027",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-09T16:00:00Z",
-      "category": "البرامج والإنترنت",
-      "title_ar": "تتمثل مهمة مايكروسوفت في تحسين الألعاب على أجهزة الكمبيوتر التي تعمل بنظام التشغيل ويندوز",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
     },
     {
       "title": "برمجية LawfulRAT تتخفى كتطبيق TradingView وتسيطر على أجهزة Mac",
@@ -277,13 +309,13 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "Rivian AI and Autonomy Day 2026: Live updates from the EV maker's second annual showcase",
+      "title": "Rivian AI and Autonomy Day 2026: Live updates on the Uber D2 robotaxi, new interface and Point to Point",
       "url": "https://www.engadget.com/2340213/rivian-ai-autonomous-driving-live-blog-point-to-point-news/",
       "source": "engadget",
       "source_name": "Engadget",
       "published_at": "2026-12-09T14:00:00Z",
       "category": "أخبار التقنية",
-      "title_ar": "يوم الذكاء الاصطناعي والاستقلالية لعام 2026 من ريفيان: تحديثات مباشرة من العرض السنوي الثاني لشركة صناعة السيارات الكهربائية",
+      "title_ar": "يوم الذكاء الاصطناعي والقيادة الذاتية لشركة ريفيان لعام 2026: تحديثات مباشرة حول سيارة الأجرة الآلية Uber D2 والواجهة الجديدة وخدمة Point to Point",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
@@ -308,16 +340,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "انتهاء دعم تحديثات Pixel 6: ما الذي يعنيه ذلك لهاتفك؟",
-      "url": "https://3arrafni.com/tech-news/pixel-6-update-support-ends",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-09T13:33:49Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "انتهاء دعم تحديثات Pixel 6: ما الذي يعنيه ذلك لهاتفك؟",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
       "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
       "source": "wired",
@@ -325,28 +347,6 @@
       "published_at": "2026-12-09T13:00:00Z",
       "category": "أخبار التقنية",
       "title_ar": "البرامج الضارة التي استخدمتها إيران لاختراق مرافق المياه الأمريكية كانت مُخرِّبة وبسيطة ومن المحتمل أن تكون مشفرة بالذكاء الاصطناعي",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-08T21:31:00Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "تمنع أنثروبيك كلود من إجراء أبحاث الأمن السيبراني التي قد تكسر التشفير",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Rode just launched its first-ever wireless headphones",
-      "url": "https://www.engadget.com/2339936/rode-just-launched-its-first-ever-wireless-headphones/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-08T19:54:59Z",
-      "category": "أخبار التقنية",
-      "title_ar": "أطلقت رود للتو أول سماعات رأس لاسلكية لها على الإطلاق",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
