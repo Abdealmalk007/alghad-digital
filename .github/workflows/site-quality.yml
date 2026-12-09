@@ -22,6 +22,8 @@ jobs:
         with:
           node-version: '22'
       - run: python tests/test_v83.py
+      - run: python tests/test_windows10_hub_rows.py
+      - run: node --check assets/win10-pro-download.js
       - run: python tests/test_news_catalog_isolation.py
       - run: python scripts/validate_content.py
       - run: python tests/test_catalog_refresh.py
