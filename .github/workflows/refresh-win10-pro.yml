@@ -1,0 +1,36 @@
+name: Refresh official Windows 10 Pro ISO links
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 */6 * * *"
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: refresh-win10-pro
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: windows-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refresh and validate Microsoft ISO links
+        shell: pwsh
+        run: ./scripts/refresh_win10_pro.ps1
+      - name: Publish only the verified link data
+        shell: bash
+        run: |
+          git config user.name "alghad-download-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- assets/win10-pro-links.json
+          if ! git diff --cached --quiet; then
+            git commit -m "content: refresh official Windows 10 ISO links"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - name: Request Pages rebuild
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/${{ github.repository }}/pages/builds" --jq '.status'
