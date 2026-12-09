@@ -94,9 +94,9 @@ validate()
 
 def render_windows10_pages(lang: str) -> str:
     en=lang=="en"
-    title="Windows 10 — Official ISO pages" if en else "ويندوز 10 — صفحات ISO الرسمية"
-    info=("Choose the edition, language and architecture on Microsoft's website. These buttons open Microsoft pages; they are not direct ISO files."
-          if en else "اختر الإصدار واللغة ونوع المعالج على موقع Microsoft. الزران يفتحان صفحتَي Microsoft ولا ينزّلان ملف ISO مباشرة.")
+    title="Windows 10 Pro / Home — 22H2 ISO" if en else "ويندوز 10 برو / هوم — 22H2 ISO"
+    info=("Choose Windows 10 (multi-edition), then Arabic or English and x64 or x86 on Microsoft's website. Select Pro during installation with a valid Pro license. These buttons open Microsoft pages; they are not direct ISO files."
+          if en else "اختر Windows 10 متعدد الإصدارات، ثم العربية أو الإنجليزية ونواة 64 أو 32 بت على موقع Microsoft. اختر Pro أثناء التثبيت بترخيص Pro صالح. الزران يفتحان صفحتَي Microsoft ولا ينزّلان ملف ISO مباشرة.")
     warning=("Standard support for Windows 10 Home and Pro ended on October 14, 2025. Use this older release only when needed for compatibility or testing."
              if en else "انتهى الدعم المعتاد لإصداري Windows 10 Home وPro في 14 أكتوبر 2025. استخدم هذا الإصدار عند الحاجة للتوافق أو الاختبار.")
     buttons={
@@ -109,6 +109,17 @@ def render_windows10_pages(lang: str) -> str:
             '<h2 id="windows10-iso-title">'+escape(title)+'</h2><p>'+escape(info)+'</p>'
             '<div class="microsoft-direct-actions">'+buttons[primary]+buttons[secondary]+'</div>'
             '<p class="external-software-notice">'+escape(warning)+'</p></section>')
+
+
+def render_windows10_ltsc(lang: str) -> str:
+    en=lang=="en"
+    title="Windows 10 Enterprise LTSC 2021 — fewer bundled apps" if en else "ويندوز خفيف — Windows 10 Enterprise LTSC 2021"
+    info="Official, unmodified English evaluation ISO, for specialized devices and testing. LTSC has fewer bundled consumer apps; it is not a separate Lite edition or a guarantee of faster performance." if en else "نسخة تقييم إنجليزية أصلية غير معدلة للأجهزة المتخصصة والاختبار. تحتوي LTSC على تطبيقات استهلاكية مدمجة أقل، وليست إصدار Lite مستقلًا أو ضمانًا لتحسين الأداء."
+    warning="90-day evaluation, not a free permanent license. Regular support ends January 12, 2027. A valid Enterprise license and appropriate installation media are required for production use." if en else "تقييم لمدة 90 يومًا وليس ترخيصًا دائمًا مجانيًا. ينتهي الدعم المعتاد في 12 يناير 2027. يتطلب الاستخدام الإنتاجي ترخيص Enterprise ووسائط تثبيت مناسبة."
+    urls=['https://software-download.microsoft.com/download/db/444969d5-f34g-4e03-ac9d-1f9786c69161/19044.1288.211006-0501.21h2_release_svc_refresh_CLIENT_LTSC_EVAL_x64FRE_en-us.iso', 'https://software-download.microsoft.com/download/sg/444969d5-f34g-4e03-ac9d-1f9786c69161/19044.1288.211006-0501.21h2_release_svc_refresh_CLIENT_LTSC_EVAL_x86FRE_en-us.iso']
+    buttons="".join('<a class="button microsoft-direct-file" href="'+url+'" lang="en" dir="ltr">'+label+'</a>' for url,label in zip(urls,("English ISO · x64 · 4.90 GB","English ISO · x86 · 3.45 GB")))
+    cls="en-section" if en else "more"
+    return ('<section id="windows10-ltsc" class="'+cls+' external-software-sources" aria-labelledby="windows10-ltsc-title"><h2 id="windows10-ltsc-title">'+escape(title)+'</h2><p>'+escape(info)+'</p><div class="microsoft-direct-actions">'+buttons+'</div><p class="external-software-notice">'+escape(warning)+'</p></section>')
 
 
 def render(lang:str)->str:
@@ -163,7 +174,7 @@ def render(lang:str)->str:
         '<p>'+escape(intro)+'</p>'
         '<div class="external-sources-grid microsoft-direct-grid">'+''.join(cards)+'</div>'
         '<p class="external-software-notice">'+escape(note)+'</p>'
-        '</section>'+render_windows10_pages(lang)
+        '</section>'+render_windows10_pages(lang)+render_windows10_ltsc(lang)
     )
 
 if __name__=="__main__":

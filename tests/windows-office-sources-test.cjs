@@ -46,6 +46,11 @@ for(const [rel,lang] of [["windows-office/index.html","ar"],["en/windows-office/
  const isoLinks=[...isoSection.matchAll(/href="([^"]+)"/g)].map(x=>x[1]).sort();
  assert.deepEqual(isoLinks,["https://www.microsoft.com/ar-sa/software-download/windows10ISO","https://www.microsoft.com/en-us/software-download/windows10ISO"]);
  assert.ok(isoSection.includes(lang==="ar"?"14 أكتوبر 2025":"October 14, 2025"));
+ const ltsc=html.match(/<section id="windows10-ltsc"[^>]*>([\s\S]*?)<\/section>/)?.[1];
+ assert.ok(ltsc,rel+" missing LTSC");
+ assert.ok(ltsc.includes("90")&&ltsc.includes("2027")&&ltsc.includes("x64")&&ltsc.includes("x86"));
+ const ltscLinks=[...ltsc.matchAll(/href="([^"]+)"/g)].map(x=>x[1]);
+ assert.deepEqual(ltscLinks,['https://software-download.microsoft.com/download/db/444969d5-f34g-4e03-ac9d-1f9786c69161/19044.1288.211006-0501.21h2_release_svc_refresh_CLIENT_LTSC_EVAL_x64FRE_en-us.iso', 'https://software-download.microsoft.com/download/sg/444969d5-f34g-4e03-ac9d-1f9786c69161/19044.1288.211006-0501.21h2_release_svc_refresh_CLIENT_LTSC_EVAL_x86FRE_en-us.iso']);
  const hub=read(lang==="ar"?"software/windows/index.html":"en/software/windows/index.html");
  assert.ok(hub.includes((lang==="ar"?"/windows-office/":"/en/windows-office/")+"#windows10-iso"));
 
