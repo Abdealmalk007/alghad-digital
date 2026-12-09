@@ -664,6 +664,24 @@
       ]
     },
     {
+      "id": "dmde",
+      "name": "DMDE",
+      "sections": [
+        "windows"
+      ],
+      "category": "maintenance",
+      "url": "https://dmde.com/download.html",
+      "description_ar": "برنامج محمول لاستعادة الملفات المحذوفة والأقسام المفقودة، وتحرير الأقراص وإنشاء صور ونسخ الأقراص. تتيح النسخة المجانية استعادة حتى 4000 ملف من مجلد محدد لكل عملية، مع إمكانية تكرار العمليات. احفظ الملفات المستعادة على قرص آخر.",
+      "description_en": "Portable data recovery and disk editor for deleted files and lost partitions, disk imaging and cloning. Free edition recovers up to 4,000 files from a selected directory per operation, with repeat operations allowed. Save recovered files to a different disk.",
+      "license": "free edition",
+      "license_source": "https://dmde.com/editions.html",
+      "checked_at": "2026-12-09",
+      "source_verified": true,
+      "platforms": [
+        "windows"
+      ]
+    },
+    {
       "id": "droidify",
       "name": "Droid-ify",
       "sections": [
