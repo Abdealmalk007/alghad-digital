@@ -5,8 +5,9 @@ R=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(R/'scripts'))
 from build_v8 import apply
 links=json.loads((R/'assets/social-links.json').read_text(encoding='utf8'))
-assert len(links)==4 and {x['id'] for x in links}=={'facebook','x','instagram','tiktok'}
+assert len(links)==5 and {x['id'] for x in links}=={'facebook','x','instagram','tiktok','telegram'}
 assert all(x['url'].startswith('https://') and 'myaccount.google.com' not in x['url'] for x in links)
+assert next(x['url'] for x in links if x['id']=='telegram')=='https://t.me/PROTECHABUOMAR'
 class Links(HTMLParser):
  def __init__(self):super().__init__();self.links=[]
  def handle_starttag(self,t,a):
@@ -22,5 +23,7 @@ for u in urls:
  assert s.count('SOCIAL_LINKS_BEGIN')==1 and s.count('/assets/social-links.css?v=1')==1,route
  q=Links();q.feed(s.split('<!-- SOCIAL_LINKS_BEGIN -->')[1].split('<!-- SOCIAL_LINKS_END -->')[0])
  assert q.links==[x['url'] for x in links],route
+ label='Telegram' if route.startswith('/en/') else '\u062a\u0644\u064a\u062c\u0631\u0627\u0645'
+ assert f'href="https://t.me/PROTECHABUOMAR" target="_blank" rel="noopener noreferrer" aria-label="{label}"' in s,route
  assert apply(apply(s,route),route)==apply(s,route),route
-print('SOCIAL_LINKS_PASS pages='+str(len(urls))+' links=4')
+print('SOCIAL_LINKS_PASS pages='+str(len(urls))+' links=5')
