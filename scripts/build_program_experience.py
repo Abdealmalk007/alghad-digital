@@ -9,7 +9,7 @@ from urllib.parse import quote
 import json,re,subprocess
 
 ROOT=Path(__file__).resolve().parents[1]
-EMAIL="protech.2025.2026@gmail.com"
+EMAIL="admin@alghad.digital"
 CSS='<link rel="stylesheet" href="/assets/program-experience.css?v=1">'
 START="<!-- PROTECH_PROGRAM_EXPERIENCE_BEGIN -->"
 END="<!-- PROTECH_PROGRAM_EXPERIENCE_END -->"

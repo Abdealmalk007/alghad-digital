@@ -14,7 +14,7 @@ from home_hub import add_blocks
 ROOT=Path(__file__).resolve().parents[1]
 CSS='<link rel="stylesheet" href="/assets/approved-design.css?v=2">'
 ABOUT_CSS='<link rel="stylesheet" href="/assets/approved-about.css?v=3">'
-EMAIL='protech.2025.2026@gmail.com'
+EMAIL='admin@alghad.digital'
 BILINGUAL={
 'programs/':('برامجنا','Our software','مكتبة برو تك','ProTech catalog','layers'),
 'software/windows/':('برامج ويندوز','Windows apps','المكتبة الكاملة','Full catalog','monitor'),
@@ -231,7 +231,7 @@ def apply_home(path,en):
     t=re.sub(r'<!-- APPROVED_CATEGORIES_BEGIN -->.*?<!-- APPROVED_CATEGORIES_END -->','',t,flags=re.S)
     t=re.sub(r'<!-- V8_PORTAL_BEGIN -->.*?<!-- V8_PORTAL_END -->',lambda _:quick_panel(en),t,count=1,flags=re.S)
     if 'approved-quick-title' not in t:raise ValueError(f'Missing portal in {path}')
-    t=t.replace('>Giming</a>','>الألعاب</a>').replace('>protech.2025.2026@gmail.com</a>', '>'+('Email ProTech' if en else 'أرسل بريدًا')+'</a>')
+    t=t.replace('>Giming</a>','>الألعاب</a>').replace('>admin@alghad.digital</a>', '>'+('Email ProTech' if en else 'أرسل بريدًا')+'</a>')
     t=re.sub(r'assets/editorial\.js\?v=\d+', 'assets/editorial.js?v=27', t)
     t=order_home(t,en)
     a,b=span(t,'details','v8-more')

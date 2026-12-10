@@ -50,4 +50,4 @@ All Rights Reserved لكود ProTech الأصلي. النسخة التنفيذي
 
 ## التواصل والدعم
 
-[protech.2025.2026@gmail.com](mailto:protech.2025.2026@gmail.com) · [alghad.digital](https://alghad.digital/)
+[admin@alghad.digital](mailto:admin@alghad.digital) · [alghad.digital](https://alghad.digital/)

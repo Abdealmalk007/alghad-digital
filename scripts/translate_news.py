@@ -27,7 +27,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 CACHE = ROOT / "assets" / "translation-cache.json"
 TRANSLATION_ENDPOINT = "https://api.mymemory.translated.net/get"
-PUBLIC_CONTACT = "protech.2025.2026@gmail.com"
+PUBLIC_CONTACT = "admin@alghad.digital"
 API_TIMEOUT = 14
 MAX_DAILY_CHARS = 16000
 MAX_CALLS = 90

@@ -199,7 +199,7 @@ def page(*, title: str, description: str, canonical: str, content: str,
       <span>برامج وحلول تقنية وأخبار من مصادرها الأصلية.</span>
       <p class="program-rights">© 2026 ProTech · Alghad Digital. All Rights Reserved — جميع الحقوق محفوظة. تبقى تراخيص المكونات مفتوحة المصدر سارية.</p>
       <a href="{home}protech/">مطوّر البرامج Pro Tech</a>
-      <a href="mailto:protech.2025.2026@gmail.com">protech.2025.2026@gmail.com</a>
+      <a href="mailto:admin@alghad.digital">admin@alghad.digital</a>
     </div>
   </footer>
   <script defer src="/assets/share.js?v=2"></script>
@@ -614,7 +614,7 @@ def render_brand(products: list[dict], downloads: dict) -> None:
       <p>تخدم بعض مشاريع ProTech المصانع والمعارض وفرق التصميم والإدارة، بما فيها برامج الرخام والموارد البشرية والتقارير وتصميم المطابخ. كما توجد مشاريع للأفراد مثل Download Anything PRO وأدوات Windows، مع توضيح حالة التطوير لكل مشروع.</p>
       <p>للتعرّف على آخر النسخ المتاحة، افتح <a href="../#downloads">قسم التنزيلات الرسمية</a> أو اقرأ <a href="../security/">إرشادات التحقق من SHA-256</a>.</p></section>
       <section class="more"><h2>تواصل مع مطور ProTech</h2>
-      <p>للاستفسار عن أحد البرامج أو دعم التثبيت: <a href="mailto:protech.2025.2026@gmail.com">protech.2025.2026@gmail.com</a>. البريد المعروض هو وسيلة التواصل الحالية، ولا ندّعي امتلاك عنوان بريد على نطاق الموقع لم يتم إعداده.</p></section>"""
+      <p>للاستفسار عن أحد البرامج أو دعم التثبيت: <a href="mailto:admin@alghad.digital">admin@alghad.digital</a>. البريد المعروض هو وسيلة التواصل الحالية، ولا ندّعي امتلاك عنوان بريد على نطاق الموقع لم يتم إعداده.</p></section>"""
     body = body.replace(
       "</h1>",
       '</h1><section class="more" lang="en" dir="ltr">'
@@ -741,7 +741,7 @@ def update_home(products: list) -> None:
           "url":DEVELOPER_URL,
           "description":"مطور برامج إدارة الأعمال والتصميم وتطبيقات Windows وAndroid.",
           "logo":DOMAIN+"/icon-512.png",
-          "email":"protech.2025.2026@gmail.com",
+          "email":"admin@alghad.digital",
           "sameAs":["https://github.com/Abdealmalk007"]
         },
         {
@@ -861,7 +861,7 @@ def program_documentation(product: dict, english: bool = False) -> str:
     return (f'<section class="more en-info-block program-documentation" id="documentation">'
             f'<h2>{support_title}</h2><p>{contact}</p>'
             f'<p><a href="/docs/programs/{esc(product["id"])}/README.md">{docs}</a></p>{source}'
-            '<a href="mailto:protech.2025.2026@gmail.com">protech.2025.2026@gmail.com</a>'
+            '<a href="mailto:admin@alghad.digital">admin@alghad.digital</a>'
             f'<h2>{mcp_title}</h2><p>{mcp}</p>'
             f'<h2>{title}</h2><p>{license_text}</p>'
             '<p class="program-rights">© 2026 ProTech · Alghad Digital. All Rights Reserved.</p>'
@@ -936,7 +936,7 @@ def write_program_guides(products: list, downloads: dict) -> None:
 
 ## التواصل والدعم
 
-[protech.2025.2026@gmail.com](mailto:protech.2025.2026@gmail.com) · [alghad.digital](https://alghad.digital/)
+[admin@alghad.digital](mailto:admin@alghad.digital) · [alghad.digital](https://alghad.digital/)
 '''
         target.write_text(content, encoding="utf-8", newline="\n")
 

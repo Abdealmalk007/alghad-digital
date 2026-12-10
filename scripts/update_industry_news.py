@@ -21,7 +21,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 NOW = dt.datetime.now(dt.timezone.utc)
 MAX_AGE = dt.timedelta(days=45)
-UA = "AlghadDigitalNews/1.0 (+https://alghad.digital/; contact protech.2025.2026@gmail.com)"
+UA = "AlghadDigitalNews/1.0 (+https://alghad.digital/; contact admin@alghad.digital)"
 ATOM = "{http://www.w3.org/2005/Atom}"
 MAX_FEED_BYTES = 1_500_000
 TOPIC_NAMES = {

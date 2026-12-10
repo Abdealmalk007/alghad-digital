@@ -11,7 +11,7 @@ assert spec and spec.loader
 seo=importlib.util.module_from_spec(spec)
 spec.loader.exec_module(seo)
 DOMAIN="https://alghad.digital"
-CONTACT="protech.2025.2026@gmail.com"
+CONTACT="admin@alghad.digital"
 PAGES=[
  ("about","من نحن — الغد الرقمي",
   "الغد الرقمي هو موقع برامج ProTech وحلول Windows وAndroid للمصانع والمعارض وفرق التصميم والإدارة.",
@@ -28,7 +28,7 @@ PAGES=[
 <p><a href="../programs/">عرض جميع برامج ProTech</a> · <a href="../#downloads">الإصدارات المتاحة</a> ·
 <a href="../security/">الأمان والتحقق من التنزيلات</a></p></section>
 <section class="more"><h2>التواصل</h2><p>البريد الرسمي الحالي للتواصل:
-<a href="mailto:protech.2025.2026@gmail.com">protech.2025.2026@gmail.com</a>.</p></section>"""),
+<a href="mailto:admin@alghad.digital">admin@alghad.digital</a>.</p></section>"""),
  ("security","الأمان والتحقق من الملفات",
   "كيف تتحقق من التنزيلات الرسمية لبرامج ProTech، وحدود التوقيع الرقمي وWindows SmartScreen والملفات المنشورة.",
   """<span class="eyebrow">SOFTWARE RELEASE SAFETY</span>
@@ -47,7 +47,7 @@ PAGES=[
 <p>لا نؤكد أن جميع ملفات EXE وAPK موقّعة بتوقيع تجاري معتمد. قد تظهر تحذيرات Microsoft SmartScreen حتى مع ملفات منشورة من مصدر رسمي. السمعة الرقمية والتوقيع يحتاجان إلى إعدادات وشهادات مستقلة؛ لا ننصح بتعطيل وسائل الحماية لتثبيت البرامج.</p></section>
 <section class="more"><h2>إذا وجدت مشكلة</h2>
 <p>امتنع عن تشغيل الملف عند وجود شك في مصدره أو سلامته. يمكنك إرسال اسم البرنامج والإصدار ووصف المشكلة إلى
-<a href="mailto:protech.2025.2026@gmail.com">البريد الرسمي للمطور</a>.</p></section>"""),
+<a href="mailto:admin@alghad.digital">البريد الرسمي للمطور</a>.</p></section>"""),
  ("privacy","سياسة الخصوصية",
   "شرح جمع البيانات وروابط الأطراف الخارجية في موقع الغد الرقمي وبرامج ProTech، والتمييز بين الموقع والتطبيقات.",
   """<span class="eyebrow">PRIVACY / ALGHAD DIGITAL</span>
@@ -63,7 +63,7 @@ PAGES=[
 <section class="more"><h2>خصوصية برامج ProTech</h2>
 <p>قد تختلف صلاحيات وتخزين بيانات العملاء بين تطبيق وآخر. تحقق من وصف التطبيق ومستودعه وشاشة الأذونات قبل استخدامه. لا تنطبق هذه الصفحة تلقائيًا بوصفها سياسة خصوصية مفصلة لكل برنامج.</p></section>
 <section class="more"><h2>التواصل بشأن الخصوصية</h2>
-<p>راسلنا على <a href="mailto:protech.2025.2026@gmail.com">protech.2025.2026@gmail.com</a>.</p></section>""")
+<p>راسلنا على <a href="mailto:admin@alghad.digital">admin@alghad.digital</a>.</p></section>""")
 ]
 for slug,name,description,content in PAGES:
     if slug == "about":

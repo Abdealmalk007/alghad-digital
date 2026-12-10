@@ -131,7 +131,7 @@ def from_existing() -> list[dict]:
 def fetch_extra(entry: tuple[str,str,str,str,str]) -> list[dict]:
     source, name, rss, host, topic = entry
     try:
-        req = urllib.request.Request(rss, headers={"User-Agent": "AlghadDigital-Top5/1.0 (protech.2025.2026@gmail.com)",
+        req = urllib.request.Request(rss, headers={"User-Agent": "AlghadDigital-Top5/1.0 (admin@alghad.digital)",
                 "Accept": "application/rss+xml,application/atom+xml,application/xml;q=.9"})
         with urllib.request.urlopen(req, timeout=6) as response:
             if not good_url(response.url, host):

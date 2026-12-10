@@ -45,7 +45,7 @@ assert.match(brand,/<link rel="canonical" href="https:\/\/alghad\.digital\/prote
 assert.equal((brand.match(/class="directory-card brand-product-card"/g)||[]).length,generatedCount);
 assert.equal((brand.match(/إصدار Beta\/Preview متاح للتنزيل/g)||[]).length,releaseFacts.publicReleases,"Brand release cards follow actual public release data");
 assert.ok(brand.includes("جيل الغد"));
-assert.ok(brand.includes("mailto:protech.2025.2026@gmail.com"));
+assert.ok(brand.includes("mailto:admin@alghad.digital"));
 const brandMarkup=brand.match(/<script type="application\/ld\+json">(.*?)<\/script>/s);
 const brandSchema=JSON.parse(brandMarkup[1]);
 assert.equal(brandSchema["@type"],"AboutPage");

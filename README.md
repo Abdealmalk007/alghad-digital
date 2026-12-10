@@ -85,6 +85,6 @@ python scripts/test_seo.py
 © 2026 Abu Omar / ProTech · Alghad Digital. **All Rights Reserved**.
 يلزم إذن كتابي للاستخدام أو النسخ أو التعديل أو التوزيع وفق LICENSE. تحتفظ المكونات الخارجية والنسخ التي سبق نشرها بتراخيصها الأصلية. لم تُستبدل ملفات EXE/APK أو مفاتيح التوقيع بهذا التحديث.
 
-[البريد الرسمي](mailto:protech.2025.2026@gmail.com) · [الموقع](https://alghad.digital/)
+[البريد الرسمي](mailto:admin@alghad.digital) · [الموقع](https://alghad.digital/)
 
 [توثيق الإصدارات السابقة](docs/README-history.md) مرجع تاريخي؛ تُقدّم عليه هذه الصفحة عند التعارض.

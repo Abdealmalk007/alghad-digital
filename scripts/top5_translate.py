@@ -18,7 +18,7 @@ from translate_news import same_numeric_facts
 ROOT=Path(__file__).resolve().parents[1]
 CACHE=ROOT/"assets/top5-translation-cache.json"
 ENDPOINT="https://api.mymemory.translated.net/get"
-EMAIL="protech.2025.2026@gmail.com"
+EMAIL="admin@alghad.digital"
 MAX_NEW=18
 MAX_CHARS=4500
 AR=re.compile(r"[\u0621-\u064a]")

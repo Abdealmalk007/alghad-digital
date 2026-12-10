@@ -53,7 +53,7 @@ def safe_url(link,host):
 def gather(feed):
  ident,name,url,host,general=feed;articles=[];error=""
  try:
-  req=urllib.request.Request(url,headers={"User-Agent":"AlghadDigitalTechNews/1.0 (protech.2025.2026@gmail.com)","Accept":"application/rss+xml, application/atom+xml, application/xml;q=.9, */*;q=.5"})
+  req=urllib.request.Request(url,headers={"User-Agent":"AlghadDigitalTechNews/1.0 (admin@alghad.digital)","Accept":"application/rss+xml, application/atom+xml, application/xml;q=.9, */*;q=.5"})
   with urllib.request.urlopen(req,timeout=11) as response:
    final=urllib.parse.urlsplit(response.url);origin=urllib.parse.urlsplit(url)
    if final.scheme!="https" or not final.hostname or not final.hostname.endswith(origin.hostname.replace("www.","")):raise ValueError("feed redirect changed host")

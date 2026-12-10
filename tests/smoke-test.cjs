@@ -84,7 +84,7 @@ assert.doesNotMatch(publicSources,/مطبخ ريم|عالم الصغار|Omar Ki
 assert.doesNotMatch(publicSources,/0503276927/);
 assert.ok(html.includes('https://wa.me/966503276927?text='));
 assert.ok(html.includes('class="protech-whatsapp-float"'));
-const officialEmail="protech.2025.2026@gmail.com";
+const officialEmail="admin@alghad.digital";
 assert.ok(html.includes('href="mailto:'+officialEmail+'"'));
 assert.ok(html.includes('id="copy-protech-email"'));
 assert.ok(html.includes('id="contact"'));
@@ -101,7 +101,7 @@ assert.ok(html.includes("assets/products.js?v=3.4.3"));
 assert.ok(html.includes("assets/v3_4.js") && read("assets/home-core.bundle.css").replace(/\r\n/g,"\n").includes(read("assets/v3_4.css").replace(/\r\n/g,"\n").trim()));
 assert.ok(read("assets/v3_4.js").includes("history.replaceState"));
 assert.doesNotMatch(read("assets/products.js"),/Call Recorder PRO|CALL RECORDER|recorder\.svg/);
-assert.ok(read(".well-known/security.txt").includes("Contact: mailto:protech.2025.2026@gmail.com"));
+assert.ok(read(".well-known/security.txt").includes("Contact: mailto:admin@alghad.digital"));
 for(const key of ["assets/downloads.js","assets/downloads-ui.js","/assets/home-core.bundle.css?v=","Content-Security-Policy","upgrade-insecure-requests"])assert.ok(html.includes(key),key);
 assert.ok(read("assets/downloads-ui.js").includes("https:") && read("assets/downloads-ui.js").includes('url.hostname !== "github.com"'));
 assert.ok(read("assets/v3_1.js").includes(officialEmail));

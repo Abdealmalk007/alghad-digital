@@ -241,7 +241,7 @@ def page(path:str,title:str,description:str,content:str,structured:dict|None=Non
   <footer class="en-footer"><div class="en-shell en-footer-inner">
     <div><strong>Alghad Digital</strong><p>ProTech software for business, design and productivity.</p></div>
     <nav aria-label="Footer navigation">{internal("/en/about/","About")} {internal("/en/privacy/","Privacy")} {internal("/en/security/","Software safety")} {internal("/en/protech/","Developer")} {internal("/","العربية (AR)")}</nav>
-    <a href="mailto:protech.2025.2026@gmail.com">protech.2025.2026@gmail.com</a>
+    <a href="mailto:admin@alghad.digital">admin@alghad.digital</a>
     <p class="program-rights">© 2026 ProTech · Alghad Digital. All Rights Reserved. Existing open-source licenses remain applicable.</p>
   </footer>
   <script defer src="/assets/share.js?v=2"></script>
@@ -322,7 +322,7 @@ def render_home(products:list[dict],downloads:dict,industry:dict,tools:dict)->No
     <section class="en-section en-news-secondary" id="news"><div class="en-section-heading"><div><span class="en-kicker">04 / TOP 5 NEWS</span><h2>TOP 5 — technology by category</h2><p>A short selection of official English headlines. Articles belong to their original publishers.</p></div></div>{news_cards(from_news,6)}
       <div class="en-news-links">{internal("/en/ai-news/","AI updates")}{internal("/en/tech-companies/","Tech companies")}{internal("/en/cars/","Automotive")}{internal("/en/top-5/","Explore all TOP 5 categories")}</div>
     </section>
-    <section class="en-section en-contact" id="contact"><h2>Need more information?</h2><p>Contact ProTech about a product, release status or business software.</p><a class="en-btn en-btn-primary" href="mailto:protech.2025.2026@gmail.com">Email ProTech</a></section>
+    <section class="en-section en-contact" id="contact"><h2>Need more information?</h2><p>Contact ProTech about a product, release status or business software.</p><a class="en-btn en-btn-primary" href="mailto:admin@alghad.digital">Email ProTech</a></section>
     <script defer src="/assets/en.js"></script>
     """
     home=software_hub_nav("en")+home
@@ -461,7 +461,7 @@ def render_support()->None:
         [("Official downloads","Download ProTech preview files only through the verified GitHub Releases links shown on each product page."),
          ("SHA-256 checksums","When a SHA-256 value is published, compare it with the downloaded file. On Windows, run Get-FileHash -Algorithm SHA256 against the downloaded file."),
          ("Preview releases and warnings","Beta/Preview does not mean stable. A checksum establishes file integrity against the listed digest, not that a file has been code-signed or malware-certified."),
-         ("Security notices","For questions about downloads, contact protech.2025.2026@gmail.com. Do not bypass security warnings automatically.")]),
+         ("Security notices","For questions about downloads, contact admin@alghad.digital. Do not bypass security warnings automatically.")]),
       "privacy":("Privacy Policy","Understand how this static website presents information and links to third-party destinations.",
         [("Static website","Alghad Digital is served as static pages through GitHub Pages. This site does not require an account to browse the software catalog."),
          ("Third-party destinations","Clicking GitHub release links or external publisher articles takes you to their websites, which have their own terms and privacy policies."),
@@ -470,7 +470,7 @@ def render_support()->None:
       "protech":("ProTech — Software Developer","ProTech (also written Pro Tech, برو تك or بروتك) is the developer behind the software showcased on Alghad Digital.",
         [("Founder", seo.FOUNDER_CREDIT),
          ("Official publisher","Alghad Digital is the website; ProTech is the developer's identity. All verified software links point to their corresponding GitHub repositories or releases."),
-         ("Get in touch","For application support or inquiries: protech.2025.2026@gmail.com."),
+         ("Get in touch","For application support or inquiries: admin@alghad.digital."),
          ("Follow the projects","Browse the official software directory for ten projects and their current release availability.")])
     }
     for slug,(title,desc,blocks) in content.items():

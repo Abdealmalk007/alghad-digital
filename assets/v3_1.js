@@ -1,7 +1,7 @@
 "use strict";
 /* Alghad Digital v3.1 — accessible contact tools and navigation polish. */
 (() => {
-  const email = "protech.2025.2026@gmail.com";
+  const email = "admin@alghad.digital";
   const copyButton = document.getElementById("copy-protech-email");
   const copyMessage = document.getElementById("contact-copy-note");
   const progress = document.getElementById("page-progress");

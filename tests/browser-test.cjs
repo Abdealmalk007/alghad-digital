@@ -277,7 +277,7 @@ async function main() {
       await delay(100);
     }
     assert.equal(await evaluate('new URL(location.href).searchParams.has("app")'),false);
-    const contactAddress = "protech.2025.2026@gmail.com";
+    const contactAddress = "admin@alghad.digital";
     assert.equal(await evaluate('document.querySelector(".contact-email-link").textContent.trim()'),contactAddress);
     assert.equal(await evaluate('document.querySelector(".contact-email-link").getAttribute("href")'),"mailto:"+contactAddress);
     assert.equal(await evaluate('document.querySelectorAll(\'a[href="#contact"]\').length'),2,"Header contact CTA and hero support CTA");

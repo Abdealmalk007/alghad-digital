@@ -14,7 +14,7 @@ const ctx={window:{}};
 vm.runInNewContext(read("assets/products.js"),ctx,{timeout:1000});
 const products=ctx.window.AL_GHAD_PRODUCTS;
 assert.equal(new Set(products.map(product=>product.id)).size,products.length);
-const email="protech.2025.2026@gmail.com";
+const email="admin@alghad.digital";
 const css='/assets/program-experience.css?v=1';
 for(const route of urls){
   const file=route.replace(/^\//,"")+"index.html";
