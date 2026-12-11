@@ -1,7 +1,119 @@
 {
   "version": 1,
-  "generated_at": "2026-12-11T00:45:01Z",
+  "generated_at": "2026-12-11T04:20:12Z",
   "articles": [
+    {
+      "title": "هجوم ClickFix يستغل OpenCode لسرقة بيانات متصفحات Windows",
+      "url": "https://3arrafni.com/tech-news/clickfix-opencode-browser-data-theft",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-11T03:25:22Z",
+      "category": "البرامج والإنترنت",
+      "title_ar": "هجوم ClickFix يستغل OpenCode لسرقة بيانات متصفحات Windows",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
+      "url": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-11T02:57:18Z",
+      "category": "أخبار التقنية",
+      "title_ar": "مطور Big Walk يقول \"فلسطين حرة\" ويدعو إلى مقاطعة Xbox في حفل The Game Awards",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Kodak تعيد ميكروفيلم كنسخة احتياطية غير متصلة تدوم 500 عام",
+      "url": "https://3arrafni.com/tech-news/kodak-microfilm-offline-backup-500-years",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-11T02:30:22Z",
+      "category": "أخبار التقنية",
+      "title_ar": "Kodak تعيد ميكروفيلم كنسخة احتياطية غير متصلة تدوم 500 عام",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "شينجي ميكامي يكشف عن مشروعه الجديد بعنوان Project Sanguis",
+      "url": "https://arabhardware.net/news/project-sanguis-reveal",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-11T02:13:49Z",
+      "category": "أخبار التقنية",
+      "title_ar": "شينجي ميكامي يكشف عن مشروعه الجديد بعنوان Project Sanguis",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "The Duskbloods تحصل على عرض جديد وتحدد موعد إطلاقها في مارس 2027",
+      "url": "https://arabhardware.net/news/the-duskbloods-thsl-aal-aard-gdyd-othdd-moaad-atlakha-fy-mars-2027",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-11T02:10:36Z",
+      "category": "أخبار التقنية",
+      "title_ar": "The Duskbloods تحصل على عرض جديد وتحدد موعد إطلاقها في مارس 2027",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "عرض سينمائي جديد لـ Metro 2039 بعنوان The Storm في حفل جوائز الألعاب",
+      "url": "https://arabhardware.net/news/aard-synmayy-gdyd-l-metro-2039-baanoan-the-storm-fy-hfl-goayz-alalaaab",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-11T02:05:59Z",
+      "category": "أخبار التقنية",
+      "title_ar": "عرض سينمائي جديد لـ Metro 2039 بعنوان The Storm في حفل جوائز الألعاب",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "عرض جديد لـ Kingdom Hearts 4 يكشف منطقة Haunted Mansion وموعد الإصدار",
+      "url": "https://arabhardware.net/news/aard-gdyd-l-kingdom-hearts-4-ykshf-mntk-haunted-mansion-omoaad-alasdar",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-11T02:01:27Z",
+      "category": "أخبار التقنية",
+      "title_ar": "عرض جديد لـ Kingdom Hearts 4 يكشف منطقة Haunted Mansion وموعد الإصدار",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Phantom Blade Zero تفوز بـ أفضل لعبة أكشن في حفل جوائز الألعاب 2026",
+      "url": "https://arabhardware.net/news/phantom-blade-zero-tfoz-b-afdl-laab-akshn-fy-hfl-goayz-alalaaab-2026",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-11T01:49:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "Phantom Blade Zero تفوز بـ أفضل لعبة أكشن في حفل جوائز الألعاب 2026",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "وكيل Gemini في Google Workspace يصل للشركات عالمياً مع minis",
+      "url": "https://3arrafni.com/tech-news/gemini-agent-google-workspace-minis",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-11T01:35:22Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "وكيل Gemini في Google Workspace يصل للشركات عالمياً مع minis",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-11T00:55:42Z",
+      "category": "أخبار التقنية",
+      "title_ar": "سهم إنفيديا يعود إلى مستواه السابق بالكامل",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Google Gemini يتصدر تطبيقات iPhone المجانية في السعودية لعام 2026",
+      "url": "https://3arrafni.com/tech-news/top-iphone-apps-2026-saudi-arabia-uae",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-11T00:40:22Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "Google Gemini يتصدر تطبيقات iPhone المجانية في السعودية لعام 2026",
+      "translation_status": "original_ar"
+    },
     {
       "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
       "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
@@ -68,16 +180,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "Microsoft تعد بتسريع ألعاب Windows PC في 2027 على الأجهزة الحالية",
-      "url": "https://3arrafni.com/tech-news/microsoft-windows-pc-gaming-2027",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-10T22:50:22Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "Microsoft تعد بتسريع ألعاب Windows PC في 2027 على الأجهزة الحالية",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
       "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
       "source": "arstechnica",
@@ -120,27 +222,6 @@
       "title_ar": "يتيح لك التحديث الكبير الأول لـ HomeView الدردشة مع مساعدين يعملون بالذكاء الاصطناعي مثل ChatGPT وClaude",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Rocket Money promised subscription savings. Now it’s paying $27.5M to settle FTC claims",
-      "url": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-10T21:58:08Z",
-      "category": "أخبار التقنية",
-      "title_ar": "وعدت Rocket Money بتوفير المال من الاشتراكات. والآن تدفع 27.5 مليون دولار لتسوية مطالبات لجنة التجارة الفيدرالية",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "نظارات Rokid AI تصل إلى الإمارات بدعم العربية وبأسعار من 1499 درهماً",
-      "url": "https://3arrafni.com/tech-news/rokid-ai-glasses-uae-arabic-support-price",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-10T21:55:22Z",
-      "category": "أخبار التقنية",
-      "title_ar": "نظارات Rokid AI تصل إلى الإمارات بدعم العربية وبأسعار من 1499 درهماً",
-      "translation_status": "original_ar"
     },
     {
       "title": "Jensen Huang tells lawmakers what NVIDIA plans to do about chips being diverted to China",
@@ -198,16 +279,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "Anthropic تحظر استخدام Claude في أبحاث كسر التشفير",
-      "url": "https://3arrafni.com/tech-news/anthropic-claude-cryptography-research-ban",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-10T21:00:22Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "Anthropic تحظر استخدام Claude في أبحاث كسر التشفير",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
       "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
       "source": "wired",
@@ -217,16 +288,6 @@
       "title_ar": "فضيحة إنفيديا تعيد تشكيل نموذج أعمال شركة صناعة الرقاقات",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
-    },
-    {
-      "title": "ChatGPT Dotmail يمنح وكلاء الذكاء الاصطناعي عناوين بريد إلكتروني خاصة",
-      "url": "https://3arrafni.com/chatgpt-dotmail-email-address-setup",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-10T20:05:22Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "ChatGPT Dotmail يمنح وكلاء الذكاء الاصطناعي عناوين بريد إلكتروني خاصة",
-      "translation_status": "original_ar"
     },
     {
       "title": "ملاجئ يوم القيامة.. لماذا يستعد مليارديرات التكنولوجيا للنجاة وحدهم؟",
@@ -272,27 +333,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "Google’s new Gemini transcription models are built right into the app",
-      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-10T19:29:32Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "تم دمج نماذج Gemini الجديدة للتحويل الصوتي إلى نص من Google مباشرةً في التطبيق",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "أبرز ما جاء في معرض GITEX 2026 من الروبوتات إلى الخدمات الذكية",
-      "url": "https://arabhardware.net/articles/gitex-2026-dubai-technology-highlights",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-10T19:28:59Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "أبرز ما جاء في معرض GITEX 2026 من الروبوتات إلى الخدمات الذكية",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "Polymarket sues Utah, says gambling ban violates First Amendment speech rights",
       "url": "https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights/",
       "source": "arstechnica",
@@ -323,46 +363,6 @@
       "title_ar": "الذكاء الاصطناعي وحده القادر على فهم \"اللغة العصبية\". وهذه مشكلة بالنسبة للبشر",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
-    },
-    {
-      "title": "تلميذ في السادسة من عمره يفوز بانتخابات الفصل.. ما علاقة رقائق الذرة؟",
-      "url": "https://www.aljazeera.net/misc/2026/12/11/%d8%aa%d9%84%d9%85%d9%8a%d8%b0-%d9%81%d9%8a-%d8%a7%d9%84%d8%b3%d8%a7%d8%af%d8%b3%d8%a9-%d9%85%d9%86-%d8%b9%d9%85%d8%b1%d9%87-%d9%8a%d9%81%d9%88%d8%b2?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-10T18:15:46Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "تلميذ في السادسة من عمره يفوز بانتخابات الفصل.. ما علاقة رقائق الذرة؟",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "هل نستحم أكثر من اللازم؟ ولماذا ينشغل تيك توك بهذا السؤال؟",
-      "url": "https://www.bbc.com/arabic/articles/c65y1977g55qo?at_medium=RSS&at_campaign=rss",
-      "source": "bbc",
-      "source_name": "BBC عربي",
-      "published_at": "2026-12-10T17:23:50Z",
-      "category": "أخبار التقنية",
-      "title_ar": "هل نستحم أكثر من اللازم؟ ولماذا ينشغل تيك توك بهذا السؤال؟",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "إن بي سي: اختراق أجنبي لشبكتين داخليتين للقيادة السيبرانية الأمريكية",
-      "url": "https://www.aljazeera.net/news/2026/12/10/%d8%a5%d9%86-%d8%a8%d9%8a-%d8%b3%d9%8a-%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%a3%d8%ac%d9%86%d8%a8%d9%8a-%d9%84%d8%b4%d8%a8%d9%83%d8%aa%d9%8a%d9%86-%d8%af%d8%a7%d8%ae%d9%84%d9%8a%d8%aa%d9%8a%d9%86?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-10T17:17:13Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "إن بي سي: اختراق أجنبي لشبكتين داخليتين للقيادة السيبرانية الأمريكية",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Anker SOLIX تستعرض حلول الطاقة المنزلية والمحمولة في GITEX 2026",
-      "url": "https://arabhardware.net/news/anker-solix-gitex-energy-solutions",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-10T16:27:56Z",
-      "category": "أخبار التقنية",
-      "title_ar": "Anker SOLIX تستعرض حلول الطاقة المنزلية والمحمولة في GITEX 2026",
-      "translation_status": "original_ar"
     },
     {
       "title": "Meta faces UK antitrust investigation over blocking third-party AI agents from WhatsApp",
