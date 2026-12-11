@@ -1,7 +1,212 @@
 {
   "version": 1,
-  "generated_at": "2026-12-10T20:49:58Z",
+  "generated_at": "2026-12-11T00:45:01Z",
   "articles": [
+    {
+      "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+      "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+      "source": "wired",
+      "source_name": "WIRED",
+      "published_at": "2026-12-11T00:00:13Z",
+      "category": "أخبار التقنية",
+      "title_ar": "الأسئلة الحقيقية حول حرب الرقائق الأمريكية مع الصين تضيع في مشهد إنفيديا",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Microsoft تصلح مشكلة حلقات الإقلاع في Windows 11 المرتبطة بـ PxHlpa64.sys",
+      "url": "https://3arrafni.com/tech-news/windows-11-pxhlpa64-sys-boot-loop-fix-1",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-10T23:45:22Z",
+      "category": "البرامج والإنترنت",
+      "title_ar": "Microsoft تصلح مشكلة حلقات الإقلاع في Windows 11 المرتبطة بـ PxHlpa64.sys",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+      "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
+      "source": "wired",
+      "source_name": "WIRED",
+      "published_at": "2026-12-10T23:21:20Z",
+      "category": "أخبار التقنية",
+      "title_ar": "شهادة جينسن هوانغ السرية تغضب أعضاء لجنة الاستخبارات في مجلس النواب",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "It shouldn’t be this easy to launch an online smear campaign",
+      "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-10T23:08:36Z",
+      "category": "أخبار التقنية",
+      "title_ar": "لا ينبغي أن يكون من السهل إلى هذا الحد شن حملة تشويه سمعة عبر الإنترنت",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
+      "url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-10T22:56:36Z",
+      "category": "أخبار التقنية",
+      "title_ar": "ستزور StrictlyVC مقر شركة Google: انضم إلى أسترو تيلر وجيديون يو في 4 فبراير",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Meta is banning a Muse rival from WhatsApp in the US and most other countries, founder says",
+      "url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-10T22:50:58Z",
+      "category": "أخبار التقنية",
+      "title_ar": "يقول المؤسس إن ميتا تحظر منافسًا لـ Muse من واتساب في الولايات المتحدة ومعظم البلدان الأخرى",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Microsoft تعد بتسريع ألعاب Windows PC في 2027 على الأجهزة الحالية",
+      "url": "https://3arrafni.com/tech-news/microsoft-windows-pc-gaming-2027",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-10T22:50:22Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "Microsoft تعد بتسريع ألعاب Windows PC في 2027 على الأجهزة الحالية",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+      "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+      "source": "arstechnica",
+      "source_name": "Ars Technica",
+      "published_at": "2026-12-10T22:31:22Z",
+      "category": "أخبار التقنية",
+      "title_ar": "يقول مدير المعاهد الوطنية للصحة إن أبحاث \"متلازمة هافانا\" كانت متلاعبًا بها وغير أخلاقية",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+      "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-10T22:26:15Z",
+      "category": "أخبار التقنية",
+      "title_ar": "Runlayer تحصل على 90 مليون دولار من Iconiq وساتيا ناديلا ومصطفى سليمان",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "The Odyssey 4K Blu-ray is supposed to look that way",
+      "url": "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-10T22:01:48Z",
+      "category": "أخبار التقنية",
+      "title_ar": "من المفترض أن يبدو فيلم \"أوديسي\" بدقة 4K على أقراص بلو-راي بهذا الشكل",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-10T21:59:56Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "يتيح لك التحديث الكبير الأول لـ HomeView الدردشة مع مساعدين يعملون بالذكاء الاصطناعي مثل ChatGPT وClaude",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Rocket Money promised subscription savings. Now it’s paying $27.5M to settle FTC claims",
+      "url": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-10T21:58:08Z",
+      "category": "أخبار التقنية",
+      "title_ar": "وعدت Rocket Money بتوفير المال من الاشتراكات. والآن تدفع 27.5 مليون دولار لتسوية مطالبات لجنة التجارة الفيدرالية",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "نظارات Rokid AI تصل إلى الإمارات بدعم العربية وبأسعار من 1499 درهماً",
+      "url": "https://3arrafni.com/tech-news/rokid-ai-glasses-uae-arabic-support-price",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-10T21:55:22Z",
+      "category": "أخبار التقنية",
+      "title_ar": "نظارات Rokid AI تصل إلى الإمارات بدعم العربية وبأسعار من 1499 درهماً",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Jensen Huang tells lawmakers what NVIDIA plans to do about chips being diverted to China",
+      "url": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-10T21:52:47Z",
+      "category": "أخبار التقنية",
+      "title_ar": "جينسن هوانغ يخبر المشرعين بما تخطط نفيديا للقيام به بشأن تحويل الرقاقات إلى الصين",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-10T21:28:16Z",
+      "category": "أخبار التقنية",
+      "title_ar": "يقول جنسن هوانغ إن إنفيديا \"ستحتفظ بملكية\" أنظمة السحابة للذكاء الاصطناعي لمكافحة تهريب الرقاقات",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "The Playdate crank is the absurd new way to scroll through your Bluesky and Mastodon feeds",
+      "url": "https://www.engadget.com/2342798/the-playdate-crank-is-the-absurd-new-way-to-scroll-through-your-bluesky-and-mastodon-feeds/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-10T21:23:25Z",
+      "category": "أخبار التقنية",
+      "title_ar": "ذراع Playdate هو الطريقة الجديدة السخيفة للتمرير عبر خلاصات Bluesky وMastodon",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
+      "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-10T21:09:39Z",
+      "category": "أخبار التقنية",
+      "title_ar": "يقول أحد المشرعين إن خرق بيانات مكتب التحقيقات الفيدرالي كشف عن معلومات شخصية لـ 100000 شخص",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+      "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+      "source": "arstechnica",
+      "source_name": "Ars Technica",
+      "published_at": "2026-12-10T21:02:53Z",
+      "category": "البرامج والإنترنت",
+      "title_ar": "يتعرض ثغرة أمنية خطيرة في نظام التشغيل Windows للاستغلال الجماعي من قبل مجموعة من المتسللين",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Anthropic تحظر استخدام Claude في أبحاث كسر التشفير",
+      "url": "https://3arrafni.com/tech-news/anthropic-claude-cryptography-research-ban",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-10T21:00:22Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "Anthropic تحظر استخدام Claude في أبحاث كسر التشفير",
+      "translation_status": "original_ar"
+    },
     {
       "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
       "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
@@ -24,15 +229,14 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "Apple's Managed Financing will let lenders restrict your phone if you miss payments",
-      "url": "https://www.engadget.com/2342657/apples-managed-financing-will-let-lenders-restrict-your-phone-if-you-miss-payments/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-10T20:04:46Z",
+      "title": "ملاجئ يوم القيامة.. لماذا يستعد مليارديرات التكنولوجيا للنجاة وحدهم؟",
+      "url": "https://www.aljazeera.net/science/2026/12/11/%d9%85%d9%84%d8%a7%d8%ac%d8%a6-%d9%8a%d9%88%d9%85-%d8%a7%d9%84%d9%82%d9%8a%d8%a7%d9%85%d8%a9-%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d9%8a%d8%b3%d8%aa%d8%b9%d8%af?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-10T20:02:22Z",
       "category": "أخبار التقنية",
-      "title_ar": "ستسمح خدمة التمويل المُدار من آبل للمقرضين بتقييد هاتفك إذا تأخرت عن السداد",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
+      "title_ar": "ملاجئ يوم القيامة.. لماذا يستعد مليارديرات التكنولوجيا للنجاة وحدهم؟",
+      "translation_status": "original_ar"
     },
     {
       "title": "The FCC has failed to whack DJI’s latest mole",
@@ -89,38 +293,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "Allstate’s website is down again, while agents complain of continued outages",
-      "url": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-10T19:18:10Z",
-      "category": "أخبار التقنية",
-      "title_ar": "موقع ألستيت الإلكتروني معطل مرة أخرى، بينما يشكو الوكلاء من الانقطاعات المستمرة",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Unemployment websites in at least 17 states have been hit by major cyberattacks",
-      "url": "https://www.engadget.com/2342533/unemployment-websites-in-at-least-17-states-have-been-hit-by-major-cyberattacks/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-10T19:11:08Z",
-      "category": "أخبار التقنية",
-      "title_ar": "تعرضت مواقع الويب الخاصة بالبطالة في 17 ولاية على الأقل لهجمات إلكترونية كبيرة",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "ميزة AirDrop على Android تدعم الآن أكثر من 70 هاتفاً وجهازاً لوحياً",
-      "url": "https://3arrafni.com/tech-news/airdrop-on-android-70-supported-devices",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-10T19:10:22Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "ميزة AirDrop على Android تدعم الآن أكثر من 70 هاتفاً وجهازاً لوحياً",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "Polymarket sues Utah, says gambling ban violates First Amendment speech rights",
       "url": "https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights/",
       "source": "arstechnica",
@@ -128,17 +300,6 @@
       "published_at": "2026-12-10T19:06:48Z",
       "category": "أخبار التقنية",
       "title_ar": "تقاضي بوليماركت ولاية يوتا، وتقول إن حظر المقامرة ينتهك حقوق حرية التعبير المنصوص عليها في التعديل الأول",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Gemini in Chrome can now automatically apply saved AI skills",
-      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-10T18:49:39Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "يمكن لـ Gemini في Chrome الآن تطبيق مهارات الذكاء الاصطناعي المحفوظة تلقائيًا",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
@@ -153,17 +314,6 @@
       "translation_status": "unavailable"
     },
     {
-      "title": "Kodak is bringing back microfilm, pitching it as a defense against cyberattacks",
-      "url": "https://www.engadget.com/2342480/kodak-is-bringing-back-microfilm-pitching-it-as-a-defense-against-cyberattacks/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-10T18:40:18Z",
-      "category": "أخبار التقنية",
-      "title_ar": "تعيد كوداك إطلاق الميكروفيلم، وتقدّمه كوسيلة للدفاع ضد الهجمات الإلكترونية",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
       "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
       "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
       "source": "wired",
@@ -175,36 +325,14 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "ثغرة NemesIIS الحرجة تستهدف خوادم IIS بعد ساعات من إصدار إصلاحها",
-      "url": "https://3arrafni.com/tech-news/nemesiis-iis-aspnet-vulnerability",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-10T18:15:22Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "ثغرة NemesIIS الحرجة تستهدف خوادم IIS بعد ساعات من إصدار إصلاحها",
+      "title": "تلميذ في السادسة من عمره يفوز بانتخابات الفصل.. ما علاقة رقائق الذرة؟",
+      "url": "https://www.aljazeera.net/misc/2026/12/11/%d8%aa%d9%84%d9%85%d9%8a%d8%b0-%d9%81%d9%8a-%d8%a7%d9%84%d8%b3%d8%a7%d8%af%d8%b3%d8%a9-%d9%85%d9%86-%d8%b9%d9%85%d8%b1%d9%87-%d9%8a%d9%81%d9%88%d8%b2?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-10T18:15:46Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "تلميذ في السادسة من عمره يفوز بانتخابات الفصل.. ما علاقة رقائق الذرة؟",
       "translation_status": "original_ar"
-    },
-    {
-      "title": "Cryptography for normies",
-      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-10T17:37:01Z",
-      "category": "أخبار التقنية",
-      "title_ar": "التشفير للأشخاص العاديين",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
-      "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
-      "source": "arstechnica",
-      "source_name": "Ars Technica",
-      "published_at": "2026-12-10T17:25:57Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "تحديث Gemini Notebook يعد بتقليل الهلوسة بنسبة 93%",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
     },
     {
       "title": "هل نستحم أكثر من اللازم؟ ولماذا ينشغل تيك توك بهذا السؤال؟",
@@ -217,47 +345,14 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "Fortra تلغي جميع تراخيص Cobalt Strike بعد هجوم مدفوع بالذكاء الاصطناعي",
-      "url": "https://3arrafni.com/tech-news/fortra-revokes-cobalt-strike-licenses-ai-attack",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-10T17:20:22Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "Fortra تلغي جميع تراخيص Cobalt Strike بعد هجوم مدفوع بالذكاء الاصطناعي",
+      "title": "إن بي سي: اختراق أجنبي لشبكتين داخليتين للقيادة السيبرانية الأمريكية",
+      "url": "https://www.aljazeera.net/news/2026/12/10/%d8%a5%d9%86-%d8%a8%d9%8a-%d8%b3%d9%8a-%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%a3%d8%ac%d9%86%d8%a8%d9%8a-%d9%84%d8%b4%d8%a8%d9%83%d8%aa%d9%8a%d9%86-%d8%af%d8%a7%d8%ae%d9%84%d9%8a%d8%aa%d9%8a%d9%86?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-10T17:17:13Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "إن بي سي: اختراق أجنبي لشبكتين داخليتين للقيادة السيبرانية الأمريكية",
       "translation_status": "original_ar"
-    },
-    {
-      "title": "FCC Chair Brendan Carr indicates more China tech bans are coming",
-      "url": "https://www.theverge.com/policy/1053752/fcc-brendan-carr-china-bans",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-10T17:01:08Z",
-      "category": "أخبار التقنية",
-      "title_ar": "يشير رئيس لجنة الاتصالات الفيدرالية بريندان كار إلى أن المزيد من الحظر على التكنولوجيا الصينية قادم",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Apple’s new ‘managed financing’ will disable iPhone apps if you don’t pay on time",
-      "url": "https://www.theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-10T16:50:15Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "ستؤدي \"التمويل المُدار\" الجديد من Apple إلى تعطيل تطبيقات الآيفون إذا لم تدفع في الوقت المحدد",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Instinct brings its AI agent to Google Messages with RCS support",
-      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-10T16:39:55Z",
-      "category": "أخبار التقنية",
-      "title_ar": "تقدم Instinct وكيلها للذكاء الاصطناعي إلى Google Messages مع دعم RCS",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
     },
     {
       "title": "Anker SOLIX تستعرض حلول الطاقة المنزلية والمحمولة في GITEX 2026",
@@ -270,78 +365,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "حصار الرقائق ورهان الروبوتات.. هل تتغير قواعد السباق الأمريكي الصيني؟",
-      "url": "https://www.aljazeera.net/politics/2026/12/10/%d8%ad%d8%b5%d8%a7%d8%b1-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d8%a6%d9%82-%d9%88%d8%b1%d9%87%d8%a7%d9%86-%d8%a7%d9%84%d8%b1%d9%88%d8%a8%d9%88%d8%aa%d8%a7%d8%aa-%d9%87%d9%84-%d8%aa%d8%aa%d8%ba%d9%8a%d8%b1?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-10T15:54:41Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "حصار الرقائق ورهان الروبوتات.. هل تتغير قواعد السباق الأمريكي الصيني؟",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Rivian تطلق Point to Point للقيادة دون استخدام اليدين وتفتح استثمار Uber",
-      "url": "https://3arrafni.com/tech-news/rivian-point-to-point-hands-free-driving-uber-investment",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-10T15:30:22Z",
-      "category": "أخبار التقنية",
-      "title_ar": "Rivian تطلق Point to Point للقيادة دون استخدام اليدين وتفتح استثمار Uber",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "أمير قطر يبحث هاتفيا مع رئيس الوزراء العراقي العلاقات بين البلدين",
-      "url": "https://www.aljazeera.net/news/2026/12/10/%d8%a3%d9%85%d9%8a%d8%b1-%d9%82%d8%b7%d8%b1-8?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-10T15:24:52Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "أمير قطر يبحث هاتفيا مع رئيس الوزراء العراقي العلاقات بين البلدين",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "مفاجأة| تسريب عرض دعائي للعبة Knights of the Old Republic",
-      "url": "https://arabhardware.net/news/knights-of-the-old-republic-trailer-leak",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-10T14:12:17Z",
-      "category": "أخبار التقنية",
-      "title_ar": "مفاجأة| تسريب عرض دعائي للعبة Knights of the Old Republic",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
-      "url": "https://www.wired.com/story/flora-ai-ivy-agent/",
-      "source": "wired",
-      "source_name": "WIRED",
-      "published_at": "2026-12-10T14:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "الشركات الناشئة في مجال الذكاء الاصطناعي تتسابق لبناء \"أداة تحكم\" لتطبيقاتك الإبداعية",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "آبل تكشف أكثر تطبيقات وألعاب App Store تحميلًا بأمريكا في 2026",
-      "url": "https://arabhardware.net/news/app-store-downloads-us-2026",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-10T13:39:04Z",
-      "category": "البرامج والإنترنت",
-      "title_ar": "آبل تكشف أكثر تطبيقات وألعاب App Store تحميلًا بأمريكا في 2026",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-09T21:17:22Z",
-      "category": "أخبار التقنية",
-      "title_ar": "تطلق World Mechanics أعمالها برأس مال قدره 30 مليون دولار للاطلاع على الذكاء الاصطناعي الذي يدعم الروبوتات",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
       "title": "Meta faces UK antitrust investigation over blocking third-party AI agents from WhatsApp",
       "url": "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/",
       "source": "engadget",
@@ -349,28 +372,6 @@
       "published_at": "2026-12-09T21:08:46Z",
       "category": "أخبار التقنية",
       "title_ar": "تواجه ميتا تحقيقًا في مكافحة الاحتكار في المملكة المتحدة بسبب منع وكلاء الذكاء الاصطناعي التابعين لجهات خارجية من استخدام واتساب",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-      "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-09T20:53:13Z",
-      "category": "أخبار التقنية",
-      "title_ar": "يقدم السيناتور هاولي مشروع قانون وقف مراكز البيانات، وهو الأول من الجمهوريين",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Supreme Court's 9-0 ruling against Paramount helps users fight privacy violations",
-      "url": "https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/",
-      "source": "arstechnica",
-      "source_name": "Ars Technica",
-      "published_at": "2026-12-09T20:25:04Z",
-      "category": "أخبار التقنية",
-      "title_ar": "يساعد حكم المحكمة العليا 9-0 ضد باراماونت المستخدمين على مكافحة انتهاكات الخصوصية",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },

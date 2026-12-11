@@ -499,6 +499,13 @@
     "ar:5829ed37e97cb227ff49c49237b17ad215e0f881bb0dc205c8bbe74ebd482d65": "أصلحت مايكروسوفت مشكلات الطباعة التي تسببت فيها تحديثات الأمان",
     "en:498b68ef358c5115d2af7498ca705a13231658764a737ae95fdf142294d9e1f8": "The critical NemesIIS vulnerability targets IIS servers hours after its patch is released",
     "ar:c51cd15b6c4c54499dd3531080e433480134259337eecc7d4da2e9f52d81714c": "يمكن لـ \"الوضع المقيد\" الجديد في جهاز iPhone حظر التطبيقات إذا فاتتك دفعة",
-    "ar:b727c5e1ca4b4fc81e384301b7bbf269d3df73f3e53367ab4273c89bb9320ef8": "وصول إعلان جديد لجهاز iPhone Duo مع شحن الطلبات قبل عيد الميلاد"
+    "ar:b727c5e1ca4b4fc81e384301b7bbf269d3df73f3e53367ab4273c89bb9320ef8": "وصول إعلان جديد لجهاز iPhone Duo مع شحن الطلبات قبل عيد الميلاد",
+    "en:35fb0b7c049a34fb965efcbb7ba1fe6b51faee0a5d19a23c6072bbceda200ca7": "Microsoft fixes Windows 11 boot loop issue linked to PxHlpa64.sys",
+    "en:f85ef72dda282d8b6d7df8184f6be4aac23a71e7d519a93721ad550cd341d0fa": "Microsoft promises to speed up Windows PC gaming in 2027 on existing devices",
+    "ar:b6cfca6baedda07b7f99f646dd35dc7219a13c5f07b086abeef6aadaa8fc74a6": "يمكن لـ UniGetUI الآن تثبيت وتحديث تطبيقات متجر مايكروسوفت التي يفوتها WinGet",
+    "ar:6a687339fc18804ce7dafc6a3840aae5dddf31ee6b85895d8a5e555b009ba10e": "تضيف أوبر ميزات شحن السيارات الكهربائية مباشرة في تطبيق الشريك السائق",
+    "ar:b100aab719f1808074c6318185379729507a045ca800ca207ecb29b4c3b4fdb4": "مجلس النواب الأمريكي يدعم بالإجماع مشروع قانون يحظر السيارات الصينية؛ ودعم مجلس الشيوخ غير مؤكد",
+    "ar:8fb5a7a27f8c841dc9e3e8792e061eaf78bfcdae334beab2150415c6a404e163": "يكشف خادم برامج الفدية المكشوف عن 238 جدار حماية FortiGate مخترقًا",
+    "ar:e82db4aa76025daebdbd87ecba645e41d0cfe7a3feb31ec281b1f92cf42b58fc": "برنامج TurnTag ICS الضار الجديد يغير الإعدادات في الهجمات على مرافق المياه"
   }
 }
