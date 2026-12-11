@@ -1,7 +1,60 @@
 {
   "version": 1,
-  "generated_at": "2026-12-11T21:10:26Z",
+  "generated_at": "2026-12-11T21:55:34Z",
   "articles": [
+    {
+      "title": "القبة الذهبية.. أميركا تعيد بناء دفاعاتها الصاروخية من الأرض إلى الفضاء",
+      "url": "https://techvoicearabia.com/golden-dome-us-missile-defense-interceptors/",
+      "source": "techvoice",
+      "source_name": "تيك فويس عربية",
+      "published_at": "2026-12-11T21:47:11Z",
+      "category": "أخبار التقنية",
+      "title_ar": "القبة الذهبية.. أميركا تعيد بناء دفاعاتها الصاروخية من الأرض إلى الفضاء",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
+      "url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
+      "source": "arstechnica",
+      "source_name": "Ars Technica",
+      "published_at": "2026-12-11T21:44:27Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تبحث Ars عن توظيف مراسل أول للذكاء الاصطناعي - تقدّم بطلب إذا كنت أنت الشخص المناسب!",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
+      "url": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-11T21:30:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "أفضل بطاقة microSD Express لجهاز Switch 2 هي أرخص بطاقة يمكنك العثور عليها",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "VMware now requires “entitlement-verified logins” to access support articles",
+      "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+      "source": "arstechnica",
+      "source_name": "Ars Technica",
+      "published_at": "2026-12-11T21:21:37Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تتطلب VMware الآن \"عمليات تسجيل دخول تم التحقق من استحقاقها\" للوصول إلى مقالات الدعم",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "خلل Bluetooth في تحديث Windows 11 KB5135566 يعطل مكالمات Phone Link",
+      "url": "https://3arrafni.com/tech-news/windows-11-kb5135566-bluetooth-phone-link-calls",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-11T21:06:23Z",
+      "category": "البرامج والإنترنت",
+      "title_ar": "خلل Bluetooth في تحديث Windows 11 KB5135566 يعطل مكالمات Phone Link",
+      "translation_status": "original_ar"
+    },
     {
       "title": "10 white elephant gadget gifts under $50 that are too good not to steal",
       "url": "https://www.engadget.com/2342114/white-elephant-gadget-gifts-under-50-dollars-too-good-not-steal/",
@@ -65,28 +118,6 @@
       "category": "أخبار التقنية",
       "title_ar": "إليك جميع العروض والجوائز خلال حفل The Game Awards 2026",
       "translation_status": "original_ar"
-    },
-    {
-      "title": "CDC finally reports all measles deaths after RFK Jr. deleted some from data",
-      "url": "https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/",
-      "source": "arstechnica",
-      "source_name": "Ars Technica",
-      "published_at": "2026-12-11T19:49:32Z",
-      "category": "أخبار التقنية",
-      "title_ar": "أخيرًا، أبلغ مركز السيطرة على الأمراض عن جميع وفيات الحصبة بعد أن حذف روبرت كينيدي جونيور بعضها من البيانات",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Noise complaints soar as delivery drones reach more US cities, FAA data shows",
-      "url": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/",
-      "source": "arstechnica",
-      "source_name": "Ars Technica",
-      "published_at": "2026-12-11T19:25:36Z",
-      "category": "أخبار التقنية",
-      "title_ar": "تشير بيانات إدارة الطيران الفيدرالية إلى ارتفاع الشكاوى المتعلقة بالضوضاء مع وصول طائرات الدرون الخاصة بالتوصيل إلى المزيد من المدن الأمريكية",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
     },
     {
       "title": "Anthropic تطلق Claude Explore لنسخ الأدوات والمطالبة باسم مستخدم",
@@ -175,17 +206,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "Repairing Snap’s Specs AR glasses won’t be easy, iFixit’s teardown finds",
-      "url": "https://www.theverge.com/tech/1054866/snap-specs-ar-glasses-ifixit-teardown-difficult-glue",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-11T18:02:18Z",
-      "category": "أخبار التقنية",
-      "title_ar": "اكتشف تقرير تفكيك iFixit أن إصلاح نظارات الواقع المعزز Specs من Snap لن يكون سهلاً",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
       "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
       "url": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
       "source": "techcrunch",
@@ -217,16 +237,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "الصور المصغرة الديناميكية في YouTube تعرض الفيديو بشكل مختلف لكل مشاهد",
-      "url": "https://3arrafni.com/tech-news/youtube-dynamic-thumbnails",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-11T16:31:23Z",
-      "category": "أخبار التقنية",
-      "title_ar": "الصور المصغرة الديناميكية في YouTube تعرض الفيديو بشكل مختلف لكل مشاهد",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "عروض NVIDIA لموسم الأعياد تشمل GeForce RTX 50 و RTX Spark",
       "url": "https://arabhardware.net/news/nvidia-geforce-rtx-holiday-deals-2",
       "source": "hardware",
@@ -234,16 +244,6 @@
       "published_at": "2026-12-11T16:27:59Z",
       "category": "أخبار التقنية",
       "title_ar": "عروض NVIDIA لموسم الأعياد تشمل GeForce RTX 50 و RTX Spark",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "ما أفضل هاتف للتصوير صدر في عام 2026؟",
-      "url": "https://www.aljazeera.net/tech/2026/12/11/%d9%85%d8%a7-%d8%a3%d9%81%d8%b6%d9%84-%d9%87%d8%a7%d8%aa%d9%81-%d9%84%d9%84%d8%aa%d8%b5%d9%88%d9%8a%d8%b1-%d8%b5%d8%af%d8%b1-%d9%81%d9%8a-%d8%b9%d8%a7%d9%85-2026?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-11T15:22:32Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "ما أفضل هاتف للتصوير صدر في عام 2026؟",
       "translation_status": "original_ar"
     },
     {
@@ -278,33 +278,23 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "Space42 وViasat تؤسسان Equatys وتمنحان عقداً بـ2.6 مليار دولار لبناء 160 قمراً للاتصال المباشر بالهواتف",
-      "url": "https://technologyarabia.com/archives/18372/space42-viasat-equatys-direct-to-device-160-satellites/",
-      "source": "technologyarabia",
-      "source_name": "مجلة التقنية العربية",
-      "published_at": "2026-12-11T10:52:31Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "Space42 وViasat تؤسسان Equatys وتمنحان عقداً بـ2.6 مليار دولار لبناء 160 قمراً للاتصال المباشر بالهواتف",
+      "title": "Turtle Rock Studios تكشف عن Back 4 Blood 2 وإطلاقها في 27 مايو 2027",
+      "url": "https://arabhardware.net/news/back-4-blood-2-announced",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-11T09:20:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "Turtle Rock Studios تكشف عن Back 4 Blood 2 وإطلاقها في 27 مايو 2027",
       "translation_status": "original_ar"
     },
     {
-      "title": "ديلويت: الإنفاق على الأمن السيبراني المدعوم بالذكاء الاصطناعي يقفز 50% في 2027",
-      "url": "https://technologyarabia.com/archives/18370/ai-enabled-cybersecurity-spending-growth-2027-gulf/",
-      "source": "technologyarabia",
-      "source_name": "مجلة التقنية العربية",
-      "published_at": "2026-12-11T10:52:04Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "ديلويت: الإنفاق على الأمن السيبراني المدعوم بالذكاء الاصطناعي يقفز 50% في 2027",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "اختناقات ذاكرة الذكاء الاصطناعي قد تمتد إلى 2029.. تحدٍ جديد لمراكز البيانات الخليجية",
-      "url": "https://technologyarabia.com/archives/18369/ai-memory-chip-shortage-gulf-data-centers-2027/",
-      "source": "technologyarabia",
-      "source_name": "مجلة التقنية العربية",
-      "published_at": "2026-12-11T10:51:46Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "اختناقات ذاكرة الذكاء الاصطناعي قد تمتد إلى 2029.. تحدٍ جديد لمراكز البيانات الخليجية",
+      "title": "جوائز The Game Awards 2026: القائمة الكاملة للفائزين والمرشحين",
+      "url": "https://www.tech-wd.com/wd/2026/12/11/%d8%ac%d9%88%d8%a7%d8%a6%d8%b2-the-game-awards-2026-%d8%a7%d9%84%d9%82%d8%a7%d8%a6%d9%85%d8%a9-%d8%a7%d9%84%d9%83%d8%a7%d9%85%d9%84%d8%a9-%d9%84%d9%84%d9%81%d8%a7%d8%a6%d8%b2%d9%8a%d9%86-%d9%88%d8%a7/",
+      "source": "techwd",
+      "source_name": "عالم التقنية",
+      "published_at": "2026-12-11T08:32:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "جوائز The Game Awards 2026: القائمة الكاملة للفائزين والمرشحين",
       "translation_status": "original_ar"
     },
     {
@@ -317,6 +307,16 @@
       "title_ar": "أطلق وكيل الذكاء الاصطناعي Instinct تطبيقه الخاص قبل إزالته من WhatsApp",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
+    },
+    {
+      "title": "من وكلاء الذكاء الاصطناعي إلى الروبوتات البشرية.. لماذا تتجه الأنظار إلى رقائق الذاكرة؟",
+      "url": "https://techvoicearabia.com/ai-agents-humanoid-robots-memory-chip-demand/",
+      "source": "techvoice",
+      "source_name": "تيك فويس عربية",
+      "published_at": "2026-12-11T07:14:55Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "من وكلاء الذكاء الاصطناعي إلى الروبوتات البشرية.. لماذا تتجه الأنظار إلى رقائق الذاكرة؟",
+      "translation_status": "original_ar"
     },
     {
       "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
@@ -414,7 +414,7 @@
       "id": "technologyarabia",
       "name": "مجلة التقنية العربية",
       "url": "https://technologyarabia.com/",
-      "active": true
+      "active": false
     },
     {
       "id": "arrafni",
@@ -432,7 +432,7 @@
       "id": "aljazeera",
       "name": "الجزيرة نت",
       "url": "https://www.aljazeera.net/",
-      "active": true
+      "active": false
     },
     {
       "id": "bbc",
