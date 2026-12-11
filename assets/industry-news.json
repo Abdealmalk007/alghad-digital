@@ -1,10 +1,49 @@
 {
   "version": 1,
-  "generated_at": "2026-12-11T04:20:14Z",
+  "generated_at": "2026-12-11T21:10:29Z",
   "topics": {
     "ai": {
       "title": "الذكاء الاصطناعي",
       "articles": [
+        {
+          "title": "Introducing GPT‑6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "source": "openai",
+          "source_name": "OpenAI · ChatGPT",
+          "published_at": "2026-12-11T19:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": "نقدم لكم GPT‑6.3 Astra",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "10 years of showing our work in health and AI",
+          "url": "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research/",
+          "source": "google",
+          "source_name": "Google",
+          "published_at": "2026-12-11T17:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": "10 سنوات من عرض عملنا في مجال الصحة والذكاء الاصطناعي",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+          "source": "openai",
+          "source_name": "OpenAI · ChatGPT",
+          "published_at": "2026-12-11T00:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": "كيف استخدمت Mozilla GPT-6 Cyber للعثور على 146 خطأ في Firefox",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
         {
           "title": "New updates to SynthID Detector",
           "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
@@ -45,19 +84,6 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "The American Medical Association brings our AI training to healthcare professionals.",
-          "url": "https://blog.google/company-news/outreach-and-initiatives/grow-with-google/american-medical-association-ai-certificate/",
-          "source": "google",
-          "source_name": "Google",
-          "published_at": "2026-12-10T17:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "تقدم الجمعية الطبية الأمريكية تدريبنا على الذكاء الاصطناعي للمهنيين الصحيين.",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
           "title": "Hand off more to-dos with new connected apps in Gemini.",
           "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
           "source": "google",
@@ -67,6 +93,19 @@
           "official": true,
           "topic": "ai",
           "title_ar": "انقل المزيد من المهام إلى التطبيقات المرتبطة الجديدة في Gemini.",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "The American Medical Association brings our AI training to healthcare professionals.",
+          "url": "https://blog.google/company-news/outreach-and-initiatives/grow-with-google/american-medical-association-ai-certificate/",
+          "source": "google",
+          "source_name": "Google",
+          "published_at": "2026-12-10T17:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": "تقدم الجمعية الطبية الأمريكية تدريبنا على الذكاء الاصطناعي للمهنيين الصحيين.",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
@@ -123,19 +162,6 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "Reconstructing molecular structures with AI",
-          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-          "source": "openai",
-          "source_name": "OpenAI · ChatGPT",
-          "published_at": "2026-12-10T08:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "إعادة بناء التركيبات الجزيئية باستخدام الذكاء الاصطناعي",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
           "title": "These organizations are applying AI to climate and nature solutions",
           "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/",
           "source": "google",
@@ -171,32 +197,6 @@
           "official": true,
           "topic": "ai",
           "title_ar": "جرّب باقتك Google AI Ultra في وكلاء البرمجة المؤهلين",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-          "source": "openai",
-          "source_name": "OpenAI · ChatGPT",
-          "published_at": "2026-12-09T18:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "تعاون OpenAI وMoonshot لتقديم تدخلات مبكرة للمساعدة في منع الأذى المرتبط بالعنف",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "We’re co-designing an AI research assistant for policymakers.",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-          "source": "google",
-          "source_name": "Google",
-          "published_at": "2026-12-09T17:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "نحن نشارك في تصميم مساعد بحث يعمل بالذكاء الاصطناعي لصانعي السياسات.",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
@@ -244,6 +244,32 @@
     "companies": {
       "title": "الشركات التقنية الكبرى",
       "articles": [
+        {
+          "title": "14 of the top Nano Banana trends of 2026",
+          "url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/",
+          "source": "google",
+          "source_name": "Google",
+          "published_at": "2026-12-11T17:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": "14 من أهم اتجاهات نانو بانانا لعام 2026",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "10 years of showing our work in health and AI",
+          "url": "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research/",
+          "source": "google",
+          "source_name": "Google",
+          "published_at": "2026-12-11T17:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": "10 سنوات من عرض عملنا في مجال الصحة والذكاء الاصطناعي",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
         {
           "title": "Samsung Expands Smart Home Savings to 42 US States",
           "url": "https://news.samsung.com/global/samsung-expands-smart-home-savings-to-42-us-states",
@@ -306,32 +332,6 @@
           "official": true,
           "topic": "companies",
           "title_ar": "أنجز المزيد في Chrome مع 3 تحديثات للمهارات",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Accurate, robust transcription for real-world audio",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-          "source": "google",
-          "source_name": "Google",
-          "published_at": "2026-12-10T17:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "نسخ دقيق وقوي للملفات الصوتية في العالم الحقيقي",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "New updates to SynthID Detector",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-          "source": "google",
-          "source_name": "Google",
-          "published_at": "2026-12-10T17:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "تحديثات جديدة لأداة SynthID Detector",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
@@ -484,6 +484,19 @@
       "title": "السيارات والتقنيات الحديثة",
       "articles": [
         {
+          "title": "Building for the Long Term: Production Engineering’s New Home in Indiana",
+          "url": "https://pressroom.toyota.com/building-for-the-long-term-production-engineerings-new-home-in-indiana/",
+          "source": "toyota",
+          "source_name": "Toyota USA",
+          "published_at": "2026-12-11T14:58:54Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "البناء على المدى الطويل: المقر الجديد لهندسة الإنتاج في إنديانا",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
           "title": "Toyota Full-Line Pricing",
           "url": "https://pressroom.toyota.com/toyota-full-line-pricing/",
           "source": "toyota",
@@ -557,19 +570,6 @@
           "official": true,
           "topic": "cars",
           "title_ar": "تويوتا تدعم جهود الإغاثة من الفيضانات في جنوب كاليفورنيا",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Toyota West Virginia Hosts Girls in STEM Discovery Day for Local Students",
-          "url": "https://pressroom.toyota.com/toyota-west-virginia-hosts-girls-in-stem-discovery-day-for-local-students/",
-          "source": "toyota",
-          "source_name": "Toyota USA",
-          "published_at": "2026-12-04T14:58:24Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": "تستضيف تويوتا فيرجينيا الغربية يوم اكتشاف العلوم والتكنولوجيا والهندسة والرياضيات للفتيات للطالبات المحليّات",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
