@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-12T04:06:48Z",
+  "generated_at": "2026-12-12T19:55:12Z",
   "topics": {
     "ai": {
       "title": "الذكاء الاصطناعي",
@@ -201,32 +201,6 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "Samsung Advances AI RAN in Korea on the Road to 6G",
-          "url": "https://news.samsung.com/global/samsung-advances-ai-ran-in-korea-on-the-road-to-6g",
-          "source": "samsung",
-          "source_name": "Samsung",
-          "published_at": "2026-12-09T10:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "سامسونج تتقدم في شبكة الوصول اللاسلكي (RAN) المدعومة بالذكاء الاصطناعي في كوريا في طريقها إلى الجيل السادس (6G)",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Samsung Electronics To Acquire Modexus Solutions, Expanding AI Data Center Cooling Solutions for Future Growth",
-          "url": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth",
-          "source": "samsung",
-          "source_name": "Samsung",
-          "published_at": "2026-12-09T08:10:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "سامسونج للإلكترونيات تستحوذ على Modexus Solutions، وتوسع حلول تبريد مراكز البيانات بالذكاء الاصطناعي من أجل النمو المستقبلي",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
           "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
           "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
           "source": "nvidia",
@@ -238,6 +212,31 @@
           "title_ar": "يعمل كمبيوتر Perplexity على حوسبة NVIDIA المعززة، مما يزيد من الإنتاجية في NVIDIA",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
+        },
+        {
+          "title": "AI safety can’t wait—We need bold action now to protect the public",
+          "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+          "source": "microsoft",
+          "source_name": "Microsoft",
+          "published_at": "2026-12-08T12:00:02Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": "سلامة الذكاء الاصطناعي لا يمكن أن تنتظر - نحن بحاجة إلى اتخاذ إجراءات جريئة الآن لحماية الجمهور",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+          "source": "nvidia",
+          "source_name": "NVIDIA",
+          "published_at": "2026-12-03T16:00:33Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": null,
+          "translation_status": "unavailable"
         }
       ]
     },
@@ -271,19 +270,6 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "Samsung Expands Smart Home Savings to 42 US States",
-          "url": "https://news.samsung.com/global/samsung-expands-smart-home-savings-to-42-us-states",
-          "source": "samsung",
-          "source_name": "Samsung",
-          "published_at": "2026-12-11T08:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "سامسونج توسع نطاق عروض التوفير على المنازل الذكية لتشمل 42 ولاية أمريكية",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
           "title": "Dispatch, REPLACED, OKU, and more indie games launch on Googlebooks and more devices.",
           "url": "https://blog.google/products-and-platforms/platforms/google-play/googlebook-indie-games/",
           "source": "google",
@@ -293,19 +279,6 @@
           "official": true,
           "topic": "companies",
           "title_ar": "إطلاق ألعاب Dispatch وREPLACED وOKU والمزيد من الألعاب المستقلة على Googlebooks والمزيد من الأجهزة.",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Verizon and Samsung Launch Sites With Next-Generation vRAN",
-          "url": "https://news.samsung.com/global/verizon-and-samsung-launch-sites-with-next-generation-vran",
-          "source": "samsung",
-          "source_name": "Samsung",
-          "published_at": "2026-12-10T23:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "فيريزون وسامسونج تطلقان مواقع مع شبكة وصول لاسلكية افتراضية (vRAN) من الجيل التالي",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
@@ -332,32 +305,6 @@
           "official": true,
           "topic": "companies",
           "title_ar": "أنجز المزيد في Chrome مع 3 تحديثات للمهارات",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Samsung Advances AI RAN in Korea on the Road to 6G",
-          "url": "https://news.samsung.com/global/samsung-advances-ai-ran-in-korea-on-the-road-to-6g",
-          "source": "samsung",
-          "source_name": "Samsung",
-          "published_at": "2026-12-09T10:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "سامسونج تتقدم في شبكة الوصول اللاسلكي (RAN) المدعومة بالذكاء الاصطناعي في كوريا في طريقها إلى الجيل السادس (6G)",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Samsung Electronics To Acquire Modexus Solutions, Expanding AI Data Center Cooling Solutions for Future Growth",
-          "url": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth",
-          "source": "samsung",
-          "source_name": "Samsung",
-          "published_at": "2026-12-09T08:10:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "سامسونج للإلكترونيات تستحوذ على Modexus Solutions، وتوسع حلول تبريد مراكز البيانات بالذكاء الاصطناعي من أجل النمو المستقبلي",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
@@ -477,6 +424,54 @@
           "title_ar": "تكشف Apple عن الفائزين بجوائز App Store لعام 2026",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
+        },
+        {
+          "title": "AMD and HPE Accelerate AI Deployment and Enterprise Modernization for Customers",
+          "url": "https://ir.amd.com/news-events/press-releases/detail/1308/amd-and-hpe-accelerate-ai-deployment-and-enterprise-modernization-for-customers",
+          "source": "amd",
+          "source_name": "AMD",
+          "published_at": "2026-12-02T09:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": null,
+          "translation_status": "unavailable"
+        },
+        {
+          "title": "Apple Podcasts reveals the top shows of 2026 and introduces Replay",
+          "url": "https://www.apple.com/newsroom/2026/11/apple-podcasts-reveals-the-top-shows-of-2026-and-introduces-replay/",
+          "source": "apple",
+          "source_name": "Apple",
+          "published_at": "2026-11-30T15:59:04.228000Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": null,
+          "translation_status": "unavailable"
+        },
+        {
+          "title": "Apple Music Replay launches redesigned highlight reel and all-time view",
+          "url": "https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/",
+          "source": "apple",
+          "source_name": "Apple",
+          "published_at": "2026-11-30T15:29:05.869000Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": null,
+          "translation_status": "unavailable"
+        },
+        {
+          "title": "Apple partnerships expand access to news content in Siri AI responses",
+          "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+          "source": "apple",
+          "source_name": "Apple",
+          "published_at": "2026-11-30T13:59:02.871000Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": null,
+          "translation_status": "unavailable"
         }
       ]
     },
@@ -600,19 +595,6 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "Sales, Production, and Export Results for October 2026",
-          "url": "https://global.toyota/en/company/profile/production-sales-figures/202610.html",
-          "source": "toyotaglobal",
-          "source_name": "Toyota Global",
-          "published_at": "2026-11-27T04:30:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": "نتائج المبيعات والإنتاج والتصدير لشهر أكتوبر 2026",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
           "title": "Porsche 911 GT3 R wins championships and races worldwide in 2026",
           "url": "https://newsroom.porsche.com/en/2026/motorsports/porsche-gt3-r-season-2026-successes-43827.html",
           "source": "porsche",
@@ -622,19 +604,6 @@
           "official": true,
           "topic": "cars",
           "title_ar": "بورشه 911 جي تي 3 آر تفوز بالبطولات والسباقات في جميع أنحاء العالم في عام 2026",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Launch of the New Camry in Japan",
-          "url": "https://global.toyota/en/newsroom/toyota/44987481.html",
-          "source": "toyotaglobal",
-          "source_name": "Toyota Global",
-          "published_at": "2026-11-25T04:30:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": "إطلاق سيارة كامري الجديدة في اليابان",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
@@ -678,19 +647,6 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "Kevin Estre completes TOYOTA RACING's 2027 driver line-up",
-          "url": "https://global.toyota/en/newsroom/corporate/45024788.html",
-          "source": "toyotaglobal",
-          "source_name": "Toyota Global",
-          "published_at": "2026-11-20T08:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": "كيفن إستر يكمل تشكيلة سائقي تويوتا ريسينغ لعام 2027",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
           "title": "Porsche teams to conclude pre-season testing with the new Porsche 975 RSE",
           "url": "https://newsroom.porsche.com/en/2026/motorsports/porsche-formula-e-pre-season-testing-975-rse-43772.html",
           "source": "porsche",
@@ -715,6 +671,30 @@
           "title_ar": "تعلن شركة سوبارو عن النتائج المالية الموحدة للنصف الأول من السنة المالية المنتهية في عام 2027",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Notice Regarding Disposal of Treasury Shares in Connection with Introduction of Stock Benefit Trust (J-ESOP-RS)",
+          "url": "https://www.subaru.co.jp/news-en/2026_11_10_125854/",
+          "source": "subaru",
+          "source_name": "Subaru",
+          "published_at": "2026-11-10T04:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": null,
+          "translation_status": "unavailable"
+        },
+        {
+          "title": "HONDA SHOWCASES ITS MOBILITY AND TECHNOLOGY STRENGTH AT EICMA 2026",
+          "url": "https://hondanews.eu/eu/en/cars/media/pressreleases/598538/honda-showcases-its-mobility-and-technology-strength-at-eicma-2026",
+          "source": "honda",
+          "source_name": "Honda",
+          "published_at": "2026-11-03T16:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": null,
+          "translation_status": "unavailable"
         }
       ]
     }
@@ -797,8 +777,8 @@
       "topics": [
         "companies"
       ],
-      "feed_available": true,
-      "directory_only": false
+      "feed_available": false,
+      "directory_only": true
     },
     {
       "id": "microsoft",
@@ -847,8 +827,8 @@
       "topics": [
         "cars"
       ],
-      "feed_available": true,
-      "directory_only": false
+      "feed_available": false,
+      "directory_only": true
     },
     {
       "id": "honda",
