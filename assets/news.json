@@ -1,26 +1,100 @@
 {
   "version": 1,
-  "generated_at": "2026-12-12T20:41:54Z",
+  "generated_at": "2026-12-12T23:24:07Z",
   "articles": [
     {
-      "title": "Your iPhone can work with CarPlay to track your parking spots — here's how",
-      "url": "https://www.engadget.com/2338306/how-iphone-works-with-carplay-track-parking/",
+      "title": "What 'Ti' means on an NVIDIA graphics card",
+      "url": "https://www.engadget.com/2338739/nvidia-graphics-card-ti-meaning/",
       "source": "engadget",
       "source_name": "Engadget",
-      "published_at": "2026-12-12T20:30:00Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "يمكن لجهاز الآيفون الخاص بك العمل مع كاربلاي لتتبع أماكن وقوف سيارتك — إليك كيفية القيام بذلك",
+      "published_at": "2026-12-12T23:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "ماذا يعني \"Ti\" على بطاقة رسومات NVIDIA",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
     {
-      "title": "Windows has a hidden \"God Mode\" you can access from your desktop",
-      "url": "https://www.engadget.com/2338151/windows-god-mode-how-to-access-from-desktop/",
+      "title": "How to recognize and stop spam Calendar invites on your Apple devices",
+      "url": "https://www.engadget.com/2338551/how-recognize-stop-spam-calendar-invites-apple-devices/",
       "source": "engadget",
       "source_name": "Engadget",
-      "published_at": "2026-12-12T20:15:00Z",
-      "category": "البرامج والإنترنت",
-      "title_ar": "يحتوي نظام التشغيل ويندوز على \"وضع الإله\" المخفي الذي يمكنك الوصول إليه من سطح المكتب",
+      "published_at": "2026-12-12T22:30:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "كيفية التعرف على دعوات التقويم غير المرغوب فيها وإيقافها على أجهزة Apple الخاصة بك",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Nothing Headphone 1 Pro vs. Apple AirPods Max 2: How do they compare?",
+      "url": "https://www.engadget.com/2338692/nothing-headphone-1-pro-vs-apple-airpods-max-comparison/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-12T22:15:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "مقارنة بين سماعات الرأس Nothing Headphone 1 Pro وسماعات Apple AirPods Max 2: كيف تقارن بينهما؟",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+      "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-12T22:10:44Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تقول مؤسسة Pioneer Works في بروكلين إنها \"تأسف بشدة\" لاستضافتها حفلة Palantir",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "How much does it cost to replace an out-of-warranty MacBook Pro battery?",
+      "url": "https://www.engadget.com/2338469/how-much-replace-macbook-pro-battery-out-of-warranty/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-12T22:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "كم تبلغ تكلفة استبدال بطارية ماك بوك برو خارج الضمان؟",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "تحديث Tesla Holiday Update 2026 يجلب FSD v15 وGrok للسيارات الأقدم",
+      "url": "https://3arrafni.com/tech-news/tesla-holiday-update-2026-fsd-v15-grok",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-12T21:48:44Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تحديث Tesla Holiday Update 2026 يجلب FSD v15 وGrok للسيارات الأقدم",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Computers hit a speed wall in the '00s but the tech industry adapted – here's how",
+      "url": "https://www.engadget.com/2338468/how-computers-keep-getting-faster/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-12T21:45:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "AskCareem من كريم يحجز الرحلات ويطلب الطعام بالذكاء الاصطناعي",
+      "url": "https://3arrafni.com/tech-news/careem-askcareem-ai-agent",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-12T20:53:44Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "AskCareem من كريم يحجز الرحلات ويطلب الطعام بالذكاء الاصطناعي",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-12T20:50:56Z",
+      "category": "أخبار التقنية",
+      "title_ar": "ربما أوقفت غوغل عملها مع شركة Mercor الناشئة في مجال تصنيف البيانات",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
@@ -36,17 +110,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "How to stop Apple Maps from using so much storage",
-      "url": "https://www.engadget.com/2338107/how-to-stop-apple-maps-using-storage/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-12T20:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "كيفية منع تطبيق خرائط آبل من استخدام مساحة تخزين كبيرة",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
       "title": "الإطلاق العالمي لهاتف Huawei Pura X Max وأسعاره وموعد طلبه بالإمارات",
       "url": "https://3arrafni.com/tech-news/huawei-pura-x-max-global-launch-uae-preorder",
       "source": "arrafni",
@@ -55,28 +118,6 @@
       "category": "الهواتف والأجهزة",
       "title_ar": "الإطلاق العالمي لهاتف Huawei Pura X Max وأسعاره وموعد طلبه بالإمارات",
       "translation_status": "original_ar"
-    },
-    {
-      "title": "3 smart home speaker alternatives if Amazon isn't your cup of tea",
-      "url": "https://www.engadget.com/2338042/amazon-smart-home-speaker-alternatives/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-12T19:45:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "3 بدائل لمكبرات الصوت المنزلية الذكية إذا كانت أمازون لا تناسبك",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "How do cybercriminals send spam emails from your own email address?",
-      "url": "https://www.engadget.com/2338026/how-spam-emails-come-from-own-email-address/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-12T19:30:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "كيف يرسل مجرمو الإنترنت رسائل بريد إلكتروني غير مرغوب فيها من عنوان بريدك الإلكتروني؟",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
     },
     {
       "title": "Researchers derailed AI cyberattacks with video games",
@@ -131,17 +172,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-12T18:00:00Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "يلجأ خبراء السلامة السابقون في OpenAI وAnthropic إلى المشرعين لكبح جماح أصحاب العمل السابقين",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
       "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
       "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
       "source": "theverge",
@@ -149,17 +179,6 @@
       "published_at": "2026-12-12T18:00:00Z",
       "category": "أخبار التقنية",
       "title_ar": "اختبرتُ مجموعة من واقيات شاشة Switch 2، وهذه هي الأفضل",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-12T17:27:55Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "أفادت التقارير أن OpenAI تشهد تباطؤًا كبيرًا في الإيرادات",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
@@ -175,26 +194,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "تحديث HomeView 27.3 يضيف ChatGPT وClaude وGemini إلى شاشة Apple المنزلية",
-      "url": "https://3arrafni.com/tech-news/homeview-27-3-chatgpt-claude-gemini",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-12T17:13:44Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "تحديث HomeView 27.3 يضيف ChatGPT وClaude وGemini إلى شاشة Apple المنزلية",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "تستدعي أزمة 2008.. حمَّى تمويل الذكاء الاصطناعي تزيد مخاوف المتقاعدين الأمريكيين",
-      "url": "https://www.aljazeera.net/video/%d8%a7%d9%84%d9%85%d8%ae%d8%a8%d8%b1-%d8%a7%d9%84%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af%d9%8a/2026/12/12/%d8%aa%d8%b3%d8%aa%d8%af%d8%b9%d9%8a-%d8%a3%d8%b2%d9%85%d8%a9-2008-%d8%ad%d9%85%d9%89-%d8%aa%d9%85%d9%88%d9%8a%d9%84-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-12T16:32:23Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "تستدعي أزمة 2008.. حمَّى تمويل الذكاء الاصطناعي تزيد مخاوف المتقاعدين الأمريكيين",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "واتساب يختبر إرسال الصور والفيديو بالجودة الأصلية لمشتركي واتساب بلس",
       "url": "https://www.tech-wd.com/wd/2026/12/12/%d9%88%d8%a7%d8%aa%d8%b3%d8%a7%d8%a8-%d9%8a%d8%ae%d8%aa%d8%a8%d8%b1-%d8%a5%d8%b1%d8%b3%d8%a7%d9%84-%d8%a7%d9%84%d8%b5%d9%88%d8%b1-%d9%88%d8%a7%d9%84%d9%81%d9%8a%d8%af%d9%8a%d9%88-%d8%a8%d8%a7%d9%84/",
       "source": "techwd",
@@ -202,26 +201,6 @@
       "published_at": "2026-12-12T16:22:46Z",
       "category": "أخبار التقنية",
       "title_ar": "واتساب يختبر إرسال الصور والفيديو بالجودة الأصلية لمشتركي واتساب بلس",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Voyager 1 يستأنف إرسال البيانات بعد إصلاح اعتمد على ملاحظات من 1981",
-      "url": "https://3arrafni.com/tech-news/voyager-1-sending-data-again-1981-notes",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-12T16:18:44Z",
-      "category": "أخبار التقنية",
-      "title_ar": "Voyager 1 يستأنف إرسال البيانات بعد إصلاح اعتمد على ملاحظات من 1981",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "ابتكارهم يحمي أشجار الزيتون.. أطفال تونسيون يحصدون جائزة التميز العالمية في الروبوتيك",
-      "url": "https://www.aljazeera.net/science/2026/12/12/%d8%a7%d8%a8%d8%aa%d9%83%d8%a7%d8%b1%d9%87%d9%85-%d9%8a%d8%ad%d9%85%d9%8a-%d8%a3%d8%b4%d8%ac%d8%a7%d8%b1-%d8%a7%d9%84%d8%b2%d9%8a%d8%aa%d9%88%d9%86-%d8%a3%d8%b7%d9%81%d8%a7%d9%84?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-12T16:08:01Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "ابتكارهم يحمي أشجار الزيتون.. أطفال تونسيون يحصدون جائزة التميز العالمية في الروبوتيك",
       "translation_status": "original_ar"
     },
     {
@@ -329,15 +308,34 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
-      "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
-      "source": "wired",
-      "source_name": "WIRED",
-      "published_at": "2026-12-12T10:30:00Z",
+      "title": "السعودية تعزز أمن بياناتها الدبلوماسية بعقد خدمات رقمية مُدارة لأربع سنوات مع solutions by stc",
+      "url": "https://technologyarabia.com/archives/18373/saudi-foreign-ministry-managed-digital-cyber-services/",
+      "source": "technologyarabia",
+      "source_name": "مجلة التقنية العربية",
+      "published_at": "2026-12-12T10:56:50Z",
       "category": "أخبار التقنية",
-      "title_ar": "واتساب تطلق أداة تنبيه من الاحتيال. إليك طريقة عملها",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
+      "title_ar": "السعودية تعزز أمن بياناتها الدبلوماسية بعقد خدمات رقمية مُدارة لأربع سنوات مع solutions by stc",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "«توكلنا» يضيف 42 خدمة رقمية خلال نوفمبر.. توسع التكامل الحكومي يختصر رحلة المستفيد",
+      "url": "https://technologyarabia.com/archives/18374/tawakkalna-42-digital-services-november-2026/",
+      "source": "technologyarabia",
+      "source_name": "مجلة التقنية العربية",
+      "published_at": "2026-12-12T10:56:47Z",
+      "category": "أخبار التقنية",
+      "title_ar": "«توكلنا» يضيف 42 خدمة رقمية خلال نوفمبر.. توسع التكامل الحكومي يختصر رحلة المستفيد",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "مكة المكرمة توظف البيانات والذكاء الاصطناعي في التخطيط الحضري عبر تعاون بين هيئة التطوير و«سدايا»",
+      "url": "https://technologyarabia.com/archives/18375/makkah-development-authority-sdaia-data-ai-planning/",
+      "source": "technologyarabia",
+      "source_name": "مجلة التقنية العربية",
+      "published_at": "2026-12-12T10:56:44Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "مكة المكرمة توظف البيانات والذكاء الاصطناعي في التخطيط الحضري عبر تعاون بين هيئة التطوير و«سدايا»",
+      "translation_status": "original_ar"
     },
     {
       "title": "Google’s SynthID Detector is checking for C2PA metadata now",
@@ -413,7 +411,7 @@
       "id": "technologyarabia",
       "name": "مجلة التقنية العربية",
       "url": "https://technologyarabia.com/",
-      "active": false
+      "active": true
     },
     {
       "id": "arrafni",
@@ -431,7 +429,7 @@
       "id": "aljazeera",
       "name": "الجزيرة نت",
       "url": "https://www.aljazeera.net/",
-      "active": true
+      "active": false
     },
     {
       "id": "bbc",
