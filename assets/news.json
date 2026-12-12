@@ -1,7 +1,132 @@
 {
   "version": 1,
-  "generated_at": "2026-12-11T21:55:34Z",
+  "generated_at": "2026-12-12T00:51:17Z",
   "articles": [
+    {
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-12T00:11:21Z",
+      "category": "أخبار التقنية",
+      "title_ar": "أحدث مشروع للمؤسس المشارك لشركة Zoox هو روبوت توصيل متغير الشكل",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "إتاحة Claude Duet في أكثر من 150 دولة بينها السعودية والإمارات",
+      "url": "https://3arrafni.com/tech-news/claude-duet-saudi-arabia-uae-availability",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-11T23:51:23Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "إتاحة Claude Duet في أكثر من 150 دولة بينها السعودية والإمارات",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "قفل EZVIZ Y3000FVP Plus يجمع التعرّف على الوجه وأوردة الكف ومراقبة المدخل",
+      "url": "https://aitnews.com/2026/12/12/%d9%82%d9%81%d9%84-%d8%a7%d9%84%d8%aa%d8%b9%d8%b1%d9%81-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d9%88%d8%ac%d9%87-%d9%88%d8%a3%d9%88%d8%b1%d8%af%d8%a9-%d8%a7%d9%84%d9%83%d9%81/",
+      "source": "aitnews",
+      "source_name": "البوابة التقنية",
+      "published_at": "2026-12-11T23:40:49Z",
+      "category": "أخبار التقنية",
+      "title_ar": "قفل EZVIZ Y3000FVP Plus يجمع التعرّف على الوجه وأوردة الكف ومراقبة المدخل",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-11T23:13:05Z",
+      "category": "أخبار التقنية",
+      "title_ar": "يقوم أداة SynthID Detector من Google بالتحقق من بيانات تعريف C2PA الآن",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Discord Phoenix: نسخة أسرع مُعاد بناؤها من Discord وطريقة تفعيلها",
+      "url": "https://3arrafni.com/tech-news/discord-phoenix-rebuilt-app-how-to-enable",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-11T22:56:23Z",
+      "category": "أخبار التقنية",
+      "title_ar": "Discord Phoenix: نسخة أسرع مُعاد بناؤها من Discord وطريقة تفعيلها",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "GPT-6.3 Astra.. كيف تستخدم ChatGPT الجديد في الدراسة والهندسة والعمل؟",
+      "url": "https://techvoicearabia.com/gpt-6-3-astra-features-how-to-use-pricing-exp/",
+      "source": "techvoice",
+      "source_name": "تيك فويس عربية",
+      "published_at": "2026-12-11T22:53:58Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "GPT-6.3 Astra.. كيف تستخدم ChatGPT الجديد في الدراسة والهندسة والعمل؟",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
+      "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+      "source": "arstechnica",
+      "source_name": "Ars Technica",
+      "published_at": "2026-12-11T22:44:19Z",
+      "category": "أخبار التقنية",
+      "title_ar": "في الوقت الذي تثقل فيه الفواتير الطبية كاهل الأمريكيين، يجني الرؤساء التنفيذيون للرعاية الصحية 4.3 مليار دولار: تقرير",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "معرض تشوهاي 2026.. الصين تختبر طائراتها على مدارج ترابية وتكشف عن ملاجئ عسكرية محصنة",
+      "url": "https://techvoicearabia.com/china-airshow-2026-y20b-ws20-aircraft-shelters/",
+      "source": "techvoice",
+      "source_name": "تيك فويس عربية",
+      "published_at": "2026-12-11T22:41:35Z",
+      "category": "أخبار التقنية",
+      "title_ar": "معرض تشوهاي 2026.. الصين تختبر طائراتها على مدارج ترابية وتكشف عن ملاجئ عسكرية محصنة",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "أميركا والصين.. هل تحسم 1.5 تريليون دولار سباق التفوق العسكري والتكنولوجي؟",
+      "url": "https://techvoicearabia.com/us-china-military-budget-ai-chip-war-2027/",
+      "source": "techvoice",
+      "source_name": "تيك فويس عربية",
+      "published_at": "2026-12-11T22:33:52Z",
+      "category": "أخبار التقنية",
+      "title_ar": "أميركا والصين.. هل تحسم 1.5 تريليون دولار سباق التفوق العسكري والتكنولوجي؟",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Discord is ditching Electron for a new Rust-based client",
+      "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
+      "source": "arstechnica",
+      "source_name": "Ars Technica",
+      "published_at": "2026-12-11T22:24:07Z",
+      "category": "أخبار التقنية",
+      "title_ar": "يتخلى ديسكورد عن إلكترون لصالح عميل جديد قائم على روست",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "تطبيق Nusuk يتيح حجز باقات العمرة والتأشيرة والفنادق من مكان واحد",
+      "url": "https://3arrafni.com/tech-news/nusuk-umrah-packages-booking",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-11T22:01:23Z",
+      "category": "البرامج والإنترنت",
+      "title_ar": "تطبيق Nusuk يتيح حجز باقات العمرة والتأشيرة والفنادق من مكان واحد",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Meta's Oversight Board wades into 'creep glasses' debate after creator films himself harassing others",
+      "url": "https://www.engadget.com/2344099/meta-oversight-board-wades-into-creep-glasses-debate-after-creator-films-himself-harassing-others/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-11T21:50:15Z",
+      "category": "أخبار التقنية",
+      "title_ar": "مجلس الإشراف التابع لشركة ميتا يدخل في نقاش حول \"النظارات المخيفة\" بعد أن صوّر المنشئ نفسه وهو يضايق الآخرين",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
     {
       "title": "القبة الذهبية.. أميركا تعيد بناء دفاعاتها الصاروخية من الأرض إلى الفضاء",
       "url": "https://techvoicearabia.com/golden-dome-us-missile-defense-interceptors/",
@@ -31,17 +156,6 @@
       "published_at": "2026-12-11T21:30:00Z",
       "category": "أخبار التقنية",
       "title_ar": "أفضل بطاقة microSD Express لجهاز Switch 2 هي أرخص بطاقة يمكنك العثور عليها",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "VMware now requires “entitlement-verified logins” to access support articles",
-      "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
-      "source": "arstechnica",
-      "source_name": "Ars Technica",
-      "published_at": "2026-12-11T21:21:37Z",
-      "category": "أخبار التقنية",
-      "title_ar": "تتطلب VMware الآن \"عمليات تسجيل دخول تم التحقق من استحقاقها\" للوصول إلى مقالات الدعم",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
@@ -99,15 +213,14 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
-      "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
-      "source": "arstechnica",
-      "source_name": "Ars Technica",
-      "published_at": "2026-12-11T20:07:30Z",
+      "title": "غيث الطوالبة.. طبيب أردني يساهم في تقنية لتقليل مخاطر الشلل بعد جراحات الدماغ",
+      "url": "https://www.aljazeera.net/misc/2026/12/12/%d8%ba%d9%8a%d8%ab-%d8%a7%d9%84%d8%b7%d9%88%d8%a7%d9%84%d8%a8%d8%a9-%d8%b7%d8%a8%d9%8a%d8%a8-%d8%a3%d8%b1%d8%af%d9%86%d9%8a-%d9%8a%d8%b3%d9%87%d9%85-%d9%81%d9%8a-%d8%aa%d9%82%d9%86%d9%8a%d8%a9?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-11T20:04:16Z",
       "category": "أخبار التقنية",
-      "title_ar": "توقفت المركبة فوياجر 1 عن التواصل، لذلك حاولت ناسا إيقاف تشغيلها ثم إعادة تشغيلها",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
+      "title_ar": "غيث الطوالبة.. طبيب أردني يساهم في تقنية لتقليل مخاطر الشلل بعد جراحات الدماغ",
+      "translation_status": "original_ar"
     },
     {
       "title": "إليك جميع العروض والجوائز خلال حفل The Game Awards 2026",
@@ -117,16 +230,6 @@
       "published_at": "2026-12-11T19:49:43Z",
       "category": "أخبار التقنية",
       "title_ar": "إليك جميع العروض والجوائز خلال حفل The Game Awards 2026",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Anthropic تطلق Claude Explore لنسخ الأدوات والمطالبة باسم مستخدم",
-      "url": "https://3arrafni.com/tech-news/claude-explore-artifact-sharing",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-11T19:16:23Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "Anthropic تطلق Claude Explore لنسخ الأدوات والمطالبة باسم مستخدم",
       "translation_status": "original_ar"
     },
     {
@@ -163,27 +266,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "Travel documents for tech figures, royals and world leaders were reportedly exposed",
-      "url": "https://www.engadget.com/2343744/travel-documents-for-tech-figures-royals-and-world-leaders-were-reportedly-exposed/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-11T18:25:15Z",
-      "category": "أخبار التقنية",
-      "title_ar": "أُفيد بأن وثائق سفر الشخصيات التقنية وأفراد العائلات المالكة والقادة العالميين قد تعرضت للاختراق",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Google AI Ultra يتيح نماذج Gemini 4 في 7 أدوات برمجة دون API",
-      "url": "https://3arrafni.com/tech-news/google-ai-ultra-gemini-4-coding-agents",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-11T18:21:23Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "Google AI Ultra يتيح نماذج Gemini 4 في 7 أدوات برمجة دون API",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "This is Microsoft’s new Windows 11 wallpaper",
       "url": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
       "source": "theverge",
@@ -191,17 +273,6 @@
       "published_at": "2026-12-11T18:10:38Z",
       "category": "البرامج والإنترنت",
       "title_ar": "هذه هي خلفية ويندوز 11 الجديدة من مايكروسوفت",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue",
-      "url": "https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-11T18:09:24Z",
-      "category": "أخبار التقنية",
-      "title_ar": "لا تستجيب أجهزة التحكم عن بُعد Harmony من Logitech أو تكون بطيئة بسبب مشكلة مستمرة في الخادم",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
@@ -215,16 +286,6 @@
       "title_ar": "يحصل تطبيق Threads على نسخته الخاصة من ميزة \"الأصدقاء المقربون\" في إنستغرام",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Nvidia Reflex 2 يصل إلى جميع بطاقات RTX مع Frame Warp",
-      "url": "https://3arrafni.com/tech-news/nvidia-reflex-2-frame-warp-all-rtx-gpus",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-11T17:26:23Z",
-      "category": "أخبار التقنية",
-      "title_ar": "Nvidia Reflex 2 يصل إلى جميع بطاقات RTX مع Frame Warp",
-      "translation_status": "original_ar"
     },
     {
       "title": "تحقيق رسمي في بريطانيا في تسريب بيانات جوازات سفر شخصيات عامة من بينهم هاري وميغان",
@@ -258,46 +319,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "هاتف DOOGEE B20 Air يظهر ببطارية 7000 مللي أمبير وشاشة خلفية مضيئة",
-      "url": "https://arabhardware.net/news/doogee-b20-air-slim-smartphone",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-11T11:29:24Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "هاتف DOOGEE B20 Air يظهر ببطارية 7000 مللي أمبير وشاشة خلفية مضيئة",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "هواوي تطلق هاتف HUAWEI Pura X Max في إسطنبول إلى جانب منتجات جديدة",
-      "url": "https://arabhardware.net/news/huawei-pura-x-max-launch",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-11T11:10:45Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "هواوي تطلق هاتف HUAWEI Pura X Max في إسطنبول إلى جانب منتجات جديدة",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Turtle Rock Studios تكشف عن Back 4 Blood 2 وإطلاقها في 27 مايو 2027",
-      "url": "https://arabhardware.net/news/back-4-blood-2-announced",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-11T09:20:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "Turtle Rock Studios تكشف عن Back 4 Blood 2 وإطلاقها في 27 مايو 2027",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "جوائز The Game Awards 2026: القائمة الكاملة للفائزين والمرشحين",
-      "url": "https://www.tech-wd.com/wd/2026/12/11/%d8%ac%d9%88%d8%a7%d8%a6%d8%b2-the-game-awards-2026-%d8%a7%d9%84%d9%82%d8%a7%d8%a6%d9%85%d8%a9-%d8%a7%d9%84%d9%83%d8%a7%d9%85%d9%84%d8%a9-%d9%84%d9%84%d9%81%d8%a7%d8%a6%d8%b2%d9%8a%d9%86-%d9%88%d8%a7/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-11T08:32:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "جوائز The Game Awards 2026: القائمة الكاملة للفائزين والمرشحين",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
       "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
       "source": "techcrunch",
@@ -309,16 +330,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "من وكلاء الذكاء الاصطناعي إلى الروبوتات البشرية.. لماذا تتجه الأنظار إلى رقائق الذاكرة؟",
-      "url": "https://techvoicearabia.com/ai-agents-humanoid-robots-memory-chip-demand/",
-      "source": "techvoice",
-      "source_name": "تيك فويس عربية",
-      "published_at": "2026-12-11T07:14:55Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "من وكلاء الذكاء الاصطناعي إلى الروبوتات البشرية.. لماذا تتجه الأنظار إلى رقائق الذاكرة؟",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
       "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
       "source": "wired",
@@ -326,17 +337,6 @@
       "published_at": "2026-12-11T00:00:13Z",
       "category": "أخبار التقنية",
       "title_ar": "الأسئلة الحقيقية حول حرب الرقائق الأمريكية مع الصين تضيع في مشهد إنفيديا",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "It shouldn’t be this easy to launch an online smear campaign",
-      "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-10T23:08:36Z",
-      "category": "أخبار التقنية",
-      "title_ar": "لا ينبغي أن يكون من السهل إلى هذا الحد شن حملة تشويه سمعة عبر الإنترنت",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
@@ -414,7 +414,7 @@
       "id": "technologyarabia",
       "name": "مجلة التقنية العربية",
       "url": "https://technologyarabia.com/",
-      "active": false
+      "active": true
     },
     {
       "id": "arrafni",
@@ -432,7 +432,7 @@
       "id": "aljazeera",
       "name": "الجزيرة نت",
       "url": "https://www.aljazeera.net/",
-      "active": false
+      "active": true
     },
     {
       "id": "bbc",
