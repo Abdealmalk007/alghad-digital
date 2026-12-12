@@ -1,7 +1,37 @@
 {
   "version": 1,
-  "generated_at": "2026-12-12T00:51:17Z",
+  "generated_at": "2026-12-12T04:06:45Z",
   "articles": [
+    {
+      "title": "Google تضيف تطبيق المهارات تلقائياً إلى Gemini in Chrome",
+      "url": "https://3arrafni.com/tech-news/gemini-chrome-skills-auto-apply",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-12T02:36:23Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "Google تضيف تطبيق المهارات تلقائياً إلى Gemini in Chrome",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "تحديث Galaxy S25 لشهر ديسمبر 2026 يصل مع إصلاح 97 ثغرة أمنية",
+      "url": "https://3arrafni.com/tech-news/galaxy-s25-december-2026-security-update",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-12T01:41:23Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "تحديث Galaxy S25 لشهر ديسمبر 2026 يصل مع إصلاح 97 ثغرة أمنية",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "ميزة جديدة من Apple تقيّد تطبيقات iPhone عند التأخر في السداد",
+      "url": "https://3arrafni.com/tech-news/iphone-restricted-mode-managed-financing",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-12T00:46:23Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "ميزة جديدة من Apple تقيّد تطبيقات iPhone عند التأخر في السداد",
+      "translation_status": "original_ar"
+    },
     {
       "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
       "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
@@ -107,16 +137,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "تطبيق Nusuk يتيح حجز باقات العمرة والتأشيرة والفنادق من مكان واحد",
-      "url": "https://3arrafni.com/tech-news/nusuk-umrah-packages-booking",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-11T22:01:23Z",
-      "category": "البرامج والإنترنت",
-      "title_ar": "تطبيق Nusuk يتيح حجز باقات العمرة والتأشيرة والفنادق من مكان واحد",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "Meta's Oversight Board wades into 'creep glasses' debate after creator films himself harassing others",
       "url": "https://www.engadget.com/2344099/meta-oversight-board-wades-into-creep-glasses-debate-after-creator-films-himself-harassing-others/",
       "source": "engadget",
@@ -160,16 +180,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "خلل Bluetooth في تحديث Windows 11 KB5135566 يعطل مكالمات Phone Link",
-      "url": "https://3arrafni.com/tech-news/windows-11-kb5135566-bluetooth-phone-link-calls",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-11T21:06:23Z",
-      "category": "البرامج والإنترنت",
-      "title_ar": "خلل Bluetooth في تحديث Windows 11 KB5135566 يعطل مكالمات Phone Link",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "10 white elephant gadget gifts under $50 that are too good not to steal",
       "url": "https://www.engadget.com/2342114/white-elephant-gadget-gifts-under-50-dollars-too-good-not-steal/",
       "source": "engadget",
@@ -201,16 +211,6 @@
       "title_ar": "مايتش يصنع روبوتًا بأذرع",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
-    },
-    {
-      "title": "ثغرة يوم الصفر في Cisco Secure Email Gateway تمنح المهاجمين صلاحيات root",
-      "url": "https://3arrafni.com/tech-news/cisco-secure-email-gateway-zero-day-cve-2026-131530",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-11T20:11:23Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "ثغرة يوم الصفر في Cisco Secure Email Gateway تمنح المهاجمين صلاحيات root",
-      "translation_status": "original_ar"
     },
     {
       "title": "غيث الطوالبة.. طبيب أردني يساهم في تقنية لتقليل مخاطر الشلل بعد جراحات الدماغ",
