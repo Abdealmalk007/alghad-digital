@@ -13,9 +13,12 @@ const cards = [
   ['Reports Windows Android', 'windows android', true],
   ['Desktop preview', 'windows', false],
 ].map(([textContent, platforms, downloadable], index) => ({textContent, dataset: {platforms}, index,
-  querySelector() { return downloadable ? {} : null; }}));
+  querySelectorAll() { return []; },
+  querySelector(selector) { return selector === 'h2,h3' ? {after(row) { this.row = row; }} : downloadable ? {} : null; }}));
 controls['program-platform'].value = 'all';
 vm.runInNewContext(fs.readFileSync(path.join(__dirname, '../assets/program-directory.js'), 'utf8'), {document: {
+  documentElement: {lang: 'ar'},
+  createElement: () => ({append() {}}),
   querySelector: () => toolbar, getElementById: id => controls[id], querySelectorAll: () => cards,
 }});
 const visible = () => cards.filter(card => !card.hidden).map(card => card.index);
@@ -30,6 +33,7 @@ controls['program-downloadable'].checked = true;
 controls['program-downloadable'].listeners.change(); assert.deepEqual(visible(), [1]);
 change('platform', 'android'); assert.deepEqual(visible(), [0, 1]);
 change('query', 'اداة اندرويد', 'input'); assert.deepEqual(visible(), [0]);
+change('query', 'android', 'input'); assert.deepEqual(visible(), [0, 1]);
 change('query', 'zznomatch', 'input'); assert.deepEqual(visible(), []);
 assert.equal(controls['program-empty'].hidden, false);
 controls['program-reset'].listeners.click();

@@ -10,9 +10,17 @@
   const cards = [...document.querySelectorAll('main .directory-card, main .en-product-card')];
   const normalize = value => value.toLowerCase().normalize('NFKD')
     .replace(/[\u064b-\u065f\u0670]/g, '').replace(/[أإآ]/g, 'ا').trim();
+  query.dir = 'auto';
+  for (const card of cards) {
+    const heading = card.querySelector('h2,h3');
+    const links = [...card.querySelectorAll('a[href*="/releases/download/"]')];
+    for (const link of links) {
+      link.setAttribute('aria-label', [link.textContent.trim(), heading?.textContent.trim(), 'GitHub Releases'].join(' - '));
+    }
+  }
   const entries = cards.map(card => ({
     card,
-    text: normalize(card.textContent),
+    text: normalize([card.textContent, card.dataset.platforms, card.dataset.search].join(' ')),
     downloadable: Boolean(card.querySelector('a[href*="/releases/download/"]')),
     platforms: (card.dataset.platforms || '').split(/\s+/),
   }));

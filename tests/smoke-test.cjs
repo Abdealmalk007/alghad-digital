@@ -11,15 +11,15 @@ vm.runInNewContext(read("assets/products.js"),ctx,{timeout:1000});
 vm.runInNewContext(read("assets/downloads.js"),ctx,{timeout:1000});
 const manifest=ctx.window.AL_GHAD_DOWNLOADS;
 const p=ctx.window.AL_GHAD_PRODUCTS;
-assert.equal(Object.keys(manifest).length,12,"Twelve published projects must have release records");
-const publishedReleaseIds=["smart-excel","stone","download","hr","marble","reports","quotes","care","kitchen","google-maps-reviews-tracker","protech-music","astool"];
+assert.deepEqual(Object.keys(manifest).sort(), Array.from(p, item => item.id).sort());
+const publishedReleaseIds=["smart-excel","stone","download","hr","marble","reports","quotes","care","kitchen","google-maps-reviews-tracker","protech-music","astool","masareef","windows-ready"];
 for(const id of publishedReleaseIds){
   const d=manifest[id];
   const product=p.find(x=>x.id===id);
-  assert.ok(product && product.status==="public",id);
+  assert.ok(product && product.status===(id==="masareef"?"published":"public"),id);
   assert.equal(d.repository,product.github.split("/").pop());
   assert.ok(d.release.startsWith(product.github+"/releases/tag/"),id);
-  assert.equal(d.channel,"preview",id);
+  assert.equal(d.channel,id==="masareef"?undefined:"preview",id);
   assert.ok(Array.isArray(d.files) && d.files.length>0,id);
   assert.equal(d.files.filter(x=>x.recommended).length,1,"One default choice per release: "+id);
   for(const asset of d.files){
@@ -33,10 +33,10 @@ assert.equal(manifest.stone.files.length,1,"Unsigned preview is publicly availab
 assert.match(manifest.stone.release,/v2\.0\.0-unsigned-preview$/);
 
 assert.ok(Array.isArray(p));
-assert.equal(p.length,12,"The public catalog must contain 12 products");
-assert.equal(new Set(p.map(x=>x.id)).size,12);
-const published=["smart-excel","stone","marble","reports","hr","download","quotes","care","kitchen","google-maps-reviews-tracker","protech-music","astool"].sort();
-assert.deepEqual(Array.from(p.filter(x=>x.status==="public"),x=>x.id).sort(),published);
+assert.equal(p.length,publishedReleaseIds.length);
+assert.equal(new Set(p.map(x=>x.id)).size,p.length);
+const published=["smart-excel","stone","marble","reports","hr","download","quotes","care","kitchen","google-maps-reviews-tracker","protech-music","astool","masareef","windows-ready"].sort();
+assert.deepEqual(Array.from(p.filter(x=>["public","published"].includes(x.status)),x=>x.id).sort(),published);
 assert.equal(p.filter(x=>x.status==="dev").length,0);
 assert.ok(!p.some(x=>["omar","reem","recorder","tv"].includes(x.id)));
 assert.ok(!fs.existsSync(path.join(root,"assets/previews/recorder.svg")),"Removed preview must not ship");
@@ -49,21 +49,21 @@ for(const item of p){
   }
   assert.ok(Array.isArray(item.features)&&item.features.length>=3,item.id+": insufficient features");
   assert.ok(Array.isArray(item.platforms)&&item.platforms.length>=1);
-  assert.equal(item.displayStatus,item.id==="astool"?"Beta / Preview":item.id==="protech-music"?"Beta 0.4.7 — تجريبي وليس نهائيًا":item.id==="google-maps-reviews-tracker"?"Beta v46 · Setup + Portable":item.id==="kitchen"?"نسخة Beta للتجربة":item.id==="care"?"Portable Preview · غير موقّع":["smart-excel","stone","quotes"].includes(item.id)?"Beta · نسخة تجريبية":item.status==="public"?"مكتمل":"قريبًا جدًا");
+  assert.equal(item.displayStatus,item.id==="masareef"?"\u0645\u062a\u0627\u062d \u0644\u0644\u062a\u0646\u0632\u064a\u0644":item.id==="windows-ready"?"\u0646\u0633\u062e\u0629 \u0645\u062d\u0645\u0648\u0644\u0629 \u062a\u062c\u0631\u064a\u0628\u064a\u0629 \u063a\u064a\u0631 \u0645\u0648\u0642\u0651\u0639\u0629":item.id==="astool"?"Beta / Preview":item.id==="protech-music"?"Beta 0.4.7 — تجريبي وليس نهائيًا":item.id==="google-maps-reviews-tracker"?"Beta v46 · Setup + Portable":item.id==="kitchen"?"نسخة Beta للتجربة":item.id==="care"?"Portable Preview · غير موقّع":["smart-excel","stone","quotes"].includes(item.id)?"Beta · نسخة تجريبية":item.status==="public"?"مكتمل":"قريبًا جدًا");
   assert.match(item.preview,/^assets\/previews\/[a-z0-9_-]+\.(?:svg|png)$/);
   if(item.preview.endsWith(".svg")){
     const svg=read(item.preview);
     assert.match(svg,/<svg\b/);assert.match(svg,/<\/svg>/);
-    assert.match(svg,/viewBox="0 0 960 540"/);
+    assert.match(svg,item.id==="masareef"?/viewBox="0 0 108 108"/:/viewBox="0 0 960 540"/);
     assert.doesNotMatch(svg,/<script\b|xlink:href|<foreignObject\b|javascript:/i);
   } else {
     const png=fs.readFileSync(path.join(root,item.preview));
     assert.equal(png.subarray(0,8).toString("hex"),"89504e470d0a1a0a",item.preview+" must be a PNG");
   }
-  if(item.status==="public"){
+  if(["public","published"].includes(item.status)){
     assert.equal(item.github,"https://github.com/Abdealmalk007/"+{
       "smart-excel":"SmartExcelAnalyzer-30.7",stone:"ProTechStoneManager",marble:"MarbleDeliveryPro",
-      reports:"DailyWorkReports-Flexible",hr:"HR",download:"Download-Anything-PRO",quotes:"ProTechQuotesContracts",care:"ProTechWindowsCare",kitchen:"KitchenCADProV5","google-maps-reviews-tracker":"GoogleMapsReviewsTracker","protech-music":"ProTechMusic","astool":"ProTechFleetManager"
+      reports:"DailyWorkReports-Flexible",hr:"HR",download:"Download-Anything-PRO",quotes:"ProTechQuotesContracts",care:"ProTechWindowsCare",kitchen:"KitchenCADProV5","google-maps-reviews-tracker":"GoogleMapsReviewsTracker","protech-music":"ProTechMusic","astool":"ProTechFleetManager",masareef:"MasareefPlus","windows-ready":"ProTechWindowsReady"
     }[item.id]);
   }else{
     assert.equal(item.github,null,item.id+": coming soon must not link nonexistent repo");
@@ -111,4 +111,4 @@ assert.ok(!read("assets/v3.js").includes("hydrateCompareButtons"));
 assert.ok(read("assets/v3.js").includes('searchParams.set("app"'));
 const js=read("assets/app.js");
 for(const word of ['"مكتمل"','"قريبًا جدًا"',"renderFeatured","aria-label"])assert.ok(js.includes(word));
-console.log("PASS: 10 projects, 10 public repos, 0 upcoming, 10 preview release downloads, recorder excluded, HTTPS and CSP.");
+console.log("PASS: 14 projects, 14 public repos, 0 upcoming, 13 preview channels, recorder excluded, HTTPS and CSP.");

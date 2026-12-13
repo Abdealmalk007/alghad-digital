@@ -178,3 +178,74 @@ html[data-v7-theme] body[data-ui-page="home"] :is(.hero, .en-hero) .alghad-page-
   html[data-v7-theme] body[data-ui-page="home"] :is(.section, .en-section) { padding-block: 20px; }
   html[data-v7-theme] body[data-ui-page="home"] .approved-categories .v8-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+/* Directory rhythm and consistent artwork bounds in both locales. */
+html[data-v7-theme] body[data-ui-page="programs"] :is(.directory-card, .en-product-card) {
+  border: 1px solid var(--surface-line);
+  border-radius: 16px;
+  gap: 10px;
+  padding: clamp(12px, 1.35vw, 18px);
+}
+html[data-v7-theme] body[data-ui-page="programs"] :is(.directory-program-art, .en-product-image) {
+  background: var(--quality-panel);
+}
+html[data-v7-theme] body[data-ui-page="programs"] :is(.directory-card, .en-product-card) p {
+  color: var(--quality-text);
+  line-height: 1.7;
+  margin-block: 0;
+}
+html[data-v7-theme] body[data-ui-page="programs"] :is(.directory-card, .en-product-card):focus-within {
+  border-color: var(--quality-link);
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  html[data-v7-theme] body[data-ui-page="programs"] :is(.directory-card, .en-product-card) {
+    transition: border-color .16s ease, box-shadow .16s ease;
+  }
+  html[data-v7-theme] body[data-ui-page="programs"] :is(.directory-card, .en-product-card):hover {
+    border-color: var(--quality-link);
+    box-shadow: 0 6px 18px rgb(16 29 53 / 12%);
+  }
+}
+
+/* Reserve geometry while the controller initializes, without exposing inert filters. */
+@media (scripting: enabled) {
+  html[data-v7-theme] .ui-program-toolbar[hidden] { display: grid; visibility: hidden; }
+  html[data-v7-theme] #program-results { min-height: 1.7em; }
+}
+
+/* Reuse the existing bold face across directory controls and headings. */
+html[data-v7-theme] body[data-ui-page="programs"] :is(
+  .v6-theme, .sitewide-search-trigger, .v8-navigation, .v8-navigation a,
+  .v8-navigation button, .v8-navigation summary, .directory-card h2,
+  .en-product-card h3, .release-facts bdi, .button, .program-details
+) { font-weight: 700; }
+
+.directory-list-heading {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+html[data-v7-theme] body[data-ui-page="home"] :is(
+  header button, header a, .v8-navigation, .v8-navigation summary,
+  h1, h2, h3, .button, .v8-tile, .v8-tile strong, .home-hub-block strong
+) { font-weight: 700; }
+
+/* Only defer offscreen sections during ordinary screen browsing.
+   Anchor navigation and print need real section heights. */
+@media screen {
+  html:not(:has(:target)) body[data-ui-page="home"] main > :is(
+    #products, #programs, #downloads, #news, #free-tools,
+    .home-hub-block, .approved-about, .approved-trust, .approved-faq
+  ) {
+    content-visibility: auto;
+    contain-intrinsic-block-size: auto 700px;
+  }
+  @media (max-width: 600px) {
+    html:not(:has(:target)) body[data-ui-page="home"] main > :is(
+      #products, #programs, #downloads, #news, #free-tools, .home-hub-block
+    ) { contain-intrinsic-block-size: auto 2600px; }
+  }
+}
