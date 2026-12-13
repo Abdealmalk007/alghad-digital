@@ -1,4 +1,3 @@
-1. Start at the review branch and compare against 8191248. Preview on the Windows workstation at http://127.0.0.1:8940/ (node E:\ProTech\DigitalQA1213\serve.cjs). The preview is a static snapshot.
-2. First external check: use an attached physical phone and screen reader for menu, search, download labels and offline upgrade. ADB listed no devices. Chrome touch and accessibility tree are simulations.
-3. Performance target 95 remains open on mobile. Profile Arabic hero render and blocking CSS, run repeated compressed staging measurements including English and compare medians before rollout. No live scheduled workflow, real installer execution or Search Console indexing verified.
-4. Keep main unchanged until explicit approval. To discard, leave unmerged. No DNS, live content or credential rollback needed.
+Published via PR 12. Start future work from latest main. No pending release action.
+Monitor mobile performance and real-user feedback. Previous lab scores did not establish 95 on mobile. A physical screen reader session remains separate from emulator and AX checks.
+If rollback is needed, revert merge 118fe6c with parent 1 on a new branch, run the checks, then review the revert before deployment.

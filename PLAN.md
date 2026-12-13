@@ -10,3 +10,4 @@ Final verification complete for the bounded local checks below. Production remai
 Resume: isolate search metadata, address measured shifts, validate upgrade and mobile accessibility.
 Verify updated directory content is included in the final index and daily replay is deterministic.
 Local acceptance recorded. Remaining limitations and restart instructions in NEXT.md.
+Owner approved release. PR 12 merged, GitHub Pages deployment confirmed. Live desktop and Android 15 checks complete.
