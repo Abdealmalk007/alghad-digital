@@ -10,31 +10,10 @@
   const cards = [...document.querySelectorAll('main .directory-card, main .en-product-card')];
   const normalize = value => value.toLowerCase().normalize('NFKD')
     .replace(/[\u064b-\u065f\u0670]/g, '').replace(/[أإآ]/g, 'ا').trim();
-  const english = document.documentElement.lang === 'en';
   query.dir = 'auto';
   for (const card of cards) {
     const heading = card.querySelector('h2,h3');
     const links = [...card.querySelectorAll('a[href*="/releases/download/"]')];
-    const tags = links.map(a => a.pathname.split('/releases/download/')[1].split('/')[0]);
-    const facts = [];
-    if (!english) {
-      const systems = (card.dataset.platforms || '').split(/\s+/);
-      if (systems.includes('windows')) facts.push('Windows');
-      if (systems.includes('android')) facts.push(systems.includes('8+') ? 'Android 8+' : 'Android');
-    }
-    if (tags.some(tag => /(?:^|[-.])(beta|preview)(?:[-.]|$)/i.test(tag))) {
-      facts.push(english ? 'Beta / Preview' : '\u0646\u0633\u062e\u0629 \u062a\u062c\u0631\u064a\u0628\u064a\u0629');
-    }
-    if (heading && facts.length) {
-      const row = document.createElement('div');
-      row.className = 'release-facts';
-      for (const fact of facts) {
-        const badge = document.createElement('bdi');
-        badge.textContent = fact;
-        row.append(badge);
-      }
-      heading.after(row);
-    }
     for (const link of links) {
       link.setAttribute('aria-label', [link.textContent.trim(), heading?.textContent.trim(), 'GitHub Releases'].join(' - '));
     }

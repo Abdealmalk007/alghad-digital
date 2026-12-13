@@ -187,8 +187,9 @@ def compact_trust(en):
     section_id='trust' if en else 'security'
     heading='trust-title' if en else 'security-title'
     parts=''.join(f'<li><a href="{pre+href}"><span class="approved-about-icon">{svg_icon(icon)}</span><span><strong>{label}</strong><small>{detail}</small></span></a></li>' for label,detail,icon,href in rows)
+    tools = "" if en else '<p id="trust-current-connection" role="status"></p><a href="#downloads">انتقل إلى التنزيلات</a>'
     return (f'<section id="{section_id}" class="approved-trust" aria-labelledby="{heading}"><div class="{"en-shell" if en else "shell"} approved-trust-inner">'
-            f'<div><p class="approved-about-label">{"Safety and transparency" if en else "الأمان والشفافية"}</p><h2 id="{heading}">{title}</h2><p>{summary}</p></div>'
+            f'<div><p class="approved-about-label">{"Safety and transparency" if en else "الأمان والشفافية"}</p><h2 id="{heading}">{title}</h2><p>{summary}</p>{tools}</div>'
             f'<ul class="approved-trust-links">{parts}</ul></div></section>')
 
 def explore_next(en):
@@ -290,9 +291,10 @@ def apply_home(path,en):
     wa='Chat via WhatsApp' if en else 'راسلنا على واتساب'
     title='Contact us' if en else 'تواصل معنا'
     desc='Questions about software, the site, or a new idea?' if en else 'استفسار عن برنامج، ملاحظة على الموقع، أو اقتراح؟'
+    copy_action = "" if en else '<button type="button" class="button" id="copy-protech-email">نسخ البريد</button><span id="contact-copy-note" role="status"></span>'
     body=(f'<section class="approved-contact {"en-section" if en else "shell"}" id="contact" aria-labelledby="contact-title">'
           f'<div><h2 id="contact-title">{title}</h2><p>{desc}</p></div><div class="approved-contact-actions">'
-          f'<a class="approved-mail" href="mailto:{EMAIL}">{svg_icon("mail")}{mail}</a>'
+          f'<a class="approved-mail" href="mailto:{EMAIL}">{svg_icon("mail")}{mail}</a>{copy_action}'
           f'<a class="approved-wa" href="{BASE}?text={quote(raw,safe="")}" target="_blank" rel="noopener noreferrer">{SVG}{wa}</a></div></section>')
     t=t[:a]+body+t[b:]
     target=FragmentSpans(t,('section','#about')).spans

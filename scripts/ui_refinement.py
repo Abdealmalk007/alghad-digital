@@ -7,6 +7,7 @@ from pathlib import Path
 def annotate_platforms(source):
     """Use catalog facts, never infer platforms from translated card copy."""
     from build_seo import read_javascript_data
+    releases = read_javascript_data('assets/downloads.js', 'AL_GHAD_DOWNLOADS')
     platforms = {p['id']: ' '.join(x.lower() for x in p.get('platforms', []))
                  for p in read_javascript_data('assets/products.js', 'AL_GHAD_PRODUCTS')}
 
@@ -18,6 +19,15 @@ def annotate_platforms(source):
         if not ident or ident[1] not in platforms:
             raise ValueError('Program card has no matching catalog platform data')
         card = re.sub(r' data-platforms="[^"]*"', '', card)
+        card = re.sub(r'<div class="release-facts">.*?</div>', '', card)
+        english = 'class="en-product-card"' in card
+        facts = [] if english else [part.title()
+                                    for part in re.findall(r'android(?: 8\+)?|windows', platforms[ident[1]])]
+        if releases[ident[1]].get('channel') == 'preview':
+            facts.append('Preview download' if english else '\u062a\u0646\u0632\u064a\u0644 \u062a\u062c\u0631\u064a\u0628\u064a')
+        if facts:
+            badges = ''.join(f'<bdi>{escape(fact)}</bdi>' for fact in facts)
+            card = re.sub(r'</h[23]>', lambda m: m[0] + '<div class="release-facts">' + badges + '</div>', card, count=1)
         return card.replace('<article ', '<article data-platforms="' + escape(platforms[ident[1]], quote=True) + '" ', 1)
 
     return re.sub(r'<article\b[^>]*class="(?:directory-card|en-product-card)"[^>]*>.*?</article>', annotate, source, flags=re.DOTALL)
