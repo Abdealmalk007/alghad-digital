@@ -1,1 +1,1 @@
-Exercise isolated catalog fixtures and clean news refresh.
+Run clean checkout, news fragment refresh, SEO and link checks.

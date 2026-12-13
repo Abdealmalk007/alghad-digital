@@ -4,3 +4,4 @@
 3. Make incremental catalog refresh recoverable. Exercise new section, valid and invalid records and interrupted writes in isolation.
 4. Verify clean checkout, SEO and news-only build. No deployment.
 UI batch tested. Next priority is catalog rollback.
+Catalog batch complete. Validate clean tracked tree next.
