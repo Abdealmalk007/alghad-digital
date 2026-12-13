@@ -84,7 +84,7 @@ for slug,name,description,content in PAGES:
         }
     out=ROOT/slug/"index.html"
     out.parent.mkdir(parents=True,exist_ok=True)
-    out.write_text(seo.page(title=name+" | Alghad Digital",
+    out.write_text(seo.page(title=name if "الغد الرقمي" in name else name+" | الغد الرقمي",
                             description=description,canonical=canonical,
                             content='<div class="breadcrumbs"><a href="../">الرئيسية</a> / '+name+'</div>'+content,
                             schema=schema),

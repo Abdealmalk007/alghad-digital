@@ -73,7 +73,7 @@ def page(item, en):
     return f'''<!doctype html>
 <html lang="{lang}" dir="{'ltr' if en else 'rtl'}">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{esc(name)} | ALGHAD DIGITAL</title><meta name="description" content="{esc(desc)}">
+<title>{esc(name)} | {'ALGHAD DIGITAL' if en else 'الغد الرقمي'}</title><meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{DOMAIN+route}">
 <link rel="alternate" hreflang="ar" href="{DOMAIN+windows_route(item['id'],False)}">
 <link rel="alternate" hreflang="en" href="{DOMAIN+windows_route(item['id'],True)}">
@@ -83,7 +83,7 @@ def page(item, en):
 <link rel="stylesheet" href="/assets/software-hub/hub.css?v=3">
 <link rel="stylesheet" href="/assets/share.css?v=2"><script defer src="/assets/share.js?v=2"></script>
 </head><body>
-<header class="hub-header"><a class="hub-brand" href="{pre}/"><img src="/assets/brand/dawn-g.svg" alt="" width="42" height="42">ALGHAD DIGITAL</a><nav><a href="{pre}/software/windows/">{back}</a></nav></header>
+<header class="hub-header"><a class="hub-brand" href="{pre}/"><img src="/assets/brand/dawn-g.svg" alt="" width="42" height="42">{'ALGHAD DIGITAL' if en else 'الغد الرقمي'}</a><nav><a href="{pre}/software/windows/">{back}</a></nav></header>
 <main class="hub-shell" id="main"><div class="hub-hero">{icon_markup}<h1 dir="auto">{esc(name)}</h1><p>{esc(desc)}</p></div>
 <section class="hub-card"><p>{publisher}</p><p dir="ltr">{esc(u.hostname)}</p><div class="hub-actions"><a class="hub-primary" href="{esc(source)}" rel="noopener noreferrer">{official}</a><a href="{pre}/software/windows/#app-{item['id']}">{back}</a></div></section></main>
 </body></html>\n'''

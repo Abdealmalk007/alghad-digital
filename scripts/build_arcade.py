@@ -172,7 +172,7 @@ def player(lang,g):
 <noscript><p>{tr("فعّل JavaScript في متصفحك لتشغيل اللعبة.","Enable JavaScript in your browser to play.")}</p></noscript>
 <div data-arcade-stage hidden></div></section>
 <section class="arc-other" aria-labelledby="arc-other-title"><h2 id="arc-other-title">{tr("جرّب لعبة ثانية","Try another game")}</h2><div>{links}</div></section></main>
-{render_social(lang=="en")}<footer class="hub-shell"><a href="{p}privacy/">{tr("الخصوصية","Privacy")}</a> · <a href="{route(lang)}">{tr("قسم الألعاب","Arcade")}</a> · ALGHAD DIGITAL</footer></body></html>
+{render_social(lang=="en")}<footer class="hub-shell"><a href="{p}privacy/">{tr("الخصوصية","Privacy")}</a> · <a href="{route(lang)}">{tr("قسم الألعاب","Arcade")}</a> · {tr("الغد الرقمي","ALGHAD DIGITAL")}</footer></body></html>
 '''
 
 def main():
