@@ -1,0 +1,5 @@
+# Bilingual review
+1. Protect published URLs and branding. Compare raw links, sitemap and news boundary against 8191248.
+2. Fix inconsistent card alignment, focus and mobile navigation in shared assets. Measure in Chrome at 390 and 1440, both languages.
+3. Make incremental catalog refresh recoverable. Exercise new section, valid and invalid records and interrupted writes in isolation.
+4. Verify clean checkout, SEO and news-only build. No deployment.
