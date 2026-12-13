@@ -189,7 +189,7 @@ def page(*, title: str, description: str, canonical: str, content: str,
   <a href="#main" class="skip">تجاوز إلى المحتوى</a>
   <header class="site-header">
     <nav class="shell header-inner" aria-label="التنقل الرئيسي">
-      <a class="brand" href="{home}"><span class="brand-logo"><img src="{home}icon-192.png?v=6" alt="" width="38" height="38"></span><span>الغد <strong>ديجتال</strong><small>ALGHAD DIGITAL</small></span></a>
+      <a class="brand" href="{home}"><span class="brand-logo"><img src="{home}icon-192.png?v=6" alt="" width="38" height="38"></span><span>الغد <strong>الرقمي</strong><small>ALGHAD DIGITAL</small></span></a>
       <div class="nav-links"><a href="{home}programs/">برامج ProTech</a><a href="{home}windows-office/">برامج الويندوز والاوفيس</a><a href="{home}protech/">عن برو تك</a><a href="{home}top-5/">TOP 5</a><a href="{home}free-windows-tools/">برامج Windows</a><a href="{home}#contact">تواصل معنا</a><a class="lang-toggle" lang="en" dir="ltr" hreflang="en" href="{esc(english_url)}" aria-label="Switch to English">EN</a></div>
     </nav>
   </header>
