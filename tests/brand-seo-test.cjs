@@ -10,6 +10,21 @@ const home=read("index.html");
 const brand=read("protech/index.html");
 const siteUrl="https://alghad.digital/";
 
+
+// The Arabic label may be split across the wordmark's emphasis elements.
+const wrongArabicBrand=/الغد\s+(?:ال)?ديج(?:ي)?تال/u;
+const visibleText=source=>source.replace(/<[^>]*>/g," ").replace(/&nbsp;|&#160;|&#xA0;/gi," ");
+function publicHtml(dir){
+  return fs.readdirSync(dir,{withFileTypes:true}).flatMap(entry=>{
+    if(entry.name.startsWith(".")||["node_modules","tests","docs","scripts"].includes(entry.name)) return [];
+    const name=path.join(dir,entry.name);
+    return entry.isDirectory()?publicHtml(name):(entry.isFile()&&entry.name.endsWith(".html")?[name]:[]);
+  });
+}
+const brandInputs=[...publicHtml(root),path.join(root,"scripts/build_seo.py")];
+const oldWordmarks=brandInputs.filter(file=>wrongArabicBrand.test(visibleText(fs.readFileSync(file,"utf8"))));
+assert.deepEqual(oldWordmarks.map(file=>path.relative(root,file)),[],"Use الغد الرقمي in all HTML pages and the SEO wordmark template");
+
 const block=home.match(/<!-- SEO JSONLD START --><script type="application\/ld\+json">(.*?)<\/script><!-- SEO JSONLD END -->/s);
 assert.ok(block,"Official site identity data must be in source HTML");
 const graph=JSON.parse(block[1])["@graph"];
