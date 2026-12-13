@@ -207,3 +207,16 @@ html[data-v7-theme] body[data-ui-page="programs"] :is(.directory-card, .en-produ
     box-shadow: 0 6px 18px rgb(16 29 53 / 12%);
   }
 }
+
+/* Reserve geometry while the controller initializes, without exposing inert filters. */
+@media (scripting: enabled) {
+  html[data-v7-theme] .ui-program-toolbar[hidden] { display: grid; visibility: hidden; }
+  html[data-v7-theme] #program-results { min-height: 1.7em; }
+}
+
+/* Reuse the existing bold face across directory controls and headings. */
+html[data-v7-theme] body[data-ui-page="programs"] :is(
+  .v6-theme, .sitewide-search-trigger, .v8-navigation, .v8-navigation a,
+  .v8-navigation button, .v8-navigation summary, .directory-card h2,
+  .en-product-card h3, .release-facts bdi, .button, .program-details
+) { font-weight: 700; }

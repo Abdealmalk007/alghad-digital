@@ -111,3 +111,9 @@ html body :is(.directory-card, .en-product-card, .hub-card) p {
     animation: none !important;
   }
 }
+
+/* Match the enhanced header before deferred navigation runs.
+   With scripts disabled, links remain expanded. Focus reveals the fallback. */
+@media (scripting: enabled) and (max-width: 1320px) {
+  .v8-navigation:not(.v8-ready):not(:focus-within) .v8-nav-list { display: none; }
+}

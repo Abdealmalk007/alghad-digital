@@ -30,7 +30,11 @@ def annotate_platforms(source):
             card = re.sub(r'</h[23]>', lambda m: m[0] + '<div class="release-facts">' + badges + '</div>', card, count=1)
         return card.replace('<article ', '<article data-platforms="' + escape(platforms[ident[1]], quote=True) + '" ', 1)
 
-    return re.sub(r'<article\b[^>]*class="(?:directory-card|en-product-card)"[^>]*>.*?</article>', annotate, source, flags=re.DOTALL)
+    annotated = re.sub(r'<article\b[^>]*class="(?:directory-card|en-product-card)"[^>]*>.*?</article>', annotate, source, flags=re.DOTALL)
+
+    # Prioritize only the first visible product cover, regardless of ordering.
+    return re.sub(r'(<img [^>]*src="/assets/previews/[^"]+"[^>]*?)loading="lazy"',
+                  r'\1loading="eager" fetchpriority="high"', annotated, count=1) if 'fetchpriority="high"' not in annotated else annotated
 
 
 def apply(source, route):
