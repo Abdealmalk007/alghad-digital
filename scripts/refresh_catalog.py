@@ -1,5 +1,8 @@
 """Update changed software fragments only; never read or write news snapshots."""
 import json
+import os
+import re
+from tempfile import TemporaryDirectory
 from pathlib import Path
 
 import build_software_hub as hub
@@ -21,8 +24,55 @@ def replace_grids(original, rendered):
     return original
 
 
+def publish(outputs):
+    """Stage on the same volume and roll back completed replacements on error."""
+    if not outputs:
+        return
+    with TemporaryDirectory(dir=ROOT) as temp:
+        staged = {}
+        backups = {}
+        for index, (target, text) in enumerate(outputs.items()):
+            staged[target] = Path(temp) / str(index)
+            staged[target].write_text(text, encoding='utf8', newline='\n')
+            if target.exists():
+                backups[target] = Path(temp) / f'{index}.bak'
+                backups[target].write_bytes(target.read_bytes())
+        changed = []
+        try:
+            for target, source in staged.items():
+                target.parent.mkdir(parents=True, exist_ok=True)
+                os.replace(source, target)
+                changed.append(target)
+        except BaseException:
+            for target in reversed(changed):
+                if target in backups:
+                    os.replace(backups[target], target)
+                else:
+                    target.unlink()
+            raise
+
+
+def include_sections(original, rendered, lang):
+    # Preserve customized tiles and their artwork when adding a section.
+    for key in hub.SECTIONS:
+        href = f'href="{hub.route(key, lang)}"'
+        tile = '<a class="hub-tile" ' + href
+        if tile in original:
+            continue
+        start = rendered.index(tile)
+        end = rendered.index('</a>', start) + 4
+        insert = original.index('</nav>', original.index('<nav class="hub-sections"'))
+        original = original[:insert] + rendered[start:end] + original[insert:]
+    if 'id="hub-section"' in original and 'id="hub-section"' in rendered:
+        original = replace_fragment(original, rendered, ('select', '#hub-section'), ('select', '#hub-section'))
+    return original
+
+
 def main():
     # Validate and prepare every output before writing any file.
+    for key in hub.SECTIONS:
+        if not re.fullmatch('[a-z0-9]+(?:-[a-z0-9]+)*', key):
+            raise ValueError(f'Invalid section slug: {key}')
     items = hub.load_catalog()
     old = hub.read(hub.A / 'catalog.json')['items']
     previous = {row['id']: row for row in old}
@@ -35,12 +85,21 @@ def main():
     for section in ['', *hub.SECTIONS]:
         before = [row for row in old if not section or section in row['sections']]
         after = [row for row in items if not section or section in row['sections']]
-        if before == after:
+        if before == after and not (set(hub.SECTIONS) - {k for row in old for k in row['sections']}):
             continue
         for lang in ('ar', 'en'):
             target = ROOT / hub.route(section, lang).strip('/') / 'index.html'
             rendered = decorate_markup(hub.page(lang, section, after), lang == 'en', windows)
-            outputs[target] = replace_grids(target.read_text(encoding='utf8'), rendered)
+            if not target.exists():
+                if before or not after:
+                    raise ValueError(f'Missing published template or empty section: {section}')
+                outputs[target] = rendered
+                continue
+            original = target.read_text(encoding='utf8')
+            updated = replace_grids(original, rendered) if before != after else original
+            updated = include_sections(updated, rendered, lang)
+            if updated != original:
+                outputs[target] = updated
     for item in windows:
         if previous.get(item['id']) == item:
             continue
@@ -65,9 +124,7 @@ def main():
                     url=('/en' if lang == 'en' else '')+'/software/#app-'+row['id']))
         payload = json.dumps(programs + records, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c').replace('>', '\\u003e')
         outputs[search] = prefix + payload + ';\n'
-    for path, text in outputs.items():
-        path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(text, encoding='utf8', newline='\n')
+    publish(outputs)
     print('CATALOG_REFRESH_PASS', len(outputs), 'outputs; news and page shells untouched')
 
 
