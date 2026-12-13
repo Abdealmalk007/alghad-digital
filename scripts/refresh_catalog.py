@@ -2,6 +2,7 @@
 import json
 import os
 import re
+import xml.etree.ElementTree as ET
 from tempfile import TemporaryDirectory
 from pathlib import Path
 
@@ -81,11 +82,30 @@ def main():
     if removed:
         raise ValueError(f'Removing published IDs needs an explicit redirect plan: {sorted(removed)}')
     outputs = {}
+    previous_sections = {key for row in old for key in row['sections']}
+    added = set(hub.SECTIONS) - previous_sections
+    if previous_sections - set(hub.SECTIONS):
+        raise ValueError('Cannot remove published sections')
+    if added:
+        sitemap = ROOT / 'software/sitemap.xml'
+        tree = ET.parse(sitemap).getroot()
+        namespace = 'http://www.sitemaps.org/schemas/sitemap/0.9'
+        ET.register_namespace('', namespace)
+        ns = '{' + namespace + '}'
+        locations = {node.text for node in tree.iter(ns + 'loc')}
+        for key in sorted(added):
+            for lang in ('ar', 'en'):
+                url = hub.DOMAIN + hub.route(key, lang)
+                if url not in locations:
+                    entry = ET.SubElement(tree, ns + 'url')
+                    ET.SubElement(entry, ns + 'loc').text = url
+        ET.indent(tree)
+        outputs[sitemap] = ET.tostring(tree, encoding='utf-8', xml_declaration=True).decode() + '\n'
     windows = [row for row in items if 'windows' in row['sections']]
     for section in ['', *hub.SECTIONS]:
         before = [row for row in old if not section or section in row['sections']]
         after = [row for row in items if not section or section in row['sections']]
-        if before == after and not (set(hub.SECTIONS) - {k for row in old for k in row['sections']}):
+        if before == after and not added:
             continue
         for lang in ('ar', 'en'):
             target = ROOT / hub.route(section, lang).strip('/') / 'index.html'
@@ -93,11 +113,13 @@ def main():
             if not target.exists():
                 if before or not after:
                     raise ValueError(f'Missing published template or empty section: {section}')
-                outputs[target] = rendered
+                from build_v8 import apply
+                outputs[target] = apply(rendered, hub.route(section, lang))
                 continue
             original = target.read_text(encoding='utf8')
             updated = replace_grids(original, rendered) if before != after else original
-            updated = include_sections(updated, rendered, lang)
+            if added:
+                updated = include_sections(updated, rendered, lang)
             if updated != original:
                 outputs[target] = updated
     for item in windows:

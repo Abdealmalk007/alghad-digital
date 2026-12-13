@@ -11,7 +11,6 @@
   const normalize = value => value.toLowerCase().normalize('NFKD')
     .replace(/[\u064b-\u065f\u0670]/g, '').replace(/[أإآ]/g, 'ا').trim();
   const english = document.documentElement.lang === 'en';
-  results.setAttribute('role', 'status');
   query.dir = 'auto';
   for (const card of cards) {
     const heading = card.querySelector('h2,h3');

@@ -48,7 +48,16 @@ class Recovery(unittest.TestCase):
                         self.assertIn('id="app-qa-tool"', markup)
                         self.assertIn('/software/qa-only/', markup)
                 self.assertIn('hub-en-qa-tool', (assets / 'search-data.js').read_text('utf8'))
+                sitemap = (root / 'software/sitemap.xml').read_text('utf8')
+                for lang in ('ar', 'en'):
+                    url = hub.route('qa-only', lang)
+                    self.assertEqual(sitemap.count(hub.DOMAIN + url), 1)
+                    page = (root / url.strip('/') / 'index.html').read_text('utf8')
+                    self.assertIn('v8-navigation', page)
+                    self.assertIn('rel="canonical" href="' + hub.DOMAIN + url + '"', page)
                 valid = snapshot()
+                refresh.main()
+                self.assertEqual(valid, snapshot())
                 for invalid in ([sample, sample], [dict(sample, name='')]):
                     save(invalid)
                     with self.assertRaises(ValueError):
@@ -58,4 +67,3 @@ class Recovery(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
-
