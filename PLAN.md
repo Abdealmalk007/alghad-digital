@@ -7,3 +7,4 @@ UI batch tested. Next priority is catalog rollback.
 Catalog batch complete. Validate clean tracked tree next.
 New sections now include shared navigation and sitemap. Final browser review follows.
 Final verification complete for the bounded local checks below. Production remains gated on owner review.
+Resume: isolate search metadata, address measured shifts, validate upgrade and mobile accessibility.
