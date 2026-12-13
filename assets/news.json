@@ -1,7 +1,40 @@
 {
   "version": 1,
-  "generated_at": "2026-12-13T19:20:13Z",
+  "generated_at": "2026-12-13T19:53:24Z",
   "articles": [
+    {
+      "title": "What is Jellyfin used for?",
+      "url": "https://www.engadget.com/2338960/what-jellyfin-used-for/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-13T19:45:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "ما الغرض من استخدام Jellyfin؟",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Claude users’ biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-13T19:33:17Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "أكبر طلب من مستخدمي كلود هو سلامة الذكاء الاصطناعي",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "4 Android Auto settings that could be affecting your experience",
+      "url": "https://www.engadget.com/2338815/android-auto-settings-affecting-experience/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-13T19:30:00Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "4 إعدادات لـ Android Auto قد تؤثر على تجربتك",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
     {
       "title": "What to do when your Nintendo Switch won't charge",
       "url": "https://www.engadget.com/2338814/nintendo-switch-wont-charge-fix/",
@@ -46,17 +79,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "Why your GPU is making noise (and when you need to worry)",
-      "url": "https://www.engadget.com/2338945/gpu-making-noise-when-you-should-worry-why-it-happens/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-13T18:45:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "لماذا تصدر وحدة معالجة الرسومات الخاصة بك ضوضاء (ومتى يجب أن تقلق)",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
       "title": "The reasons why you shouldn't use driver update software on your PC",
       "url": "https://www.engadget.com/2338867/reasons-why-shouldnt-use-pc-driver-update-software/",
       "source": "engadget",
@@ -64,17 +86,6 @@
       "published_at": "2026-12-13T18:30:00Z",
       "category": "أخبار التقنية",
       "title_ar": "الأسباب التي تجعلك لا تستخدم برنامج تحديث برامج التشغيل على جهاز الكمبيوتر الخاص بك",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Some older Android phones just lost Android Auto privileges",
-      "url": "https://www.engadget.com/2338817/android-auto-privileges-lost-older-phones/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-13T18:15:00Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "فقدت بعض هواتف أندرويد القديمة امتيازات أندرويد أوتو",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
@@ -107,6 +118,16 @@
       "published_at": "2026-12-13T16:43:42Z",
       "category": "الذكاء الاصطناعي",
       "title_ar": "جوجل تتيح إنشاء مهارات Gemini في Chrome بالمحادثة وتفعيلها تلقائيًا",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "الأردن.. الصفدي يطالب لبيد بمعالجة التبعات الكارثية لسياسات نتنياهو",
+      "url": "https://www.aljazeera.net/news/2026/12/13/%d9%88%d8%b2%d9%8a%d8%b1-%d8%ae%d8%a7%d8%b1%d8%ac%d9%8a%d8%a9-%d8%a7%d9%84%d8%a3%d8%b1%d8%af%d9%86-%d9%84%d9%86%d8%b8%d9%8a%d8%b1%d9%87-%d8%a7%d9%84%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84%d9%8a?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-13T16:11:45Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "الأردن.. الصفدي يطالب لبيد بمعالجة التبعات الكارثية لسياسات نتنياهو",
       "translation_status": "original_ar"
     },
     {
@@ -306,16 +327,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "GPT-6.3 Astra من OpenAI يفهم الفيديو والصوت مباشرة في ChatGPT",
-      "url": "https://3arrafni.com/tech-news/openai-gpt-6-3-astra-video-audio-chatgpt",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-13T02:23:44Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "GPT-6.3 Astra من OpenAI يفهم الفيديو والصوت مباشرة في ChatGPT",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "Researchers derailed AI cyberattacks with video games",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
       "source": "theverge",
@@ -345,17 +356,6 @@
       "published_at": "2026-12-11T23:13:05Z",
       "category": "أخبار التقنية",
       "title_ar": "يقوم أداة SynthID Detector من Google بالتحقق من بيانات تعريف C2PA الآن",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-11T07:41:20Z",
-      "category": "أخبار التقنية",
-      "title_ar": "أطلق وكيل الذكاء الاصطناعي Instinct تطبيقه الخاص قبل إزالته من WhatsApp",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
