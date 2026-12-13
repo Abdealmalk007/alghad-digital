@@ -1,17 +1,76 @@
 {
   "version": 1,
-  "generated_at": "2026-12-13T19:53:24Z",
+  "generated_at": "2026-12-13T23:13:21Z",
   "articles": [
     {
-      "title": "What is Jellyfin used for?",
-      "url": "https://www.engadget.com/2338960/what-jellyfin-used-for/",
+      "title": "The useful food apps you probably never knew were available on Apple CarPlay",
+      "url": "https://www.engadget.com/2338829/useful-food-apps-never-knew-apple-carplay/",
       "source": "engadget",
       "source_name": "Engadget",
-      "published_at": "2026-12-13T19:45:00Z",
+      "published_at": "2026-12-13T23:00:00Z",
       "category": "أخبار التقنية",
-      "title_ar": "ما الغرض من استخدام Jellyfin؟",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "What to consider when using a portable projector in your home theater",
+      "url": "https://www.engadget.com/2338827/portable-projector-home-theater-considerations/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-13T22:30:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "How to get better results from Claude",
+      "url": "https://www.engadget.com/2338825/how-get-better-results-claude/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-13T22:15:00Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "5 Android phones with more RAM than the Samsung Galaxy S26",
+      "url": "https://www.engadget.com/2337903/android-phones-more-ram-than-samsung-galaxy-s26/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-13T22:00:00Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-13T21:51:05Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "The best apps to make new friends right now",
+      "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-13T20:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "ثغرات في خوادم مايكروسوفت تفتح أبواب المواقع أمام الاختراق",
+      "url": "https://www.aljazeera.net/tech/2026/12/14/%d8%ab%d8%ba%d8%b1%d8%a7%d8%aa-%d9%81%d9%8a-%d8%ae%d9%88%d8%a7%d8%af%d9%85-%d9%85%d8%a7%d9%8a%d9%83%d8%b1%d9%88%d8%b3%d9%88%d9%81%d8%aa-%d8%aa%d9%81%d8%aa%d8%ad-%d8%a3%d8%a8%d9%88%d8%a7%d8%a8?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-13T19:40:32Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "ثغرات في خوادم مايكروسوفت تفتح أبواب المواقع أمام الاختراق",
+      "translation_status": "original_ar"
     },
     {
       "title": "Claude users’ biggest request is AI safety",
@@ -21,39 +80,6 @@
       "published_at": "2026-12-13T19:33:17Z",
       "category": "الذكاء الاصطناعي",
       "title_ar": "أكبر طلب من مستخدمي كلود هو سلامة الذكاء الاصطناعي",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "4 Android Auto settings that could be affecting your experience",
-      "url": "https://www.engadget.com/2338815/android-auto-settings-affecting-experience/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-13T19:30:00Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "4 إعدادات لـ Android Auto قد تؤثر على تجربتك",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "What to do when your Nintendo Switch won't charge",
-      "url": "https://www.engadget.com/2338814/nintendo-switch-wont-charge-fix/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-13T19:15:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "ما يجب فعله عندما لا يشحن جهاز Nintendo Switch الخاص بك",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "How to easily factory reset your MacBook Pro",
-      "url": "https://www.engadget.com/2338813/how-to-factory-reset-macbook-pro/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-13T19:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "كيفية إعادة ضبط جهاز MacBook Pro الخاص بك إلى إعدادات المصنع بسهولة",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
@@ -77,6 +103,16 @@
       "title_ar": "تقول مجموعة العمل الهادئة في واشنطن العاصمة التي ساعدت في كشف ميغاسبيد إنها \"مجرد غيض من فيض\"",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
+    },
+    {
+      "title": "محفظتك ومفاتيحك في هاتفك.. كيف تعمل البطاقات الرقمية؟",
+      "url": "https://www.aljazeera.net/tech/2026/12/14/%d9%85%d8%ad%d9%81%d8%b8%d8%aa%d9%83-%d9%88%d9%85%d9%81%d8%a7%d8%aa%d9%8a%d8%ad%d9%83-%d9%81%d9%8a-%d9%87%d8%a7%d8%aa%d9%81%d9%83-%d9%83%d9%8a%d9%81-%d8%aa%d8%b9%d9%85%d9%84?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-13T18:33:56Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "محفظتك ومفاتيحك في هاتفك.. كيف تعمل البطاقات الرقمية؟",
+      "translation_status": "original_ar"
     },
     {
       "title": "The reasons why you shouldn't use driver update software on your PC",
@@ -121,16 +157,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "الأردن.. الصفدي يطالب لبيد بمعالجة التبعات الكارثية لسياسات نتنياهو",
-      "url": "https://www.aljazeera.net/news/2026/12/13/%d9%88%d8%b2%d9%8a%d8%b1-%d8%ae%d8%a7%d8%b1%d8%ac%d9%8a%d8%a9-%d8%a7%d9%84%d8%a3%d8%b1%d8%af%d9%86-%d9%84%d9%86%d8%b8%d9%8a%d8%b1%d9%87-%d8%a7%d9%84%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84%d9%8a?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-13T16:11:45Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "الأردن.. الصفدي يطالب لبيد بمعالجة التبعات الكارثية لسياسات نتنياهو",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "6 طرق غير متوقعة تجمع بها الشركات والمؤسسات بياناتك… وكيف تحد من ذلك",
       "url": "https://www.tech-wd.com/wd/2026/12/13/6-%d8%b7%d8%b1%d9%82-%d8%ba%d9%8a%d8%b1-%d9%85%d8%aa%d9%88%d9%82%d8%b9%d8%a9-%d8%aa%d8%ac%d9%85%d8%b9-%d8%a8%d9%87%d8%a7-%d8%a7%d9%84%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d9%88%d8%a7%d9%84%d9%85%d8%a4%d8%b3/",
       "source": "techwd",
@@ -138,27 +164,6 @@
       "published_at": "2026-12-13T16:04:24Z",
       "category": "أخبار التقنية",
       "title_ar": "6 طرق غير متوقعة تجمع بها الشركات والمؤسسات بياناتك… وكيف تحد من ذلك",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "There’s more to the AI viking slop that’s circulating the internet",
-      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-13T16:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "هناك المزيد من هراء الذكاء الاصطناعي الذي ينتشر على الإنترنت",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "واحدة من كل 4 سفن على القائمة الإيرانية تعرضت لحادث بحري.. ماذا تكشف البيانات؟",
-      "url": "https://www.aljazeera.net/news/2026/12/13/%d9%88%d8%a7%d8%ad%d8%af%d8%a9-%d9%85%d9%86-%d9%83%d9%84-4-%d8%b3%d9%81%d9%86-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d9%82%d8%a7%d8%a6%d9%85%d8%a9-%d8%a7%d9%84%d8%a5%d9%8a%d8%b1%d8%a7%d9%86%d9%8a%d8%a9?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-13T15:45:15Z",
-      "category": "أخبار التقنية",
-      "title_ar": "واحدة من كل 4 سفن على القائمة الإيرانية تعرضت لحادث بحري.. ماذا تكشف البيانات؟",
       "translation_status": "original_ar"
     },
     {
@@ -179,17 +184,6 @@
       "published_at": "2026-12-13T15:00:00Z",
       "category": "أخبار التقنية",
       "title_ar": "بيكّو من بوكس يتوّج ملكًا على عرش أجهزة القراءة الإلكترونية الصغيرة",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-13T15:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "وجد الباحثون أن ألعاب الفيديو مثل تتريس يمكن أن تعيق الهجمات الإلكترونية للذكاء الاصطناعي",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
@@ -297,16 +291,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "هل هذه فرصتنا الأخيرة للسيطرة على الذكاء الاصطناعي؟ - الإندبندنت",
-      "url": "https://www.bbc.com/arabic/articles/cmr4g94n2r3eo?at_medium=RSS&at_campaign=rss",
-      "source": "bbc",
-      "source_name": "BBC عربي",
-      "published_at": "2026-12-13T10:40:07Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "هل هذه فرصتنا الأخيرة للسيطرة على الذكاء الاصطناعي؟ - الإندبندنت",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "كل ما تود معرفته عن GPT‑6.3 Astra: القدرات والأسعار والقيود",
       "url": "https://aitnews.com/2026/12/13/gpt-63-astra-guide/",
       "source": "aitnews",
@@ -324,6 +308,26 @@
       "published_at": "2026-12-13T03:16:02Z",
       "category": "أخبار التقنية",
       "title_ar": "كلاودفلير تستبدل أكثر من 100 مليون شهادة أمان بحلول يناير 2027",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "GPT-6.3 Astra من OpenAI يفهم الفيديو والصوت مباشرة في ChatGPT",
+      "url": "https://3arrafni.com/tech-news/openai-gpt-6-3-astra-video-audio-chatgpt",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-13T02:23:44Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "GPT-6.3 Astra من OpenAI يفهم الفيديو والصوت مباشرة في ChatGPT",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Google Search Live يعرض إجابات مرئية على الشاشة أثناء التحدث",
+      "url": "https://3arrafni.com/tech-news/google-search-live-visual-answers",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-13T01:28:44Z",
+      "category": "أخبار التقنية",
+      "title_ar": "Google Search Live يعرض إجابات مرئية على الشاشة أثناء التحدث",
       "translation_status": "original_ar"
     },
     {
@@ -345,17 +349,6 @@
       "published_at": "2026-12-12T13:00:00Z",
       "category": "أخبار التقنية",
       "title_ar": "أدت مخاطر أمن الذكاء الاصطناعي إلى \"إغلاق نافذة الخطر\"",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-11T23:13:05Z",
-      "category": "أخبار التقنية",
-      "title_ar": "يقوم أداة SynthID Detector من Google بالتحقق من بيانات تعريف C2PA الآن",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
