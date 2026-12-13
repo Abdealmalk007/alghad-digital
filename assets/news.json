@@ -1,7 +1,90 @@
 {
   "version": 1,
-  "generated_at": "2026-12-12T23:24:07Z",
+  "generated_at": "2026-12-13T02:47:37Z",
   "articles": [
+    {
+      "title": "GPT-6.3 Astra من OpenAI يفهم الفيديو والصوت مباشرة في ChatGPT",
+      "url": "https://3arrafni.com/tech-news/openai-gpt-6-3-astra-video-audio-chatgpt",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-13T02:23:44Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "GPT-6.3 Astra من OpenAI يفهم الفيديو والصوت مباشرة في ChatGPT",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Google Search Live يعرض إجابات مرئية على الشاشة أثناء التحدث",
+      "url": "https://3arrafni.com/tech-news/google-search-live-visual-answers",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-13T01:28:44Z",
+      "category": "أخبار التقنية",
+      "title_ar": "Google Search Live يعرض إجابات مرئية على الشاشة أثناء التحدث",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "The biggest issues with using OLED TVs as PC monitors",
+      "url": "https://www.engadget.com/2338756/biggest-issues-using-oled-tvs-as-pc-monitors/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-13T01:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "أكبر المشكلات المتعلقة باستخدام أجهزة التلفزيون بتقنية OLED كشاشات كمبيوتر",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Which NVIDIA GPU is closest to the Xbox Series X? The answer isn't that simple",
+      "url": "https://www.engadget.com/2338754/nvidia-gpu-closest-to-xbox-series-x/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-13T00:45:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "ما هي وحدة معالجة الرسومات من NVIDIA الأقرب إلى Xbox Series X؟ الإجابة ليست بهذه البساطة",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "اختراق GitHub شمل 4300 مستودع برمجي وبيانات لبعض العملاء",
+      "url": "https://3arrafni.com/tech-news/github-data-breach-4300-repositories-customer-data",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-13T00:33:44Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "اختراق GitHub شمل 4300 مستودع برمجي وبيانات لبعض العملاء",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "How cold is too cold for lithium-ion batteries?",
+      "url": "https://www.engadget.com/2338753/what-temperature-is-too-cold-for-lithium-ion-batteries/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-13T00:30:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "ما درجة الحرارة التي تعتبر باردة جدًا بالنسبة للبطاريات الليثيوم أيون؟",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "8 iconic '90s and '00s phones every millennial remembers",
+      "url": "https://www.engadget.com/2337718/iconic-phones-every-millennial-remembers/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-13T00:15:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "إعادة تصميم Android Auto تصل إلى النسخة التجريبية مع وضع فاتح وخرائط كاملة الشاشة",
+      "url": "https://3arrafni.com/tech-news/android-auto-redesign-beta-light-mode-full-screen-maps",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-12T23:38:44Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "إعادة تصميم Android Auto تصل إلى النسخة التجريبية مع وضع فاتح وخرائط كاملة الشاشة",
+      "translation_status": "original_ar"
+    },
     {
       "title": "What 'Ti' means on an NVIDIA graphics card",
       "url": "https://www.engadget.com/2338739/nvidia-graphics-card-ti-meaning/",
@@ -14,26 +97,14 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "How to recognize and stop spam Calendar invites on your Apple devices",
-      "url": "https://www.engadget.com/2338551/how-recognize-stop-spam-calendar-invites-apple-devices/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-12T22:30:00Z",
+      "title": "Instagram Edits يضيف 10GB تخزيناً سحابياً مجانياً وخطة Edits Plus",
+      "url": "https://3arrafni.com/tech-news/instagram-edits-cloud-storage-edits-plus",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-12T22:43:44Z",
       "category": "أخبار التقنية",
-      "title_ar": "كيفية التعرف على دعوات التقويم غير المرغوب فيها وإيقافها على أجهزة Apple الخاصة بك",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Nothing Headphone 1 Pro vs. Apple AirPods Max 2: How do they compare?",
-      "url": "https://www.engadget.com/2338692/nothing-headphone-1-pro-vs-apple-airpods-max-comparison/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-12T22:15:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "مقارنة بين سماعات الرأس Nothing Headphone 1 Pro وسماعات Apple AirPods Max 2: كيف تقارن بينهما؟",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
+      "title_ar": "Instagram Edits يضيف 10GB تخزيناً سحابياً مجانياً وخطة Edits Plus",
+      "translation_status": "original_ar"
     },
     {
       "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
@@ -47,47 +118,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "How much does it cost to replace an out-of-warranty MacBook Pro battery?",
-      "url": "https://www.engadget.com/2338469/how-much-replace-macbook-pro-battery-out-of-warranty/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-12T22:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "كم تبلغ تكلفة استبدال بطارية ماك بوك برو خارج الضمان؟",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "تحديث Tesla Holiday Update 2026 يجلب FSD v15 وGrok للسيارات الأقدم",
-      "url": "https://3arrafni.com/tech-news/tesla-holiday-update-2026-fsd-v15-grok",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-12T21:48:44Z",
-      "category": "أخبار التقنية",
-      "title_ar": "تحديث Tesla Holiday Update 2026 يجلب FSD v15 وGrok للسيارات الأقدم",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Computers hit a speed wall in the '00s but the tech industry adapted – here's how",
-      "url": "https://www.engadget.com/2338468/how-computers-keep-getting-faster/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-12T21:45:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
-    },
-    {
-      "title": "AskCareem من كريم يحجز الرحلات ويطلب الطعام بالذكاء الاصطناعي",
-      "url": "https://3arrafni.com/tech-news/careem-askcareem-ai-agent",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-12T20:53:44Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "AskCareem من كريم يحجز الرحلات ويطلب الطعام بالذكاء الاصطناعي",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "Google may have paused its work with data labeling startup Mercor",
       "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
       "source": "techcrunch",
@@ -97,6 +127,16 @@
       "title_ar": "ربما أوقفت غوغل عملها مع شركة Mercor الناشئة في مجال تصنيف البيانات",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
+    },
+    {
+      "title": "الذكاء الاصطناعي يفتح جبهة جديدة في الحروب السيبرانية",
+      "url": "https://www.aljazeera.net/tech/2026/12/13/%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%8a%d9%81%d8%aa%d8%ad-%d8%ac%d8%a8%d9%87%d8%a9-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%81%d9%8a?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-12T20:05:33Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "الذكاء الاصطناعي يفتح جبهة جديدة في الحروب السيبرانية",
+      "translation_status": "original_ar"
     },
     {
       "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
@@ -110,16 +150,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "الإطلاق العالمي لهاتف Huawei Pura X Max وأسعاره وموعد طلبه بالإمارات",
-      "url": "https://3arrafni.com/tech-news/huawei-pura-x-max-global-launch-uae-preorder",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-12T19:58:44Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "الإطلاق العالمي لهاتف Huawei Pura X Max وأسعاره وموعد طلبه بالإمارات",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "Researchers derailed AI cyberattacks with video games",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
       "source": "theverge",
@@ -131,33 +161,13 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "تحديث Windows 11 KB5143579 الطارئ يعالج ثغرة IIS مستغلة",
-      "url": "https://3arrafni.com/tech-news/windows-11-kb5143579-iis-security-update",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-12T19:03:44Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "تحديث Windows 11 KB5143579 الطارئ يعالج ثغرة IIS مستغلة",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "GIGABYTE في GITEX 2026 | من أجهزة AI TOP المكتبية إلى خوادم Vera Rubin",
       "url": "https://arabhardware.net/articles/gigabyte-gitex-2026",
       "source": "hardware",
       "source_name": "عرب هاردوير",
-      "published_at": "2026-12-12T18:55:22Z",
+      "published_at": "2026-12-12T18:55:00Z",
       "category": "الهواتف والأجهزة",
       "title_ar": "GIGABYTE في GITEX 2026 | من أجهزة AI TOP المكتبية إلى خوادم Vera Rubin",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "إضافة WalletLink الخبيثة تغيّر التحويلات البنكية خفية في Chrome",
-      "url": "https://3arrafni.com/tech-news/walletlink-chrome-extension-bank-transfer-malware",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-12T18:08:44Z",
-      "category": "أخبار التقنية",
-      "title_ar": "إضافة WalletLink الخبيثة تغيّر التحويلات البنكية خفية في Chrome",
       "translation_status": "original_ar"
     },
     {
@@ -318,26 +328,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "«توكلنا» يضيف 42 خدمة رقمية خلال نوفمبر.. توسع التكامل الحكومي يختصر رحلة المستفيد",
-      "url": "https://technologyarabia.com/archives/18374/tawakkalna-42-digital-services-november-2026/",
-      "source": "technologyarabia",
-      "source_name": "مجلة التقنية العربية",
-      "published_at": "2026-12-12T10:56:47Z",
-      "category": "أخبار التقنية",
-      "title_ar": "«توكلنا» يضيف 42 خدمة رقمية خلال نوفمبر.. توسع التكامل الحكومي يختصر رحلة المستفيد",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "مكة المكرمة توظف البيانات والذكاء الاصطناعي في التخطيط الحضري عبر تعاون بين هيئة التطوير و«سدايا»",
-      "url": "https://technologyarabia.com/archives/18375/makkah-development-authority-sdaia-data-ai-planning/",
-      "source": "technologyarabia",
-      "source_name": "مجلة التقنية العربية",
-      "published_at": "2026-12-12T10:56:44Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "مكة المكرمة توظف البيانات والذكاء الاصطناعي في التخطيط الحضري عبر تعاون بين هيئة التطوير و«سدايا»",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "Google’s SynthID Detector is checking for C2PA metadata now",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
       "source": "theverge",
@@ -378,6 +368,17 @@
       "published_at": "2026-12-10T21:02:53Z",
       "category": "البرامج والإنترنت",
       "title_ar": "يتعرض ثغرة أمنية خطيرة في نظام التشغيل Windows للاستغلال الجماعي من قبل مجموعة من المتسللين",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+      "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+      "source": "arstechnica",
+      "source_name": "Ars Technica",
+      "published_at": "2026-12-10T19:48:22Z",
+      "category": "أخبار التقنية",
+      "title_ar": "ستطلق أمازون أجهزة ذكاء اصطناعي محمولة في عام 2027. يقول باناي إن العملاء \"يريدونها\".",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     }
@@ -429,7 +430,7 @@
       "id": "aljazeera",
       "name": "الجزيرة نت",
       "url": "https://www.aljazeera.net/",
-      "active": false
+      "active": true
     },
     {
       "id": "bbc",
