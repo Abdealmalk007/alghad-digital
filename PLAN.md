@@ -5,3 +5,4 @@
 4. Verify clean checkout, SEO and news-only build. No deployment.
 UI batch tested. Next priority is catalog rollback.
 Catalog batch complete. Validate clean tracked tree next.
+New sections now include shared navigation and sitemap. Final browser review follows.

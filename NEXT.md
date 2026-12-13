@@ -1,1 +1,1 @@
-Run clean checkout, news fragment refresh, SEO and link checks.
+Verify final directory layout, secondary release URLs and local preview.
