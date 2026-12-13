@@ -188,7 +188,6 @@ html[data-v7-theme] body[data-ui-page="programs"] :is(.directory-card, .en-produ
 }
 html[data-v7-theme] body[data-ui-page="programs"] :is(.directory-program-art, .en-product-image) {
   background: var(--quality-panel);
-  height: clamp(136px, 13vw, 174px);
 }
 html[data-v7-theme] body[data-ui-page="programs"] :is(.directory-card, .en-product-card) p {
   color: var(--quality-text);
