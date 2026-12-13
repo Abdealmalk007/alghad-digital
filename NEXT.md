@@ -1,1 +1,1 @@
-Inspect shared card and catalog code, then run isolated tests.
+Exercise isolated catalog fixtures and clean news refresh.
