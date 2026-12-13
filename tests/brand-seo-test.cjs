@@ -21,7 +21,16 @@ function publicHtml(dir){
     return entry.isDirectory()?publicHtml(name):(entry.isFile()&&entry.name.endsWith(".html")?[name]:[]);
   });
 }
-const brandInputs=[...publicHtml(root),path.join(root,"scripts/build_seo.py")];
+const pages=publicHtml(root);
+const brandInputs=[...pages,path.join(root,"scripts/build_seo.py")];
+const englishOnlyArabicIdentity=pages.filter(file=>{
+  const markup=fs.readFileSync(file,"utf8");
+  if(!/<html\b[^>]*\blang="ar(?:-[a-z]+)?"/i.test(markup)) return false;
+  const wordmark=markup.match(/<a\b[^>]*\bclass="hub-brand"[^>]*>([\s\S]*?)<\/a>/i);
+  if(wordmark && !/الغد\s+الرقمي/u.test(visibleText(wordmark[1]))) return true;
+  return /<title>[^<]*\|\s*ALGHAD DIGITAL<\/title>| · ALGHAD DIGITAL<\/footer>/i.test(markup);
+});
+assert.deepEqual(englishOnlyArabicIdentity.map(file=>path.relative(root,file)),[],"Arabic wordmarks, page titles and footer labels must display الغد الرقمي");
 const oldWordmarks=brandInputs.filter(file=>wrongArabicBrand.test(visibleText(fs.readFileSync(file,"utf8"))));
 assert.deepEqual(oldWordmarks.map(file=>path.relative(root,file)),[],"Use الغد الرقمي in all HTML pages and the SEO wordmark template");
 
