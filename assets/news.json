@@ -1,46 +1,90 @@
 {
   "version": 1,
-  "generated_at": "2026-12-13T23:13:21Z",
+  "generated_at": "2026-12-14T02:26:38Z",
   "articles": [
     {
-      "title": "The useful food apps you probably never knew were available on Apple CarPlay",
-      "url": "https://www.engadget.com/2338829/useful-food-apps-never-knew-apple-carplay/",
+      "title": "Enterprise Edit.. منصة تربط غرفة الأخبار بالمونتاج عبر Premiere وDaVinci Resolve",
+      "url": "https://techvoicearabia.com/enterprise-edit-premiere-davinci-resolve-newsroom-workflow/",
+      "source": "techvoice",
+      "source_name": "تيك فويس عربية",
+      "published_at": "2026-12-14T02:08:06Z",
+      "category": "البرامج والإنترنت",
+      "title_ar": "Enterprise Edit.. منصة تربط غرفة الأخبار بالمونتاج عبر Premiere وDaVinci Resolve",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "How to find Wi-Fi dead zones in your home using a Samsung Galaxy phone",
+      "url": "https://www.engadget.com/2338832/how-to-find-wi-fi-dead-zones-in-your-home-using-a-samsung-galaxy-phone/",
       "source": "engadget",
       "source_name": "Engadget",
-      "published_at": "2026-12-13T23:00:00Z",
+      "published_at": "2026-12-14T01:30:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "كيفية العثور على المناطق التي لا يصلها اتصال الواي فاي في منزلك باستخدام هاتف سامسونج جالكسي",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Windows 11 KB5143899 يصلح مكالمات Bluetooth ومشكلة Task Manager مستمرة",
+      "url": "https://3arrafni.com/tech-news/windows-11-kb5143899-bluetooth-calls-fix",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-14T01:02:42Z",
+      "category": "البرامج والإنترنت",
+      "title_ar": "Windows 11 KB5143899 يصلح مكالمات Bluetooth ومشكلة Task Manager مستمرة",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "What personal computers looked like in the '80s vs. today",
+      "url": "https://www.engadget.com/2338830/what-computers-looked-like-1980s-vs-today/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-14T01:00:00Z",
       "category": "أخبار التقنية",
       "title_ar": null,
       "translation_status": "unavailable"
     },
     {
-      "title": "What to consider when using a portable projector in your home theater",
-      "url": "https://www.engadget.com/2338827/portable-projector-home-theater-considerations/",
+      "title": "One leftover folder could be hogging gigabytes after a Windows 11 update",
+      "url": "https://www.engadget.com/2339178/one-leftover-folder-hogging-gigabytes-windows-11-update/",
       "source": "engadget",
       "source_name": "Engadget",
-      "published_at": "2026-12-13T22:30:00Z",
+      "published_at": "2026-12-14T00:45:00Z",
+      "category": "البرامج والإنترنت",
+      "title_ar": "قد يحتل مجلد متبقٍ واحد مساحة غيغابايت بعد تحديث ويندوز 11",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "The clever way you can turn any smartphone into a pocket-sized thermal camera",
+      "url": "https://www.engadget.com/2339400/how-to-turn-smartphone-into-thermal-camera/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-14T00:30:00Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "الطريقة الذكية التي يمكنك من خلالها تحويل أي هاتف ذكي إلى كاميرا حرارية بحجم الجيب",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
-      "title": "How to get better results from Claude",
-      "url": "https://www.engadget.com/2338825/how-get-better-results-claude/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-13T22:15:00Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title": "تغيير اسم TDRA إلى الهيئة الوطنية للاتصالات في الإمارات",
+      "url": "https://3arrafni.com/tech-news/tdra-renamed-national-telecommunications-authority-uae",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-14T00:07:42Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تغيير اسم TDRA إلى الهيئة الوطنية للاتصالات في الإمارات",
+      "translation_status": "original_ar"
     },
     {
-      "title": "5 Android phones with more RAM than the Samsung Galaxy S26",
-      "url": "https://www.engadget.com/2337903/android-phones-more-ram-than-samsung-galaxy-s26/",
+      "title": "5 downsides of switching from Google to Microsoft",
+      "url": "https://www.engadget.com/2339152/downsides-switching-from-google-to-microsoft/",
       "source": "engadget",
       "source_name": "Engadget",
-      "published_at": "2026-12-13T22:00:00Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "published_at": "2026-12-13T23:30:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "5 سلبيات للتحول من Google إلى Microsoft",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "In 2027, Apple could launch smart glasses and so many iPhones",
@@ -49,8 +93,9 @@
       "source_name": "TechCrunch",
       "published_at": "2026-12-13T21:51:05Z",
       "category": "الهواتف والأجهزة",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "في عام 2027، قد تطلق آبل نظارات ذكية والعديد من أجهزة الآيفون",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "The best apps to make new friends right now",
@@ -59,8 +104,9 @@
       "source_name": "TechCrunch",
       "published_at": "2026-12-13T20:00:00Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "أفضل التطبيقات لتكوين صداقات جديدة الآن",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "ثغرات في خوادم مايكروسوفت تفتح أبواب المواقع أمام الاختراق",
@@ -113,17 +159,6 @@
       "category": "الهواتف والأجهزة",
       "title_ar": "محفظتك ومفاتيحك في هاتفك.. كيف تعمل البطاقات الرقمية؟",
       "translation_status": "original_ar"
-    },
-    {
-      "title": "The reasons why you shouldn't use driver update software on your PC",
-      "url": "https://www.engadget.com/2338867/reasons-why-shouldnt-use-pc-driver-update-software/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-13T18:30:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "الأسباب التي تجعلك لا تستخدم برنامج تحديث برامج التشغيل على جهاز الكمبيوتر الخاص بك",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
     },
     {
       "title": "تسريب يكشف سماعات Motorola بكاميرات مدمجة وتصميم مفتوح للأذن",
@@ -298,36 +333,6 @@
       "published_at": "2026-12-13T06:30:50Z",
       "category": "أخبار التقنية",
       "title_ar": "كل ما تود معرفته عن GPT‑6.3 Astra: القدرات والأسعار والقيود",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "كلاودفلير تستبدل أكثر من 100 مليون شهادة أمان بحلول يناير 2027",
-      "url": "https://aitnews.com/2026/12/13/cloudflare-certificate-upgrade/",
-      "source": "aitnews",
-      "source_name": "البوابة التقنية",
-      "published_at": "2026-12-13T03:16:02Z",
-      "category": "أخبار التقنية",
-      "title_ar": "كلاودفلير تستبدل أكثر من 100 مليون شهادة أمان بحلول يناير 2027",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "GPT-6.3 Astra من OpenAI يفهم الفيديو والصوت مباشرة في ChatGPT",
-      "url": "https://3arrafni.com/tech-news/openai-gpt-6-3-astra-video-audio-chatgpt",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-13T02:23:44Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "GPT-6.3 Astra من OpenAI يفهم الفيديو والصوت مباشرة في ChatGPT",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Google Search Live يعرض إجابات مرئية على الشاشة أثناء التحدث",
-      "url": "https://3arrafni.com/tech-news/google-search-live-visual-answers",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-13T01:28:44Z",
-      "category": "أخبار التقنية",
-      "title_ar": "Google Search Live يعرض إجابات مرئية على الشاشة أثناء التحدث",
       "translation_status": "original_ar"
     },
     {
