@@ -18,9 +18,21 @@
       link.setAttribute('aria-label', [link.textContent.trim(), heading?.textContent.trim(), 'GitHub Releases'].join(' - '));
     }
   }
+  const aliases = new Map([
+    ['astool', 'أسطول fleet vehicles مركبات سيارات'],
+    ['hr', 'الموارد البشرية شؤون الموظفين human resources'],
+    ['masareef', 'مصاريف بلس المقاضي فواتير budget expenses'],
+    ['smart-excel', 'تحليل اكسل تحليل إكسل spreadsheet analytics'],
+    ['kitchen', 'تصميم مطابخ kitchen cad'],
+  ]);
+  function keywords(card) {
+    const link = card.querySelector('a[href]');
+    const slug = card.dataset.product || link?.pathname?.split('/').filter(Boolean).pop();
+    return aliases.get(slug) || '';
+  }
   const entries = cards.map(card => ({
     card,
-    text: normalize([card.textContent, card.dataset.platforms, card.dataset.search].join(' ')),
+    text: normalize([keywords(card), card.textContent, card.dataset.platforms, card.dataset.search].join(' ')),
     downloadable: Boolean(card.querySelector('a[href*="/releases/download/"]')),
     platforms: (card.dataset.platforms || '').split(/\s+/),
   }));
