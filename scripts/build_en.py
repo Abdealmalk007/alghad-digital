@@ -99,18 +99,24 @@ def external(url:str,label:str,css:str="")->str:
 
 def brand_card(product:dict,download:dict,wide:bool=False)->str:
     slug=product["id"]
+    release=download.get(slug,{})
+    repo=release.get("repository","")
+    preferred=next((f for f in release.get("files",[]) if f.get("recommended") and seo.safe_release(f.get("url",""),repo)),None)
+    published=product["status"]=="public"
     if slug=="masareef":
+        apk = next((f for f in release.get("files", [])
+                    if f.get("recommended") and seo.safe_release(f.get("url", ""), repo)
+                    and "/releases/download/" in f["url"] and f["url"].lower().endswith(".apk")), None)
+        action = (external(apk["url"], "Download APK", "en-btn en-btn-primary")
+                  if apk and product["status"] in {"public", "published"} else "")
+        details_label = "Details (Arabic)" if action else "Details and download (Arabic)"
         # The existing canonical Arabic page is hand-maintained; never replace its signed-download content.
         return ('<article class="en-product-card" data-product="masareef" data-category="public" data-search="Masareef Plus Android budget expenses">'
                 '<a class="en-product-image" href="/programs/masareef/" hreflang="ar"><img src="/assets/previews/masareef.svg" alt="Masareef Plus" width="960" height="540" loading="lazy" decoding="async"></a>'
                 '<div class="en-product-meta"><span class="en-state">Published</span><span>Android</span></div>'
                 '<h3><a href="/programs/masareef/" hreflang="ar">Masareef Plus</a></h3><p>Manage family expenses, bills and shopping lists on Android.</p>'
-                '<div class="en-product-actions"><a class="program-details" href="/programs/masareef/" hreflang="ar">Details and download (Arabic)</a></div></article>')
+                f'<div class="en-product-actions"><a class="program-details" href="/programs/masareef/" hreflang="ar">{details_label}</a>{action}</div></article>')
     tagline,summary,features=CATALOG[slug]
-    release=download.get(slug,{})
-    repo=release.get("repository","")
-    preferred=next((f for f in release.get("files",[]) if f.get("recommended") and seo.safe_release(f.get("url",""),repo)),None)
-    published=product["status"]=="public"
     badge="Beta / Preview" if preferred and published else ("Repository published" if published else "Coming soon")
     action=(external(preferred["url"],"Download" if slug!="stone" else "Download Beta (UNSIGNED)","en-btn en-btn-primary")
             if preferred and published else '<span class="en-download-unavailable">Download coming soon</span>')
