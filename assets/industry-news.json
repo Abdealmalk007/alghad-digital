@@ -1,10 +1,88 @@
 {
   "version": 1,
-  "generated_at": "2026-12-14T02:26:41Z",
+  "generated_at": "2026-12-14T21:20:21Z",
   "topics": {
     "ai": {
       "title": "الذكاء الاصطناعي",
       "articles": [
+        {
+          "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+          "url": "https://openai.com/index/norad-tracks-santa-2026",
+          "source": "openai",
+          "source_name": "OpenAI · ChatGPT",
+          "published_at": "2026-12-14T20:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": "توفر OpenAI وNORAD المزيد من سحر الأعياد إلى \"NORAD Tracks Santa\"",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Meet Skydive",
+          "url": "https://openai.com/index/meet-skydive",
+          "source": "openai",
+          "source_name": "OpenAI · ChatGPT",
+          "published_at": "2026-12-14T18:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": "تعرّف على Skydive",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+          "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+          "source": "nvidia",
+          "source_name": "NVIDIA",
+          "published_at": "2026-12-14T17:00:57Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": "في ماذا يجب أن تستثمر الشركات عندما تستمر نماذج الذكاء الاصطناعي في التحسن؟",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Meet the new Gemini agent, built to stay steps ahead",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "source": "google",
+          "source_name": "Google",
+          "published_at": "2026-12-14T17:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": "تعرّف على وكيل Gemini الجديد، المصمم ليكون متقدماً بخطوات",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "The biggest upgrade to Gemini Live yet",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+          "source": "google",
+          "source_name": "Google",
+          "published_at": "2026-12-14T17:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": "أكبر تحديث لـ Gemini Live حتى الآن",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+          "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+          "source": "openai",
+          "source_name": "OpenAI · ChatGPT",
+          "published_at": "2026-12-14T00:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": "في CodeRabbit، يحول المصمم الأفكار إلى برامج باستخدام Codex",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
         {
           "title": "Introducing GPT‑6.3 Astra",
           "url": "https://openai.com/index/introducing-gpt-6-3-astra",
@@ -123,71 +201,6 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "Investing in San Francisco",
-          "url": "https://openai.com/index/investing-in-san-francisco-housing",
-          "source": "openai",
-          "source_name": "OpenAI · ChatGPT",
-          "published_at": "2026-12-10T15:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "الاستثمار في سان فرانسيسكو",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Honoring human rights defenders",
-          "url": "https://openai.com/index/honoring-human-rights-defenders",
-          "source": "openai",
-          "source_name": "OpenAI · ChatGPT",
-          "published_at": "2026-12-10T14:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "المدافعون عن حقوق الإنسان",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Additional privacy information for Australian users",
-          "url": "https://openai.com/policies/au-privacy-information",
-          "source": "openai",
-          "source_name": "OpenAI · ChatGPT",
-          "published_at": "2026-12-10T12:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "معلومات إضافية عن الخصوصية للمستخدمين الأستراليين",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "These organizations are applying AI to climate and nature solutions",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/",
-          "source": "google",
-          "source_name": "Google",
-          "published_at": "2026-12-10T02:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "تطبق هذه المنظمات الذكاء الاصطناعي على حلول المناخ والطبيعة",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Raising the bar on quality in Gemini Notebook",
-          "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/",
-          "source": "google",
-          "source_name": "Google",
-          "published_at": "2026-12-09T23:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "رفع مستوى الجودة في Gemini Notebook",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
           "title": "Try your Google AI Ultra plan in eligible coding agents",
           "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
           "source": "googleai",
@@ -225,25 +238,103 @@
           "title_ar": "سامسونج للإلكترونيات تستحوذ على Modexus Solutions، وتوسع حلول تبريد مراكز البيانات بالذكاء الاصطناعي من أجل النمو المستقبلي",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
-          "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
-          "source": "nvidia",
-          "source_name": "NVIDIA",
-          "published_at": "2026-12-08T16:12:03Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "يعمل كمبيوتر Perplexity على حوسبة NVIDIA المعززة، مما يزيد من الإنتاجية في NVIDIA",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
         }
       ]
     },
     "companies": {
       "title": "الشركات التقنية الكبرى",
       "articles": [
+        {
+          "title": "Apple expands Siri AI to be even more helpful with 27.3 software updates",
+          "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+          "source": "apple",
+          "source_name": "Apple",
+          "published_at": "2026-12-14T18:17:32.169000Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": "توسّع شركة آبل نطاق ذكاء سيري الاصطناعي ليكون أكثر فائدة مع تحديثات البرامج 27.3",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "10 things to try with Siri AI",
+          "url": "https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai/",
+          "source": "apple",
+          "source_name": "Apple",
+          "published_at": "2026-12-14T18:16:52.273000Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": "10 أشياء يجب تجربتها مع الذكاء الاصطناعي لسيري",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "The redesigned Apple Health app is now available",
+          "url": "https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/",
+          "source": "apple",
+          "source_name": "Apple",
+          "published_at": "2026-12-14T18:16:05.552000Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": "تطبيق Apple Health المعاد تصميمه متاح الآن",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+          "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+          "source": "nvidia",
+          "source_name": "NVIDIA",
+          "published_at": "2026-12-14T17:00:57Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": "في ماذا يجب أن تستثمر الشركات عندما تستمر نماذج الذكاء الاصطناعي في التحسن؟",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Meet the new Gemini agent, built to stay steps ahead",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "source": "google",
+          "source_name": "Google",
+          "published_at": "2026-12-14T17:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": "تعرّف على وكيل Gemini الجديد، المصمم ليكون متقدماً بخطوات",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "The biggest upgrade to Gemini Live yet",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+          "source": "google",
+          "source_name": "Google",
+          "published_at": "2026-12-14T17:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": "أكبر تحديث لـ Gemini Live حتى الآن",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "How the UK searched for love IRL in 2026",
+          "url": "https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/year-in-search-2026-uk-irl-dating-trends/",
+          "source": "google",
+          "source_name": "Google",
+          "published_at": "2026-12-14T17:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": "كيف بحثت المملكة المتحدة عن الحب في الحياة الواقعية في عام 2026",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
         {
           "title": "[Interview] Making TV Viewing More Inclusive for Everyone: How Sensory-Friendly Mode Is Transforming the Viewing Experience",
           "url": "https://news.samsung.com/global/interview-making-tv-viewing-more-inclusive-for-everyone-how-sensory-friendly-mode-is-transforming-the-viewing-experience",
@@ -297,19 +388,6 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "Dispatch, REPLACED, OKU, and more indie games launch on Googlebooks and more devices.",
-          "url": "https://blog.google/products-and-platforms/platforms/google-play/googlebook-indie-games/",
-          "source": "google",
-          "source_name": "Google",
-          "published_at": "2026-12-11T03:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "إطلاق ألعاب Dispatch وREPLACED وOKU والمزيد من الألعاب المستقلة على Googlebooks والمزيد من الأجهزة.",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
           "title": "Verizon and Samsung Launch Sites With Next-Generation vRAN",
           "url": "https://news.samsung.com/global/verizon-and-samsung-launch-sites-with-next-generation-vran",
           "source": "samsung",
@@ -319,32 +397,6 @@
           "official": true,
           "topic": "companies",
           "title_ar": "فيريزون وسامسونج تطلقان مواقع مع شبكة وصول لاسلكية افتراضية (vRAN) من الجيل التالي",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Fitbit Air adds 12 new workouts, swim heart rate tracking, and more",
-          "url": "https://blog.google/products-and-platforms/devices/fitbit/fitbit-air-december-updates/",
-          "source": "google",
-          "source_name": "Google",
-          "published_at": "2026-12-10T23:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "تضيف فيت بيت إير 12 تمرينًا جديدًا وتتبع معدل ضربات القلب أثناء السباحة والمزيد",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Get more done in Chrome with 3 updates to skills",
-          "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
-          "source": "google",
-          "source_name": "Google",
-          "published_at": "2026-12-10T18:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "أنجز المزيد في Chrome مع 3 تحديثات للمهارات",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
@@ -425,64 +477,25 @@
           "title_ar": "سلامة الذكاء الاصطناعي لا يمكن أن تنتظر - نحن بحاجة إلى اتخاذ إجراءات جريئة الآن لحماية الجمهور",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
-        },
-        {
-          "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
-          "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
-          "source": "nvidia",
-          "source_name": "NVIDIA",
-          "published_at": "2026-12-07T23:05:46Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "يقول مورّدو NVIDIA إن الصناعة الأمريكية بحاجة إليك",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
-          "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
-          "source": "nvidia",
-          "source_name": "NVIDIA",
-          "published_at": "2026-12-07T22:09:17Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "تدعو نماذج NVIDIA المفتوحة الباحثين إلى إحداث طفرة في مختلف المجالات",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
-          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
-          "source": "nvidia",
-          "source_name": "NVIDIA",
-          "published_at": "2026-12-03T23:53:06Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "جيلاد شاينر من NVIDIA: الشبكة تربط حوامل الخوادم بـ \"كمبيوتر واحد\"",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
-          "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
-          "source": "nvidia",
-          "source_name": "NVIDIA",
-          "published_at": "2026-12-03T23:41:53Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "من مفتاح الإضاءة إلى مفتاح التعتيم: فلاديمير تروي ووارن باركلي من NVIDIA يتحدثان عن مراكز البيانات التي تعمل مع الشبكة",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
         }
       ]
     },
     "cars": {
       "title": "السيارات والتقنيات الحديثة",
       "articles": [
+        {
+          "title": "Toyota Motor North America (TMNA) Announces Executive Leadership Changes",
+          "url": "https://pressroom.toyota.com/toyota-motor-north-america-tmna-announces-executive-leadership-changes/",
+          "source": "toyota",
+          "source_name": "Toyota USA",
+          "published_at": "2026-12-14T15:28:05Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "تعلن شركة تويوتا موتور أمريكا الشمالية (TMNA) عن تغييرات في القيادة التنفيذية",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
         {
           "title": "Building for the Long Term: Production Engineering’s New Home in Indiana",
           "url": "https://pressroom.toyota.com/building-for-the-long-term-production-engineerings-new-home-in-indiana/",
@@ -557,19 +570,6 @@
           "official": true,
           "topic": "cars",
           "title_ar": "أنشطة سباقات السيارات لشركة SUBARU لعام 2027",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Toyota Supports Southern California Flooding Relief Efforts",
-          "url": "https://pressroom.toyota.com/toyota-supports-southern-california-flooding-relief-efforts/",
-          "source": "toyota",
-          "source_name": "Toyota USA",
-          "published_at": "2026-12-04T19:58:35Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": "تويوتا تدعم جهود الإغاثة من الفيضانات في جنوب كاليفورنيا",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
