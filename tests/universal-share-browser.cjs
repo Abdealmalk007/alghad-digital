@@ -60,7 +60,14 @@ const server=http.createServer((req,res)=>{
     }else assert.equal(rail,null,route+" must not pin a page-wide rail");
 
     const d=await ev("(()=>{const b=document.querySelector("+JSON.stringify(target)+");b.click();const d=document.querySelector('dialog.alghad-share-panel'),r=d.getBoundingClientRect();return {open:d.open,featured:d.querySelectorAll('.alghad-share-primary svg').length,titleDir:d.querySelector('.alghad-share-title').getAttribute('dir'),links:[...d.querySelectorAll('a')].map(a=>a.href),focus:d.contains(document.activeElement),within:r.left>=-1&&r.right<=innerWidth+1&&r.top>=-1&&r.bottom<=innerHeight+1,url:b.dataset.shareUrl,expanded:b.getAttribute('aria-expanded')}})()");
-    assert.ok(d.open&&d.focus&&d.within,route+" modal "+width+" "+JSON.stringify(d));assert.equal(d.links.length,12);assert.equal(d.featured,5);assert.equal(d.titleDir,"auto",route+" share title direction");assert.equal(d.expanded,"true");assert.ok(d.links.find(x=>x.includes("facebook.com/sharer")&&x.includes(encodeURIComponent(d.url))));assert.ok(d.links.find(x=>x.includes("linkedin.com/sharing")&&x.includes(encodeURIComponent(d.url))));assert.ok(d.links.find(x=>x.startsWith("mailto:")));
+    assert.ok(d.open&&d.focus&&d.within,route+" modal "+width+" "+JSON.stringify(d));assert.equal(d.featured,5);assert.equal(d.titleDir,"auto",route+" share title direction");assert.equal(d.expanded,"true");assert.ok(d.links.find(x=>x.includes("facebook.com/sharer")&&x.includes(encodeURIComponent(d.url))));assert.ok(d.links.find(x=>x.includes("linkedin.com/sharing")&&x.includes(encodeURIComponent(d.url))));assert.ok(d.links.find(x=>x.startsWith("mailto:")));
+    const social=await ev(`(()=>{const area=document.querySelector(".alghad-share-networks");return area ? {name:area.querySelector("h3")?.innerText, links:[...area.querySelectorAll("a")].map(a=>({href:a.href,target:a.target,rel:a.rel,visible:a.getBoundingClientRect().height>=44})),footer:[...document.querySelectorAll(".alghad-social-links a")].map(a=>a.href)} : null})()`);
+    assert.ok(social,route+" account links are a separate visible section");
+    assert.equal(social.name,route.startsWith("/en/")?"Open accounts and platforms":"فتح الحسابات والمنصات");
+    assert.equal(d.links.length-social.links.length,12,route+" preserves link-sharing options");
+    const urls=social.links.map(x=>x.href);
+    assert.deepEqual(new Set(urls),new Set([...social.footer,"https://www.youtube.com/"]),route+" open published accounts and YouTube");
+    assert.ok(social.links.every(x=>x.target==="_blank"&&x.rel.includes("noopener")&&x.rel.includes("noreferrer")&&x.visible));
     await call("Input.dispatchKeyEvent",{type:"keyDown",key:"Escape",code:"Escape",windowsVirtualKeyCode:27,nativeVirtualKeyCode:27});
     await call("Input.dispatchKeyEvent",{type:"keyUp",key:"Escape",code:"Escape",windowsVirtualKeyCode:27,nativeVirtualKeyCode:27});
     assert.ok(await ev("!document.querySelector('dialog.alghad-share-panel').open"),route+" Escape");

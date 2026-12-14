@@ -7,11 +7,11 @@
   const L = en ? {
     share:"Share", page:"Share this page", news:"Share news", options:"Sharing options",
     copy:"Copy link", copied:"Link copied", copyManual:"Select and copy the link",
-    close:"Close", more:"More options", rail:"Share this app", native:"Share on device", other:"Instagram, TikTok, Snapchat and Messenger: use device sharing or copy the link."
+    close:"Close", more:"More options", rail:"Share this app", native:"Share on device", networks:"Open accounts and platforms", youtube:"Open YouTube", other:"Available apps depend on your device. You can always copy the link."
   } : {
     share:"مشاركة", page:"مشاركة هذه الصفحة", news:"مشاركة الخبر", options:"خيارات المشاركة",
     copy:"نسخ الرابط", copied:"تم نسخ الرابط", copyManual:"حدد الرابط وانسخه",
-    close:"إغلاق", more:"خيارات إضافية", rail:"مشاركة هذا التطبيق", native:"المشاركة عبر الجهاز", other:"Instagram وTikTok وSnapchat وMessenger: استخدم مشاركة الجهاز أو انسخ الرابط."
+    close:"إغلاق", more:"خيارات إضافية", rail:"مشاركة هذا التطبيق", native:"المشاركة عبر الجهاز", networks:"فتح الحسابات والمنصات", youtube:"فتح يوتيوب", other:"تختلف تطبيقات المشاركة حسب جهازك. وتقدر دائمًا تنسخ الرابط."
   };
   const origin = "https://alghad.digital";
   let dialog, active, status, copyField;
@@ -208,6 +208,25 @@
       status.textContent=done?L.copied:L.copyManual;
     }
   }
+  function networkSection(){
+    const section=node("section","alghad-share-networks");
+    const label=node("h3","alghad-share-help",L.networks);
+    label.id="alghad-share-networks-heading";
+    section.setAttribute("aria-labelledby",label.id);
+    const grid=node("div","alghad-share-grid");
+    // Reuse the published account links rather than keeping a second set of handles.
+    const hosts=new Set(["www.facebook.com","x.com","www.instagram.com","www.tiktok.com","t.me"]);
+    for(const account of document.querySelectorAll(".alghad-social-links a[href]")){
+      const url=new URL(account.href,document.baseURI);
+      const name=account.getAttribute("aria-label");
+      if(name&&url.protocol==="https:"&&!url.username&&!url.password&&hosts.has(url.host))
+        grid.append(optionLink(name+" ↗",url.href));
+    }
+    // This is a platform shortcut, not a claim that a channel or share endpoint is configured.
+    grid.append(optionLink(L.youtube+" ↗","https://www.youtube.com/"));
+    section.append(label,grid);
+    return section;
+  }
   function show(button){
     const url=safeUrl(button.dataset.shareUrl),title=button.dataset.shareTitle||document.title;
     if(!url)return;
@@ -239,7 +258,7 @@
     copyField=node("input","alghad-share-link");copyField.type="text";copyField.readOnly=true;copyField.hidden=true;copyField.setAttribute("aria-label",L.copy);
     status=node("div","alghad-share-status");status.setAttribute("role","status");status.setAttribute("aria-live","polite");
     more.append(node("p","alghad-share-help",L.other));
-    box.append(grid,more,copyField,status);
+    box.append(grid,networkSection(),more,copyField,status);
     dialog.replaceChildren(box);
     if(typeof dialog.showModal==="function")dialog.showModal();else dialog.setAttribute("open","");
     close.focus({preventScroll:true});
