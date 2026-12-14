@@ -141,41 +141,44 @@
         });
       });
     }
-    function prepareWithHub(records) {
-      return new Promise(function(resolve) {
-        function finish() {
-          var extra=window.AL_GHAD_HUB_SEARCH;
-          var language=isEn?"en":"ar";
-          resolve(prepare(records.concat(Array.isArray(extra)?extra.filter(function(r){return r.lang===language;}):[])));
-        }
-        if (Array.isArray(window.AL_GHAD_HUB_SEARCH)) {finish();return;}
+    function loadScript(src) {
+      return new Promise(function(resolve,reject) {
         var script=document.createElement("script");
-        script.src="/assets/software-hub/search-data.js?v=8.1";
-        script.async=true;script.onload=finish;script.onerror=finish;
+        script.src=src;
+        script.async=true;
+        script.onload=resolve;
+        script.onerror=function(){reject(new Error("Unable to download search index"));};
         document.head.append(script);
       });
+    }
+    function validIndex(data) {
+      return data && data.schema===1 && Array.isArray(data.records) && data.records.length>=20;
     }
     function loadIndex() {
       if (cache) return Promise.resolve(cache);
       if (dataPromise) return dataPromise;
-      dataPromise = new Promise(function (resolve,reject) {
-        if (window.AL_GHAD_SITE_SEARCH && window.AL_GHAD_SITE_SEARCH.schema===1 &&
-            Array.isArray(window.AL_GHAD_SITE_SEARCH.records)) {
-          prepareWithHub(window.AL_GHAD_SITE_SEARCH.records).then(function(v){cache=v;resolve(v);}); return;
+      var main=validIndex(window.AL_GHAD_SITE_SEARCH) ? Promise.resolve()
+        : loadScript("/assets/site-search-index.js?v="+new Date().toISOString().slice(0,13));
+      var hub=Array.isArray(window.AL_GHAD_HUB_SEARCH) ? Promise.resolve()
+        : loadScript("/assets/software-hub/search-data.js?v=8.1").catch(function(){});
+      dataPromise=Promise.all([main,hub]).then(function(){
+        var data=window.AL_GHAD_SITE_SEARCH;
+        if (!validIndex(data)) throw new Error("Invalid first-party index");
+        var records=data.records.slice();
+        // The hand-maintained Android page is outside the generated sitemap.
+        if (!records.some(function(r){return r.url==="/programs/masareef/";})) {
+          records.push({
+            id:"page:/programs/masareef/", kind:"program", lang:"ar", url:"/programs/masareef/",
+            title:"مصاريف بلس | Masareef Plus", category:"Android",
+            description:isEn?"Manage expenses, bills and shopping lists. Arabic details.":"تنظيم المصاريف والفواتير والمقاضي على أندرويد.",
+            aliases:"مصاريف بلس ميزانية فواتير مقاضي expenses budget bills shopping Android"
+          });
         }
-        var s=document.createElement("script");
-        s.src="/assets/site-search-index.js?v="+new Date().toISOString().slice(0,13);
-        s.async=true;
-        s.onload=function () {
-          var data=window.AL_GHAD_SITE_SEARCH;
-          if (!data || data.schema!==1 || !Array.isArray(data.records) || data.records.length<20) {
-            reject(new Error("Invalid first-party index"));return;
-          }
-          prepareWithHub(data.records).then(function(v){cache=v;resolve(v);});
-        };
-        s.onerror=function () {reject(new Error("Unable to download search index"));};
-        document.head.append(s);
-      }).catch(function (error) {dataPromise=null;throw error;});
+        var extra=window.AL_GHAD_HUB_SEARCH;
+        if (Array.isArray(extra)) records=records.concat(extra.filter(function(r){return r.lang===(isEn?"en":"ar");}));
+        cache=prepare(records);
+        return cache;
+      }).catch(function(error){dataPromise=null;throw error;});
       return dataPromise;
     }
     function highlight(element,value,query) {
@@ -208,7 +211,11 @@
         if (includesAny(item.keyBody,terms)) n+=6;
         if (includesAny(item.keyAliases,terms)) n+=5;
       });
-      if (item.kind==="program") n+=8;
+      if (item.kind==="program") {
+        n+=8;
+        // Prefer the local title over the translated description for a product name.
+        if (item.lang===(isEn?"en":"ar") && item.keyTitle.includes(phrase)) n+=40;
+      }
       if (item.kind==="news") n+=3;
       if (item.lang===(isEn?"en":"ar")) n+=12;
       return n;
@@ -314,7 +321,9 @@
       debounce=setTimeout(calculate,80);
     });
     input.addEventListener("keydown",function(e) {
-      if (e.key==="Enter" && matches.length) {
+      if (e.key==="Enter" && !e.isComposing && cache) {
+        clearTimeout(debounce);
+        calculate();
         var first=list.querySelector("a[href]");
         if (first) {e.preventDefault();first.click();}
       }
