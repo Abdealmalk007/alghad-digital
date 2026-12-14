@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-14T21:20:21Z",
+  "generated_at": "2026-12-14T22:29:27Z",
   "topics": {
     "ai": {
       "title": "الذكاء الاصطناعي",
@@ -28,6 +28,19 @@
           "official": true,
           "topic": "ai",
           "title_ar": "تعرّف على Skydive",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Is insurance the answer?",
+          "url": "https://openai.com/index/is-insurance-the-answer",
+          "source": "openai",
+          "source_name": "OpenAI · ChatGPT",
+          "published_at": "2026-12-14T18:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": "هل التأمين هو الحل؟",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
@@ -106,19 +119,6 @@
           "official": true,
           "topic": "ai",
           "title_ar": "10 سنوات من عرض عملنا في مجال الصحة والذكاء الاصطناعي",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-          "source": "openai",
-          "source_name": "OpenAI · ChatGPT",
-          "published_at": "2026-12-11T00:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "كيف استخدمت Mozilla GPT-6 Cyber للعثور على 146 خطأ في Firefox",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
