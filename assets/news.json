@@ -1,7 +1,67 @@
 {
   "version": 1,
-  "generated_at": "2026-12-15T04:06:19Z",
+  "generated_at": "2026-12-15T08:33:16Z",
   "articles": [
+    {
+      "title": "اتفاقية ثلاثية في الأردن لبناء بنية بيانات لتدريب الروبوتات",
+      "url": "https://aitnews.com/2026/12/15/%d8%a7%d9%84%d8%a3%d8%b1%d8%af%d9%86-%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-%d8%aa%d8%af%d8%b1%d9%8a%d8%a8-%d8%a7%d9%84%d8%b1%d9%88%d8%a8%d9%88%d8%aa%d8%a7%d8%aa/",
+      "source": "aitnews",
+      "source_name": "البوابة التقنية",
+      "published_at": "2026-12-15T06:33:58Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "اتفاقية ثلاثية في الأردن لبناء بنية بيانات لتدريب الروبوتات",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "مليارات الدولارات وتحذيرات من كارثة.. ماذا يجري في قمة العشرين (G20)؟",
+      "url": "https://techvoicearabia.com/g20-miami-2026-ai-technology-trade-agreements/",
+      "source": "techvoice",
+      "source_name": "تيك فويس عربية",
+      "published_at": "2026-12-15T05:59:06Z",
+      "category": "أخبار التقنية",
+      "title_ar": "مليارات الدولارات وتحذيرات من كارثة.. ماذا يجري في قمة العشرين (G20)؟",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "الذهب يرتفع وسط ترقب بيانات التضخم الأمريكية",
+      "url": "https://www.aljazeera.net/ebusiness/2026/12/15/%d8%a7%d9%84%d8%b0%d9%87%d8%a8-%d9%8a%d8%b1%d8%aa%d9%81%d8%b9-%d9%88%d8%b3%d8%b7-%d8%aa%d8%b1%d9%82%d8%a8-%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d8%b6%d8%ae%d9%85-2?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-15T04:39:12Z",
+      "category": "أخبار التقنية",
+      "title_ar": "الذهب يرتفع وسط ترقب بيانات التضخم الأمريكية",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "بسبب هجمات الثلاجات.. عقوبات أوروبية على وحدة سيبرانية تابعة للحرس الثوري الإيراني",
+      "url": "https://www.aljazeera.net/news/2026/12/15/%d8%a8%d8%b3%d8%a8%d8%a8-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%a7%d9%84%d8%ab%d9%84%d8%a7%d8%ac%d8%a7%d8%aa-%d8%a7%d9%84%d8%a7%d8%aa%d8%ad%d8%a7%d8%af-%d8%a7%d9%84%d8%a3%d9%88%d8%b1%d9%88%d8%a8%d9%8a?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-15T04:17:22Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "بسبب هجمات الثلاجات.. عقوبات أوروبية على وحدة سيبرانية تابعة للحرس الثوري الإيراني",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "ساعات \"تنصت\" لهمسات المقاهي والغرف المغلقة.. آبل تُجبَر على تأجيل التحديثات",
+      "url": "https://www.aljazeera.net/tech/2026/12/15/%d8%b3%d8%a7%d8%b9%d8%a7%d8%aa-%d8%aa%d9%86%d8%b5%d8%aa-%d9%84%d9%87%d9%85%d8%b3%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d9%82%d8%a7%d9%87%d9%8a-%d9%88%d8%a7%d9%84%d8%ba%d8%b1%d9%81?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-15T04:07:36Z",
+      "category": "أخبار التقنية",
+      "title_ar": "ساعات \"تنصت\" لهمسات المقاهي والغرف المغلقة.. آبل تُجبَر على تأجيل التحديثات",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "قادة العالم وعمالقة التكنولوجيا على مائدة ترمب وزيلينسكي الغائب الأبرز",
+      "url": "https://www.aljazeera.net/news/2026/12/15/%d8%b9%d8%b4%d8%a7%d8%a1-%d9%85%d8%a7%d8%b1%d8%a7%d9%84%d8%a7%d8%ba%d9%88-%d9%82%d8%a7%d8%af%d8%a9-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%b3%d8%a9?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-15T04:03:17Z",
+      "category": "أخبار التقنية",
+      "title_ar": "قادة العالم وعمالقة التكنولوجيا على مائدة ترمب وزيلينسكي الغائب الأبرز",
+      "translation_status": "original_ar"
+    },
     {
       "title": "Apple's Siri AI is now on HomePod mini 2",
       "url": "https://www.engadget.com/2346197/apple-siri-ai-homepod-mini-2/",
@@ -9,8 +69,19 @@
       "source_name": "Engadget",
       "published_at": "2026-12-15T03:53:29Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "أصبح مساعد Siri الذكي من Apple الآن متاحًا على HomePod mini 2",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "مراجعة كيبورد Razer Huntsman V3 Pro Mini 8KHz",
+      "url": "https://arabhardware.net/reviews/mragaa-kybord-razer-huntsman-v3-pro-mini-8khz",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-15T03:37:20Z",
+      "category": "أخبار التقنية",
+      "title_ar": "مراجعة كيبورد Razer Huntsman V3 Pro Mini 8KHz",
+      "translation_status": "original_ar"
     },
     {
       "title": "UK orders Meta to open WhatsApp to third-party AI agents",
@@ -19,8 +90,9 @@
       "source_name": "Engadget",
       "published_at": "2026-12-15T02:44:35Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "المملكة المتحدة تأمر ميتا بفتح واتساب لوكلاء الذكاء الاصطناعي التابعين لأطراف ثالثة",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "Here's how you can adjust the intensity of your Apple Watch's vibrations",
@@ -29,8 +101,9 @@
       "source_name": "Engadget",
       "published_at": "2026-12-15T01:30:00Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "إليك كيفية ضبط شدة اهتزازات ساعة أبل",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
@@ -39,18 +112,20 @@
       "source_name": "TechCrunch",
       "published_at": "2026-12-15T01:06:42Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "قالت أوراكل إنها باعت على الفور وحدات معالجة الرسومات التي تخلت عنها مايكروسوفت",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
-      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
       "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
       "source": "techcrunch",
       "source_name": "TechCrunch",
       "published_at": "2026-12-15T00:46:47Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "أوراكل تتحدى المتشائمين بشأن الذكاء الاصطناعي، وتقول إنها \"ممولة بالكامل\" حتى عام 2030 لتطوير الذكاء الاصطناعي",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "5 of the most common issues with Starlink internet",
@@ -59,8 +134,9 @@
       "source_name": "Engadget",
       "published_at": "2026-12-15T00:30:00Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "5 من المشكلات الأكثر شيوعًا مع إنترنت Starlink",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
@@ -69,8 +145,9 @@
       "source_name": "The Verge",
       "published_at": "2026-12-14T23:29:12Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "يرفع المدعون العامون في الولايات دعوى قضائية لمنع القاعدة الفيدرالية التي تحكم الرهانات الرياضية في أسواق التنبؤات",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
@@ -79,8 +156,9 @@
       "source_name": "TechCrunch",
       "published_at": "2026-12-14T23:13:28Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "تقوم كودياك إيه آي بالقفزة إلى مجال الشاحنات التجارية ذاتية القيادة على الطرق السريعة العامة",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
@@ -209,16 +287,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "شاهد.. أول روبوت متحول مصمم لتوصيل الطعام",
-      "url": "https://www.aljazeera.net/tech/2026/12/15/%d8%b4%d8%a7%d9%87%d8%af-%d8%a3%d9%88%d9%84-%d8%b1%d9%88%d8%a8%d9%88%d8%aa-%d9%85%d8%aa%d8%ad%d9%88%d9%84-%d9%85%d8%b5%d9%85%d9%85-%d9%84%d8%aa%d9%88%d8%b5%d9%8a%d9%84?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-14T18:47:12Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "شاهد.. أول روبوت متحول مصمم لتوصيل الطعام",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "رئيس مايكروسوفت يحذر: وكلاء الذكاء الاصطناعي بدأوا يتواصلون بطرق لا يفهمها البشر",
       "url": "https://techvoicearabia.com/microsoft-brad-smith-ai-agents-neuralese-human-control/",
       "source": "techvoice",
@@ -260,37 +328,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "Huawei Watch Air: ساعة فائقة النحافة ببطارية تصل إلى 5 أيام",
-      "url": "https://3arrafni.com/tech-news/huawei-watch-air-price-specs-availability",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-14T18:27:42Z",
-      "category": "أخبار التقنية",
-      "title_ar": "Huawei Watch Air: ساعة فائقة النحافة ببطارية تصل إلى 5 أيام",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "عندما يزيد الذكاء الاصطناعي أعباء العمل.. دروس من تجربة Innovaccer",
-      "url": "https://techvoicearabia.com/ai-productivity-hidden-costs-innovaccer-small-language-models/",
-      "source": "techvoice",
-      "source_name": "تيك فويس عربية",
-      "published_at": "2026-12-14T18:21:24Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "عندما يزيد الذكاء الاصطناعي أعباء العمل.. دروس من تجربة Innovaccer",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Apple is delaying Siri Recap and Live Rewind",
-      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-14T18:16:12Z",
-      "category": "أخبار التقنية",
-      "title_ar": "تؤجل آبل ميزتي Siri Recap وLive Rewind",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
       "title": "Trolls exploit Xbox moderation to get players suspended over GTA VI achievement",
       "url": "https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement/",
       "source": "arstechnica",
@@ -300,36 +337,6 @@
       "title_ar": "يستغل المتصيدون عملية الإشراف على Xbox لحظر اللاعبين بسبب إنجاز GTA VI",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
-    },
-    {
-      "title": "حظر وكلاء الذكاء الاصطناعي في WhatsApp يتوسع اعتباراً من 14 ديسمبر",
-      "url": "https://3arrafni.com/tech-news/whatsapp-ai-agents-ban-december-14",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-14T17:32:42Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "حظر وكلاء الذكاء الاصطناعي في WhatsApp يتوسع اعتباراً من 14 ديسمبر",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "خبر سار لعشاق الألعاب: LineageOS ينضم رسمياً لأجهزة Odin3 Portal وRetroid Pocket Duo",
-      "url": "https://www.tech-wd.com/wd/2026/12/14/%d8%ae%d8%a8%d8%b1-%d8%b3%d8%a7%d8%b1-%d9%84%d8%b9%d8%b4%d8%a7%d9%82-%d8%a7%d9%84%d8%a3%d9%84%d8%b9%d8%a7%d8%a8-lineageos-%d9%8a%d9%86%d8%b6%d9%85-%d8%b1%d8%b3%d9%85%d9%8a%d8%a7%d9%8b-%d9%84%d8%a3/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-14T17:08:22Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "خبر سار لعشاق الألعاب: LineageOS ينضم رسمياً لأجهزة Odin3 Portal وRetroid Pocket Duo",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "أستراليا تبحث توظيف أحدث نماذج الذكاء الاصطناعي لتعزيز دفاعاتها السيبرانية",
-      "url": "https://techvoicearabia.com/australia-frontier-ai-models-cyber-defense/",
-      "source": "techvoice",
-      "source_name": "تيك فويس عربية",
-      "published_at": "2026-12-14T17:03:00Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "أستراليا تبحث توظيف أحدث نماذج الذكاء الاصطناعي لتعزيز دفاعاتها السيبرانية",
-      "translation_status": "original_ar"
     },
     {
       "title": "Google Takes on Meta’s Muse With Gemini Agent",
@@ -405,7 +412,7 @@
       "id": "technologyarabia",
       "name": "مجلة التقنية العربية",
       "url": "https://technologyarabia.com/",
-      "active": false
+      "active": true
     },
     {
       "id": "arrafni",

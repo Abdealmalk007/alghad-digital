@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-15T04:06:24Z",
+  "generated_at": "2026-12-15T08:33:19Z",
   "topics": {
     "ai": {
       "title": "الذكاء الاصطناعي",
@@ -92,8 +92,9 @@
           "language": "en",
           "official": true,
           "topic": "ai",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "الحفاظ على الفهم البشري في عصر الذكاء الفائق",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         },
         {
           "title": "How teams across MIXI build software with Codex",
@@ -104,8 +105,9 @@
           "language": "en",
           "official": true,
           "topic": "ai",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "كيف تبني الفرق في جميع أنحاء MIXI البرامج باستخدام Codex",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         },
         {
           "title": "10 years of showing our work in health and AI",
@@ -251,8 +253,9 @@
           "language": "en",
           "official": true,
           "topic": "companies",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "نهج سامسونج في إمكانية الوصول إلى التلفزيون الذكي يحظى بتقدير مؤسسة GAAD",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         },
         {
           "title": "Apple expands Siri AI to be even more helpful with 27.3 software updates",
@@ -657,8 +660,9 @@
           "language": "en",
           "official": true,
           "topic": "cars",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "إشعار بشأن التصرف في أسهم الخزينة فيما يتعلق بإدخال صندوق استثمار مزايا الأسهم (J-ESOP-RS)",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         },
         {
           "title": "Live Now: TMC's FY2027 2Q Financial Results Press Briefing",
@@ -693,8 +697,9 @@
           "language": "en",
           "official": true,
           "topic": "cars",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "هوندا تعرض قوتها في مجال التنقل والتكنولوجيا في معرض إيكما 2026",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         }
       ]
     }
