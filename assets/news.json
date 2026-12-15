@@ -1,7 +1,87 @@
 {
   "version": 1,
-  "generated_at": "2026-12-14T22:29:24Z",
+  "generated_at": "2026-12-15T04:06:19Z",
   "articles": [
+    {
+      "title": "Apple's Siri AI is now on HomePod mini 2",
+      "url": "https://www.engadget.com/2346197/apple-siri-ai-homepod-mini-2/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-15T03:53:29Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "UK orders Meta to open WhatsApp to third-party AI agents",
+      "url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-15T02:44:35Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "Here's how you can adjust the intensity of your Apple Watch's vibrations",
+      "url": "https://www.engadget.com/2339671/how-to-adjust-vibration-intensity-on-apple-watch/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-15T01:30:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+      "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-15T01:06:42Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-15T00:46:47Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "5 of the most common issues with Starlink internet",
+      "url": "https://www.engadget.com/2340121/starlink-internet-common-issues/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-15T00:30:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
+      "url": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-14T23:29:12Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+      "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-14T23:13:28Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
     {
       "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
       "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
@@ -22,17 +102,6 @@
       "category": "أخبار التقنية",
       "title_ar": null,
       "translation_status": "unavailable"
-    },
-    {
-      "title": "Claude can build widgets for iOS and Android devices",
-      "url": "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-14T21:21:53Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "يمكن لكلود إنشاء أدوات مصغرة لأجهزة iOS وAndroid",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
     },
     {
       "title": "Apple’s messy compliance with Russia sanctions hits developers who left country",
@@ -67,28 +136,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "Where did the Roku Channel go? Here's what you need to know",
-      "url": "https://www.engadget.com/2343082/where-did-the-roku-channel-go/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-14T21:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "أين ذهبت قناة Roku؟ إليك ما تحتاج إلى معرفته",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Court docs detail Meta's plans to buy millions of dollars worth of books for AI training",
-      "url": "https://www.engadget.com/2345900/court-docs-detail-meta-plan-to-buy-millions-of-dollars-worth-of-books-for-ai-training/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-14T20:55:53Z",
-      "category": "أخبار التقنية",
-      "title_ar": "تُفصّل وثائق المحكمة خطط ميتا لشراء كتب بقيمة ملايين الدولارات لتدريب الذكاء الاصطناعي",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
       "title": "بريطانيا تلزم ميتا بفتح واتساب أمام وكلاء الذكاء الاصطناعي المنافسين",
       "url": "https://techvoicearabia.com/uk-cma-meta-whatsapp-rival-ai-agents/",
       "source": "techvoice",
@@ -97,17 +144,6 @@
       "category": "الذكاء الاصطناعي",
       "title_ar": "بريطانيا تلزم ميتا بفتح واتساب أمام وكلاء الذكاء الاصطناعي المنافسين",
       "translation_status": "original_ar"
-    },
-    {
-      "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
-      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-14T20:41:52Z",
-      "category": "أخبار التقنية",
-      "title_ar": "ترتفع قيمة Perplexity إلى 35 مليار دولار بمشاركة من Nvidia",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
     },
     {
       "title": "Tesla تطرح رحلات Cybercab ذاتية القيادة في ميامي مقابل 5 دولارات",
@@ -120,17 +156,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "Apple is delaying the Siri Recap and Live Rewind features for newer Apple Watch models",
-      "url": "https://www.engadget.com/2345768/apple-is-delaing-siri-recap-and-live-rewind-audio-intelligence-apple-watch-features/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-14T19:51:45Z",
-      "category": "أخبار التقنية",
-      "title_ar": "تؤجل شركة آبل ميزتي \"ملخص سيري\" (Siri Recap) و\"الإرجاع الفوري\" (Live Rewind) لطرازات ساعة آبل الأحدث",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
       "title": "One label is about to change how you shop online",
       "url": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
       "source": "theverge",
@@ -138,17 +163,6 @@
       "published_at": "2026-12-14T19:41:50Z",
       "category": "أخبار التقنية",
       "title_ar": "علامة واحدة على وشك تغيير طريقة تسوقك عبر الإنترنت",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-14T19:38:11Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "توفر Skydive من OpenAI استخدامًا للكمبيوتر يتم التحكم فيه صوتيًا وعالي السرعة",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
@@ -182,17 +196,6 @@
       "category": "الذكاء الاصطناعي",
       "title_ar": "استهلاك ChatGPT للمياه والكهرباء: كم تكلّف الرسالة الواحدة؟",
       "translation_status": "original_ar"
-    },
-    {
-      "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
-      "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-14T19:20:57Z",
-      "category": "أخبار التقنية",
-      "title_ar": "جمعت ClickHouse مبلغ 500 مليون دولار بتقييم 25 مليار دولار من جولدمان ساكس",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
     },
     {
       "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
@@ -295,17 +298,6 @@
       "published_at": "2026-12-14T17:55:56Z",
       "category": "أخبار التقنية",
       "title_ar": "يستغل المتصيدون عملية الإشراف على Xbox لحظر اللاعبين بسبب إنجاز GTA VI",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
-      "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-14T17:37:01Z",
-      "category": "أخبار التقنية",
-      "title_ar": "يقول الرئيس التنفيذي لشركة آبل، جون تيرنوس، إنه يستخدم الذكاء الاصطناعي \"عدة مرات في اليوم\"، وليس فقط سيري",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
@@ -413,7 +405,7 @@
       "id": "technologyarabia",
       "name": "مجلة التقنية العربية",
       "url": "https://technologyarabia.com/",
-      "active": true
+      "active": false
     },
     {
       "id": "arrafni",
