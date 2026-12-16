@@ -1,17 +1,194 @@
 {
   "version": 1,
-  "generated_at": "2026-12-16T15:56:53Z",
+  "generated_at": "2026-12-16T18:26:01Z",
   "articles": [
     {
-      "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-16T18:20:59Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تلغي غوغل خطتها لإجبار المدارس على السماح باستخدام ملخصات الذكاء الاصطناعي في البحث",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "33 مليون دولار لكل قمر صناعي.. كم ستكلف أميركا حماية أراضيها بالقبة الذهبية؟",
+      "url": "https://techvoicearabia.com/golden-dome-space-interceptor-cost-us-missile/",
+      "source": "techvoice",
+      "source_name": "تيك فويس عربية",
+      "published_at": "2026-12-16T18:09:58Z",
+      "category": "أخبار التقنية",
+      "title_ar": "33 مليون دولار لكل قمر صناعي.. كم ستكلف أميركا حماية أراضيها بالقبة الذهبية؟",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Google has agreed to pay $1 billion to settle FTC case involving AI and child privacy",
+      "url": "https://www.engadget.com/2348265/google-has-agreed-to-play-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-16T18:06:54Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "NVIDIA CEO Jensen Huang reportedly admitted to more affairs involving foreign women",
+      "url": "https://www.engadget.com/2348257/nvidia-ceo-jensen-huang-reportedly-admitted-to-more-affairs-involving-foreign-women/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-16T18:02:12Z",
+      "category": "أخبار التقنية",
+      "title_ar": "ذكرت التقارير أن الرئيس التنفيذي لشركة إنفيديا، جنسن هوانغ، اعترف بعلاقات أخرى مع نساء أجنبيات",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-16T18:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تستحوذ Cognition على Zellic، وهي ثاني عملية استحواذ لها في مجال الأمن السيبراني خلال عدة أشهر",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+      "source": "arstechnica",
+      "source_name": "Ars Technica",
+      "published_at": "2026-12-16T17:49:10Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "5 Costco electronics with deep discounts for December 2026",
+      "url": "https://www.engadget.com/2347523/costco-electronics-deep-discounts-december-2026/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-16T17:45:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "5 أجهزة إلكترونية من كوستكو بخصومات كبيرة لشهر ديسمبر 2026",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "هل يجعلنا الذكاء الاصطناعي أقل ذكاءً؟ ما تكشفه الدراسات عن أدمغتنا ومستقبل التعلم",
+      "url": "https://techvoicearabia.com/ai-chatgpt-brain-cognitive-debt-memory/",
+      "source": "techvoice",
+      "source_name": "تيك فويس عربية",
+      "published_at": "2026-12-16T17:44:36Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "هل يجعلنا الذكاء الاصطناعي أقل ذكاءً؟ ما تكشفه الدراسات عن أدمغتنا ومستقبل التعلم",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-16T17:39:53Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "Google Lyria 4 ينشئ أغاني حتى 5 دقائق مع أدوات تحرير بالذكاء الاصطناعي",
+      "url": "https://3arrafni.com/tech-news/google-lyria-4-ai-music-generation",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-16T17:39:51Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "Google Lyria 4 ينشئ أغاني حتى 5 دقائق مع أدوات تحرير بالذكاء الاصطناعي",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google",
+      "url": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-16T17:17:57Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تحصل Fervo Energy على قرض بقيمة 4.8 مليار دولار من وزارة الطاقة الأمريكية لتوسيع محطتها للطاقة الحرارية الأرضية لصالح Google",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "أفضل مستشفيات أبوظبي: التخصصات والخدمات الطبية",
+      "url": "https://3arrafni.com/abu-dhabi-hospitals",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-16T17:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "أفضل مستشفيات أبوظبي: التخصصات والخدمات الطبية",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "دول الاتحاد الأوروبي توافق على Tesla Assisted Driving تمهيداً لإطلاقه يناير",
+      "url": "https://3arrafni.com/tech-news/tesla-assisted-driving-eu-approval-january-2027",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-16T16:44:51Z",
+      "category": "أخبار التقنية",
+      "title_ar": "دول الاتحاد الأوروبي توافق على Tesla Assisted Driving تمهيداً لإطلاقه يناير",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "موعد تخفيضات الشتاء 2026 على Steam بتوقيت مصر والخليج",
+      "url": "https://arabhardware.net/news/steam-winter-sale-2026",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-16T16:26:08Z",
+      "category": "أخبار التقنية",
+      "title_ar": "موعد تخفيضات الشتاء 2026 على Steam بتوقيت مصر والخليج",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
+      "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-16T16:03:47Z",
+      "category": "أخبار التقنية",
+      "title_ar": "سرق قراصنة كوريا الشمالية مبلغًا قياسيًا قدره 7.4 مليار دولار من العملات المشفرة في عام 2026",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "8BitDo’s new aluminum keyboard is a shiny tribute to the Nintendo GameCube",
+      "url": "https://www.theverge.com/tech/1056978/8bitdo-retro-68he-gaming-keyboard-magnetic-switch-machined-aluminum",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-16T16:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "لوحة المفاتيح الجديدة المصنوعة من الألومنيوم من 8BitDo هي تكريم لامع لجهاز نينتندو جيم كيوب",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
       "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
       "source": "techcrunch",
       "source_name": "TechCrunch",
       "published_at": "2026-12-16T15:54:58Z",
       "category": "أخبار التقنية",
-      "title_ar": "تضاعفت قيمة شركة Ramp تقريبًا في ستة أشهر مع زيادة قدرها 3 مليارات دولار",
+      "title_ar": "قيمة Ramp السوقية تضاعفت تقريبًا في 6 أشهر مع جمع تمويل بقيمة 3 مليارات دولار",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
+    },
+    {
+      "title": "تحديث watchOS 27.3 يضيف مزايا Siri AI ويعالج 61 ثغرة أمنية",
+      "url": "https://3arrafni.com/tech-news/watchos-27-3-siri-ai-security-update",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-16T15:49:51Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "تحديث watchOS 27.3 يضيف مزايا Siri AI ويعالج 61 ثغرة أمنية",
+      "translation_status": "original_ar"
     },
     {
       "title": "Photoshop and Lightroom will let you disable generative AI",
@@ -25,37 +202,34 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family organizer",
-      "url": "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-16T15:43:42Z",
-      "category": "أخبار التقنية",
-      "title_ar": "جهاز Echo Show 16 من أمازون، الذي يتم شحنه الآن، يعمل أيضًا كمنظم عائلي مدعوم بالذكاء الاصطناعي",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
+      "title": "OpenAI تزعم إثبات تخمين بيل الرياضي | والتحقق الكامل لم يكتمل بعد",
+      "url": "https://arabhardware.net/news/openai-beal-conjecture-proof-claim",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-16T15:27:29Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "OpenAI تزعم إثبات تخمين بيل الرياضي | والتحقق الكامل لم يكتمل بعد",
+      "translation_status": "original_ar"
     },
     {
-      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-      "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-16T15:34:04Z",
+      "title": "دليل إنشاء مخطط انحداري واضح في Excel خطوة بخطوة",
+      "url": "https://arabhardware.net/how/create-customize-excel-waterfall-chart",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-16T15:25:05Z",
       "category": "أخبار التقنية",
-      "title_ar": "تضيف ميتا ميزات سلامة للمراهقين، بما في ذلك تذكيرات الاستراحة لمدة 15 دقيقة، بعد تسوية بقيمة 18 مليار دولار",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
+      "title_ar": "دليل إنشاء مخطط انحداري واضح في Excel خطوة بخطوة",
+      "translation_status": "original_ar"
     },
     {
-      "title": "Orange Collective has a new playbook for AI-native venture capital",
-      "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-16T15:15:05Z",
-      "category": "أخبار التقنية",
-      "title_ar": "لدى Orange Collective دليلًا جديدًا لرأس المال الاستثماري الأصلي للذكاء الاصطناعي",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
+      "title": "AMD توسّع Hyperloom ليشمل كروت Radeon الاحترافية ومعالج Ryzen AI Max+ 395",
+      "url": "https://arabhardware.net/news/amd-hyperloom-radeon-ryzen-ai-max",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-16T15:16:51Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "AMD توسّع Hyperloom ليشمل كروت Radeon الاحترافية ومعالج Ryzen AI Max+ 395",
+      "translation_status": "original_ar"
     },
     {
       "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
@@ -76,6 +250,16 @@
       "published_at": "2026-12-16T15:08:01Z",
       "category": "أخبار التقنية",
       "title_ar": "شاومي تكشف تفاصيل REDMI Pad 3: شاشة 11 بوصة 2.5K وبطارية تدوم حتى 13 ساعة للفيديو",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "TSMC تختار تكساس لبناء مجمع رقائق جديد بـ 22.6 مليار دولار",
+      "url": "https://arabhardware.net/news/tsmc-brazos-county-texas",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-16T15:06:14Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "TSMC تختار تكساس لبناء مجمع رقائق جديد بـ 22.6 مليار دولار",
       "translation_status": "original_ar"
     },
     {
@@ -132,78 +316,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "سلسلة REDMI Note 18 تصل الصين قريباً مع بطارية ضخمة وكاميرا 50MP",
-      "url": "https://www.tech-wd.com/wd/2026/12/16/%d8%b3%d9%84%d8%b3%d9%84%d8%a9-redmi-note-18-%d8%aa%d8%b5%d9%84-%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d9%82%d8%b1%d9%8a%d8%a8%d8%a7%d9%8b-%d9%85%d8%b9-%d8%a8%d8%b7%d8%a7%d8%b1%d9%8a%d8%a9-%d8%b6%d8%ae%d9%85/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-16T14:16:12Z",
-      "category": "أخبار التقنية",
-      "title_ar": "سلسلة REDMI Note 18 تصل الصين قريباً مع بطارية ضخمة وكاميرا 50MP",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "تحديث iOS 27.3 يعيد ثغرة تسريب عنوان IP رغم تفعيل Private Relay",
-      "url": "https://arabhardware.net/news/icloud-private-relay-ip-leak",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-16T14:06:27Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "تحديث iOS 27.3 يعيد ثغرة تسريب عنوان IP رغم تفعيل Private Relay",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "لعبة Path of Exile 2 تقترب من مليون لاعب متزامن مع إصدار 1.0",
-      "url": "https://arabhardware.net/news/path-of-exile-2-nearly-1-million-concurrent-players",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-16T14:04:20Z",
-      "category": "أخبار التقنية",
-      "title_ar": "لعبة Path of Exile 2 تقترب من مليون لاعب متزامن مع إصدار 1.0",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Avride’s delivery robots are taking over Jersey City — your town could be next",
-      "url": "https://www.theverge.com/transportation/1056424/avride-jersey-city-delivery-robots-citywide-expansion",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-16T14:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "روبوتات التوصيل من Avride تستحوذ على مدينة جيرسي — وقد تكون مدينتك هي التالية",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-16T14:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "ستسمح أدوبي لمستخدمي فوتوشوب ولايت روم بإيقاف تشغيل الذكاء الاصطناعي التوليدي",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "CaoCao تبدأ اختبار سيارات الأجرة ذاتية القيادة في أبوظبي مع لومو",
-      "url": "https://3arrafni.com/tech-news/caocao-robotaxi-tests-abu-dhabi-lumo",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-16T13:59:51Z",
-      "category": "أخبار التقنية",
-      "title_ar": "CaoCao تبدأ اختبار سيارات الأجرة ذاتية القيادة في أبوظبي مع لومو",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "تفاصيل جديدة عن شريرة The Witcher 4 | بطولة ليدي غاغا",
-      "url": "https://arabhardware.net/news/aurelia-vanderhoff-the-witcher-4-details",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-16T13:45:05Z",
-      "category": "أخبار التقنية",
-      "title_ar": "تفاصيل جديدة عن شريرة The Witcher 4 | بطولة ليدي غاغا",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "Meta rolls out 'first phase' of new safety features following its multibillion-dollar legal settlement",
       "url": "https://www.engadget.com/2347433/meta-rolls-out-first-phase-of-new-safety-features-following-its-multibillion-dollar-legal-settlement/",
       "source": "engadget",
@@ -213,90 +325,6 @@
       "title_ar": "ميتا تطرح \"المرحلة الأولى\" من ميزات السلامة الجديدة بعد تسويتها القانونية التي بلغت قيمتها عدة مليارات من الدولارات",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Meta will soon limit teens to two hours of scrolling a day and restrict use at night and during school",
-      "url": "https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-16T13:30:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "ستقوم ميتا قريبًا بتقييد الشباب الصغار بساعتين من التصفح يوميًا وستقيد الاستخدام ليلاً وأثناء المدرسة",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Samsung Galaxy phones can transcribe your calls, but where does that data go?",
-      "url": "https://www.engadget.com/2342169/samsung-galaxy-transcribe-phone-calls-where-data-goes/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-16T13:15:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "يمكن لهواتف سامسونج جالكسي نسخ مكالماتك، ولكن إلى أين تذهب هذه البيانات؟",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "ثغرة SoftSeal في Microsoft 365 سمحت برسائل مزيفة من 101 علامة تجارية",
-      "url": "https://3arrafni.com/tech-news/microsoft-365-softseal-email-flaw-fixed",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-16T13:04:51Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "ثغرة SoftSeal في Microsoft 365 سمحت برسائل مزيفة من 101 علامة تجارية",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "كيف انتعشت السياحة في أبوظبي؟",
-      "url": "https://3arrafni.com/abu-dhabi-tourism",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-16T13:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "كيف انتعشت السياحة في أبوظبي؟",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Trettitre Retro Ambient Audio System review: A compact, stylish hub for all your physical music",
-      "url": "https://www.engadget.com/2347503/trettitre-retro-ambient-audio-system-review/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-16T12:30:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "مراجعة نظام الصوت المحيطي ريترو من تريتيتري: محور مدمج وأنيق لجميع موسيقاك المادية",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "الذكاء الاصطناعي يعيد كتابة قائمة أغنياء العالم في عام 2026",
-      "url": "https://www.aljazeera.net/tech/2026/12/16/%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%8a%d8%b9%d9%8a%d8%af-%d9%83%d8%aa%d8%a7%d8%a8%d8%a9-%d9%82%d8%a7%d8%a6%d9%85%d8%a9?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-16T12:20:31Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "الذكاء الاصطناعي يعيد كتابة قائمة أغنياء العالم في عام 2026",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
-      "source": "arstechnica",
-      "source_name": "Ars Technica",
-      "published_at": "2026-12-16T12:15:53Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "ساعد ChatGPT رجلًا في مواجهة Airbnb. لكن استخدامه للذكاء الاصطناعي قد يكلفه كثيرًا.",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "وكيل Gemini الجديد من Google: مساعد مجاني يتصل ويتسوق وينظم يومك",
-      "url": "https://3arrafni.com/tech-news/google-gemini-agent-free-ai-assistant",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-16T12:09:51Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "وكيل Gemini الجديد من Google: مساعد مجاني يتصل ويتسوق وينظم يومك",
-      "translation_status": "original_ar"
     },
     {
       "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
@@ -319,36 +347,6 @@
       "title_ar": "\"لم أخنِ أحدًا\": ميرا مراتي عن بناء منافس لشركة OpenAI وصورتها في هوليوود",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
-    },
-    {
-      "title": "الموافقة على استخدام نظام تسلا للقيادة الذاتية في جميع أنحاء الاتحاد الأوروبي",
-      "url": "https://www.bbc.com/arabic/articles/cm205revn742o?at_medium=RSS&at_campaign=rss",
-      "source": "bbc",
-      "source_name": "BBC عربي",
-      "published_at": "2026-12-16T10:26:44Z",
-      "category": "أخبار التقنية",
-      "title_ar": "الموافقة على استخدام نظام تسلا للقيادة الذاتية في جميع أنحاء الاتحاد الأوروبي",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Anker تحتفي بالابتكار والثقافة من خلال تجارب حية استثنائية",
-      "url": "https://arabhardware.net/news/anker-tomorrowland-sole-dxb-partnerships",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-16T09:51:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "Anker تحتفي بالابتكار والثقافة من خلال تجارب حية استثنائية",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "هاتف iPhone Duo يتاح للاستلام الفوري في مدن عدة",
-      "url": "https://arabhardware.net/news/iphone-duo-immediate-store-pickup",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-16T09:31:32Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "هاتف iPhone Duo يتاح للاستلام الفوري في مدن عدة",
-      "translation_status": "original_ar"
     },
     {
       "title": "New York Times enters AI content partnership with Google",
@@ -431,7 +429,7 @@
       "id": "aljazeera",
       "name": "الجزيرة نت",
       "url": "https://www.aljazeera.net/",
-      "active": true
+      "active": false
     },
     {
       "id": "bbc",
