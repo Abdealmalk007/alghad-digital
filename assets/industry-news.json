@@ -1,10 +1,36 @@
 {
   "version": 1,
-  "generated_at": "2026-12-16T05:00:04Z",
+  "generated_at": "2026-12-16T15:31:33Z",
   "topics": {
     "ai": {
       "title": "الذكاء الاصطناعي",
       "articles": [
+        {
+          "title": "Samsung and KDDI Deepen Strategic Partnership To Advance AI-Driven Network Evolution",
+          "url": "https://news.samsung.com/global/samsung-and-kddi-deepen-strategic-partnership-to-advance-ai-driven-network-evolution",
+          "source": "samsung",
+          "source_name": "Samsung",
+          "published_at": "2026-12-16T14:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": "تعمل سامسونج وKDDI على تعميق الشراكة الاستراتيجية للنهوض بتطور الشبكات المدفوع بالذكاء الاصطناعي",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "How Deutsche Telekom turns conversation into connection",
+          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+          "source": "openai",
+          "source_name": "OpenAI · ChatGPT",
+          "published_at": "2026-12-16T00:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": "كيف تحول Deutsche Telekom المحادثة إلى تواصل",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
         {
           "title": "Gemini Decision 2: A frontier decision model",
           "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
@@ -19,19 +45,6 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "The judgement bubble",
-          "url": "https://openai.com/index/the-judgement-bubble",
-          "source": "openai",
-          "source_name": "OpenAI · ChatGPT",
-          "published_at": "2026-12-15T18:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "فقاعة الحكم",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
           "title": "Dynamic Weird Machine Programming",
           "url": "https://openai.com/index/dynamic-weird-machine-programming",
           "source": "openai",
@@ -41,6 +54,19 @@
           "official": true,
           "topic": "ai",
           "title_ar": "البرمجة الديناميكية للآلة الغريبة",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "The judgement bubble",
+          "url": "https://openai.com/index/the-judgement-bubble",
+          "source": "openai",
+          "source_name": "OpenAI · ChatGPT",
+          "published_at": "2026-12-15T18:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": "فقاعة الحكم",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
@@ -149,19 +175,6 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-          "url": "https://openai.com/index/norad-tracks-santa-2026",
-          "source": "openai",
-          "source_name": "OpenAI · ChatGPT",
-          "published_at": "2026-12-14T20:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "توفر OpenAI وNORAD المزيد من سحر الأعياد إلى \"NORAD Tracks Santa\"",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
           "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
           "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
           "source": "nvidia",
@@ -225,25 +238,51 @@
           "title_ar": "تحديثات جديدة لأداة SynthID Detector",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Samsung Advances AI RAN in Korea on the Road to 6G",
-          "url": "https://news.samsung.com/global/samsung-advances-ai-ran-in-korea-on-the-road-to-6g",
-          "source": "samsung",
-          "source_name": "Samsung",
-          "published_at": "2026-12-09T10:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "سامسونج تتقدم في شبكة الوصول اللاسلكي (RAN) المدعومة بالذكاء الاصطناعي في كوريا على طريقها نحو الجيل السادس (6G)",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
         }
       ]
     },
     "companies": {
       "title": "الشركات التقنية الكبرى",
       "articles": [
+        {
+          "title": "Micron and Apple expand partnership with American-made memory",
+          "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+          "source": "apple",
+          "source_name": "Apple",
+          "published_at": "2026-12-16T14:15:02.969000Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": "مايكرون وآبل توسعان شراكتهما مع ذاكرة مصنوعة في أمريكا",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Samsung and KDDI Deepen Strategic Partnership To Advance AI-Driven Network Evolution",
+          "url": "https://news.samsung.com/global/samsung-and-kddi-deepen-strategic-partnership-to-advance-ai-driven-network-evolution",
+          "source": "samsung",
+          "source_name": "Samsung",
+          "published_at": "2026-12-16T14:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": "تعمل سامسونج وKDDI على تعميق الشراكة الاستراتيجية للنهوض بتطور الشبكات المدفوع بالذكاء الاصطناعي",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Apple Home Collection available starting today",
+          "url": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/",
+          "source": "apple",
+          "source_name": "Apple",
+          "published_at": "2026-12-16T13:59:05.309000Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": "مجموعة Apple Home متاحة اعتبارًا من اليوم",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
         {
           "title": "Samsung Researchers Named IEEE Fellows for Contributions to Multimedia and Imaging Technologies",
           "url": "https://news.samsung.com/global/samsung-researchers-named-ieee-fellows-for-contributions-to-multimedia-and-imaging-technologies",
@@ -388,19 +427,6 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "Samsung’s Approach to Smart TV Accessibility Earns GAAD Foundation Recognition",
-          "url": "https://news.samsung.com/global/samsungs-approach-to-smart-tv-accessibility-earns-gaad-foundation-recognition",
-          "source": "samsung",
-          "source_name": "Samsung",
-          "published_at": "2026-12-15T08:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "نهج سامسونج في إمكانية الوصول إلى التلفزيون الذكي يحظى بتقدير مؤسسة GAAD",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
           "title": "Apple expands Siri AI to be even more helpful with 27.3 software updates",
           "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
           "source": "apple",
@@ -410,32 +436,6 @@
           "official": true,
           "topic": "companies",
           "title_ar": "توسّع شركة آبل نطاق ذكاء سيري الاصطناعي ليكون أكثر فائدة مع تحديثات البرامج 27.3",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "10 things to try with Siri AI",
-          "url": "https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai/",
-          "source": "apple",
-          "source_name": "Apple",
-          "published_at": "2026-12-14T18:16:52.273000Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "10 أشياء يجب تجربتها مع الذكاء الاصطناعي لسيري",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "The redesigned Apple Health app is now available",
-          "url": "https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/",
-          "source": "apple",
-          "source_name": "Apple",
-          "published_at": "2026-12-14T18:16:05.552000Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "تطبيق Apple Health المعاد تصميمه متاح الآن",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
@@ -484,6 +484,32 @@
       "title": "السيارات والتقنيات الحديثة",
       "articles": [
         {
+          "title": "2026 Toyota Year in Review: Celebrating Milestones and Team Members that Continue to Drive Legacy Forward and Help Shape the Future of Mobility",
+          "url": "https://pressroom.toyota.com/2026-toyota-year-in-review-celebrating-milestones-and-team-members-that-continue-to-drive-legacy-forward-and-help-shape-the-future-of-mobility/",
+          "source": "toyota",
+          "source_name": "Toyota USA",
+          "published_at": "2026-12-16T14:58:43Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "استعراض عام 2026 لشركة تويوتا: الاحتفال بالإنجازات وأعضاء الفريق الذين يواصلون دفع الإرث إلى الأمام والمساعدة في تشكيل مستقبل التنقل",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Toyota West Virginia Powers Forward with Sixth-Generation Hybrid Transaxle",
+          "url": "https://pressroom.toyota.com/toyota-west-virginia-powers-forward-with-sixth-generation-hybrid-transaxle/",
+          "source": "toyota",
+          "source_name": "Toyota USA",
+          "published_at": "2026-12-16T14:28:56Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "تويوتا ويست فرجينيا تتقدم بقوة مع ناقل الحركة الهجين من الجيل السادس",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
           "title": "Toyota Recalls Certain Toyota Tundra Hybrid and Sequoia Vehicles",
           "url": "https://pressroom.toyota.com/toyota-recalls-certain-toyota-tundra-hybrid-and-sequoia-vehicles/",
           "source": "toyota",
@@ -519,32 +545,6 @@
           "official": true,
           "topic": "cars",
           "title_ar": "أسعار المجموعة الكاملة من تويوتا",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Toyota Motor North America (TMNA) Announces Executive Leadership Changes",
-          "url": "https://pressroom.toyota.com/toyota-motor-north-america-tmna-announces-executive-leadership-changes/",
-          "source": "toyota",
-          "source_name": "Toyota USA",
-          "published_at": "2026-12-14T15:28:05Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": "تعلن شركة تويوتا موتور أمريكا الشمالية (TMNA) عن تغييرات في القيادة التنفيذية",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Building for the Long Term: Production Engineering’s New Home in Indiana",
-          "url": "https://pressroom.toyota.com/building-for-the-long-term-production-engineerings-new-home-in-indiana/",
-          "source": "toyota",
-          "source_name": "Toyota USA",
-          "published_at": "2026-12-11T14:58:54Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": "البناء على المدى الطويل: المقر الجديد لهندسة الإنتاج في إنديانا",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
