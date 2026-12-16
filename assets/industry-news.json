@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-16T01:06:45Z",
+  "generated_at": "2026-12-16T03:14:46Z",
   "topics": {
     "ai": {
       "title": "الذكاء الاصطناعي",
@@ -245,6 +245,32 @@
       "title": "الشركات التقنية الكبرى",
       "articles": [
         {
+          "title": "Samsung Researchers Named IEEE Fellows for Contributions to Multimedia and Imaging Technologies",
+          "url": "https://news.samsung.com/global/samsung-researchers-named-ieee-fellows-for-contributions-to-multimedia-and-imaging-technologies",
+          "source": "samsung",
+          "source_name": "Samsung",
+          "published_at": "2026-12-16T08:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": "تم اختيار باحثين من سامسونج كزملاء في معهد مهندسي الكهرباء والإلكترونيات (IEEE) تقديرًا لمساهماتهما في تقنيات الوسائط المتعددة والتصوير",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Samsung and Meritage Homes Partner To Bring Samsung Appliances to New Homes in Select US Markets",
+          "url": "https://news.samsung.com/global/samsung-and-meritage-homes-partner-to-bring-samsung-appliances-to-new-homes-in-select-us-markets",
+          "source": "samsung",
+          "source_name": "Samsung",
+          "published_at": "2026-12-16T08:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": "سامسونج وMeritage Homes تتعاونان لتقديم أجهزة سامسونج إلى المنازل الجديدة في أسواق أمريكية مختارة",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
           "title": "Beyond the Global Goals App: Young Leaders Turn Galaxy Users’ Support Into Real-World Change",
           "url": "https://news.samsung.com/global/beyond-the-global-goals-app-young-leaders-turn-galaxy-users-support-into-real-world-change",
           "source": "samsung",
@@ -423,32 +449,6 @@
           "official": true,
           "topic": "companies",
           "title_ar": "في ماذا يجب أن تستثمر الشركات عندما تستمر نماذج الذكاء الاصطناعي في التحسن؟",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "[Interview] Making TV Viewing More Inclusive for Everyone: How Sensory-Friendly Mode Is Transforming the Viewing Experience",
-          "url": "https://news.samsung.com/global/interview-making-tv-viewing-more-inclusive-for-everyone-how-sensory-friendly-mode-is-transforming-the-viewing-experience",
-          "source": "samsung",
-          "source_name": "Samsung",
-          "published_at": "2026-12-14T08:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "[مقابلة] جعل مشاهدة التلفزيون أكثر شمولاً للجميع: كيف يحول الوضع الملائم للحواس تجربة المشاهدة",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Samsung Expands Smart Home Savings to 42 US States",
-          "url": "https://news.samsung.com/global/samsung-expands-smart-home-savings-to-42-us-states",
-          "source": "samsung",
-          "source_name": "Samsung",
-          "published_at": "2026-12-11T08:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "سامسونج توسع نطاق عروض التوفير على المنازل الذكية لتشمل 42 ولاية أمريكية",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },

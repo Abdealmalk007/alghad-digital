@@ -1,7 +1,27 @@
 {
   "version": 1,
-  "generated_at": "2026-12-16T01:06:43Z",
+  "generated_at": "2026-12-16T03:14:43Z",
   "articles": [
+    {
+      "title": "اختراق Trezor يكشف بيانات 114,133 عميلاً عبر شريك الشحن Skladon",
+      "url": "https://3arrafni.com/tech-news/trezor-skladon-data-breach-114133-customers",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-16T02:04:51Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "اختراق Trezor يكشف بيانات 114,133 عميلاً عبر شريك الشحن Skladon",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "عطل في Meta يعطّل WhatsApp وInstagram وFacebook لساعات",
+      "url": "https://3arrafni.com/tech-news/meta-outage-whatsapp-instagram-facebook-2026",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-16T01:09:51Z",
+      "category": "أخبار التقنية",
+      "title_ar": "عطل في Meta يعطّل WhatsApp وInstagram وFacebook لساعات",
+      "translation_status": "original_ar"
+    },
     {
       "title": "Sky blue is the future of LG’s RGB LED TVs",
       "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
@@ -10,6 +30,28 @@
       "published_at": "2026-12-16T01:00:00Z",
       "category": "أخبار التقنية",
       "title_ar": "الأزرق السماوي هو مستقبل أجهزة تلفزيون LG المزودة بمصابيح LED بتقنية RGB",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Why your SSD speeds may drop during big file transfers (and how to improve it)",
+      "url": "https://www.engadget.com/2340436/ssd-speeds-drop-big-transfers-how-to-fix/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-16T01:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "لماذا قد تنخفض سرعات محرك الأقراص ذي الحالة الصلبة (SSD) أثناء نقل الملفات الكبيرة (وكيفية تحسينها)",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "LG debuts its next Micro RGB TV tech coming to CES 2027",
+      "url": "https://www.engadget.com/2347440/lg-debuts-its-next-micro-rgb-tv-tech-coming-to-ces-2027/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-16T01:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "إل جي تُطلق لأول مرة تقنية تلفزيون مايكرو آر جي بي التالية التي ستُعرض في معرض الإلكترونيات الاستهلاكية 2027",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
@@ -212,16 +254,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "اختبار متانة iPhone Duo: الهاتف القابل للطي يصمد أمام مليون طية",
-      "url": "https://3arrafni.com/tech-news/iphone-duo-million-folds-durability-test",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-15T21:29:51Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "اختبار متانة iPhone Duo: الهاتف القابل للطي يصمد أمام مليون طية",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "هل تستطيع شركات التأمين تسعير مخاطر الذكاء الاصطناعي قبل وقوع الكارثة؟",
       "url": "https://techvoicearabia.com/frontier-ai-insurance-risk-liability-assessment/",
       "source": "techvoice",
@@ -230,17 +262,6 @@
       "category": "الذكاء الاصطناعي",
       "title_ar": "هل تستطيع شركات التأمين تسعير مخاطر الذكاء الاصطناعي قبل وقوع الكارثة؟",
       "translation_status": "original_ar"
-    },
-    {
-      "title": "You can now edit your Bluesky posts",
-      "url": "https://www.engadget.com/2347301/you-can-now-edit-your-bluesky-posts/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-15T21:26:22Z",
-      "category": "أخبار التقنية",
-      "title_ar": "يمكنك الآن تعديل منشوراتك على Bluesky",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
     },
     {
       "title": "The New York Times reaches AI licensing deal with Google",
@@ -261,27 +282,6 @@
       "published_at": "2026-12-15T21:03:34Z",
       "category": "الأمن السيبراني",
       "title_ar": "بريطانيا تفرض عقوبات على وحدة استخبارات روسية على خلفية هجوم سيبراني استهدف قطاع الطاقة",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Why you should never throw your old power banks in the trash",
-      "url": "https://www.engadget.com/2340487/why-you-should-never-throw-old-power-banks-in-trash/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-15T21:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "لماذا يجب عليك ألا ترمي أبدًا بطاريات الشحن المحمولة القديمة في سلة المهملات",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "شواحن BYD Flash Charging بقدرة 1,500 كيلوواط تصل إلى بريطانيا",
-      "url": "https://3arrafni.com/tech-news/byd-flash-charging-1500kw-uk-uae",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-15T20:34:51Z",
-      "category": "أخبار التقنية",
-      "title_ar": "شواحن BYD Flash Charging بقدرة 1,500 كيلوواط تصل إلى بريطانيا",
       "translation_status": "original_ar"
     },
     {
@@ -413,7 +413,7 @@
       "id": "technologyarabia",
       "name": "مجلة التقنية العربية",
       "url": "https://technologyarabia.com/",
-      "active": true
+      "active": false
     },
     {
       "id": "arrafni",
