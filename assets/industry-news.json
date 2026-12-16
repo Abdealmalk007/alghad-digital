@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-16T00:36:06Z",
+  "generated_at": "2026-12-16T01:06:45Z",
   "topics": {
     "ai": {
       "title": "الذكاء الاصطناعي",
@@ -14,8 +14,9 @@
           "language": "en",
           "official": true,
           "topic": "ai",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "نموذج جيميناي للقرارات 2: نموذج قرار حدودي",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         },
         {
           "title": "The judgement bubble",
@@ -26,8 +27,9 @@
           "language": "en",
           "official": true,
           "topic": "ai",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "فقاعة الحكم",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         },
         {
           "title": "Dynamic Weird Machine Programming",
@@ -38,8 +40,9 @@
           "language": "en",
           "official": true,
           "topic": "ai",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "البرمجة الديناميكية للآلة الغريبة",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         },
         {
           "title": "A more helpful creative agent in Google Flow",
@@ -50,8 +53,9 @@
           "language": "en",
           "official": true,
           "topic": "ai",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "وكيل إبداعي أكثر فائدة في Google Flow",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         },
         {
           "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -62,8 +66,9 @@
           "language": "en",
           "official": true,
           "topic": "ai",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "كيف يساعد Gemini 4 العلماء على تسريع أبحاثهم",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         },
         {
           "title": "Helping AI understand people in their own languages and cultures",
@@ -74,8 +79,9 @@
           "language": "en",
           "official": true,
           "topic": "ai",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "مساعدة الذكاء الاصطناعي على فهم الناس بلغاتهم وثقافاتهم",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         },
         {
           "title": "[CES Innovation Awards® 2027 Honoree] UFS 5.0: The Industry’s First Next-Generation Storage Solution Optimized for On-Device AI",
@@ -86,8 +92,9 @@
           "language": "en",
           "official": true,
           "topic": "ai",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "[CES Innovation Awards® 2027 Honoree] UFS 5.0: أول حل تخزين من الجيل التالي في الصناعة مُحسّن للذكاء الاصطناعي المدمج في الجهاز",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         },
         {
           "title": "How scientists really use AI, according to new data",
@@ -98,8 +105,9 @@
           "language": "en",
           "official": true,
           "topic": "ai",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "كيف يستخدم العلماء الذكاء الاصطناعي بالفعل، وفقًا لبيانات جديدة",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         },
         {
           "title": "3 things we learned from 60 million AI interactions",
@@ -110,8 +118,9 @@
           "language": "en",
           "official": true,
           "topic": "ai",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "3 أشياء تعلمناها من 60 مليون تفاعل مع الذكاء الاصطناعي",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         },
         {
           "title": "How Meesho lets AI clear low-risk pull requests",
@@ -122,8 +131,9 @@
           "language": "en",
           "official": true,
           "topic": "ai",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "كيف تسمح Meesho للذكاء الاصطناعي بتصفية طلبات السحب منخفضة المخاطر",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         },
         {
           "title": "AI use is accelerating. So is the gap between companies.",
@@ -134,8 +144,9 @@
           "language": "en",
           "official": true,
           "topic": "ai",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "يتزايد استخدام الذكاء الاصطناعي. وكذلك الفجوة بين الشركات.",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         },
         {
           "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
@@ -242,8 +253,9 @@
           "language": "en",
           "official": true,
           "topic": "companies",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "تطبيق Beyond the Global Goals: قادة شباب يحولون دعم مستخدمي Galaxy إلى تغيير في العالم الحقيقي",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         },
         {
           "title": "Gemini Decision 2: A frontier decision model",
@@ -254,8 +266,9 @@
           "language": "en",
           "official": true,
           "topic": "companies",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "نموذج جيميناي للقرارات 2: نموذج قرار حدودي",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         },
         {
           "title": "A more helpful creative agent in Google Flow",
@@ -266,8 +279,9 @@
           "language": "en",
           "official": true,
           "topic": "companies",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "وكيل إبداعي أكثر فائدة في Google Flow",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         },
         {
           "title": "Lyria 4: Evolving music generation into co-production",
@@ -278,8 +292,9 @@
           "language": "en",
           "official": true,
           "topic": "companies",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "Lyria 4: تطوير إنشاء الموسيقى إلى إنتاج مشترك",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         },
         {
           "title": "Introducing Lyria 4 in Google Flow Music",
@@ -290,8 +305,9 @@
           "language": "en",
           "official": true,
           "topic": "companies",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "نقدم لكم Lyria 4 في Google Flow Music",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         },
         {
           "title": "Announcing the first research projects selected for REPLIQA",
@@ -302,8 +318,9 @@
           "language": "en",
           "official": true,
           "topic": "companies",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "الإعلان عن مشاريع البحث الأولى المختارة لبرنامج REPLIQA",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         },
         {
           "title": "[CES Innovation Awards® 2027 Honoree] UFS 5.0: The Industry’s First Next-Generation Storage Solution Optimized for On-Device AI",
@@ -314,8 +331,9 @@
           "language": "en",
           "official": true,
           "topic": "companies",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "[CES Innovation Awards® 2027 Honoree] UFS 5.0: أول حل تخزين من الجيل التالي في الصناعة مُحسّن للذكاء الاصطناعي المدمج في الجهاز",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         },
         {
           "title": "Apple Music introduces Selfie Sing",
@@ -326,8 +344,9 @@
           "language": "en",
           "official": true,
           "topic": "companies",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "تُقدّم Apple Music خاصية Selfie Sing",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         },
         {
           "title": "Apple begins Mac mini final assembly in Houston",
@@ -338,8 +357,9 @@
           "language": "en",
           "official": true,
           "topic": "companies",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "تبدأ آبل التجميع النهائي لجهاز ماك ميني في هيوستن",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         },
         {
           "title": "Samsung’s Approach to Smart TV Accessibility Earns GAAD Foundation Recognition",
@@ -472,8 +492,9 @@
           "language": "en",
           "official": true,
           "topic": "cars",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "تويوتا تستدعي بعض سيارات تويوتا تندرا هايبرد وسيكويا",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         },
         {
           "title": "2027 GR Corolla Carries Proven Performance with Track-Tested AWD Lineup",
@@ -484,8 +505,9 @@
           "language": "en",
           "official": true,
           "topic": "cars",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "سيارة تويوتا جي آر كورولا 2027 تتمتع بأداء مثبت مع تشكيلة دفع رباعي تم اختبارها على المضمار",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         },
         {
           "title": "Toyota Full-Line Pricing",
@@ -591,18 +613,6 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "Porsche 911 GT3 R wins championships and races worldwide in 2026",
-          "url": "https://newsroom.porsche.com/en/2026/motorsports/porsche-gt3-r-season-2026-successes-43827.html",
-          "source": "porsche",
-          "source_name": "Porsche",
-          "published_at": "2026-11-25T08:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": null,
-          "translation_status": "unavailable"
-        },
-        {
           "title": "Launch of the New Camry in Japan",
           "url": "https://global.toyota/en/newsroom/toyota/44987481.html",
           "source": "toyotaglobal",
@@ -614,42 +624,6 @@
           "title_ar": "إطلاق سيارة كامري الجديدة في اليابان",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Development of first all-electric 718 Boxster reaches the home straight",
-          "url": "https://newsroom.porsche.com/en/2026/products/porsche-all-electric-718-boxster-development-43799.html",
-          "source": "porsche",
-          "source_name": "Porsche",
-          "published_at": "2026-11-24T15:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": null,
-          "translation_status": "unavailable"
-        },
-        {
-          "title": "Porsche presents new-generation dashcam",
-          "url": "https://newsroom.porsche.com/en/2026/products/porsche-dashcam-gen-2-43800.html",
-          "source": "porsche",
-          "source_name": "Porsche",
-          "published_at": "2026-11-24T08:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": null,
-          "translation_status": "unavailable"
-        },
-        {
-          "title": "Icons of Porsche 2026 brings heritage and a vision of the future",
-          "url": "https://newsroom.porsche.com/en/2026/scene-passion/porsche-icons-of-porsche-2026-43790.html",
-          "source": "porsche",
-          "source_name": "Porsche",
-          "published_at": "2026-11-23T19:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": null,
-          "translation_status": "unavailable"
         },
         {
           "title": "Kevin Estre completes TOYOTA RACING's 2027 driver line-up",
@@ -665,18 +639,6 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "Porsche teams to conclude pre-season testing with the new Porsche 975 RSE",
-          "url": "https://newsroom.porsche.com/en/2026/motorsports/porsche-formula-e-pre-season-testing-975-rse-43772.html",
-          "source": "porsche",
-          "source_name": "Porsche",
-          "published_at": "2026-11-20T08:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": null,
-          "translation_status": "unavailable"
-        },
-        {
           "title": "Subaru Corporation Announces Consolidated Financial Results for the First Half of FYE 2027",
           "url": "https://www.subaru.co.jp/en/ir/library/results.html",
           "source": "subaru",
@@ -686,6 +648,56 @@
           "official": true,
           "topic": "cars",
           "title_ar": "تعلن شركة سوبارو عن النتائج المالية الموحدة للنصف الأول من السنة المالية المنتهية في عام 2027",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Notice Regarding Disposal of Treasury Shares in Connection with Introduction of Stock Benefit Trust (J-ESOP-RS)",
+          "url": "https://www.subaru.co.jp/news-en/2026_11_10_125854/",
+          "source": "subaru",
+          "source_name": "Subaru",
+          "published_at": "2026-11-10T04:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "إشعار بشأن التصرف في أسهم الخزينة فيما يتعلق بإدخال صندوق استئماني للمزايا الأسهم (J-ESOP-RS)",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Live Now: TMC's FY2027 2Q Financial Results Press Briefing",
+          "url": "https://global.toyota/en/newsroom/corporate/44911706.html",
+          "source": "toyotaglobal",
+          "source_name": "Toyota Global",
+          "published_at": "2026-11-05T08:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": null,
+          "translation_status": "unavailable"
+        },
+        {
+          "title": "FY2027 2Q Financial Results Overview",
+          "url": "https://global.toyota/en/ir/financial-results/index.html",
+          "source": "toyotaglobal",
+          "source_name": "Toyota Global",
+          "published_at": "2026-11-05T04:55:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": null,
+          "translation_status": "unavailable"
+        },
+        {
+          "title": "HONDA SHOWCASES ITS MOBILITY AND TECHNOLOGY STRENGTH AT EICMA 2026",
+          "url": "https://hondanews.eu/eu/en/cars/media/pressreleases/598538/honda-showcases-its-mobility-and-technology-strength-at-eicma-2026",
+          "source": "honda",
+          "source_name": "Honda",
+          "published_at": "2026-11-03T16:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "هوندا تعرض قوتها في مجال التنقل والتكنولوجيا في معرض إيكما 2026",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         }
@@ -840,8 +852,8 @@
       "topics": [
         "cars"
       ],
-      "feed_available": true,
-      "directory_only": false
+      "feed_available": false,
+      "directory_only": true
     },
     {
       "id": "subaru",

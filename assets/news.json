@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "generated_at": "2026-12-16T00:36:04Z",
+  "generated_at": "2026-12-16T01:06:43Z",
   "articles": [
+    {
+      "title": "Sky blue is the future of LG’s RGB LED TVs",
+      "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-16T01:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "الأزرق السماوي هو مستقبل أجهزة تلفزيون LG المزودة بمصابيح LED بتقنية RGB",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
     {
       "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
       "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
@@ -9,8 +20,9 @@
       "source_name": "TechCrunch",
       "published_at": "2026-12-16T00:30:00Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "ثلاثة مستثمرين سابقين في سيكويا يجمعون 335 مليون دولار لإجراء 20 عملية استثمار في مؤسسين هنود",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
@@ -19,8 +31,19 @@
       "source_name": "TechCrunch",
       "published_at": "2026-12-16T00:28:40Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "بقرة حلوب؟ أصبحت الأطواق الذكية من هالتر الآن تُقدّر قيمتها بـ 5.3 مليار دولار",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "تحذير من برمجية خبيثة في مثبتات Mailbird على Windows",
+      "url": "https://3arrafni.com/tech-news/mailbird-malware-windows-4382-update-4391",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-16T00:14:51Z",
+      "category": "البرامج والإنترنت",
+      "title_ar": "تحذير من برمجية خبيثة في مثبتات Mailbird على Windows",
+      "translation_status": "original_ar"
     },
     {
       "title": "الجزيرة وكاي تتعاونان لتطوير أدوات كشف التزييف العميق والتحقق من المحتوى الرقمي",
@@ -39,8 +62,19 @@
       "source_name": "TechCrunch",
       "published_at": "2026-12-15T23:48:41Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "تعترف شركة أولستيت أخيرًا بأن العطل التقني الهائل كان بسبب هجمات إلكترونية مدفوعة بالذكاء الاصطناعي",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Perplexity تغلق جولة تمويلية عند تقييم 35 مليار دولار بدعم من NVIDIA",
+      "url": "https://arabhardware.net/news/perplexity-35b-valuation-nvidia",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-15T23:48:35Z",
+      "category": "أخبار التقنية",
+      "title_ar": "Perplexity تغلق جولة تمويلية عند تقييم 35 مليار دولار بدعم من NVIDIA",
+      "translation_status": "original_ar"
     },
     {
       "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
@@ -49,8 +83,9 @@
       "source_name": "TechCrunch",
       "published_at": "2026-12-15T23:35:00Z",
       "category": "الذكاء الاصطناعي",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "جمعت شركة Goodfire، إحدى شركات التدقيق في السلامة التابعة لشركة OpenAI، 200 مليون دولار بقيمة سوقية قدرها 2.1 مليار دولار",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "FDA approves unproven blood test for multiple cancers; experts wary",
@@ -59,8 +94,9 @@
       "source_name": "Ars Technica",
       "published_at": "2026-12-15T23:33:33Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "إدارة الغذاء والدواء الأمريكية توافق على فحص دم غير مثبت للعديد من أنواع السرطان؛ الخبراء يحذرون",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "إعادة تصميم Gemini Live تتيح الكتابة والتحدث في المحادثة نفسها",
@@ -79,8 +115,19 @@
       "source_name": "Engadget",
       "published_at": "2026-12-15T23:00:00Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "لماذا يتسبب تنعيم الحركة في تلفزيونك في \"تأثير المسلسل الدرامي\" (وكيفية إصلاحه)",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Xbox تضيف Elden Ring وسلسلة Dark Souls إلى ميزة Disc-to-Digital!",
+      "url": "https://arabhardware.net/news/xbox-disc-to-digital-bandai-namco",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-15T22:48:36Z",
+      "category": "أخبار التقنية",
+      "title_ar": "Xbox تضيف Elden Ring وسلسلة Dark Souls إلى ميزة Disc-to-Digital!",
+      "translation_status": "original_ar"
     },
     {
       "title": "Motorola plans foldable phone launch on January 6 at CES 2027",
@@ -89,8 +136,9 @@
       "source_name": "Engadget",
       "published_at": "2026-12-15T22:36:34Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "تخطط موتورولا لإطلاق هاتف قابل للطي في 6 يناير في معرض الإلكترونيات الاستهلاكية 2027",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "عطل في Azure يعطّل التخزين السحابي لـ Microsoft لمدة 11 ساعة",
@@ -149,8 +197,9 @@
       "source_name": "The Verge",
       "published_at": "2026-12-15T21:45:14Z",
       "category": "الذكاء الاصطناعي",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "أصبح استخدام Gemini على الكمبيوتر مجانيًا الآن على أجهزة Mac",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "Sapphire تلمّح لارتفاع جديد في أسعار كروت Radeon الرسومية",
@@ -160,16 +209,6 @@
       "published_at": "2026-12-15T21:45:00Z",
       "category": "أخبار التقنية",
       "title_ar": "Sapphire تلمّح لارتفاع جديد في أسعار كروت Radeon الرسومية",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "MSI تكشف عن كارت RTX 5070 بتصميم Doctor Doom من عالم Marvel!",
-      "url": "https://arabhardware.net/news/msi-rtx-5070-doctor-doom-edition",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-15T21:34:23Z",
-      "category": "أخبار التقنية",
-      "title_ar": "MSI تكشف عن كارت RTX 5070 بتصميم Doctor Doom من عالم Marvel!",
       "translation_status": "original_ar"
     },
     {
@@ -199,18 +238,9 @@
       "source_name": "Engadget",
       "published_at": "2026-12-15T21:26:22Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
-    },
-    {
-      "title": "تسريب بيانات EVE Online يربط بعض اللاعبين بهوياتهم الحقيقية",
-      "url": "https://arabhardware.net/news/eve-online-data-breach",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-15T21:23:47Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "تسريب بيانات EVE Online يربط بعض اللاعبين بهوياتهم الحقيقية",
-      "translation_status": "original_ar"
+      "title_ar": "يمكنك الآن تعديل منشوراتك على Bluesky",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "The New York Times reaches AI licensing deal with Google",
@@ -219,8 +249,9 @@
       "source_name": "The Verge",
       "published_at": "2026-12-15T21:09:49Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "صحيفة نيويورك تايمز تتوصل إلى اتفاقية ترخيص الذكاء الاصطناعي مع جوجل",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "بريطانيا تفرض عقوبات على وحدة استخبارات روسية على خلفية هجوم سيبراني استهدف قطاع الطاقة",
@@ -239,8 +270,9 @@
       "source_name": "Engadget",
       "published_at": "2026-12-15T21:00:00Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "لماذا يجب عليك ألا ترمي أبدًا بطاريات الشحن المحمولة القديمة في سلة المهملات",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "شواحن BYD Flash Charging بقدرة 1,500 كيلوواط تصل إلى بريطانيا",
@@ -259,18 +291,9 @@
       "source_name": "Ars Technica",
       "published_at": "2026-12-15T19:44:38Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
-    },
-    {
-      "title": "GIGABYTE تستعرض أجهزة الذكاء الاصطناعي المحلي في جيتكس دبي 2026",
-      "url": "https://3arrafni.com/tech-news/gigabyte-gitex-2026",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-15T19:42:55Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "GIGABYTE تستعرض أجهزة الذكاء الاصطناعي المحلي في جيتكس دبي 2026",
-      "translation_status": "original_ar"
+      "title_ar": "المشرعون في تكساس يتوسلون إلى ترامب لاتخاذ \"نهج عملية وارب سبيد\" لمواجهة تفشي دودة اللولب",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "New York Times enters AI content partnership with Google",
@@ -279,8 +302,9 @@
       "source_name": "Engadget",
       "published_at": "2026-12-15T19:30:36Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "صحيفة نيويورك تايمز تدخل في شراكة محتوى للذكاء الاصطناعي مع جوجل",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "Bluesky gets an edit button",
@@ -289,8 +313,9 @@
       "source_name": "The Verge",
       "published_at": "2026-12-15T19:15:36Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "يحصل Bluesky على زر تعديل",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "Of course the Avengers sat down with Kai Cenat",
@@ -299,18 +324,9 @@
       "source_name": "The Verge",
       "published_at": "2026-12-15T19:00:00Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
-    },
-    {
-      "title": "AI is getting smarter — and better at hiding what it’s up to",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-15T19:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "بالطبع جلس المنتقمون مع كاي سينات",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "Google announces Lyria 4 music AI with more \"creative control\"",
@@ -319,8 +335,9 @@
       "source_name": "Ars Technica",
       "published_at": "2026-12-15T18:00:31Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "تعلن غوغل عن الذكاء الاصطناعي للموسيقى \"ليريا 4\" مع المزيد من \"التحكم الإبداعي\"",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "MetLife confirms data breach after November cyberattack",
@@ -329,8 +346,9 @@
       "source_name": "TechCrunch",
       "published_at": "2026-12-15T14:28:43Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "تؤكد MetLife حدوث خرق للبيانات بعد الهجوم الإلكتروني الذي وقع في نوفمبر",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
@@ -339,8 +357,9 @@
       "source_name": "WIRED",
       "published_at": "2026-12-15T10:00:00Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "أحدث نموذج للذكاء الاصطناعي من Google سمح لي بتجريد صورتي الذاتية من الملابس—وخلع السراويل الداخلية",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
@@ -370,7 +389,7 @@
       "id": "aitnews",
       "name": "البوابة التقنية",
       "url": "https://aitnews.com/",
-      "active": false
+      "active": true
     },
     {
       "id": "techwd",
@@ -394,7 +413,7 @@
       "id": "technologyarabia",
       "name": "مجلة التقنية العربية",
       "url": "https://technologyarabia.com/",
-      "active": false
+      "active": true
     },
     {
       "id": "arrafni",
