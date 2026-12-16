@@ -1,7 +1,103 @@
 {
   "version": 1,
-  "generated_at": "2026-12-16T18:26:01Z",
+  "generated_at": "2026-12-16T20:14:44Z",
   "articles": [
+    {
+      "title": "Alexa is coming to the Amazon Photos app",
+      "url": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-16T20:06:29Z",
+      "category": "أخبار التقنية",
+      "title_ar": "ستتوفر أليكسا في تطبيق Amazon Photos",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+      "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+      "source": "arstechnica",
+      "source_name": "Ars Technica",
+      "published_at": "2026-12-16T19:46:55Z",
+      "category": "أخبار التقنية",
+      "title_ar": "يشير البرنامج الثابت لتلفزيون LG إلى أداء مضبوط لموقع المراجعات، وليس للمحتوى في الحياة الواقعية",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Spotify offers 15 more hours of Audiobooks+ per month with new add-on",
+      "url": "https://www.engadget.com/2348453/spotify-offers-15-more-hours-of-audiobooks-per-month-with-new-add-on/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-16T19:33:04Z",
+      "category": "أخبار التقنية",
+      "title_ar": "توفر Spotify 15 ساعة إضافية من خدمة Audiobooks+ شهرياً مع الإضافة الجديدة",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "شرطة دبي تستعد لإتاحة دفع خدماتها بالعملات المشفرة",
+      "url": "https://3arrafni.com/tech-news/dubai-police-crypto-payments",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-16T19:29:51Z",
+      "category": "أخبار التقنية",
+      "title_ar": "شرطة دبي تستعد لإتاحة دفع خدماتها بالعملات المشفرة",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-16T19:13:34Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+      "source": "arstechnica",
+      "source_name": "Ars Technica",
+      "published_at": "2026-12-16T18:47:34Z",
+      "category": "أخبار التقنية",
+      "title_ar": "جذبت روسيا الأجانب للقتال في أوكرانيا باستخدام أدوات الذكاء الاصطناعي من وادي السيليكون",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "تطبيق Meta Muse يصل إلى Windows بقدرات للتحكم في الكمبيوتر",
+      "url": "https://3arrafni.com/tech-news/meta-muse-windows-pc-control",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-16T18:34:51Z",
+      "category": "البرامج والإنترنت",
+      "title_ar": "تطبيق Meta Muse يصل إلى Windows بقدرات للتحكم في الكمبيوتر",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "I tested several cases for the Switch 2 and these are the best",
+      "url": "https://www.theverge.com/reviews/691319/best-switch-2-cases",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-16T18:31:40Z",
+      "category": "أخبار التقنية",
+      "title_ar": "اختبرت العديد من الأغلفة لجهاز Switch 2 وهذه هي الأفضل",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "You can talk to Muse on Meta’s AI smart glasses now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-16T18:30:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "يمكنك التحدث إلى Muse على النظارات الذكية المدعومة بالذكاء الاصطناعي من Meta الآن",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
     {
       "title": "Google scraps plan to force schools to allow AI summaries to use search",
       "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
@@ -34,6 +130,16 @@
       "translation_status": "unavailable"
     },
     {
+      "title": "NVIDIA تطلق Nemotron 3.5 Decision مفتوح الأوزان لوكلاء الذكاء الاصطناعي",
+      "url": "https://arabhardware.net/news/nvidia-nemotron-3-5-decision",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-16T18:02:33Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "NVIDIA تطلق Nemotron 3.5 Decision مفتوح الأوزان لوكلاء الذكاء الاصطناعي",
+      "translation_status": "original_ar"
+    },
+    {
       "title": "NVIDIA CEO Jensen Huang reportedly admitted to more affairs involving foreign women",
       "url": "https://www.engadget.com/2348257/nvidia-ceo-jensen-huang-reportedly-admitted-to-more-affairs-involving-foreign-women/",
       "source": "engadget",
@@ -64,17 +170,6 @@
       "category": "أخبار التقنية",
       "title_ar": null,
       "translation_status": "unavailable"
-    },
-    {
-      "title": "5 Costco electronics with deep discounts for December 2026",
-      "url": "https://www.engadget.com/2347523/costco-electronics-deep-discounts-december-2026/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-16T17:45:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "5 أجهزة إلكترونية من كوستكو بخصومات كبيرة لشهر ديسمبر 2026",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
     },
     {
       "title": "هل يجعلنا الذكاء الاصطناعي أقل ذكاءً؟ ما تكشفه الدراسات عن أدمغتنا ومستقبل التعلم",
@@ -118,6 +213,16 @@
       "translation_provider": "MyMemory"
     },
     {
+      "title": "أنثروبيك توقف عملية روسية استغلت Claude في تجنيد أجانب بوعود كاذبة",
+      "url": "https://arabhardware.net/news/anthropic-skala-recruitment-russia",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-16T17:02:26Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "أنثروبيك توقف عملية روسية استغلت Claude في تجنيد أجانب بوعود كاذبة",
+      "translation_status": "original_ar"
+    },
+    {
       "title": "أفضل مستشفيات أبوظبي: التخصصات والخدمات الطبية",
       "url": "https://3arrafni.com/abu-dhabi-hospitals",
       "source": "arrafni",
@@ -148,6 +253,16 @@
       "translation_status": "original_ar"
     },
     {
+      "title": "هل بدأت الحرب السيبرانية العالمية الأولى؟",
+      "url": "https://www.aljazeera.net/politics/2026/12/16/%d9%87%d9%84-%d8%a8%d8%af%d8%a3%d8%aa-%d8%a7%d9%84%d8%ad%d8%b1%d8%a8-%d8%a7%d9%84%d8%b3%d9%8a%d8%a8%d8%b1%d8%a7%d9%86%d9%8a%d8%a9-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85%d9%8a%d8%a9?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-16T16:05:56Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "هل بدأت الحرب السيبرانية العالمية الأولى؟",
+      "translation_status": "original_ar"
+    },
+    {
       "title": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
       "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
       "source": "techcrunch",
@@ -166,38 +281,6 @@
       "published_at": "2026-12-16T16:00:00Z",
       "category": "أخبار التقنية",
       "title_ar": "لوحة المفاتيح الجديدة المصنوعة من الألومنيوم من 8BitDo هي تكريم لامع لجهاز نينتندو جيم كيوب",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-16T15:54:58Z",
-      "category": "أخبار التقنية",
-      "title_ar": "قيمة Ramp السوقية تضاعفت تقريبًا في 6 أشهر مع جمع تمويل بقيمة 3 مليارات دولار",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "تحديث watchOS 27.3 يضيف مزايا Siri AI ويعالج 61 ثغرة أمنية",
-      "url": "https://3arrafni.com/tech-news/watchos-27-3-siri-ai-security-update",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-16T15:49:51Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "تحديث watchOS 27.3 يضيف مزايا Siri AI ويعالج 61 ثغرة أمنية",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Photoshop and Lightroom will let you disable generative AI",
-      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-16T15:45:27Z",
-      "category": "أخبار التقنية",
-      "title_ar": "سيتيح لك برنامج Photoshop وLightroom إمكانية تعطيل الذكاء الاصطناعي التوليدي",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
@@ -222,27 +305,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "AMD توسّع Hyperloom ليشمل كروت Radeon الاحترافية ومعالج Ryzen AI Max+ 395",
-      "url": "https://arabhardware.net/news/amd-hyperloom-radeon-ryzen-ai-max",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-16T15:16:51Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "AMD توسّع Hyperloom ليشمل كروت Radeon الاحترافية ومعالج Ryzen AI Max+ 395",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
-      "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
-      "source": "arstechnica",
-      "source_name": "Ars Technica",
-      "published_at": "2026-12-16T15:14:56Z",
-      "category": "أخبار التقنية",
-      "title_ar": "الصين تقول إن دونالد ترامب وشي جين بينغ اتفقا على \"التعاون\" بشأن الرقاقات",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
       "title": "شاومي تكشف تفاصيل REDMI Pad 3: شاشة 11 بوصة 2.5K وبطارية تدوم حتى 13 ساعة للفيديو",
       "url": "https://www.tech-wd.com/wd/2026/12/16/%d8%b4%d8%a7%d9%88%d9%85%d9%8a-%d8%aa%d9%83%d8%b4%d9%81-%d8%aa%d9%81%d8%a7%d8%b5%d9%8a%d9%84-redmi-pad-3-%d8%b4%d8%a7%d8%b4%d8%a9-11-%d8%a8%d9%88%d8%b5%d8%a9-2-5k-%d9%88%d8%a8%d8%b7%d8%a7%d8%b1%d9%8a/",
       "source": "techwd",
@@ -250,69 +312,6 @@
       "published_at": "2026-12-16T15:08:01Z",
       "category": "أخبار التقنية",
       "title_ar": "شاومي تكشف تفاصيل REDMI Pad 3: شاشة 11 بوصة 2.5K وبطارية تدوم حتى 13 ساعة للفيديو",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "TSMC تختار تكساس لبناء مجمع رقائق جديد بـ 22.6 مليار دولار",
-      "url": "https://arabhardware.net/news/tsmc-brazos-county-texas",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-16T15:06:14Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "TSMC تختار تكساس لبناء مجمع رقائق جديد بـ 22.6 مليار دولار",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Over $200 million of stolen Nvidia chips recovered from cargo heist",
-      "url": "https://www.theverge.com/tech/1057430/nvidia-chip-theft-california",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-16T14:59:53Z",
-      "category": "أخبار التقنية",
-      "title_ar": "استرداد أكثر من 200 مليون دولار من رقاقات إنفيديا المسروقة من عملية سرقة شحنة",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "تحديث One UI 9 Watch يصل إلى Galaxy Watch 7 بميزات صحية جديدة",
-      "url": "https://3arrafni.com/tech-news/one-ui-9-watch-galaxy-watch-7-update",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-16T14:54:51Z",
-      "category": "أخبار التقنية",
-      "title_ar": "تحديث One UI 9 Watch يصل إلى Galaxy Watch 7 بميزات صحية جديدة",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Everyone's pivoting to military space—except this deep space startup",
-      "url": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
-      "source": "arstechnica",
-      "source_name": "Ars Technica",
-      "published_at": "2026-12-16T14:43:16Z",
-      "category": "أخبار التقنية",
-      "title_ar": "يتجه الجميع إلى الفضاء العسكري - باستثناء هذه الشركة الناشئة في الفضاء السحيق",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Leaked Motorola Razr Flex specs reveal a smaller design than the iPhone Duo",
-      "url": "https://www.theverge.com/tech/1057381/motorola-razr-flex-wide-foldable-leak",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-16T14:30:39Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "تكشف المواصفات المسربة لهاتف Motorola Razr Flex عن تصميم أصغر من هاتف iPhone Duo",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "رصد نسخة SU7L من شاومي مع قاعدة عجلات أطول",
-      "url": "https://www.tech-wd.com/wd/2026/12/16/%d8%b1%d8%b5%d8%af-%d9%86%d8%b3%d8%ae%d8%a9-su7l-%d9%85%d9%86-%d8%b4%d8%a7%d9%88%d9%85%d9%8a-%d9%85%d8%b9-%d9%82%d8%a7%d8%b9%d8%af%d8%a9-%d8%b9%d8%ac%d9%84%d8%a7%d8%aa-%d8%a3%d8%b7%d9%88%d9%84/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-16T14:30:38Z",
-      "category": "أخبار التقنية",
-      "title_ar": "رصد نسخة SU7L من شاومي مع قاعدة عجلات أطول",
       "translation_status": "original_ar"
     },
     {
@@ -429,7 +428,7 @@
       "id": "aljazeera",
       "name": "الجزيرة نت",
       "url": "https://www.aljazeera.net/",
-      "active": false
+      "active": true
     },
     {
       "id": "bbc",
