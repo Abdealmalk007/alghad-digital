@@ -1,7 +1,60 @@
 {
   "version": 1,
-  "generated_at": "2026-12-16T03:14:43Z",
+  "generated_at": "2026-12-16T04:59:59Z",
   "articles": [
+    {
+      "title": "NASA probe reveals a heliosphere structure we've never seen before",
+      "url": "https://www.engadget.com/2347525/nasa-imap-reveals-heliosphere-filament/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-16T04:43:02Z",
+      "category": "أخبار التقنية",
+      "title_ar": "مسبار ناسا يكشف عن بنية الغلاف الشمسي التي لم نشهدها من قبل",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "فشل تحديث Windows 11 لشهر ديسمبر عند 99% بالخطأ 0x800f081f",
+      "url": "https://3arrafni.com/tech-news/windows-11-december-update-error-0x800f081f",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-16T03:54:51Z",
+      "category": "البرامج والإنترنت",
+      "title_ar": "فشل تحديث Windows 11 لشهر ديسمبر عند 99% بالخطأ 0x800f081f",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-16T03:42:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "ميتا تجلب Muse إلى الهند بعد إجبار Instinct على مغادرة واتساب",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users",
+      "url": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-16T03:15:56Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "جوجل تجعل قدرة Gemini على القيام \"بمهام متكررة\" على أجهزة Mac متاحة للمستخدمين المجانيين",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "شاحنات Kodiak ذاتية القيادة تنقل بضائع IKEA يومياً في تكساس",
+      "url": "https://3arrafni.com/tech-news/kodiak-driverless-ikea-trucks-texas",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-16T02:59:51Z",
+      "category": "أخبار التقنية",
+      "title_ar": "شاحنات Kodiak ذاتية القيادة تنقل بضائع IKEA يومياً في تكساس",
+      "translation_status": "original_ar"
+    },
     {
       "title": "اختراق Trezor يكشف بيانات 114,133 عميلاً عبر شريك الشحن Skladon",
       "url": "https://3arrafni.com/tech-news/trezor-skladon-data-breach-114133-customers",
@@ -41,17 +94,6 @@
       "published_at": "2026-12-16T01:00:00Z",
       "category": "أخبار التقنية",
       "title_ar": "لماذا قد تنخفض سرعات محرك الأقراص ذي الحالة الصلبة (SSD) أثناء نقل الملفات الكبيرة (وكيفية تحسينها)",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "LG debuts its next Micro RGB TV tech coming to CES 2027",
-      "url": "https://www.engadget.com/2347440/lg-debuts-its-next-micro-rgb-tv-tech-coming-to-ces-2027/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-16T01:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "إل جي تُطلق لأول مرة تقنية تلفزيون مايكرو آر جي بي التالية التي ستُعرض في معرض الإلكترونيات الاستهلاكية 2027",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
@@ -119,17 +161,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-15T23:35:00Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "جمعت شركة Goodfire، إحدى شركات التدقيق في السلامة التابعة لشركة OpenAI، 200 مليون دولار بقيمة سوقية قدرها 2.1 مليار دولار",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
       "title": "FDA approves unproven blood test for multiple cancers; experts wary",
       "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
       "source": "arstechnica",
@@ -137,27 +168,6 @@
       "published_at": "2026-12-15T23:33:33Z",
       "category": "أخبار التقنية",
       "title_ar": "إدارة الغذاء والدواء الأمريكية توافق على فحص دم غير مثبت للعديد من أنواع السرطان؛ الخبراء يحذرون",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "إعادة تصميم Gemini Live تتيح الكتابة والتحدث في المحادثة نفسها",
-      "url": "https://3arrafni.com/tech-news/gemini-live-redesign-type-talk",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-15T23:19:51Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "إعادة تصميم Gemini Live تتيح الكتابة والتحدث في المحادثة نفسها",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Why your TV's motion smoothing is causing the 'soap opera effect' (and how to fix it)",
-      "url": "https://www.engadget.com/2340467/why-motion-smoothing-causes-soap-opera-effect-how-to-turn-off/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-15T23:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "لماذا يتسبب تنعيم الحركة في تلفزيونك في \"تأثير المسلسل الدرامي\" (وكيفية إصلاحه)",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
@@ -181,16 +191,6 @@
       "title_ar": "تخطط موتورولا لإطلاق هاتف قابل للطي في 6 يناير في معرض الإلكترونيات الاستهلاكية 2027",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
-    },
-    {
-      "title": "عطل في Azure يعطّل التخزين السحابي لـ Microsoft لمدة 11 ساعة",
-      "url": "https://3arrafni.com/tech-news/azure-outage-microsoft-cloud-storage-11-hours",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-15T22:24:51Z",
-      "category": "أخبار التقنية",
-      "title_ar": "عطل في Azure يعطّل التخزين السحابي لـ Microsoft لمدة 11 ساعة",
-      "translation_status": "original_ar"
     },
     {
       "title": "رئيس الوزراء البريطاني يحذر من احتمال وقوع حادث خطير في قطاع الذكاء الاصطناعي خلال أسابيع",
@@ -413,7 +413,7 @@
       "id": "technologyarabia",
       "name": "مجلة التقنية العربية",
       "url": "https://technologyarabia.com/",
-      "active": false
+      "active": true
     },
     {
       "id": "arrafni",
