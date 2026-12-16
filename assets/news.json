@@ -1,164 +1,346 @@
 {
   "version": 1,
-  "generated_at": "2026-12-15T08:33:16Z",
+  "generated_at": "2026-12-16T00:36:04Z",
   "articles": [
     {
-      "title": "اتفاقية ثلاثية في الأردن لبناء بنية بيانات لتدريب الروبوتات",
-      "url": "https://aitnews.com/2026/12/15/%d8%a7%d9%84%d8%a3%d8%b1%d8%af%d9%86-%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-%d8%aa%d8%af%d8%b1%d9%8a%d8%a8-%d8%a7%d9%84%d8%b1%d9%88%d8%a8%d9%88%d8%aa%d8%a7%d8%aa/",
-      "source": "aitnews",
-      "source_name": "البوابة التقنية",
-      "published_at": "2026-12-15T06:33:58Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "اتفاقية ثلاثية في الأردن لبناء بنية بيانات لتدريب الروبوتات",
-      "translation_status": "original_ar"
+      "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+      "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-16T00:30:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
     },
     {
-      "title": "مليارات الدولارات وتحذيرات من كارثة.. ماذا يجري في قمة العشرين (G20)؟",
-      "url": "https://techvoicearabia.com/g20-miami-2026-ai-technology-trade-agreements/",
+      "title": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
+      "url": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-16T00:28:40Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "الجزيرة وكاي تتعاونان لتطوير أدوات كشف التزييف العميق والتحقق من المحتوى الرقمي",
+      "url": "https://techvoicearabia.com/al-jazeera-qai-deepfake-detection-content-provenance/",
       "source": "techvoice",
       "source_name": "تيك فويس عربية",
-      "published_at": "2026-12-15T05:59:06Z",
+      "published_at": "2026-12-15T23:57:26Z",
       "category": "أخبار التقنية",
-      "title_ar": "مليارات الدولارات وتحذيرات من كارثة.. ماذا يجري في قمة العشرين (G20)؟",
+      "title_ar": "الجزيرة وكاي تتعاونان لتطوير أدوات كشف التزييف العميق والتحقق من المحتوى الرقمي",
       "translation_status": "original_ar"
     },
     {
-      "title": "الذهب يرتفع وسط ترقب بيانات التضخم الأمريكية",
-      "url": "https://www.aljazeera.net/ebusiness/2026/12/15/%d8%a7%d9%84%d8%b0%d9%87%d8%a8-%d9%8a%d8%b1%d8%aa%d9%81%d8%b9-%d9%88%d8%b3%d8%b7-%d8%aa%d8%b1%d9%82%d8%a8-%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d8%b6%d8%ae%d9%85-2?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-15T04:39:12Z",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-15T23:48:41Z",
       "category": "أخبار التقنية",
-      "title_ar": "الذهب يرتفع وسط ترقب بيانات التضخم الأمريكية",
-      "translation_status": "original_ar"
+      "title_ar": null,
+      "translation_status": "unavailable"
     },
     {
-      "title": "بسبب هجمات الثلاجات.. عقوبات أوروبية على وحدة سيبرانية تابعة للحرس الثوري الإيراني",
-      "url": "https://www.aljazeera.net/news/2026/12/15/%d8%a8%d8%b3%d8%a8%d8%a8-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%a7%d9%84%d8%ab%d9%84%d8%a7%d8%ac%d8%a7%d8%aa-%d8%a7%d9%84%d8%a7%d8%aa%d8%ad%d8%a7%d8%af-%d8%a7%d9%84%d8%a3%d9%88%d8%b1%d9%88%d8%a8%d9%8a?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-15T04:17:22Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "بسبب هجمات الثلاجات.. عقوبات أوروبية على وحدة سيبرانية تابعة للحرس الثوري الإيراني",
-      "translation_status": "original_ar"
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-15T23:35:00Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": null,
+      "translation_status": "unavailable"
     },
     {
-      "title": "ساعات \"تنصت\" لهمسات المقاهي والغرف المغلقة.. آبل تُجبَر على تأجيل التحديثات",
-      "url": "https://www.aljazeera.net/tech/2026/12/15/%d8%b3%d8%a7%d8%b9%d8%a7%d8%aa-%d8%aa%d9%86%d8%b5%d8%aa-%d9%84%d9%87%d9%85%d8%b3%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d9%82%d8%a7%d9%87%d9%8a-%d9%88%d8%a7%d9%84%d8%ba%d8%b1%d9%81?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-15T04:07:36Z",
+      "title": "FDA approves unproven blood test for multiple cancers; experts wary",
+      "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
+      "source": "arstechnica",
+      "source_name": "Ars Technica",
+      "published_at": "2026-12-15T23:33:33Z",
       "category": "أخبار التقنية",
-      "title_ar": "ساعات \"تنصت\" لهمسات المقاهي والغرف المغلقة.. آبل تُجبَر على تأجيل التحديثات",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "إعادة تصميم Gemini Live تتيح الكتابة والتحدث في المحادثة نفسها",
+      "url": "https://3arrafni.com/tech-news/gemini-live-redesign-type-talk",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-15T23:19:51Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "إعادة تصميم Gemini Live تتيح الكتابة والتحدث في المحادثة نفسها",
       "translation_status": "original_ar"
     },
     {
-      "title": "قادة العالم وعمالقة التكنولوجيا على مائدة ترمب وزيلينسكي الغائب الأبرز",
-      "url": "https://www.aljazeera.net/news/2026/12/15/%d8%b9%d8%b4%d8%a7%d8%a1-%d9%85%d8%a7%d8%b1%d8%a7%d9%84%d8%a7%d8%ba%d9%88-%d9%82%d8%a7%d8%af%d8%a9-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%b3%d8%a9?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-15T04:03:17Z",
-      "category": "أخبار التقنية",
-      "title_ar": "قادة العالم وعمالقة التكنولوجيا على مائدة ترمب وزيلينسكي الغائب الأبرز",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Apple's Siri AI is now on HomePod mini 2",
-      "url": "https://www.engadget.com/2346197/apple-siri-ai-homepod-mini-2/",
+      "title": "Why your TV's motion smoothing is causing the 'soap opera effect' (and how to fix it)",
+      "url": "https://www.engadget.com/2340467/why-motion-smoothing-causes-soap-opera-effect-how-to-turn-off/",
       "source": "engadget",
       "source_name": "Engadget",
-      "published_at": "2026-12-15T03:53:29Z",
+      "published_at": "2026-12-15T23:00:00Z",
       "category": "أخبار التقنية",
-      "title_ar": "أصبح مساعد Siri الذكي من Apple الآن متاحًا على HomePod mini 2",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
+      "title_ar": null,
+      "translation_status": "unavailable"
     },
     {
-      "title": "مراجعة كيبورد Razer Huntsman V3 Pro Mini 8KHz",
-      "url": "https://arabhardware.net/reviews/mragaa-kybord-razer-huntsman-v3-pro-mini-8khz",
+      "title": "Motorola plans foldable phone launch on January 6 at CES 2027",
+      "url": "https://www.engadget.com/2347408/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-15T22:36:34Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "عطل في Azure يعطّل التخزين السحابي لـ Microsoft لمدة 11 ساعة",
+      "url": "https://3arrafni.com/tech-news/azure-outage-microsoft-cloud-storage-11-hours",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-15T22:24:51Z",
+      "category": "أخبار التقنية",
+      "title_ar": "عطل في Azure يعطّل التخزين السحابي لـ Microsoft لمدة 11 ساعة",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "رئيس الوزراء البريطاني يحذر من احتمال وقوع حادث خطير في قطاع الذكاء الاصطناعي خلال أسابيع",
+      "url": "https://www.bbc.com/arabic/articles/cx8dvz7q4873o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc",
+      "source_name": "BBC عربي",
+      "published_at": "2026-12-15T22:23:37Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "رئيس الوزراء البريطاني يحذر من احتمال وقوع حادث خطير في قطاع الذكاء الاصطناعي خلال أسابيع",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "سوريا تمنح SpaceX ترخيص ستارلينك | الشركات أولًا والأفراد بعد عام",
+      "url": "https://arabhardware.net/news/syria-starlink-license",
       "source": "hardware",
       "source_name": "عرب هاردوير",
-      "published_at": "2026-12-15T03:37:20Z",
+      "published_at": "2026-12-15T21:55:38Z",
       "category": "أخبار التقنية",
-      "title_ar": "مراجعة كيبورد Razer Huntsman V3 Pro Mini 8KHz",
+      "title_ar": "سوريا تمنح SpaceX ترخيص ستارلينك | الشركات أولًا والأفراد بعد عام",
       "translation_status": "original_ar"
     },
     {
-      "title": "UK orders Meta to open WhatsApp to third-party AI agents",
-      "url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-15T02:44:35Z",
-      "category": "أخبار التقنية",
-      "title_ar": "المملكة المتحدة تأمر ميتا بفتح واتساب لوكلاء الذكاء الاصطناعي التابعين لأطراف ثالثة",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
+      "title": "“أوكتوبس 13” يربط أدوات الذكاء الاصطناعي بمواد غرف الأخبار",
+      "url": "https://techvoicearabia.com/octopus-13-newsroom-ai-agents-mcp/",
+      "source": "techvoice",
+      "source_name": "تيك فويس عربية",
+      "published_at": "2026-12-15T21:54:08Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "“أوكتوبس 13” يربط أدوات الذكاء الاصطناعي بمواد غرف الأخبار",
+      "translation_status": "original_ar"
     },
     {
-      "title": "Here's how you can adjust the intensity of your Apple Watch's vibrations",
-      "url": "https://www.engadget.com/2339671/how-to-adjust-vibration-intensity-on-apple-watch/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-15T01:30:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "إليك كيفية ضبط شدة اهتزازات ساعة أبل",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
+      "title": "سامسونج وجوجل تبدآن بيع نظاراتهما الذكية بسعر يبدأ من 395 دولارًا",
+      "url": "https://arabhardware.net/news/samsung-google-intelligent-eyewear-sale",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-15T21:48:06Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "سامسونج وجوجل تبدآن بيع نظاراتهما الذكية بسعر يبدأ من 395 دولارًا",
+      "translation_status": "original_ar"
     },
     {
-      "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
-      "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-15T01:06:42Z",
-      "category": "أخبار التقنية",
-      "title_ar": "قالت أوراكل إنها باعت على الفور وحدات معالجة الرسومات التي تخلت عنها مايكروسوفت",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-15T00:46:47Z",
-      "category": "أخبار التقنية",
-      "title_ar": "أوراكل تتحدى المتشائمين بشأن الذكاء الاصطناعي، وتقول إنها \"ممولة بالكامل\" حتى عام 2030 لتطوير الذكاء الاصطناعي",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "5 of the most common issues with Starlink internet",
-      "url": "https://www.engadget.com/2340121/starlink-internet-common-issues/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-15T00:30:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "5 من المشكلات الأكثر شيوعًا مع إنترنت Starlink",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
-      "url": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
+      "title": "Gemini’s computer use is now free on Mac",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
       "source": "theverge",
       "source_name": "The Verge",
-      "published_at": "2026-12-14T23:29:12Z",
-      "category": "أخبار التقنية",
-      "title_ar": "يرفع المدعون العامون في الولايات دعوى قضائية لمنع القاعدة الفيدرالية التي تحكم الرهانات الرياضية في أسواق التنبؤات",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
+      "published_at": "2026-12-15T21:45:14Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": null,
+      "translation_status": "unavailable"
     },
     {
-      "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
-      "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+      "title": "Sapphire تلمّح لارتفاع جديد في أسعار كروت Radeon الرسومية",
+      "url": "https://arabhardware.net/news/sapphire-radeon-gpu-price-hike-warning",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-15T21:45:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "Sapphire تلمّح لارتفاع جديد في أسعار كروت Radeon الرسومية",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "MSI تكشف عن كارت RTX 5070 بتصميم Doctor Doom من عالم Marvel!",
+      "url": "https://arabhardware.net/news/msi-rtx-5070-doctor-doom-edition",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-15T21:34:23Z",
+      "category": "أخبار التقنية",
+      "title_ar": "MSI تكشف عن كارت RTX 5070 بتصميم Doctor Doom من عالم Marvel!",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "اختبار متانة iPhone Duo: الهاتف القابل للطي يصمد أمام مليون طية",
+      "url": "https://3arrafni.com/tech-news/iphone-duo-million-folds-durability-test",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-15T21:29:51Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "اختبار متانة iPhone Duo: الهاتف القابل للطي يصمد أمام مليون طية",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "هل تستطيع شركات التأمين تسعير مخاطر الذكاء الاصطناعي قبل وقوع الكارثة؟",
+      "url": "https://techvoicearabia.com/frontier-ai-insurance-risk-liability-assessment/",
+      "source": "techvoice",
+      "source_name": "تيك فويس عربية",
+      "published_at": "2026-12-15T21:28:25Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "هل تستطيع شركات التأمين تسعير مخاطر الذكاء الاصطناعي قبل وقوع الكارثة؟",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "You can now edit your Bluesky posts",
+      "url": "https://www.engadget.com/2347301/you-can-now-edit-your-bluesky-posts/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-15T21:26:22Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "تسريب بيانات EVE Online يربط بعض اللاعبين بهوياتهم الحقيقية",
+      "url": "https://arabhardware.net/news/eve-online-data-breach",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-15T21:23:47Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "تسريب بيانات EVE Online يربط بعض اللاعبين بهوياتهم الحقيقية",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "The New York Times reaches AI licensing deal with Google",
+      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-15T21:09:49Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "بريطانيا تفرض عقوبات على وحدة استخبارات روسية على خلفية هجوم سيبراني استهدف قطاع الطاقة",
+      "url": "https://techvoicearabia.com/uk-russia-fsb-sanctions-energy-sector-cyberattack/",
+      "source": "techvoice",
+      "source_name": "تيك فويس عربية",
+      "published_at": "2026-12-15T21:03:34Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "بريطانيا تفرض عقوبات على وحدة استخبارات روسية على خلفية هجوم سيبراني استهدف قطاع الطاقة",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Why you should never throw your old power banks in the trash",
+      "url": "https://www.engadget.com/2340487/why-you-should-never-throw-old-power-banks-in-trash/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-15T21:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "شواحن BYD Flash Charging بقدرة 1,500 كيلوواط تصل إلى بريطانيا",
+      "url": "https://3arrafni.com/tech-news/byd-flash-charging-1500kw-uk-uae",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-15T20:34:51Z",
+      "category": "أخبار التقنية",
+      "title_ar": "شواحن BYD Flash Charging بقدرة 1,500 كيلوواط تصل إلى بريطانيا",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
+      "url": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/",
+      "source": "arstechnica",
+      "source_name": "Ars Technica",
+      "published_at": "2026-12-15T19:44:38Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "GIGABYTE تستعرض أجهزة الذكاء الاصطناعي المحلي في جيتكس دبي 2026",
+      "url": "https://3arrafni.com/tech-news/gigabyte-gitex-2026",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-15T19:42:55Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "GIGABYTE تستعرض أجهزة الذكاء الاصطناعي المحلي في جيتكس دبي 2026",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "New York Times enters AI content partnership with Google",
+      "url": "https://www.engadget.com/2347115/new-york-times-enters-ai-content-partnership-with-google/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-15T19:30:36Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "Bluesky gets an edit button",
+      "url": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-15T19:15:36Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "Of course the Avengers sat down with Kai Cenat",
+      "url": "https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-15T19:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "AI is getting smarter — and better at hiding what it’s up to",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-15T19:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+      "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+      "source": "arstechnica",
+      "source_name": "Ars Technica",
+      "published_at": "2026-12-15T18:00:31Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "MetLife confirms data breach after November cyberattack",
+      "url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
       "source": "techcrunch",
       "source_name": "TechCrunch",
-      "published_at": "2026-12-14T23:13:28Z",
+      "published_at": "2026-12-15T14:28:43Z",
       "category": "أخبار التقنية",
-      "title_ar": "تقوم كودياك إيه آي بالقفزة إلى مجال الشاحنات التجارية ذاتية القيادة على الطرق السريعة العامة",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
+      "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+      "source": "wired",
+      "source_name": "WIRED",
+      "published_at": "2026-12-15T10:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
     },
     {
       "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
@@ -172,173 +354,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
-      "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
-      "source": "arstechnica",
-      "source_name": "Ars Technica",
-      "published_at": "2026-12-14T21:28:02Z",
-      "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
-    },
-    {
-      "title": "Apple’s messy compliance with Russia sanctions hits developers who left country",
-      "url": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
-      "source": "arstechnica",
-      "source_name": "Ars Technica",
-      "published_at": "2026-12-14T21:18:21Z",
-      "category": "أخبار التقنية",
-      "title_ar": "امتثال شركة آبل الفوضوي للعقوبات الروسية يؤثر على المطورين الذين غادروا البلاد",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Samsung تحقق في تسريب بيانات بعد اختراق شريك سحابي",
-      "url": "https://3arrafni.com/tech-news/samsung-data-leak-cloud-partner",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-14T21:12:42Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "Samsung تحقق في تسريب بيانات بعد اختراق شريك سحابي",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man",
-      "url": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/",
-      "source": "arstechnica",
-      "source_name": "Ars Technica",
-      "published_at": "2026-12-14T21:00:25Z",
-      "category": "أخبار التقنية",
-      "title_ar": "فليرقد بسلام لي ماجرز: نتذكر رجل الستة ملايين دولار",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "بريطانيا تلزم ميتا بفتح واتساب أمام وكلاء الذكاء الاصطناعي المنافسين",
-      "url": "https://techvoicearabia.com/uk-cma-meta-whatsapp-rival-ai-agents/",
-      "source": "techvoice",
-      "source_name": "تيك فويس عربية",
-      "published_at": "2026-12-14T20:45:52Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "بريطانيا تلزم ميتا بفتح واتساب أمام وكلاء الذكاء الاصطناعي المنافسين",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Tesla تطرح رحلات Cybercab ذاتية القيادة في ميامي مقابل 5 دولارات",
-      "url": "https://3arrafni.com/tech-news/tesla-cybercab-miami-5-dollar-rides",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-14T20:17:42Z",
-      "category": "أخبار التقنية",
-      "title_ar": "Tesla تطرح رحلات Cybercab ذاتية القيادة في ميامي مقابل 5 دولارات",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "One label is about to change how you shop online",
-      "url": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-14T19:41:50Z",
-      "category": "أخبار التقنية",
-      "title_ar": "علامة واحدة على وشك تغيير طريقة تسوقك عبر الإنترنت",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-14T19:32:28Z",
-      "category": "أخبار التقنية",
-      "title_ar": "تقول شركة آبل إن ميزتي Siri Recap وLive Rewind لن يتم إطلاقهما مع آخر تحديث للبرامج",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "هجمات بالذكاء الاصطناعي تطال ناسا و80 جهة حكومية أمريكية عبر ثغرة مايكروسوفت",
-      "url": "https://techvoicearabia.com/ai-powered-cyberattacks-nasa-us-government-microsoft-iis/",
-      "source": "techvoice",
-      "source_name": "تيك فويس عربية",
-      "published_at": "2026-12-14T19:30:43Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "هجمات بالذكاء الاصطناعي تطال ناسا و80 جهة حكومية أمريكية عبر ثغرة مايكروسوفت",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "استهلاك ChatGPT للمياه والكهرباء: كم تكلّف الرسالة الواحدة؟",
-      "url": "https://3arrafni.com/tech-news/chatgpt-water-electricity-use",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-14T19:22:42Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "استهلاك ChatGPT للمياه والكهرباء: كم تكلّف الرسالة الواحدة؟",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-14T19:00:00Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "تدعي OpenAI أن ChatGPT سيستخدم جهاز الكمبيوتر الخاص بك بشكل أسرع مما يمكنك فعله مع Skydive",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "رئيس مايكروسوفت يحذر: وكلاء الذكاء الاصطناعي بدأوا يتواصلون بطرق لا يفهمها البشر",
-      "url": "https://techvoicearabia.com/microsoft-brad-smith-ai-agents-neuralese-human-control/",
-      "source": "techvoice",
-      "source_name": "تيك فويس عربية",
-      "published_at": "2026-12-14T18:45:49Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "رئيس مايكروسوفت يحذر: وكلاء الذكاء الاصطناعي بدأوا يتواصلون بطرق لا يفهمها البشر",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Meta تعلن استعادة خدمات Facebook وInstagram وWhatsApp بعد انقطاع لساعات",
-      "url": "https://www.tech-wd.com/wd/2026/12/14/meta-%d8%aa%d8%b9%d9%84%d9%86-%d8%a7%d8%b3%d8%aa%d8%b9%d8%a7%d8%af%d8%a9-%d8%ae%d8%af%d9%85%d8%a7%d8%aa-facebook-%d9%88instagram-%d9%88whatsapp-%d8%a8%d8%b9%d8%af-%d8%a7%d9%86%d9%82%d8%b7%d8%a7%d8%b9/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-14T18:43:23Z",
-      "category": "أخبار التقنية",
-      "title_ar": "Meta تعلن استعادة خدمات Facebook وInstagram وWhatsApp بعد انقطاع لساعات",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "رئيس Anthropic: لا نملك نماذج ذكاء اصطناعي “خطيرة أو غير متوقعة” لدرجة تمنع طرحها",
-      "url": "https://www.tech-wd.com/wd/2026/12/14/%d8%b1%d8%a6%d9%8a%d8%b3-anthropic-%d9%84%d8%a7-%d9%86%d9%85%d9%84%d9%83-%d9%86%d9%85%d8%a7%d8%b0%d8%ac-%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%ae%d8%b7%d9%8a%d8%b1/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-14T18:32:32Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "رئيس Anthropic: لا نملك نماذج ذكاء اصطناعي “خطيرة أو غير متوقعة” لدرجة تمنع طرحها",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Apple’s iOS 27.3 update expands Siri AI",
-      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-14T18:32:19Z",
-      "category": "أخبار التقنية",
-      "title_ar": "تحديث نظام التشغيل iOS 27.3 من Apple يوسع نطاق ذكاء Siri الاصطناعي",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Trolls exploit Xbox moderation to get players suspended over GTA VI achievement",
-      "url": "https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement/",
-      "source": "arstechnica",
-      "source_name": "Ars Technica",
-      "published_at": "2026-12-14T17:55:56Z",
-      "category": "أخبار التقنية",
-      "title_ar": "يستغل المتصيدون عملية الإشراف على Xbox لحظر اللاعبين بسبب إنجاز GTA VI",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
       "title": "Google Takes on Meta’s Muse With Gemini Agent",
       "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
       "source": "wired",
@@ -348,39 +363,6 @@
       "title_ar": "جوجل تتحدى Muse من ميتا مع Gemini Agent",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Why you should never turn off your PC during a Windows update",
-      "url": "https://www.engadget.com/2339503/why-you-should-never-turn-off-pc-during-windows-update/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-14T16:45:00Z",
-      "category": "البرامج والإنترنت",
-      "title_ar": "لماذا يجب عليك ألا تُوقف تشغيل جهاز الكمبيوتر الخاص بك أبدًا أثناء تحديث ويندوز",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
-      "url": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
-      "source": "wired",
-      "source_name": "WIRED",
-      "published_at": "2026-12-14T12:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "حساب \"AI Slop\" المعادي لترامب والمشهور على نطاق واسع يديره متجر سلع معادية للسامية",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-13T21:51:05Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "في عام 2027، قد تطلق آبل نظارات ذكية والعديد من أجهزة الآيفون",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
     }
   ],
   "sources": [
@@ -388,7 +370,7 @@
       "id": "aitnews",
       "name": "البوابة التقنية",
       "url": "https://aitnews.com/",
-      "active": true
+      "active": false
     },
     {
       "id": "techwd",
@@ -412,7 +394,7 @@
       "id": "technologyarabia",
       "name": "مجلة التقنية العربية",
       "url": "https://technologyarabia.com/",
-      "active": true
+      "active": false
     },
     {
       "id": "arrafni",
@@ -430,7 +412,7 @@
       "id": "aljazeera",
       "name": "الجزيرة نت",
       "url": "https://www.aljazeera.net/",
-      "active": true
+      "active": false
     },
     {
       "id": "bbc",
