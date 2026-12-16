@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-16T15:31:46Z",
-  "source_news_updated": "2026-12-16T15:31:31Z",
-  "source_industry_updated": "2026-12-16T15:31:33Z",
+  "generated_at": "2026-12-16T15:57:00Z",
+  "source_news_updated": "2026-12-16T15:56:53Z",
+  "source_industry_updated": "2026-12-16T15:56:55Z",
   "timezone": "Asia/Riyadh",
   "max_items": 5,
   "max_age_days": 7,
@@ -13,7 +13,7 @@
         "source": "macrumors",
         "source_name": "MacRumors",
         "published_at": "2026-12-16T00:04:58Z",
-        "fetched_at": "2026-12-16T15:31:46Z",
+        "fetched_at": "2026-12-16T15:57:00Z",
         "original_title": "Gemini's Mac Computer Use Feature is Now Free",
         "title_en": "Gemini's Mac Computer Use Feature is Now Free",
         "title_ar": "أصبحت ميزة استخدام كمبيوتر Mac من Gemini مجانية الآن",
@@ -22,7 +22,7 @@
         "id": "684364ffa624823c",
         "category": "computers",
         "rank": 1,
-        "ranking_score": 53.32,
+        "ranking_score": 53.22,
         "image_url": null,
         "translation_status_ar": "machine_cached"
       },
@@ -31,7 +31,7 @@
         "source": "neowin",
         "source_name": "Neowin",
         "published_at": "2026-12-15T03:46:01Z",
-        "fetched_at": "2026-12-16T15:31:46Z",
+        "fetched_at": "2026-12-16T15:57:00Z",
         "original_title": "OpenAI introduces Skydive, bringing 10x faster computer use to ChatGPT",
         "title_en": "OpenAI introduces Skydive, bringing 10x faster computer use to ChatGPT",
         "title_ar": "تقدم OpenAI نظام Skydive، مما يوفر استخدامًا أسرع للكمبيوتر بمقدار 10 أضعاف لـ ChatGPT",
@@ -40,19 +40,38 @@
         "id": "6fe8b6475f048523",
         "category": "computers",
         "rank": 2,
-        "ranking_score": 48.49,
+        "ranking_score": 48.38,
         "image_url": null,
         "translation_status_ar": "machine_cached"
       }
     ],
-    "android": [],
+    "android": [
+      {
+        "url": "https://3arrafni.com/tech-news/one-ui-9-watch-galaxy-watch-7-update",
+        "source": "arrafni",
+        "source_name": "عرفني دوت كوم",
+        "published_at": "2026-12-16T14:54:51Z",
+        "fetched_at": "2026-12-16T15:56:53Z",
+        "original_title": "تحديث One UI 9 Watch يصل إلى Galaxy Watch 7 بميزات صحية جديدة",
+        "title_en": "The One UI 9 Watch update arrives on the Galaxy Watch 7 with new health features.",
+        "title_ar": "تحديث One UI 9 Watch يصل إلى Galaxy Watch 7 بميزات صحية جديدة",
+        "summary_en": "",
+        "summary_ar": "",
+        "id": "d3155f83abd2db50",
+        "category": "android",
+        "rank": 1,
+        "ranking_score": 56.75,
+        "image_url": null,
+        "translation_status_en": "machine"
+      }
+    ],
     "windows": [
       {
         "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
         "source": "bleeping",
         "source_name": "BleepingComputer",
         "published_at": "2026-12-16T10:54:04Z",
-        "fetched_at": "2026-12-16T15:31:46Z",
+        "fetched_at": "2026-12-16T15:57:00Z",
         "original_title": "Microsoft fixes Windows Hello issues caused by December updates",
         "title_en": "Microsoft fixes Windows Hello issues caused by December updates",
         "title_ar": "أصلحت مايكروسوفت مشكلات Windows Hello الناجمة عن تحديثات ديسمبر",
@@ -61,16 +80,16 @@
         "id": "f58ec63d72c96e4a",
         "category": "windows",
         "rank": 1,
-        "ranking_score": 59.9,
+        "ranking_score": 59.8,
         "image_url": null,
-        "translation_status_ar": "machine"
+        "translation_status_ar": "machine_cached"
       },
       {
         "url": "https://www.neowin.net/news/windows-11-27h2-windows-12-makes-two-crucial-windows-11-system-requirements-mandatory/",
         "source": "neowin",
         "source_name": "Neowin",
         "published_at": "2026-12-16T08:06:01Z",
-        "fetched_at": "2026-12-16T15:31:46Z",
+        "fetched_at": "2026-12-16T15:57:00Z",
         "original_title": "Windows 11 27H2 / Windows 12 makes two crucial system requirements mandatory",
         "title_en": "Windows 11 27H2 / Windows 12 makes two crucial system requirements mandatory",
         "title_ar": "يجعل نظاما التشغيل ويندوز 11 الإصدار 27H2 / ويندوز 12 متطلبين أساسيين للنظام إلزاميين",
@@ -79,16 +98,16 @@
         "id": "a3bcaf42fe603a74",
         "category": "windows",
         "rank": 2,
-        "ranking_score": 55.23,
+        "ranking_score": 55.13,
         "image_url": null,
-        "translation_status_ar": "machine"
+        "translation_status_ar": "machine_cached"
       },
       {
         "url": "https://www.neowin.net/news/microsoft-confirms-svchost-high-cpu-bug-on-some-windows-11-pcs-without-tpm/",
         "source": "neowin",
         "source_name": "Neowin",
         "published_at": "2026-12-15T21:28:02Z",
-        "fetched_at": "2026-12-16T15:31:46Z",
+        "fetched_at": "2026-12-16T15:57:00Z",
         "original_title": "Microsoft confirms svchost high CPU bug on some Windows 11 PCs without TPM",
         "title_en": "Microsoft confirms svchost high CPU bug on some Windows 11 PCs without TPM",
         "title_ar": "تؤكد مايكروسوفت وجود خطأ في svchost يؤدي إلى ارتفاع استخدام وحدة المعالجة المركزية في بعض أجهزة الكمبيوتر التي تعمل بنظام التشغيل ويندوز 11 بدون وحدة TPM",
@@ -97,7 +116,7 @@
         "id": "bef6b7df820579e4",
         "category": "windows",
         "rank": 3,
-        "ranking_score": 52.7,
+        "ranking_score": 52.6,
         "image_url": null,
         "translation_status_ar": "machine_cached"
       },
@@ -106,7 +125,7 @@
         "source": "arstechnica",
         "source_name": "Ars Technica",
         "published_at": "2026-12-14T21:38:06Z",
-        "fetched_at": "2026-12-16T15:31:31Z",
+        "fetched_at": "2026-12-16T15:56:53Z",
         "original_title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
         "title_en": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
         "title_ar": "تتعرض إحدى أكثر نقاط الضعف خطورة في نظام التشغيل ويندوز للهجوم باستمرار",
@@ -115,7 +134,7 @@
         "id": "83953c9eafac13db",
         "category": "windows",
         "rank": 4,
-        "ranking_score": 50.03,
+        "ranking_score": 49.92,
         "image_url": null
       },
       {
@@ -123,7 +142,7 @@
         "source": "windowsblog",
         "source_name": "Microsoft Windows Blog",
         "published_at": "2026-12-11T17:00:58Z",
-        "fetched_at": "2026-12-16T15:31:46Z",
+        "fetched_at": "2026-12-16T15:57:00Z",
         "original_title": "A new collection of Windows wallpapers, designed for you",
         "title_en": "A new collection of Windows wallpapers, designed for you",
         "title_ar": "مجموعة جديدة من خلفيات Windows، مصممة من أجلك",
@@ -132,7 +151,7 @@
         "id": "ee1c3c17af9c7499",
         "category": "windows",
         "rank": 5,
-        "ranking_score": 46.78,
+        "ranking_score": 46.68,
         "image_url": null,
         "translation_status_ar": "machine_cached"
       }
@@ -143,7 +162,7 @@
         "source": "apple",
         "source_name": "Apple",
         "published_at": "2026-12-16T14:15:02Z",
-        "fetched_at": "2026-12-16T15:31:33Z",
+        "fetched_at": "2026-12-16T15:56:55Z",
         "original_title": "Micron and Apple expand partnership with American-made memory",
         "title_en": "Micron and Apple expand partnership with American-made memory",
         "title_ar": "مايكرون وآبل توسعان شراكتهما مع ذاكرة مصنوعة في أمريكا",
@@ -152,7 +171,7 @@
         "id": "1f799485aff43d49",
         "category": "apple",
         "rank": 1,
-        "ranking_score": 74.7,
+        "ranking_score": 74.6,
         "image_url": null
       },
       {
@@ -160,7 +179,7 @@
         "source": "apple",
         "source_name": "Apple",
         "published_at": "2026-12-16T13:59:05Z",
-        "fetched_at": "2026-12-16T15:31:33Z",
+        "fetched_at": "2026-12-16T15:56:55Z",
         "original_title": "Apple Home Collection available starting today",
         "title_en": "Apple Home Collection available starting today",
         "title_ar": "مجموعة Apple Home متاحة اعتبارًا من اليوم",
@@ -169,7 +188,7 @@
         "id": "23c29174a5522930",
         "category": "apple",
         "rank": 2,
-        "ranking_score": 74.63,
+        "ranking_score": 74.53,
         "image_url": null
       },
       {
@@ -177,7 +196,7 @@
         "source": "macrumors",
         "source_name": "MacRumors",
         "published_at": "2026-12-15T18:06:00Z",
-        "fetched_at": "2026-12-16T15:31:46Z",
+        "fetched_at": "2026-12-16T15:57:00Z",
         "original_title": "Apple Seeds First watchOS 27.4, tvOS 27.4 and visionOS 27.4 Betas",
         "title_en": "Apple Seeds First watchOS 27.4, tvOS 27.4 and visionOS 27.4 Betas",
         "title_ar": "أبل تطرح الإصدارات التجريبية الأولى من watchOS 27.4 وtvOS 27.4 وvisionOS 27.4",
@@ -186,7 +205,7 @@
         "id": "1d11738685752d14",
         "category": "apple",
         "rank": 3,
-        "ranking_score": 67.9,
+        "ranking_score": 67.8,
         "image_url": null,
         "translation_status_ar": "machine_cached"
       },
@@ -195,7 +214,7 @@
         "source": "neowin",
         "source_name": "Neowin",
         "published_at": "2026-12-16T13:10:01Z",
-        "fetched_at": "2026-12-16T15:31:46Z",
+        "fetched_at": "2026-12-16T15:57:00Z",
         "original_title": "Apple delays its controversial watchOS 27.3 audio intelligence upgrades",
         "title_en": "Apple delays its controversial watchOS 27.3 audio intelligence upgrades",
         "title_ar": "تؤجل آبل تحديثات الذكاء الصوتي المثيرة للجدل في نظام watchOS 27.3",
@@ -204,16 +223,16 @@
         "id": "acaa1ea1c6d24ba3",
         "category": "apple",
         "rank": 4,
-        "ranking_score": 64.44,
+        "ranking_score": 64.34,
         "image_url": null,
-        "translation_status_ar": "machine"
+        "translation_status_ar": "machine_cached"
       },
       {
         "url": "https://www.macrumors.com/2026/12/15/apple-first-macos-golden-gate-27-4-beta/",
         "source": "macrumors",
         "source_name": "MacRumors",
         "published_at": "2026-12-15T18:07:52Z",
-        "fetched_at": "2026-12-16T15:31:46Z",
+        "fetched_at": "2026-12-16T15:57:00Z",
         "original_title": "Apple Releases First macOS Golden Gate 27.4 Beta",
         "title_en": "Apple Releases First macOS Golden Gate 27.4 Beta",
         "title_ar": "أبل تُصدر أول إصدار تجريبي من نظام التشغيل ماك أو إس جولدن جيت 27.4",
@@ -222,7 +241,7 @@
         "id": "b97f5bce91a682b1",
         "category": "apple",
         "rank": 5,
-        "ranking_score": 59.91,
+        "ranking_score": 59.8,
         "image_url": null,
         "translation_status_ar": "machine_cached"
       }
@@ -233,7 +252,7 @@
         "source": "samsung",
         "source_name": "Samsung",
         "published_at": "2026-12-16T08:00:00Z",
-        "fetched_at": "2026-12-16T15:31:33Z",
+        "fetched_at": "2026-12-16T15:56:55Z",
         "original_title": "Samsung and Meritage Homes Partner To Bring Samsung Appliances to New Homes in Select US Markets",
         "title_en": "Samsung and Meritage Homes Partner To Bring Samsung Appliances to New Homes in Select US Markets",
         "title_ar": "سامسونج وMeritage Homes تتعاونان لتقديم أجهزة سامسونج إلى المنازل الجديدة في أسواق أمريكية مختارة",
@@ -242,7 +261,7 @@
         "id": "aa26414fe258778c",
         "category": "tech",
         "rank": 1,
-        "ranking_score": 73.21,
+        "ranking_score": 73.11,
         "image_url": null
       },
       {
@@ -250,7 +269,7 @@
         "source": "samsung",
         "source_name": "Samsung",
         "published_at": "2026-12-16T08:00:00Z",
-        "fetched_at": "2026-12-16T15:31:33Z",
+        "fetched_at": "2026-12-16T15:56:55Z",
         "original_title": "Samsung Researchers Named IEEE Fellows for Contributions to Multimedia and Imaging Technologies",
         "title_en": "Samsung Researchers Named IEEE Fellows for Contributions to Multimedia and Imaging Technologies",
         "title_ar": "تم اختيار باحثين من سامسونج كزملاء في معهد مهندسي الكهرباء والإلكترونيات (IEEE) تقديرًا لمساهماتهما في تقنيات الوسائط المتعددة والتصوير",
@@ -259,7 +278,7 @@
         "id": "7d61ce7fe89b526c",
         "category": "tech",
         "rank": 2,
-        "ranking_score": 73.21,
+        "ranking_score": 73.11,
         "image_url": null
       },
       {
@@ -267,7 +286,7 @@
         "source": "google",
         "source_name": "Google",
         "published_at": "2026-12-15T18:00:00Z",
-        "fetched_at": "2026-12-16T15:31:33Z",
+        "fetched_at": "2026-12-16T15:56:55Z",
         "original_title": "Lyria 4: Evolving music generation into co-production",
         "title_en": "Lyria 4: Evolving music generation into co-production",
         "title_ar": "Lyria 4: تطوير إنشاء الموسيقى إلى إنتاج مشترك",
@@ -276,7 +295,7 @@
         "id": "b56d6877563cbbc3",
         "category": "tech",
         "rank": 3,
-        "ranking_score": 69.87,
+        "ranking_score": 69.77,
         "image_url": null
       },
       {
@@ -284,7 +303,7 @@
         "source": "google",
         "source_name": "Google",
         "published_at": "2026-12-15T18:00:00Z",
-        "fetched_at": "2026-12-16T15:31:33Z",
+        "fetched_at": "2026-12-16T15:56:55Z",
         "original_title": "Introducing Lyria 4 in Google Flow Music",
         "title_en": "Introducing Lyria 4 in Google Flow Music",
         "title_ar": "نقدم لكم Lyria 4 في Google Flow Music",
@@ -293,7 +312,7 @@
         "id": "6aa745407325e8c6",
         "category": "tech",
         "rank": 4,
-        "ranking_score": 69.87,
+        "ranking_score": 69.77,
         "image_url": null
       },
       {
@@ -301,7 +320,7 @@
         "source": "openai",
         "source_name": "OpenAI · ChatGPT",
         "published_at": "2026-12-15T18:00:00Z",
-        "fetched_at": "2026-12-16T15:31:33Z",
+        "fetched_at": "2026-12-16T15:56:55Z",
         "original_title": "Dynamic Weird Machine Programming",
         "title_en": "Dynamic Weird Machine Programming",
         "title_ar": "البرمجة الديناميكية للآلة الغريبة",
@@ -310,7 +329,7 @@
         "id": "e86aae62215a24bc",
         "category": "tech",
         "rank": 5,
-        "ranking_score": 69.87,
+        "ranking_score": 69.77,
         "image_url": null
       }
     ],
@@ -321,7 +340,7 @@
         "source": "toyota",
         "source_name": "Toyota USA",
         "published_at": "2026-12-15T17:28:55Z",
-        "fetched_at": "2026-12-16T15:31:33Z",
+        "fetched_at": "2026-12-16T15:56:55Z",
         "original_title": "Toyota Recalls Certain Toyota Tundra Hybrid and Sequoia Vehicles",
         "title_en": "Toyota Recalls Certain Toyota Tundra Hybrid and Sequoia Vehicles",
         "title_ar": "تويوتا تستدعي بعض سيارات تويوتا تندرا هايبرد وسيكويا",
@@ -330,7 +349,7 @@
         "id": "9929813fad294598",
         "category": "cars",
         "rank": 1,
-        "ranking_score": 85.75,
+        "ranking_score": 85.65,
         "image_url": null
       },
       {
@@ -338,7 +357,7 @@
         "source": "insideevs",
         "source_name": "InsideEVs",
         "published_at": "2026-12-16T15:00:00Z",
-        "fetched_at": "2026-12-16T15:31:46Z",
+        "fetched_at": "2026-12-16T15:57:00Z",
         "original_title": "The Mercedes GLC EV Is An Absolute Triumph. That's Why It's An InsideEVs Editors' Choice",
         "title_en": "The Mercedes GLC EV Is An Absolute Triumph. That's Why It's An InsideEVs Editors' Choice",
         "title_ar": "سيارة مرسيدس GLC الكهربائية هي نجاح باهر مطلق. لهذا السبب فهو اختيار محرري InsideEVs",
@@ -347,16 +366,16 @@
         "id": "912fbea008497633",
         "category": "cars",
         "rank": 2,
-        "ranking_score": 72.87,
+        "ranking_score": 72.77,
         "image_url": null,
-        "translation_status_ar": "machine"
+        "translation_status_ar": "machine_cached"
       },
       {
         "url": "https://insideevs.com/news/819055/bmw-ix3-100000-units-built/",
         "source": "insideevs",
         "source_name": "InsideEVs",
         "published_at": "2026-12-16T12:33:08Z",
-        "fetched_at": "2026-12-16T15:31:46Z",
+        "fetched_at": "2026-12-16T15:57:00Z",
         "original_title": "BMW Has Already Built 100,000 iX3 EVs—And It’s Just Getting Started",
         "title_en": "BMW Has Already Built 100,000 iX3 EVs—And It’s Just Getting Started",
         "title_ar": "صنعت بي إم دبليو بالفعل 100000 سيارة كهربائية من طراز iX3 - وهذه مجرد البداية",
@@ -365,16 +384,16 @@
         "id": "6cfd7d906205137e",
         "category": "cars",
         "rank": 3,
-        "ranking_score": 72.29,
+        "ranking_score": 72.19,
         "image_url": null,
-        "translation_status_ar": "machine"
+        "translation_status_ar": "machine_cached"
       },
       {
         "url": "https://www.motor1.com/news/819037/2027-toyota-gr-corolla-pricing/",
         "source": "motor1",
         "source_name": "Motor1",
         "published_at": "2026-12-16T11:30:00Z",
-        "fetched_at": "2026-12-16T15:31:46Z",
+        "fetched_at": "2026-12-16T15:57:00Z",
         "original_title": "UK-Built 2027 Toyota GR Corolla Arrives With New Color And A Price Increase",
         "title_en": "UK-Built 2027 Toyota GR Corolla Arrives With New Color And A Price Increase",
         "title_ar": "وصول سيارة تويوتا جي آر كورولا 2027 المصنعة في المملكة المتحدة بلون جديد وزيادة في السعر",
@@ -383,16 +402,16 @@
         "id": "955c762612c2393f",
         "category": "cars",
         "rank": 4,
-        "ranking_score": 72.04,
+        "ranking_score": 71.94,
         "image_url": null,
-        "translation_status_ar": "machine"
+        "translation_status_ar": "machine_cached"
       },
       {
         "url": "https://www.motor1.com/news/819017/mini-alexa-plus-ai-assistant/",
         "source": "motor1",
         "source_name": "Motor1",
         "published_at": "2026-12-16T09:30:00Z",
-        "fetched_at": "2026-12-16T15:31:46Z",
+        "fetched_at": "2026-12-16T15:57:00Z",
         "original_title": "Mini's New AI Assistant Brings Natural Conversations To The Car",
         "title_en": "Mini's New AI Assistant Brings Natural Conversations To The Car",
         "title_ar": "مساعد الذكاء الاصطناعي الجديد من ميني يجلب المحادثات الطبيعية إلى السيارة",
@@ -401,36 +420,18 @@
         "id": "6b377df3009abb08",
         "category": "cars",
         "rank": 5,
-        "ranking_score": 71.56,
+        "ranking_score": 71.46,
         "image_url": null,
-        "translation_status_ar": "machine"
+        "translation_status_ar": "machine_cached"
       }
     ],
     "software": [
-      {
-        "url": "https://aitnews.com/2026/12/16/%d8%a2%d8%a8%d9%84-%d8%aa%d9%88%d8%b3%d9%91%d8%b9-%d9%85%d9%87%d8%a7%d9%85-siri-ai-%d9%88%d8%aa%d8%b9%d9%8a%d8%af-%d8%aa%d8%b5%d9%85%d9%8a%d9%85-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82-%d8%a7%d9%84%d8%b5%d8%ad/",
-        "source": "aitnews",
-        "source_name": "البوابة التقنية",
-        "published_at": "2026-12-16T06:16:21Z",
-        "fetched_at": "2026-12-16T15:31:31Z",
-        "original_title": "آبل توسّع مهام Siri AI وتعيد تصميم تطبيق الصحة مع التحدثيات الجديدة",
-        "title_en": "Apple expands Siri AI capabilities and redesigns the Health app with new updates.",
-        "title_ar": "آبل توسّع مهام Siri AI وتعيد تصميم تطبيق الصحة مع التحدثيات الجديدة",
-        "summary_en": "",
-        "summary_ar": "",
-        "id": "e845e8dfc17cc638",
-        "category": "software",
-        "rank": 1,
-        "ranking_score": 54.8,
-        "image_url": null,
-        "translation_status_en": "machine"
-      },
       {
         "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
         "source": "apple",
         "source_name": "Apple",
         "published_at": "2026-12-14T18:17:32Z",
-        "fetched_at": "2026-12-16T15:31:33Z",
+        "fetched_at": "2026-12-16T15:56:55Z",
         "original_title": "Apple expands Siri AI to be even more helpful with 27.3 software updates",
         "title_en": "Apple expands Siri AI to be even more helpful with 27.3 software updates",
         "title_ar": "توسّع شركة آبل نطاق ذكاء سيري الاصطناعي ليكون أكثر فائدة مع تحديثات البرامج 27.3",
@@ -438,8 +439,8 @@
         "summary_ar": "",
         "id": "8eba95e999be5aa6",
         "category": "software",
-        "rank": 2,
-        "ranking_score": 72.23,
+        "rank": 1,
+        "ranking_score": 72.13,
         "image_url": null
       }
     ],
@@ -449,7 +450,7 @@
         "source": "google",
         "source_name": "Google",
         "published_at": "2026-12-15T21:00:00Z",
-        "fetched_at": "2026-12-16T15:31:33Z",
+        "fetched_at": "2026-12-16T15:56:55Z",
         "original_title": "Gemini Decision 2: A frontier decision model",
         "title_en": "Gemini Decision 2: A frontier decision model",
         "title_ar": "نموذج جيميناي للقرارات 2: نموذج قرار حدودي",
@@ -458,7 +459,7 @@
         "id": "9c626afa46de0734",
         "category": "ai",
         "rank": 1,
-        "ranking_score": 86.59,
+        "ranking_score": 86.49,
         "image_url": null
       },
       {
@@ -466,7 +467,7 @@
         "source": "googleai",
         "source_name": "Google AI · Gemini",
         "published_at": "2026-12-15T17:30:00Z",
-        "fetched_at": "2026-12-16T15:31:33Z",
+        "fetched_at": "2026-12-16T15:56:55Z",
         "original_title": "How Gemini 4 is helping scientists accelerate their research",
         "title_en": "How Gemini 4 is helping scientists accelerate their research",
         "title_ar": "كيف يساعد Gemini 4 العلماء على تسريع أبحاثهم",
@@ -475,7 +476,7 @@
         "id": "d479c9a88cf52121",
         "category": "ai",
         "rank": 2,
-        "ranking_score": 85.75,
+        "ranking_score": 85.65,
         "image_url": null
       },
       {
@@ -483,7 +484,7 @@
         "source": "samsung",
         "source_name": "Samsung",
         "published_at": "2026-12-16T14:00:00Z",
-        "fetched_at": "2026-12-16T15:31:33Z",
+        "fetched_at": "2026-12-16T15:56:55Z",
         "original_title": "Samsung and KDDI Deepen Strategic Partnership To Advance AI-Driven Network Evolution",
         "title_en": "Samsung and KDDI Deepen Strategic Partnership To Advance AI-Driven Network Evolution",
         "title_ar": "تعمل سامسونج وKDDI على تعميق الشراكة الاستراتيجية للنهوض بتطور الشبكات المدفوع بالذكاء الاصطناعي",
@@ -492,7 +493,7 @@
         "id": "b72a55d102e26249",
         "category": "ai",
         "rank": 3,
-        "ranking_score": 82.64,
+        "ranking_score": 82.54,
         "image_url": null
       },
       {
@@ -500,7 +501,7 @@
         "source": "openai",
         "source_name": "OpenAI · ChatGPT",
         "published_at": "2026-12-16T00:00:00Z",
-        "fetched_at": "2026-12-16T15:31:33Z",
+        "fetched_at": "2026-12-16T15:56:55Z",
         "original_title": "How Deutsche Telekom turns conversation into connection",
         "title_en": "How Deutsche Telekom turns conversation into connection",
         "title_ar": "كيف تحول Deutsche Telekom المحادثة إلى تواصل",
@@ -509,7 +510,7 @@
         "id": "b9e09e746230010f",
         "category": "ai",
         "rank": 4,
-        "ranking_score": 79.3,
+        "ranking_score": 79.2,
         "image_url": null
       },
       {
@@ -517,7 +518,7 @@
         "source": "googleai",
         "source_name": "Google AI · Gemini",
         "published_at": "2026-12-15T18:00:00Z",
-        "fetched_at": "2026-12-16T15:31:33Z",
+        "fetched_at": "2026-12-16T15:56:55Z",
         "original_title": "A more helpful creative agent in Google Flow",
         "title_en": "A more helpful creative agent in Google Flow",
         "title_ar": "وكيل إبداعي أكثر فائدة في Google Flow",
@@ -526,7 +527,7 @@
         "id": "472a13cd5b8ace52",
         "category": "ai",
         "rank": 5,
-        "ranking_score": 77.87,
+        "ranking_score": 77.77,
         "image_url": null
       }
     ],
@@ -536,7 +537,7 @@
         "source": "neowin",
         "source_name": "Neowin",
         "published_at": "2026-12-16T07:20:01Z",
-        "fetched_at": "2026-12-16T15:31:46Z",
+        "fetched_at": "2026-12-16T15:57:00Z",
         "original_title": "Attackers leverage malware to automate NemesIIS flaw discovery and exploitation",
         "title_en": "Attackers leverage malware to automate NemesIIS flaw discovery and exploitation",
         "title_ar": "يستفيد المهاجمون من البرامج الضارة لأتمتة اكتشاف ثغرة NemesIIS واستغلالها",
@@ -545,16 +546,16 @@
         "id": "c832951b1cb938fa",
         "category": "security",
         "rank": 1,
-        "ranking_score": 63.05,
+        "ranking_score": 62.95,
         "image_url": null,
-        "translation_status_ar": "machine"
+        "translation_status_ar": "machine_cached"
       },
       {
         "url": "https://www.neowin.net/news/security-company-trend-micro-suffers-data-breach-revealing-partner-portal-data/",
         "source": "neowin",
         "source_name": "Neowin",
         "published_at": "2026-12-15T23:30:01Z",
-        "fetched_at": "2026-12-16T15:31:46Z",
+        "fetched_at": "2026-12-16T15:57:00Z",
         "original_title": "Security company Trend Micro suffers data breach, revealing partner portal data",
         "title_en": "Security company Trend Micro suffers data breach, revealing partner portal data",
         "title_ar": "تعرّضت شركة الأمن \"تريند مايكرو\" لخرق للبيانات، وكشفت عن بيانات بوابة الشركاء",
@@ -563,7 +564,7 @@
         "id": "1db54134501e6550",
         "category": "security",
         "rank": 2,
-        "ranking_score": 61.18,
+        "ranking_score": 61.08,
         "image_url": null,
         "translation_status_ar": "machine_cached"
       },
@@ -572,7 +573,7 @@
         "source": "bleeping",
         "source_name": "BleepingComputer",
         "published_at": "2026-12-16T13:01:09Z",
-        "fetched_at": "2026-12-16T15:31:46Z",
+        "fetched_at": "2026-12-16T15:57:00Z",
         "original_title": "Webinar: How browser-based attacks bypass traditional security defenses",
         "title_en": "Webinar: How browser-based attacks bypass traditional security defenses",
         "title_ar": "ندوة عبر الإنترنت: كيف تتجاوز الهجمات القائمة على المتصفح وسائل الدفاع الأمنية التقليدية",
@@ -581,16 +582,16 @@
         "id": "85b9e5dcfc856a95",
         "category": "security",
         "rank": 3,
-        "ranking_score": 60.4,
+        "ranking_score": 60.3,
         "image_url": null,
-        "translation_status_ar": "machine"
+        "translation_status_ar": "machine_cached"
       },
       {
         "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
         "source": "bleeping",
         "source_name": "BleepingComputer",
         "published_at": "2026-12-16T08:29:14Z",
-        "fetched_at": "2026-12-16T15:31:46Z",
+        "fetched_at": "2026-12-16T15:57:00Z",
         "original_title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
         "title_en": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
         "title_ar": "وكالة الأمن السيبراني وأمن البنية التحتية (CISA): عصابات برامج الفدية تستغل الآن ثغرة تجاوز المصادقة في VMware",
@@ -599,16 +600,16 @@
         "id": "acb43ccfffaa77ff",
         "category": "security",
         "rank": 4,
-        "ranking_score": 59.32,
+        "ranking_score": 59.22,
         "image_url": null,
-        "translation_status_ar": "machine"
+        "translation_status_ar": "machine_cached"
       },
       {
         "url": "https://arabhardware.net/news/icloud-private-relay-ip-leak",
         "source": "hardware",
         "source_name": "عرب هاردوير",
         "published_at": "2026-12-16T14:06:27Z",
-        "fetched_at": "2026-12-16T15:31:31Z",
+        "fetched_at": "2026-12-16T15:56:53Z",
         "original_title": "تحديث iOS 27.3 يعيد ثغرة تسريب عنوان IP رغم تفعيل Private Relay",
         "title_en": "",
         "title_ar": "تحديث iOS 27.3 يعيد ثغرة تسريب عنوان IP رغم تفعيل Private Relay",
@@ -617,7 +618,7 @@
         "id": "6cb3ca8997c5aafd",
         "category": "security",
         "rank": 5,
-        "ranking_score": 56.66,
+        "ranking_score": 56.56,
         "image_url": null
       }
     ],
@@ -627,7 +628,7 @@
         "source": "hardware",
         "source_name": "عرب هاردوير",
         "published_at": "2026-12-16T09:31:32Z",
-        "fetched_at": "2026-12-16T15:31:31Z",
+        "fetched_at": "2026-12-16T15:56:53Z",
         "original_title": "هاتف iPhone Duo يتاح للاستلام الفوري في مدن عدة",
         "title_en": "The iPhone Duo is available for immediate pickup in several cities.",
         "title_ar": "هاتف iPhone Duo يتاح للاستلام الفوري في مدن عدة",
@@ -636,16 +637,16 @@
         "id": "e971713f3b4a6aeb",
         "category": "smartphones",
         "rank": 1,
-        "ranking_score": 63.57,
+        "ranking_score": 63.47,
         "image_url": null,
-        "translation_status_en": "machine"
+        "translation_status_en": "machine_cached"
       },
       {
         "url": "https://www.theverge.com/tech/1057381/motorola-razr-flex-wide-foldable-leak",
         "source": "theverge",
         "source_name": "The Verge",
         "published_at": "2026-12-16T14:30:39Z",
-        "fetched_at": "2026-12-16T15:31:31Z",
+        "fetched_at": "2026-12-16T15:56:53Z",
         "original_title": "Leaked Motorola Razr Flex specs reveal a smaller design than the iPhone Duo",
         "title_en": "Leaked Motorola Razr Flex specs reveal a smaller design than the iPhone Duo",
         "title_ar": "تكشف المواصفات المسربة لهاتف Motorola Razr Flex عن تصميم أصغر من هاتف iPhone Duo",
@@ -654,7 +655,7 @@
         "id": "56c315c80ae55cfa",
         "category": "smartphones",
         "rank": 2,
-        "ranking_score": 59.76,
+        "ranking_score": 59.66,
         "image_url": null
       },
       {
@@ -662,7 +663,7 @@
         "source": "techwd",
         "source_name": "عالم التقنية",
         "published_at": "2026-12-16T15:08:01Z",
-        "fetched_at": "2026-12-16T15:31:31Z",
+        "fetched_at": "2026-12-16T15:56:53Z",
         "original_title": "شاومي تكشف تفاصيل REDMI Pad 3: شاشة 11 بوصة 2.5K وبطارية تدوم حتى 13 ساعة للفيديو",
         "title_en": "Xiaomi unveils details of the REDMI Pad 3: 11-inch 2.5K display and battery that lasts up to 13 hours for video",
         "title_ar": "شاومي تكشف تفاصيل REDMI Pad 3: شاشة 11 بوصة 2.5K وبطارية تدوم حتى 13 ساعة للفيديو",
@@ -671,16 +672,16 @@
         "id": "0b4f72d08aae8074",
         "category": "smartphones",
         "rank": 3,
-        "ranking_score": 56.91,
+        "ranking_score": 56.81,
         "image_url": null,
-        "translation_status_en": "machine"
+        "translation_status_en": "machine_cached"
       },
       {
         "url": "https://www.tech-wd.com/wd/2026/12/16/%d8%b1%d8%b5%d8%af-%d9%86%d8%b3%d8%ae%d8%a9-su7l-%d9%85%d9%86-%d8%b4%d8%a7%d9%88%d9%85%d9%8a-%d9%85%d8%b9-%d9%82%d8%a7%d8%b9%d8%af%d8%a9-%d8%b9%d8%ac%d9%84%d8%a7%d8%aa-%d8%a3%d8%b7%d9%88%d9%84/",
         "source": "techwd",
         "source_name": "عالم التقنية",
         "published_at": "2026-12-16T14:30:38Z",
-        "fetched_at": "2026-12-16T15:31:31Z",
+        "fetched_at": "2026-12-16T15:56:53Z",
         "original_title": "رصد نسخة SU7L من شاومي مع قاعدة عجلات أطول",
         "title_en": "Xiaomi's SU7L version spotted with a longer wheelbase",
         "title_ar": "رصد نسخة SU7L من شاومي مع قاعدة عجلات أطول",
@@ -689,16 +690,16 @@
         "id": "745b7b3f4e3f8392",
         "category": "smartphones",
         "rank": 4,
-        "ranking_score": 56.76,
+        "ranking_score": 56.66,
         "image_url": null,
-        "translation_status_en": "machine"
+        "translation_status_en": "machine_cached"
       },
       {
         "url": "https://www.macrumors.com/2026/12/16/classic-youtube-app-icon-returns/",
         "source": "macrumors",
         "source_name": "MacRumors",
         "published_at": "2026-12-16T13:59:05Z",
-        "fetched_at": "2026-12-16T15:31:46Z",
+        "fetched_at": "2026-12-16T15:57:00Z",
         "original_title": "YouTube Brings Back Classic iPhone App Icon After 14 Years",
         "title_en": "YouTube Brings Back Classic iPhone App Icon After 14 Years",
         "title_ar": "يوتيوب يعيد أيقونة تطبيق الآيفون الكلاسيكية بعد 14 عامًا",
@@ -707,9 +708,9 @@
         "id": "0e0e6f205a3de271",
         "category": "smartphones",
         "rank": 5,
-        "ranking_score": 56.63,
+        "ranking_score": 56.53,
         "image_url": null,
-        "translation_status_ar": "machine"
+        "translation_status_ar": "machine_cached"
       }
     ]
   }

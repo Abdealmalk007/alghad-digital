@@ -1,7 +1,51 @@
 {
   "version": 1,
-  "generated_at": "2026-12-16T15:31:31Z",
+  "generated_at": "2026-12-16T15:56:53Z",
   "articles": [
+    {
+      "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
+      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-16T15:54:58Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تضاعفت قيمة شركة Ramp تقريبًا في ستة أشهر مع زيادة قدرها 3 مليارات دولار",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Photoshop and Lightroom will let you disable generative AI",
+      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-16T15:45:27Z",
+      "category": "أخبار التقنية",
+      "title_ar": "سيتيح لك برنامج Photoshop وLightroom إمكانية تعطيل الذكاء الاصطناعي التوليدي",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family organizer",
+      "url": "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-16T15:43:42Z",
+      "category": "أخبار التقنية",
+      "title_ar": "جهاز Echo Show 16 من أمازون، الذي يتم شحنه الآن، يعمل أيضًا كمنظم عائلي مدعوم بالذكاء الاصطناعي",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+      "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-16T15:34:04Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تضيف ميتا ميزات سلامة للمراهقين، بما في ذلك تذكيرات الاستراحة لمدة 15 دقيقة، بعد تسوية بقيمة 18 مليار دولار",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
     {
       "title": "Orange Collective has a new playbook for AI-native venture capital",
       "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/",
@@ -44,6 +88,16 @@
       "title_ar": "استرداد أكثر من 200 مليون دولار من رقاقات إنفيديا المسروقة من عملية سرقة شحنة",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
+    },
+    {
+      "title": "تحديث One UI 9 Watch يصل إلى Galaxy Watch 7 بميزات صحية جديدة",
+      "url": "https://3arrafni.com/tech-news/one-ui-9-watch-galaxy-watch-7-update",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-16T14:54:51Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تحديث One UI 9 Watch يصل إلى Galaxy Watch 7 بميزات صحية جديدة",
+      "translation_status": "original_ar"
     },
     {
       "title": "Everyone's pivoting to military space—except this deep space startup",
@@ -108,17 +162,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-16T14:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "ستسمح أدوبي لمستخدمي فوتوشوب ولايت روم بإيقاف تشغيل الذكاء الاصطناعي التوليدي",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
       "title": "Avride’s delivery robots are taking over Jersey City — your town could be next",
       "url": "https://www.theverge.com/transportation/1056424/avride-jersey-city-delivery-robots-citywide-expansion",
       "source": "theverge",
@@ -126,6 +169,17 @@
       "published_at": "2026-12-16T14:00:00Z",
       "category": "أخبار التقنية",
       "title_ar": "روبوتات التوصيل من Avride تستحوذ على مدينة جيرسي — وقد تكون مدينتك هي التالية",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-16T14:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "ستسمح أدوبي لمستخدمي فوتوشوب ولايت روم بإيقاف تشغيل الذكاء الاصطناعي التوليدي",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
@@ -203,17 +257,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "Siri AI makes the HomePod Mini 2 smarter but slower",
-      "url": "https://www.theverge.com/tech/1055833/homepod-mini-2-siri-ai-hands-on",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-16T13:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "يجعل الذكاء الاصطناعي لسيري جهاز HomePod Mini 2 أكثر ذكاءً ولكن أبطأ",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
       "title": "Trettitre Retro Ambient Audio System review: A compact, stylish hub for all your physical music",
       "url": "https://www.engadget.com/2347503/trettitre-retro-ambient-audio-system-review/",
       "source": "engadget",
@@ -223,6 +266,16 @@
       "title_ar": "مراجعة نظام الصوت المحيطي ريترو من تريتيتري: محور مدمج وأنيق لجميع موسيقاك المادية",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
+    },
+    {
+      "title": "الذكاء الاصطناعي يعيد كتابة قائمة أغنياء العالم في عام 2026",
+      "url": "https://www.aljazeera.net/tech/2026/12/16/%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%8a%d8%b9%d9%8a%d8%af-%d9%83%d8%aa%d8%a7%d8%a8%d8%a9-%d9%82%d8%a7%d8%a6%d9%85%d8%a9?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-16T12:20:31Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "الذكاء الاصطناعي يعيد كتابة قائمة أغنياء العالم في عام 2026",
+      "translation_status": "original_ar"
     },
     {
       "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
@@ -255,16 +308,6 @@
       "title_ar": "بدأت حملة ميتا الكبيرة لإنشاء مراكز البيانات بداية صعبة",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
-    },
-    {
-      "title": "DeepSeek تطلق V4.1-Flash-1214 المجاني للتحكم في الكمبيوتر",
-      "url": "https://3arrafni.com/tech-news/deepseek-v4-1-flash-1214-computer-control",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-16T11:14:51Z",
-      "category": "أخبار التقنية",
-      "title_ar": "DeepSeek تطلق V4.1-Flash-1214 المجاني للتحكم في الكمبيوتر",
-      "translation_status": "original_ar"
     },
     {
       "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
@@ -305,47 +348,6 @@
       "published_at": "2026-12-16T09:31:32Z",
       "category": "الهواتف والأجهزة",
       "title_ar": "هاتف iPhone Duo يتاح للاستلام الفوري في مدن عدة",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
-      "url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-16T06:45:18Z",
-      "category": "أخبار التقنية",
-      "title_ar": "أعلنت شركة فانتا عن تسريح 16% من موظفيها، وقال الرئيس التنفيذي إن الشركة أصبحت أكثر بطئًا مع نموها",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "آبل توسّع مهام Siri AI وتعيد تصميم تطبيق الصحة مع التحدثيات الجديدة",
-      "url": "https://aitnews.com/2026/12/16/%d8%a2%d8%a8%d9%84-%d8%aa%d9%88%d8%b3%d9%91%d8%b9-%d9%85%d9%87%d8%a7%d9%85-siri-ai-%d9%88%d8%aa%d8%b9%d9%8a%d8%af-%d8%aa%d8%b5%d9%85%d9%8a%d9%85-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82-%d8%a7%d9%84%d8%b5%d8%ad/",
-      "source": "aitnews",
-      "source_name": "البوابة التقنية",
-      "published_at": "2026-12-16T06:16:21Z",
-      "category": "البرامج والإنترنت",
-      "title_ar": "آبل توسّع مهام Siri AI وتعيد تصميم تطبيق الصحة مع التحدثيات الجديدة",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "تحدث إلى حاسوبك ودع الذكاء الاصطناعي يتولى العمل.. ما هي Skydive؟",
-      "url": "https://techvoicearabia.com/openai-skydive-chatgpt-computer-control-voice/",
-      "source": "techvoice",
-      "source_name": "تيك فويس عربية",
-      "published_at": "2026-12-16T06:09:26Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "تحدث إلى حاسوبك ودع الذكاء الاصطناعي يتولى العمل.. ما هي Skydive؟",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "OpenAI تطلق Skydive للتحكم في الحاسوب صوتيًا عبر ChatGPT",
-      "url": "https://aitnews.com/2026/12/16/%d8%a7%d9%84%d8%aa%d8%ad%d9%83%d9%85-%d8%a8%d8%a7%d9%84%d8%ad%d8%a7%d8%b3%d9%88%d8%a8-%d8%b5%d9%88%d8%aa%d9%8a%d8%a7/",
-      "source": "aitnews",
-      "source_name": "البوابة التقنية",
-      "published_at": "2026-12-16T06:07:36Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "OpenAI تطلق Skydive للتحكم في الحاسوب صوتيًا عبر ChatGPT",
       "translation_status": "original_ar"
     },
     {
@@ -429,7 +431,7 @@
       "id": "aljazeera",
       "name": "الجزيرة نت",
       "url": "https://www.aljazeera.net/",
-      "active": false
+      "active": true
     },
     {
       "id": "bbc",
