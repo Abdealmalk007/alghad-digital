@@ -1,10 +1,36 @@
 {
   "version": 1,
-  "generated_at": "2026-12-17T14:39:36Z",
+  "generated_at": "2026-12-17T17:11:41Z",
   "topics": {
     "ai": {
       "title": "الذكاء الاصطناعي",
       "articles": [
+        {
+          "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+          "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+          "source": "googleai",
+          "source_name": "Google AI · Gemini",
+          "published_at": "2026-12-17T17:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": "جرّب تطبيق Google Finance الجديد على نظام التشغيل iOS للحصول على بيانات السوق في الوقت الفعلي ورؤى فورية.",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "A new fund to help scientists validate AI-generated ideas",
+          "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+          "source": "google",
+          "source_name": "Google",
+          "published_at": "2026-12-17T17:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": "صندوق جديد لمساعدة العلماء على التحقق من صحة الأفكار التي يولدها الذكاء الاصطناعي",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
         {
           "title": "What artists taught us about creative tools in 2026",
           "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
@@ -14,8 +40,9 @@
           "language": "en",
           "official": true,
           "topic": "ai",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "ما علّمنا إياه الفنانون عن الأدوات الإبداعية في عام 2026",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         },
         {
           "title": "PerfectTed is making AI everyone’s advantage",
@@ -40,6 +67,19 @@
           "official": true,
           "topic": "ai",
           "title_ar": "توسيع نطاق المحادثات الطبيعية مع Gemini Live 1 وGemini Live Duplex 1",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Introducing EmbeddingGemma for Biomedicine",
+          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+          "source": "googleai",
+          "source_name": "Google AI · Gemini",
+          "published_at": "2026-12-16T17:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": "نقدم لكم EmbeddingGemma للطب الحيوي",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
@@ -135,19 +175,6 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "Gemini Decision 2: A frontier decision model",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-          "source": "google",
-          "source_name": "Google",
-          "published_at": "2026-12-15T21:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "نموذج جيميناي للقرارات 2: نموذج قرار حدودي",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
           "title": "The judgement bubble",
           "url": "https://openai.com/index/the-judgement-bubble",
           "source": "openai",
@@ -187,19 +214,6 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "How Gemini 4 is helping scientists accelerate their research",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-          "source": "googleai",
-          "source_name": "Google AI · Gemini",
-          "published_at": "2026-12-15T17:30:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "كيف يساعد Gemini 4 العلماء على تسريع أبحاثهم",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
           "title": "[CES Innovation Awards® 2027 Honoree] UFS 5.0: The Industry’s First Next-Generation Storage Solution Optimized for On-Device AI",
           "url": "https://news.samsung.com/global/ces-innovation-awards-2027-honoree-ufs-5-0-the-industrys-first-next-generation-storage-solution-optimized-for-on-device-ai",
           "source": "samsung",
@@ -209,19 +223,6 @@
           "official": true,
           "topic": "ai",
           "title_ar": "[CES Innovation Awards® 2027 Honoree] UFS 5.0: أول حل تخزين من الجيل التالي في الصناعة مُحسّن للذكاء الاصطناعي المدمج في الجهاز",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "How scientists really use AI, according to new data",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-          "source": "googleai",
-          "source_name": "Google AI · Gemini",
-          "published_at": "2026-12-15T15:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "كيف يستخدم العلماء الذكاء الاصطناعي بالفعل، وفقًا لبيانات جديدة",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
@@ -252,8 +253,61 @@
           "language": "en",
           "official": true,
           "topic": "companies",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "دراسة جديدة تجد أن ساعة سامسونج جالكسي ساعدت في اكتشاف علامات انقطاع النفس الانسدادي النومي المتوسط إلى الشديد",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Google Play introduced more ways to reach, build, and grow in 2026.",
+          "url": "https://blog.google/products-and-platforms/platforms/google-play/2026-wrapped/",
+          "source": "google",
+          "source_name": "Google",
+          "published_at": "2026-12-17T17:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": "قدّم Google Play المزيد من الطرق للوصول والتأسيس والنمو في عام 2026.",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "A new fund to help scientists validate AI-generated ideas",
+          "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+          "source": "google",
+          "source_name": "Google",
+          "published_at": "2026-12-17T17:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": "صندوق جديد لمساعدة العلماء على التحقق من صحة الأفكار التي يولدها الذكاء الاصطناعي",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+          "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+          "source": "google",
+          "source_name": "Google",
+          "published_at": "2026-12-17T17:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": "جرّب تطبيق Google Finance الجديد على نظام التشغيل iOS للحصول على بيانات السوق في الوقت الفعلي ورؤى فورية.",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Watch the 2026 MLS Cup live on Apple TV",
+          "url": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/",
+          "source": "apple",
+          "source_name": "Apple",
+          "published_at": "2026-12-17T14:59:13.771000Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": "شاهد كأس الدوري الأمريكي لكرة القدم لعام 2026 مباشرة على Apple TV",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         },
         {
           "title": "What artists taught us about creative tools in 2026",
@@ -264,8 +318,9 @@
           "language": "en",
           "official": true,
           "topic": "companies",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "ما علّمنا إياه الفنانون عن الأدوات الإبداعية في عام 2026",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         },
         {
           "title": "Samsung To Showcase New Kitchen Lineup Aimed at Easing Everyday Tasks at CES 2027",
@@ -290,45 +345,6 @@
           "official": true,
           "topic": "companies",
           "title_ar": "توسيع نطاق المحادثات الطبيعية مع Gemini Live 1 وGemini Live Duplex 1",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Balance lead volume and lead quality in your Google Ads campaigns.",
-          "url": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/",
-          "source": "google",
-          "source_name": "Google",
-          "published_at": "2026-12-16T20:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "وازن بين حجم العملاء المحتملين وجودتهم في حملاتك الإعلانية على Google Ads.",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Here’s how we're helping communities and public health teams with Outbreak Resilience.",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience/",
-          "source": "google",
-          "source_name": "Google",
-          "published_at": "2026-12-16T18:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "إليك كيف نساعد المجتمعات وفرق الصحة العامة من خلال برنامج \"القدرة على مواجهة تفشي الأمراض\".",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Generate more AI videos in Google Vids through January 31",
-          "url": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/",
-          "source": "google",
-          "source_name": "Google",
-          "published_at": "2026-12-16T17:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "أنشئ المزيد من مقاطع الفيديو بالذكاء الاصطناعي في Google Vids حتى 31 يناير",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
@@ -420,19 +436,6 @@
           "official": true,
           "topic": "companies",
           "title_ar": "تبدأ آبل التجميع النهائي لجهاز ماك ميني في هيوستن",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Apple expands Siri AI to be even more helpful with 27.3 software updates",
-          "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
-          "source": "apple",
-          "source_name": "Apple",
-          "published_at": "2026-12-14T18:17:32.169000Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "توسّع شركة آبل نطاق ذكاء سيري الاصطناعي ليكون أكثر فائدة مع تحديثات البرامج 27.3",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
@@ -636,18 +639,6 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "Porsche 911 GT3 R wins championships and races worldwide in 2026",
-          "url": "https://newsroom.porsche.com/en/2026/motorsports/porsche-gt3-r-season-2026-successes-43827.html",
-          "source": "porsche",
-          "source_name": "Porsche",
-          "published_at": "2026-11-25T08:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": null,
-          "translation_status": "unavailable"
-        },
-        {
           "title": "Launch of the New Camry in Japan",
           "url": "https://global.toyota/en/newsroom/toyota/44987481.html",
           "source": "toyotaglobal",
@@ -661,42 +652,6 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "Development of first all-electric 718 Boxster reaches the home straight",
-          "url": "https://newsroom.porsche.com/en/2026/products/porsche-all-electric-718-boxster-development-43799.html",
-          "source": "porsche",
-          "source_name": "Porsche",
-          "published_at": "2026-11-24T15:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": null,
-          "translation_status": "unavailable"
-        },
-        {
-          "title": "Porsche presents new-generation dashcam",
-          "url": "https://newsroom.porsche.com/en/2026/products/porsche-dashcam-gen-2-43800.html",
-          "source": "porsche",
-          "source_name": "Porsche",
-          "published_at": "2026-11-24T08:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": null,
-          "translation_status": "unavailable"
-        },
-        {
-          "title": "Icons of Porsche 2026 brings heritage and a vision of the future",
-          "url": "https://newsroom.porsche.com/en/2026/scene-passion/porsche-icons-of-porsche-2026-43790.html",
-          "source": "porsche",
-          "source_name": "Porsche",
-          "published_at": "2026-11-23T19:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": null,
-          "translation_status": "unavailable"
-        },
-        {
           "title": "Kevin Estre completes TOYOTA RACING's 2027 driver line-up",
           "url": "https://global.toyota/en/newsroom/corporate/45024788.html",
           "source": "toyotaglobal",
@@ -706,6 +661,44 @@
           "official": true,
           "topic": "cars",
           "title_ar": "كيفن إستري يكمل تشكيلة سائقي تويوتا ريسينغ لعام 2027",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Subaru Corporation Announces Consolidated Financial Results for the First Half of FYE 2027",
+          "url": "https://www.subaru.co.jp/en/ir/library/results.html",
+          "source": "subaru",
+          "source_name": "Subaru",
+          "published_at": "2026-11-10T04:00:01Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "تعلن شركة سوبارو عن النتائج المالية الموحدة للنصف الأول من السنة المالية المنتهية في عام 2027",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Live Now: TMC's FY2027 2Q Financial Results Press Briefing",
+          "url": "https://global.toyota/en/newsroom/corporate/44911706.html",
+          "source": "toyotaglobal",
+          "source_name": "Toyota Global",
+          "published_at": "2026-11-05T08:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": null,
+          "translation_status": "unavailable"
+        },
+        {
+          "title": "HONDA SHOWCASES ITS MOBILITY AND TECHNOLOGY STRENGTH AT EICMA 2026",
+          "url": "https://hondanews.eu/eu/en/cars/media/pressreleases/598538/honda-showcases-its-mobility-and-technology-strength-at-eicma-2026",
+          "source": "honda",
+          "source_name": "Honda",
+          "published_at": "2026-11-03T16:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "هوندا تعرض قوتها في مجال التنقل والتكنولوجيا في معرض إيكما 2026",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         }
@@ -860,8 +853,8 @@
       "topics": [
         "cars"
       ],
-      "feed_available": true,
-      "directory_only": false
+      "feed_available": false,
+      "directory_only": true
     },
     {
       "id": "subaru",
