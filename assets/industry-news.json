@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-16T20:14:47Z",
+  "generated_at": "2026-12-17T04:30:21Z",
   "topics": {
     "ai": {
       "title": "الذكاء الاصطناعي",
@@ -245,6 +245,19 @@
       "title": "الشركات التقنية الكبرى",
       "articles": [
         {
+          "title": "Samsung To Showcase New Kitchen Lineup Aimed at Easing Everyday Tasks at CES 2027",
+          "url": "https://news.samsung.com/global/samsung-to-showcase-new-kitchen-lineup-aimed-at-easing-everyday-tasks-at-ces-2027",
+          "source": "samsung",
+          "source_name": "Samsung",
+          "published_at": "2026-12-17T08:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": "ستعرض سامسونج مجموعة منتجات مطبخ جديدة تهدف إلى تسهيل المهام اليومية في معرض الإلكترونيات الاستهلاكية (CES) 2027",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
           "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
           "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
           "source": "google",
@@ -271,6 +284,19 @@
           "translation_provider": "MyMemory"
         },
         {
+          "title": "Here’s how we're helping communities and public health teams with Outbreak Resilience.",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience/",
+          "source": "google",
+          "source_name": "Google",
+          "published_at": "2026-12-16T18:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": "إليك كيف نساعد المجتمعات وفرق الصحة العامة من خلال برنامج \"القدرة على مواجهة تفشي الأمراض\".",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
           "title": "Generate more AI videos in Google Vids through January 31",
           "url": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/",
           "source": "google",
@@ -293,19 +319,6 @@
           "official": true,
           "topic": "companies",
           "title_ar": "اجعل التعلم أكثر جاذبية مع النظرات العامة الصوتية الغامرة في دفتر ملاحظات Gemini.",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Providing schools and parents controls for AI products",
-          "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
-          "source": "google",
-          "source_name": "Google",
-          "published_at": "2026-12-16T16:16:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "توفير أدوات تحكم للمدارس وأولياء الأمور لمنتجات الذكاء الاصطناعي",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
@@ -384,19 +397,6 @@
           "official": true,
           "topic": "companies",
           "title_ar": "تطبيق Beyond the Global Goals: قادة شباب يحولون دعم مستخدمي Galaxy إلى تغيير في العالم الحقيقي",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "[CES Innovation Awards® 2027 Honoree] UFS 5.0: The Industry’s First Next-Generation Storage Solution Optimized for On-Device AI",
-          "url": "https://news.samsung.com/global/ces-innovation-awards-2027-honoree-ufs-5-0-the-industrys-first-next-generation-storage-solution-optimized-for-on-device-ai",
-          "source": "samsung",
-          "source_name": "Samsung",
-          "published_at": "2026-12-15T15:25:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "[CES Innovation Awards® 2027 Honoree] UFS 5.0: أول حل تخزين من الجيل التالي في الصناعة مُحسّن للذكاء الاصطناعي المدمج في الجهاز",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
@@ -483,6 +483,19 @@
     "cars": {
       "title": "السيارات والتقنيات الحديثة",
       "articles": [
+        {
+          "title": "Outline of Subaru’s Tokyo Auto Salon 2027 Exhibit",
+          "url": "https://www.subaru.co.jp/news-en/2026_12_17_123638/",
+          "source": "subaru",
+          "source_name": "Subaru",
+          "published_at": "2026-12-17T02:00:01Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "لمحة عامة عن معرض سوبارو في معرض طوكيو للسيارات 2027",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
         {
           "title": "2026 Toyota Year in Review: Celebrating Milestones and Team Members that Continue to Drive Legacy Forward and Help Shape the Future of Mobility",
           "url": "https://pressroom.toyota.com/2026-toyota-year-in-review-celebrating-milestones-and-team-members-that-continue-to-drive-legacy-forward-and-help-shape-the-future-of-mobility/",
@@ -648,19 +661,6 @@
           "official": true,
           "topic": "cars",
           "title_ar": "تعلن شركة سوبارو عن النتائج المالية الموحدة للنصف الأول من السنة المالية المنتهية في عام 2027",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Notice Regarding Disposal of Treasury Shares in Connection with Introduction of Stock Benefit Trust (J-ESOP-RS)",
-          "url": "https://www.subaru.co.jp/news-en/2026_11_10_125854/",
-          "source": "subaru",
-          "source_name": "Subaru",
-          "published_at": "2026-11-10T04:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": "إشعار بشأن التصرف في الأسهم الخزينية فيما يتعلق بإدخال صندوق استثمار منافع الأسهم (J-ESOP-RS)",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
