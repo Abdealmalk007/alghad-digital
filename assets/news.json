@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "generated_at": "2026-12-17T11:08:19Z",
+  "generated_at": "2026-12-17T11:38:52Z",
   "articles": [
+    {
+      "title": "Google is limiting Search results for users who aren’t signed in",
+      "url": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-17T11:26:21Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تقوم Google بتقييد نتائج البحث للمستخدمين غير المُسجَّلين الدخول",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
     {
       "title": "Shadow library search engine Anna's Archive goes offline after an apparent enforcement action",
       "url": "https://www.engadget.com/2348992/shadow-library-search-engine-annas-archive-goes-offline-after-an-apparent-enforcement-action/",
@@ -157,6 +168,16 @@
       "translation_provider": "MyMemory"
     },
     {
+      "title": "50 مليار دولار للذكاء الاصطناعي.. ماذا سيفعل البنتاغون بكل هذه القوة الحاسوبية؟",
+      "url": "https://www.aljazeera.net/tech/2026/12/17/50-%d9%85%d9%84%d9%8a%d8%a7%d8%b1-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%84%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%85%d8%a7%d8%b0%d8%a7?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-17T08:18:37Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "50 مليار دولار للذكاء الاصطناعي.. ماذا سيفعل البنتاغون بكل هذه القوة الحاسوبية؟",
+      "translation_status": "original_ar"
+    },
+    {
       "title": "أسهم أوروبا واليابان تنتعش بدعم من شركات التكنولوجيا",
       "url": "https://www.aljazeera.net/ebusiness/2026/12/17/%d8%a3%d8%b3%d9%87%d9%85-%d8%a3%d9%88%d8%b1%d9%88%d8%a8%d8%a7-%d9%88%d8%a7%d9%84%d9%8a%d8%a7%d8%a8%d8%a7%d9%86-%d8%aa%d9%86%d8%aa%d8%b9%d8%b4-%d8%a8%d8%af%d8%b9%d9%85-%d9%85%d9%86?traffic_source=rss",
       "source": "aljazeera",
@@ -272,16 +293,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "آبل تشتري LPDDR5X من Micron بنحو 8.5 مليار دولار لمودم الجيل الخامس",
-      "url": "https://arabhardware.net/news/apple-micron-memory-deal",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-16T22:08:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "آبل تشتري LPDDR5X من Micron بنحو 8.5 مليار دولار لمودم الجيل الخامس",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "Google launches Titanium, its first dedicated frontier cyber model",
       "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
       "source": "techcrunch",
@@ -344,17 +355,6 @@
       "published_at": "2026-12-16T20:21:56Z",
       "category": "أخبار التقنية",
       "title_ar": "ورد أن توافر جهاز Apple Vision Pro قد نفد في معظم متاجر أبل",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Alexa is coming to the Amazon Photos app",
-      "url": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-16T20:06:29Z",
-      "category": "أخبار التقنية",
-      "title_ar": "ستتوفر أليكسا في تطبيق Amazon Photos",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
