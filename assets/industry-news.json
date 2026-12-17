@@ -1,10 +1,23 @@
 {
   "version": 1,
-  "generated_at": "2026-12-17T04:30:21Z",
+  "generated_at": "2026-12-17T11:08:22Z",
   "topics": {
     "ai": {
       "title": "الذكاء الاصطناعي",
       "articles": [
+        {
+          "title": "PerfectTed is making AI everyone’s advantage",
+          "url": "https://openai.com/business/customer-stories/perfectted",
+          "source": "openai",
+          "source_name": "OpenAI · ChatGPT",
+          "published_at": "2026-12-17T00:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": "تعمل PerfectTed على جعل الذكاء الاصطناعي ميزة للجميع",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
         {
           "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
           "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
@@ -123,19 +136,6 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "Dynamic Weird Machine Programming",
-          "url": "https://openai.com/index/dynamic-weird-machine-programming",
-          "source": "openai",
-          "source_name": "OpenAI · ChatGPT",
-          "published_at": "2026-12-15T18:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "البرمجة الديناميكية للآلة الغريبة",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
           "title": "The judgement bubble",
           "url": "https://openai.com/index/the-judgement-bubble",
           "source": "openai",
@@ -145,6 +145,19 @@
           "official": true,
           "topic": "ai",
           "title_ar": "فقاعة الحكم",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Dynamic Weird Machine Programming",
+          "url": "https://openai.com/index/dynamic-weird-machine-programming",
+          "source": "openai",
+          "source_name": "OpenAI · ChatGPT",
+          "published_at": "2026-12-15T18:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": "البرمجة الديناميكية للآلة الغريبة",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
@@ -210,19 +223,6 @@
           "official": true,
           "topic": "ai",
           "title_ar": "3 أشياء تعلمناها من 60 مليون تفاعل مع الذكاء الاصطناعي",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "How Meesho lets AI clear low-risk pull requests",
-          "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-          "source": "openai",
-          "source_name": "OpenAI · ChatGPT",
-          "published_at": "2026-12-15T08:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "كيف تسمح Meesho للذكاء الاصطناعي بتصفية طلبات السحب منخفضة المخاطر",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
@@ -484,6 +484,19 @@
       "title": "السيارات والتقنيات الحديثة",
       "articles": [
         {
+          "title": "Tokyo-Hakone Ekiden: All Runner Management Vehicles to Be All-new Lexus BEVs",
+          "url": "https://global.toyota/en/newsroom/corporate/45061000.html",
+          "source": "toyotaglobal",
+          "source_name": "Toyota Global",
+          "published_at": "2026-12-17T04:30:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "سباق طوكيو-هاكوني إيكيدن: جميع مركبات إدارة العدائين ستكون مركبات لكزس كهربائية بالكامل جديدة كليًا",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
           "title": "Outline of Subaru’s Tokyo Auto Salon 2027 Exhibit",
           "url": "https://www.subaru.co.jp/news-en/2026_12_17_123638/",
           "source": "subaru",
@@ -626,6 +639,19 @@
           "translation_provider": "MyMemory"
         },
         {
+          "title": "Porsche 911 GT3 R wins championships and races worldwide in 2026",
+          "url": "https://newsroom.porsche.com/en/2026/motorsports/porsche-gt3-r-season-2026-successes-43827.html",
+          "source": "porsche",
+          "source_name": "Porsche",
+          "published_at": "2026-11-25T08:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "بورشه 911 جي تي 3 آر تفوز بالبطولات والسباقات في جميع أنحاء العالم في عام 2026",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
           "title": "Launch of the New Camry in Japan",
           "url": "https://global.toyota/en/newsroom/toyota/44987481.html",
           "source": "toyotaglobal",
@@ -639,6 +665,45 @@
           "translation_provider": "MyMemory"
         },
         {
+          "title": "Development of first all-electric 718 Boxster reaches the home straight",
+          "url": "https://newsroom.porsche.com/en/2026/products/porsche-all-electric-718-boxster-development-43799.html",
+          "source": "porsche",
+          "source_name": "Porsche",
+          "published_at": "2026-11-24T15:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "اقتراب تطوير أول سيارة بورشه 718 بوكستر كهربائية بالكامل من خط النهاية",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Porsche presents new-generation dashcam",
+          "url": "https://newsroom.porsche.com/en/2026/products/porsche-dashcam-gen-2-43800.html",
+          "source": "porsche",
+          "source_name": "Porsche",
+          "published_at": "2026-11-24T08:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "بورشه تقدّم كاميرا لوحة القيادة من الجيل الجديد",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Icons of Porsche 2026 brings heritage and a vision of the future",
+          "url": "https://newsroom.porsche.com/en/2026/scene-passion/porsche-icons-of-porsche-2026-43790.html",
+          "source": "porsche",
+          "source_name": "Porsche",
+          "published_at": "2026-11-23T19:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "تجمع أيقونات بورشه 2026 بين التراث ورؤية المستقبل",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
           "title": "Kevin Estre completes TOYOTA RACING's 2027 driver line-up",
           "url": "https://global.toyota/en/newsroom/corporate/45024788.html",
           "source": "toyotaglobal",
@@ -648,56 +713,6 @@
           "official": true,
           "topic": "cars",
           "title_ar": "كيفن إستري يكمل تشكيلة سائقي تويوتا ريسينغ لعام 2027",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Subaru Corporation Announces Consolidated Financial Results for the First Half of FYE 2027",
-          "url": "https://www.subaru.co.jp/en/ir/library/results.html",
-          "source": "subaru",
-          "source_name": "Subaru",
-          "published_at": "2026-11-10T04:00:01Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": "تعلن شركة سوبارو عن النتائج المالية الموحدة للنصف الأول من السنة المالية المنتهية في عام 2027",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Live Now: TMC's FY2027 2Q Financial Results Press Briefing",
-          "url": "https://global.toyota/en/newsroom/corporate/44911706.html",
-          "source": "toyotaglobal",
-          "source_name": "Toyota Global",
-          "published_at": "2026-11-05T08:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": null,
-          "translation_status": "unavailable"
-        },
-        {
-          "title": "FY2027 2Q Financial Results Overview",
-          "url": "https://global.toyota/en/ir/financial-results/index.html",
-          "source": "toyotaglobal",
-          "source_name": "Toyota Global",
-          "published_at": "2026-11-05T04:55:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": null,
-          "translation_status": "unavailable"
-        },
-        {
-          "title": "HONDA SHOWCASES ITS MOBILITY AND TECHNOLOGY STRENGTH AT EICMA 2026",
-          "url": "https://hondanews.eu/eu/en/cars/media/pressreleases/598538/honda-showcases-its-mobility-and-technology-strength-at-eicma-2026",
-          "source": "honda",
-          "source_name": "Honda",
-          "published_at": "2026-11-03T16:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": "هوندا تعرض قوتها في مجال التنقل والتكنولوجيا في معرض إيكما 2026",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         }
@@ -852,8 +867,8 @@
       "topics": [
         "cars"
       ],
-      "feed_available": false,
-      "directory_only": true
+      "feed_available": true,
+      "directory_only": false
     },
     {
       "id": "subaru",

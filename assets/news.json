@@ -1,7 +1,212 @@
 {
   "version": 1,
-  "generated_at": "2026-12-17T04:30:18Z",
+  "generated_at": "2026-12-17T11:08:19Z",
   "articles": [
+    {
+      "title": "Shadow library search engine Anna's Archive goes offline after an apparent enforcement action",
+      "url": "https://www.engadget.com/2348992/shadow-library-search-engine-annas-archive-goes-offline-after-an-apparent-enforcement-action/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-17T11:07:39Z",
+      "category": "أخبار التقنية",
+      "title_ar": "محرك البحث عن المكتبات الظلية Anna's Archive يتوقف عن العمل بعد إجراء إنفاذ واضح",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "هونر تستعرض قدرات التصوير وتسجيل الصوت في هاتف Magic9 Pro Max",
+      "url": "https://aitnews.com/2026/12/17/%d9%87%d9%88%d9%86%d8%b1-%d9%82%d8%af%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d8%b5%d9%88%d9%8a%d8%b1-%d9%88%d8%aa%d8%b3%d8%ac%d9%8a%d9%84-%d8%a7%d9%84%d8%b5%d9%88%d8%aa/",
+      "source": "aitnews",
+      "source_name": "البوابة التقنية",
+      "published_at": "2026-12-17T11:01:50Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "هونر تستعرض قدرات التصوير وتسجيل الصوت في هاتف Magic9 Pro Max",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "خزنة تستكمل تمويلًا يصل إلى 4.9 مليارات درهم لتطوير مراكز البيانات في الإمارات",
+      "url": "https://aitnews.com/2026/12/17/%d8%ae%d8%b2%d9%86%d8%a9-%d8%aa%d9%85%d9%88%d9%8a%d9%84-%d9%85%d8%b1%d8%a7%d9%83%d8%b2-%d8%a7%d9%84%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa/",
+      "source": "aitnews",
+      "source_name": "البوابة التقنية",
+      "published_at": "2026-12-17T10:52:05Z",
+      "category": "أخبار التقنية",
+      "title_ar": "خزنة تستكمل تمويلًا يصل إلى 4.9 مليارات درهم لتطوير مراكز البيانات في الإمارات",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "كيوكسيا تكشف عن أقراص EG8 بسرعات قراءة تصل إلى 10.3 جيجابايت في الثانية",
+      "url": "https://aitnews.com/2026/12/17/%d9%83%d9%8a%d9%88%d9%83%d8%b3%d9%8a%d8%a7-%d8%a3%d9%82%d8%b1%d8%a7%d8%b5-%d8%aa%d8%ae%d8%b2%d9%8a%d9%86-%d8%b9%d8%a7%d9%84%d9%8a%d8%a9-%d8%a7%d9%84%d8%b3%d8%b1%d8%b9%d8%a9/",
+      "source": "aitnews",
+      "source_name": "البوابة التقنية",
+      "published_at": "2026-12-17T10:49:38Z",
+      "category": "أخبار التقنية",
+      "title_ar": "كيوكسيا تكشف عن أقراص EG8 بسرعات قراءة تصل إلى 10.3 جيجابايت في الثانية",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "هونر تستعرض قدرات التصوير السينمائي لهاتف Magic9 Pro Max في دبي",
+      "url": "https://aitnews.com/2026/12/17/%d9%87%d9%88%d9%86%d8%b1-%d8%a7%d9%84%d8%aa%d8%b5%d9%88%d9%8a%d8%b1-%d8%a7%d9%84%d8%b3%d9%8a%d9%86%d9%85%d8%a7%d8%a6%d9%8a-%d8%af%d8%a8%d9%8a/",
+      "source": "aitnews",
+      "source_name": "البوابة التقنية",
+      "published_at": "2026-12-17T10:41:11Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "هونر تستعرض قدرات التصوير السينمائي لهاتف Magic9 Pro Max في دبي",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "الهلال للمشاريع الابتكارية تستثمر في شركتي ذكاء اصطناعي إماراتيتين",
+      "url": "https://aitnews.com/2026/12/17/%d8%a7%d9%84%d9%87%d9%84%d8%a7%d9%84-%d9%84%d9%84%d9%85%d8%b4%d8%a7%d8%b1%d9%8a%d8%b9-%d8%a7%d9%84%d8%a7%d8%a8%d8%aa%d9%83%d8%a7%d8%b1%d9%8a%d8%a9/",
+      "source": "aitnews",
+      "source_name": "البوابة التقنية",
+      "published_at": "2026-12-17T10:12:55Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "الهلال للمشاريع الابتكارية تستثمر في شركتي ذكاء اصطناعي إماراتيتين",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Claude Explore يتيح مشاركة التطبيقات الصغيرة وحجز أسماء المستخدمين",
+      "url": "https://3arrafni.com/tech-news/claude-explore-usernames",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-17T10:10:22Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "Claude Explore يتيح مشاركة التطبيقات الصغيرة وحجز أسماء المستخدمين",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Ecolab Unveils First-of-Its-Kind Cooling Platform to Enable More AI Computing Power with Less Water and Energy",
+      "url": "https://technologyarabia.com/archives/18482/ecolab-unveils-first-of-its-kind-cooling-platform-to-enable-more-ai-computing-power-with-less-water-and-energy/",
+      "source": "technologyarabia",
+      "source_name": "مجلة التقنية العربية",
+      "published_at": "2026-12-17T10:07:02Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تكشف Ecolab عن أول منصة تبريد من نوعها لتمكين المزيد من قوة الحوسبة بالذكاء الاصطناعي باستخدام كميات أقل من المياه والطاقة",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
+      "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
+      "source": "wired",
+      "source_name": "WIRED",
+      "published_at": "2026-12-17T10:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "يعتمد هؤلاء المعالجون للأزواج على الذكاء الاصطناعي للمساعدة في حل النزاعات العاطفية",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "الاقتصاد الرقمي في عُمان يقترب من 9% من الناتج المحلي مع استثمارات تتجاوز 1.33 مليار ريال",
+      "url": "https://technologyarabia.com/archives/18481/oman-digital-economy-9-percent-gdp-investment-2026/",
+      "source": "technologyarabia",
+      "source_name": "مجلة التقنية العربية",
+      "published_at": "2026-12-17T09:56:21Z",
+      "category": "أخبار التقنية",
+      "title_ar": "الاقتصاد الرقمي في عُمان يقترب من 9% من الناتج المحلي مع استثمارات تتجاوز 1.33 مليار ريال",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "عُمانتل تقود تحالفاً لاستثمار 1.5 مليار دولار في مركز بيانات للذكاء الاصطناعي بصلالة",
+      "url": "https://technologyarabia.com/archives/18480/omantel-1-5-billion-ai-data-centre-salalah-oman/",
+      "source": "technologyarabia",
+      "source_name": "مجلة التقنية العربية",
+      "published_at": "2026-12-17T09:55:04Z",
+      "category": "أخبار التقنية",
+      "title_ar": "عُمانتل تقود تحالفاً لاستثمار 1.5 مليار دولار في مركز بيانات للذكاء الاصطناعي بصلالة",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "سامسونج ترفع استثمارها في تكساس بما يصل إلى 133 مليار دولار للرقائق!",
+      "url": "https://arabhardware.net/news/samsung-texas-133-billion",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-17T09:42:10Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "سامسونج ترفع استثمارها في تكساس بما يصل إلى 133 مليار دولار للرقائق!",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "ميتا تطلق Muse Video 2 وMuse Image 2 بمقاطع 30 ثانية وصوت متزامن",
+      "url": "https://arabhardware.net/news/meta-muse-video-2-image-2",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-17T09:39:57Z",
+      "category": "أخبار التقنية",
+      "title_ar": "ميتا تطلق Muse Video 2 وMuse Image 2 بمقاطع 30 ثانية وصوت متزامن",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "جوجل تطلق Gemini Titanium | نموذج مخصص بالكامل للأمن السيبراني",
+      "url": "https://arabhardware.net/news/gemini-titanium-cyber-defense",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-17T09:34:39Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "جوجل تطلق Gemini Titanium | نموذج مخصص بالكامل للأمن السيبراني",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Shaping the Future of Wealth Management in the Middle East: An Exclusive Interview with Akash Anand of Avaloq",
+      "url": "https://technologyarabia.com/archives/18463/shaping-the-future-of-wealth-management-in-the-middle-east-an-exclusive-interview-with-akash-anand-of-avaloq/",
+      "source": "technologyarabia",
+      "source_name": "مجلة التقنية العربية",
+      "published_at": "2026-12-17T09:00:50Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تشكيل مستقبل إدارة الثروات في الشرق الأوسط: مقابلة حصرية مع أكاش أناند من أفالوك",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "أسهم أوروبا واليابان تنتعش بدعم من شركات التكنولوجيا",
+      "url": "https://www.aljazeera.net/ebusiness/2026/12/17/%d8%a3%d8%b3%d9%87%d9%85-%d8%a3%d9%88%d8%b1%d9%88%d8%a8%d8%a7-%d9%88%d8%a7%d9%84%d9%8a%d8%a7%d8%a8%d8%a7%d9%86-%d8%aa%d9%86%d8%aa%d8%b9%d8%b4-%d8%a8%d8%af%d8%b9%d9%85-%d9%85%d9%86?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-17T06:58:38Z",
+      "category": "أخبار التقنية",
+      "title_ar": "أسهم أوروبا واليابان تنتعش بدعم من شركات التكنولوجيا",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "كيف تساعد الهجمات السيبرانية في إحياء تكنولوجيا اعتقد كثيرون أنها من الماضي؟",
+      "url": "https://www.bbc.com/arabic/articles/cqr7ggnvdpgmo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc",
+      "source_name": "BBC عربي",
+      "published_at": "2026-12-17T06:42:29Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "كيف تساعد الهجمات السيبرانية في إحياء تكنولوجيا اعتقد كثيرون أنها من الماضي؟",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "شرطة لندن تعتزم استخدام تقنية مسح الوجوه بمنطقة سياحية بحثا عن مطلوبين",
+      "url": "https://www.aljazeera.net/news/2026/12/17/%d8%b4%d8%b1%d8%b7%d8%a9-%d9%84%d9%86%d8%af%d9%86-%d8%aa%d8%b9%d8%aa%d8%b2%d9%85-%d8%a7%d8%b3%d8%aa%d8%ae%d8%af%d8%a7%d9%85-%d8%aa%d9%82%d9%86%d9%8a%d8%a9-%d9%85%d8%b3%d8%ad?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-17T06:32:46Z",
+      "category": "أخبار التقنية",
+      "title_ar": "شرطة لندن تعتزم استخدام تقنية مسح الوجوه بمنطقة سياحية بحثا عن مطلوبين",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "عاجل: الديمقراطيون يقترحون 10 حقوق قد تغير قواعد عمل عمالقة التكنولوجيا.. تعرف عليها",
+      "url": "https://techvoicearabia.com/democrats-ai-bill-of-rights-trump-big-tech-law/",
+      "source": "techvoice",
+      "source_name": "تيك فويس عربية",
+      "published_at": "2026-12-17T06:03:29Z",
+      "category": "أخبار التقنية",
+      "title_ar": "عاجل: الديمقراطيون يقترحون 10 حقوق قد تغير قواعد عمل عمالقة التكنولوجيا.. تعرف عليها",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-17T04:53:24Z",
+      "category": "أخبار التقنية",
+      "title_ar": "كيف أنشأت Higgsfield شركة سريعة النمو حول الفيديو المدعوم بالذكاء الاصطناعي",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
     {
       "title": "US Senate approves ban on cars made by Chinese automakers",
       "url": "https://www.engadget.com/2348861/senate-approves-ban-on-cars-made-by-chinese-automakers/",
@@ -47,28 +252,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-17T00:21:58Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "يزعم باحثون سابقون في مجال الذكاء الاصطناعي أن OpenAI وAnthropic قد خففا من معايير السلامة للحفاظ على قدرتهما التنافسية",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Muse can now create and edit longer videos",
-      "url": "https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-17T00:09:42Z",
-      "category": "أخبار التقنية",
-      "title_ar": "يمكن لـ Muse الآن إنشاء مقاطع فيديو أطول وتحريرها",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
       "title": "ثغرة Hotd0g غير المُصححة في iPhone تُنشر علناً: كيفية الحماية",
       "url": "https://3arrafni.com/tech-news/hotd0g-ios-exploit-iphone-protection",
       "source": "arrafni",
@@ -89,13 +272,13 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "آبل تشتري ذاكرة LPDDR5X من Micron | 8.5 مليار دولار لمودم الجيل الخامس",
+      "title": "آبل تشتري LPDDR5X من Micron بنحو 8.5 مليار دولار لمودم الجيل الخامس",
       "url": "https://arabhardware.net/news/apple-micron-memory-deal",
       "source": "hardware",
       "source_name": "عرب هاردوير",
-      "published_at": "2026-12-16T22:08:58Z",
+      "published_at": "2026-12-16T22:08:00Z",
       "category": "أخبار التقنية",
-      "title_ar": "آبل تشتري ذاكرة LPDDR5X من Micron | 8.5 مليار دولار لمودم الجيل الخامس",
+      "title_ar": "آبل تشتري LPDDR5X من Micron بنحو 8.5 مليار دولار لمودم الجيل الخامس",
       "translation_status": "original_ar"
     },
     {
@@ -119,26 +302,6 @@
       "title_ar": "تدعي أحدث دعوى قضائية ضد شركات الذكاء الاصطناعي أن النماذج الرائدة يمكن أن تسبب \"نشاطًا شديد الخطورة\"",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
-    },
-    {
-      "title": "ميزة Gemini للتحكم بالكمبيوتر على Mac تصبح مجانية في 4 دول",
-      "url": "https://3arrafni.com/tech-news/gemini-computer-use-mac-free",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-16T21:19:51Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "ميزة Gemini للتحكم بالكمبيوتر على Mac تصبح مجانية في 4 دول",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "آبل تطرح ملحقات Apple Home Collection بأسعار تبدأ من 39.95 دولار",
-      "url": "https://arabhardware.net/news/apple-home-collection-on-sale",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-16T21:08:51Z",
-      "category": "أخبار التقنية",
-      "title_ar": "آبل تطرح ملحقات Apple Home Collection بأسعار تبدأ من 39.95 دولار",
-      "translation_status": "original_ar"
     },
     {
       "title": "Muse is starting to roll out to Meta's smart glasses but it can't do everything Meta AI can",
@@ -174,16 +337,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "ميزة فحص المكالمات في WhatsApp تكشف سبب اتصال الأرقام المجهولة",
-      "url": "https://3arrafni.com/tech-news/whatsapp-call-screening-android",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-16T20:24:51Z",
-      "category": "أخبار التقنية",
-      "title_ar": "ميزة فحص المكالمات في WhatsApp تكشف سبب اتصال الأرقام المجهولة",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
       "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
       "source": "theverge",
@@ -195,16 +348,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "صندوق الاستثمارات العامة يطلق Savvy Entertainment ويخطط لضم EA إليها",
-      "url": "https://arabhardware.net/news/pif-savvy-entertainment-ea",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-16T20:09:13Z",
-      "category": "أخبار التقنية",
-      "title_ar": "صندوق الاستثمارات العامة يطلق Savvy Entertainment ويخطط لضم EA إليها",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "Alexa is coming to the Amazon Photos app",
       "url": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
       "source": "theverge",
@@ -212,152 +355,6 @@
       "published_at": "2026-12-16T20:06:29Z",
       "category": "أخبار التقنية",
       "title_ar": "ستتوفر أليكسا في تطبيق Amazon Photos",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
-      "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
-      "source": "arstechnica",
-      "source_name": "Ars Technica",
-      "published_at": "2026-12-16T19:46:55Z",
-      "category": "أخبار التقنية",
-      "title_ar": "يشير البرنامج الثابت لتلفزيون LG إلى أداء مضبوط لموقع المراجعات، وليس للمحتوى في الحياة الواقعية",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "شرطة دبي تستعد لإتاحة دفع خدماتها بالعملات المشفرة",
-      "url": "https://3arrafni.com/tech-news/dubai-police-crypto-payments",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-16T19:29:51Z",
-      "category": "أخبار التقنية",
-      "title_ar": "شرطة دبي تستعد لإتاحة دفع خدماتها بالعملات المشفرة",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Xbox تعيد بناء تطبيقها على الحاسوب بلغة Rust وتتيحه للمختبرين",
-      "url": "https://arabhardware.net/news/xbox-pc-app-rust-rewrite",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-16T19:02:21Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "Xbox تعيد بناء تطبيقها على الحاسوب بلغة Rust وتتيحه للمختبرين",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
-      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
-      "source": "arstechnica",
-      "source_name": "Ars Technica",
-      "published_at": "2026-12-16T18:47:34Z",
-      "category": "أخبار التقنية",
-      "title_ar": "جذبت روسيا الأجانب للقتال في أوكرانيا باستخدام أدوات الذكاء الاصطناعي من وادي السيليكون",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "I tested several cases for the Switch 2 and these are the best",
-      "url": "https://www.theverge.com/reviews/691319/best-switch-2-cases",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-16T18:31:40Z",
-      "category": "أخبار التقنية",
-      "title_ar": "اختبرت العديد من الأغلفة لجهاز Switch 2 وهذه هي الأفضل",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "You can talk to Muse on Meta’s AI smart glasses now",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-16T18:30:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "يمكنك التحدث إلى Muse على النظارات الذكية المدعومة بالذكاء الاصطناعي من Meta الآن",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Google scraps plan to force schools to allow AI summaries to use search",
-      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-16T18:20:59Z",
-      "category": "أخبار التقنية",
-      "title_ar": "تلغي غوغل خطتها لإجبار المدارس على السماح باستخدام ملخصات الذكاء الاصطناعي في البحث",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "33 مليون دولار لكل قمر صناعي.. كم ستكلف أميركا حماية أراضيها بالقبة الذهبية؟",
-      "url": "https://techvoicearabia.com/golden-dome-space-interceptor-cost-us-missile/",
-      "source": "techvoice",
-      "source_name": "تيك فويس عربية",
-      "published_at": "2026-12-16T18:09:58Z",
-      "category": "أخبار التقنية",
-      "title_ar": "33 مليون دولار لكل قمر صناعي.. كم ستكلف أميركا حماية أراضيها بالقبة الذهبية؟",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "NVIDIA تطلق Nemotron 3.5 Decision مفتوح الأوزان لوكلاء الذكاء الاصطناعي",
-      "url": "https://arabhardware.net/news/nvidia-nemotron-3-5-decision",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-16T18:02:33Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "NVIDIA تطلق Nemotron 3.5 Decision مفتوح الأوزان لوكلاء الذكاء الاصطناعي",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
-      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-      "source": "arstechnica",
-      "source_name": "Ars Technica",
-      "published_at": "2026-12-16T17:49:10Z",
-      "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
-    },
-    {
-      "title": "هل يجعلنا الذكاء الاصطناعي أقل ذكاءً؟ ما تكشفه الدراسات عن أدمغتنا ومستقبل التعلم",
-      "url": "https://techvoicearabia.com/ai-chatgpt-brain-cognitive-debt-memory/",
-      "source": "techvoice",
-      "source_name": "تيك فويس عربية",
-      "published_at": "2026-12-16T17:44:36Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "هل يجعلنا الذكاء الاصطناعي أقل ذكاءً؟ ما تكشفه الدراسات عن أدمغتنا ومستقبل التعلم",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "شاومي تكشف تفاصيل REDMI Pad 3: شاشة 11 بوصة 2.5K وبطارية تدوم حتى 13 ساعة للفيديو",
-      "url": "https://www.tech-wd.com/wd/2026/12/16/%d8%b4%d8%a7%d9%88%d9%85%d9%8a-%d8%aa%d9%83%d8%b4%d9%81-%d8%aa%d9%81%d8%a7%d8%b5%d9%8a%d9%84-redmi-pad-3-%d8%b4%d8%a7%d8%b4%d8%a9-11-%d8%a8%d9%88%d8%b5%d8%a9-2-5k-%d9%88%d8%a8%d8%b7%d8%a7%d8%b1%d9%8a/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-16T15:08:01Z",
-      "category": "أخبار التقنية",
-      "title_ar": "شاومي تكشف تفاصيل REDMI Pad 3: شاشة 11 بوصة 2.5K وبطارية تدوم حتى 13 ساعة للفيديو",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "رصد نسخة SU7L من شاومي مع قاعدة عجلات أطول",
-      "url": "https://www.tech-wd.com/wd/2026/12/16/%d8%b1%d8%b5%d8%af-%d9%86%d8%b3%d8%ae%d8%a9-su7l-%d9%85%d9%86-%d8%b4%d8%a7%d9%88%d9%85%d9%8a-%d9%85%d8%b9-%d9%82%d8%a7%d8%b9%d8%af%d8%a9-%d8%b9%d8%ac%d9%84%d8%a7%d8%aa-%d8%a3%d8%b7%d9%88%d9%84/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-16T14:30:38Z",
-      "category": "أخبار التقنية",
-      "title_ar": "رصد نسخة SU7L من شاومي مع قاعدة عجلات أطول",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
-      "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
-      "source": "wired",
-      "source_name": "WIRED",
-      "published_at": "2026-12-16T11:45:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "بدأت حملة ميتا الكبيرة لإنشاء مراكز البيانات بداية صعبة",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
@@ -431,7 +428,7 @@
       "id": "aljazeera",
       "name": "الجزيرة نت",
       "url": "https://www.aljazeera.net/",
-      "active": false
+      "active": true
     },
     {
       "id": "bbc",
