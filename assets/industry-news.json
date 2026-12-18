@@ -1,10 +1,34 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T14:26:53Z",
+  "generated_at": "2026-12-18T16:44:46Z",
   "topics": {
     "ai": {
       "title": "الذكاء الاصطناعي",
       "articles": [
+        {
+          "title": "Introducing Gemini Helium",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "source": "google",
+          "source_name": "Google",
+          "published_at": "2026-12-18T16:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": null,
+          "translation_status": "unavailable"
+        },
+        {
+          "title": "Introducing GPT-Live-1.2 with full-duplex video",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "source": "openai",
+          "source_name": "OpenAI · ChatGPT",
+          "published_at": "2026-12-18T08:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": null,
+          "translation_status": "unavailable"
+        },
         {
           "title": "Global post-election report",
           "url": "https://openai.com/index/global-post-election-report",
@@ -97,19 +121,6 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "Generate more AI videos in Google Vids through January 31",
-          "url": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/",
-          "source": "google",
-          "source_name": "Google",
-          "published_at": "2026-12-16T17:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "أنشئ المزيد من مقاطع الفيديو بالذكاء الاصطناعي في Google Vids حتى 31 يناير",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
           "title": "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.",
           "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
           "source": "google",
@@ -123,15 +134,15 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "Providing schools and parents controls for AI products",
-          "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
+          "title": "Generate more AI videos in Google Vids through January 31",
+          "url": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/",
           "source": "google",
           "source_name": "Google",
-          "published_at": "2026-12-16T16:16:00Z",
+          "published_at": "2026-12-16T17:00:00Z",
           "language": "en",
           "official": true,
           "topic": "ai",
-          "title_ar": "توفير أدوات تحكم للمدارس وأولياء الأمور لمنتجات الذكاء الاصطناعي",
+          "title_ar": "أنشئ المزيد من مقاطع الفيديو بالذكاء الاصطناعي في Google Vids حتى 31 يناير",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
@@ -188,19 +199,6 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "The judgement bubble",
-          "url": "https://openai.com/index/the-judgement-bubble",
-          "source": "openai",
-          "source_name": "OpenAI · ChatGPT",
-          "published_at": "2026-12-15T18:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "فقاعة الحكم",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
           "title": "A more helpful creative agent in Google Flow",
           "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
           "source": "googleai",
@@ -244,6 +242,18 @@
     "companies": {
       "title": "الشركات التقنية الكبرى",
       "articles": [
+        {
+          "title": "Introducing Gemini Helium",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "source": "google",
+          "source_name": "Google",
+          "published_at": "2026-12-18T16:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": null,
+          "translation_status": "unavailable"
+        },
         {
           "title": "Samsung Brings Grand Theft Auto VI to Smart TVs via Xbox Cloud Gaming",
           "url": "https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming",
@@ -332,19 +342,6 @@
           "official": true,
           "topic": "companies",
           "title_ar": "قدّم Google Play المزيد من الطرق للوصول والتأسيس والنمو في عام 2026.",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "A new fund to help scientists validate AI-generated ideas",
-          "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
-          "source": "google",
-          "source_name": "Google",
-          "published_at": "2026-12-17T17:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "صندوق جديد لمساعدة العلماء على التحقق من صحة الأفكار التي يولدها الذكاء الاصطناعي",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
@@ -484,6 +481,31 @@
       "title": "السيارات والتقنيات الحديثة",
       "articles": [
         {
+          "title": "Driving Possibilities Across Southern Nevada: Serving Up Healthy Hearts and Minds",
+          "url": "https://pressroom.toyota.com/driving-possibilities-across-southern-nevada-serving-up-healthy-hearts-and-minds/",
+          "source": "toyota",
+          "source_name": "Toyota USA",
+          "published_at": "2026-12-18T14:58:37Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": null,
+          "translation_status": "unavailable"
+        },
+        {
+          "title": "Toyota Full-Line Pricing",
+          "url": "https://pressroom.toyota.com/toyota-full-line-pricing/",
+          "source": "toyota",
+          "source_name": "Toyota USA",
+          "published_at": "2026-12-18T14:58:18Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "أسعار المجموعة الكاملة من تويوتا",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
           "title": "Tech Development at Toyota",
           "url": "https://global.toyota/en/newsroom/corporate/45079086.html",
           "source": "toyotaglobal",
@@ -571,32 +593,6 @@
           "official": true,
           "topic": "cars",
           "title_ar": "تويوتا تستدعي بعض سيارات تويوتا تندرا هايبرد وسيكويا",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "2027 GR Corolla Carries Proven Performance with Track-Tested AWD Lineup",
-          "url": "https://pressroom.toyota.com/2027-gr-corolla-carries-proven-performance-with-track-tested-awd-lineup/",
-          "source": "toyota",
-          "source_name": "Toyota USA",
-          "published_at": "2026-12-15T14:58:36Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": "سيارة تويوتا جي آر كورولا 2027 تتمتع بأداء مثبت مع تشكيلة دفع رباعي تم اختبارها على المضمار",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Toyota Full-Line Pricing",
-          "url": "https://pressroom.toyota.com/toyota-full-line-pricing/",
-          "source": "toyota",
-          "source_name": "Toyota USA",
-          "published_at": "2026-12-15T12:00:18Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": "أسعار المجموعة الكاملة من تويوتا",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
