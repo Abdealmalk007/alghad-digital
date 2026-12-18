@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T10:41:51Z",
+  "generated_at": "2026-12-18T11:15:33Z",
   "topics": {
     "ai": {
       "title": "الذكاء الاصطناعي",
@@ -14,8 +14,9 @@
           "language": "en",
           "official": true,
           "topic": "ai",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "التقرير العالمي لما بعد الانتخابات",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         },
         {
           "title": "Introducing EmbeddingGemma for Biomedicine",
@@ -252,8 +253,9 @@
           "language": "en",
           "official": true,
           "topic": "companies",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "سامسونج تجلب لعبة Grand Theft Auto VI إلى أجهزة التلفزيون الذكية عبر Xbox Cloud Gaming",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         },
         {
           "title": "Samsung and NVIDIA Collaborate To Bring HDR10+ GAMING to NVIDIA GeForce NOW",
@@ -264,8 +266,9 @@
           "language": "en",
           "official": true,
           "topic": "companies",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "تتعاون سامسونج وNVIDIA لتقديم تقنية HDR10+ GAMING إلى NVIDIA GeForce NOW",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         },
         {
           "title": "New Study Finds Samsung Galaxy Watch Helped Detect Signs of Moderate-to-Severe Sleep Apnea",
@@ -289,8 +292,9 @@
           "language": "en",
           "official": true,
           "topic": "companies",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "إليك كيف نساعد المدن في ضبط توقيت إشارات المرور لتقليل الانبعاثات.",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         },
         {
           "title": "Google.org supports pediatric literacy in Georgia.",
@@ -301,8 +305,9 @@
           "language": "en",
           "official": true,
           "topic": "companies",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "تدعم Google.org محو الأمية للأطفال في جورجيا.",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         },
         {
           "title": "Inside our project to curb stop-and-go traffic",
@@ -313,8 +318,9 @@
           "language": "en",
           "official": true,
           "topic": "companies",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "داخل مشروعنا للحد من حركة المرور المتقطعة",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         },
         {
           "title": "Google Play introduced more ways to reach, build, and grow in 2026.",
@@ -486,8 +492,9 @@
           "language": "en",
           "official": true,
           "topic": "cars",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "التطوير التقني في تويوتا",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         },
         {
           "title": "GAZOO Racing Announces 2027 Motorsport Program",
@@ -498,8 +505,9 @@
           "language": "en",
           "official": true,
           "topic": "cars",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "تعلن غازو ريسينغ عن برنامج رياضة السيارات لعام 2027",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         },
         {
           "title": "Tokyo-Hakone Ekiden: All Runner Management Vehicles to Be All-new Lexus BEVs",
@@ -665,8 +673,9 @@
           "language": "en",
           "official": true,
           "topic": "cars",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "بورشه 911 جي تي3 آر تفوز بالبطولات والسباقات في جميع أنحاء العالم في عام 2026",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         },
         {
           "title": "Launch of the New Camry in Japan",
@@ -690,8 +699,9 @@
           "language": "en",
           "official": true,
           "topic": "cars",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "اقتراب تطوير أول سيارة 718 بوكستر كهربائية بالكامل من خط النهاية",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         },
         {
           "title": "Porsche presents new-generation dashcam",
@@ -702,8 +712,9 @@
           "language": "en",
           "official": true,
           "topic": "cars",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "بورشه تقدّم كاميرا لوحة القيادة من الجيل الجديد",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         }
       ]
     }

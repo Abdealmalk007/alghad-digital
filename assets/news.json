@@ -1,7 +1,28 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T10:41:49Z",
+  "generated_at": "2026-12-18T11:15:30Z",
   "articles": [
+    {
+      "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+      "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
+      "source": "wired",
+      "source_name": "WIRED",
+      "published_at": "2026-12-18T11:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "أفضل 20 كتابًا عن التكنولوجيا والذكاء الاصطناعي والخيال العلمي، اختارها محررو مجلة وايرد",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "ملخص الأسبوع الثالث ديسمبر ٢٠٢٦: أحدث تقنيات الذكاء الاصطناعي والثغرات الأمنية تكشف النقاب",
+      "url": "https://3arrafni.com/tech-news/weekly-recap-2026-w51",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-18T10:30:15Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "ملخص الأسبوع الثالث ديسمبر ٢٠٢٦: أحدث تقنيات الذكاء الاصطناعي والثغرات الأمنية تكشف النقاب",
+      "translation_status": "original_ar"
+    },
     {
       "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
       "url": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
@@ -9,8 +30,9 @@
       "source_name": "WIRED",
       "published_at": "2026-12-18T10:30:00Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "يقول الخبراء إنه يمكنك أن تكون باحثًا في مجال الذكاء الاصطناعي متعدد العلاقات مع تصريح أمني سري للغاية",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "مايكروسوفت تحذر من خلل في تحديث ويندوز 11 قد يتطلب إعادة تثبيته",
@@ -39,8 +61,9 @@
       "source_name": "Engadget",
       "published_at": "2026-12-18T10:00:00Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "أين يمكنك مشاهدة كل مباراة من مباريات الجولة الأولى من التصفيات النهائية لكرة القدم الجامعية لعام 2026",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "ChatGPT on the Apple Watch gives you access to OpenAI's Dots personal agents",
@@ -49,8 +72,9 @@
       "source_name": "Engadget",
       "published_at": "2026-12-18T09:02:13Z",
       "category": "الذكاء الاصطناعي",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "يتيح لك ChatGPT على ساعة Apple Watch الوصول إلى الوكلاء الشخصيين لـ Dots من OpenAI",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "ثغرة Dirty Wrap في Linux تمنح صلاحيات root خلال أقل من ثانية",
@@ -79,8 +103,29 @@
       "source_name": "Engadget",
       "published_at": "2026-12-18T07:09:56Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "دعوى قضائية تتهم غروك بتشجيع المقامرة وإعطاء تعليمات للانتحار",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "اتصالات الإمارات تطلق مساعدي صوت بالذكاء الاصطناعي لتعزيز خدمة العملاء",
+      "url": "https://technologyarabia.com/archives/18489/etisalat-uae-ai-voice-assistants-rashid-noora/",
+      "source": "technologyarabia",
+      "source_name": "مجلة التقنية العربية",
+      "published_at": "2026-12-18T07:01:39Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "اتصالات الإمارات تطلق مساعدي صوت بالذكاء الاصطناعي لتعزيز خدمة العملاء",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "الكويت تعيد نشر مقال تفعيل أكثر من 40 ألف ترخيص لـ Microsoft Copilot في الجهات الحكومية",
+      "url": "https://technologyarabia.com/archives/18488/kuwait-40000-copilot-licenses-government-ai-2026/",
+      "source": "technologyarabia",
+      "source_name": "مجلة التقنية العربية",
+      "published_at": "2026-12-18T07:01:33Z",
+      "category": "أخبار التقنية",
+      "title_ar": "الكويت تعيد نشر مقال تفعيل أكثر من 40 ألف ترخيص لـ Microsoft Copilot في الجهات الحكومية",
+      "translation_status": "original_ar"
     },
     {
       "title": "سوريا.. الشرع يدعو الحكومة لتحسين الظروف المعيشية ومعالجة آثار الحرب",
@@ -143,16 +188,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "أبوظبي تطبق التسجيل الذكي للنزلاء في 106 فنادق خلال أقل من دقيقتين",
-      "url": "https://3arrafni.com/tech-news/abu-dhabi-hotel-smart-check-in",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-18T04:52:11Z",
-      "category": "أخبار التقنية",
-      "title_ar": "أبوظبي تطبق التسجيل الذكي للنزلاء في 106 فنادق خلال أقل من دقيقتين",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "الاتحاد الأوروبي يغرّم تيك توك 1.9 مليار يورو بسبب ميزاته \"المسببة للإدمان\"",
       "url": "https://www.bbc.com/arabic/articles/c6evrrppy9kdo?at_medium=RSS&at_campaign=rss",
       "source": "bbc",
@@ -169,8 +204,9 @@
       "source_name": "The Verge",
       "published_at": "2026-12-18T02:01:55Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "مركز بيانات الذكاء الاصطناعي الضخم التابع لشركة ميتا يضع قانون التصاريح الجديد للكونغرس على المحك",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
@@ -179,8 +215,9 @@
       "source_name": "TechCrunch",
       "published_at": "2026-12-18T01:32:25Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "تطلق شركة Thinking Machines نموذجها للذكاء الاصطناعي في الوقت الفعلي في معاينة محدودة، بعد حوالي سبعة أشهر من عرضه لأول مرة",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
@@ -189,8 +226,9 @@
       "source_name": "TechCrunch",
       "published_at": "2026-12-18T01:02:00Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "تتعارض طموحات الهند العميقة في مجال التكنولوجيا مع رغبة شركات رأس المال الاستثماري في المخاطرة",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "Google knew schools and parents wouldn't like Gemini being forced on kids, report says",
@@ -199,8 +237,9 @@
       "source_name": "Engadget",
       "published_at": "2026-12-18T00:09:49Z",
       "category": "الذكاء الاصطناعي",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "وفقًا للتقرير، كانت غوغل تعلم أن المدارس وأولياء الأمور لن يحبوا فرض جيميني على الأطفال",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
@@ -209,8 +248,9 @@
       "source_name": "The Verge",
       "published_at": "2026-12-17T23:52:44Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "مدينة نيويورك تصدر قانون حماية خدمات التوصيل الذي من شأنه أن يحد من خدمات التوصيل التي تقدمها جهات خارجية في أمازون",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
@@ -219,8 +259,9 @@
       "source_name": "The Verge",
       "published_at": "2026-12-17T23:05:35Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "انسحاب دريم من معرض الإلكترونيات الاستهلاكية 2027 وسط مؤشرات على وجود مشاكل مالية",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "Netflix will stream the World Cup in 2030 and 2034",
@@ -229,8 +270,9 @@
       "source_name": "The Verge",
       "published_at": "2026-12-17T23:04:20Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "ستقوم نتفليكس ببث كأس العالم في عامي 2030 و2034",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "مراجعة لوحة المفاتيح Steel series APEX Pro TKL Gen 3",
@@ -249,8 +291,9 @@
       "source_name": "TechCrunch",
       "published_at": "2026-12-17T22:55:45Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "تحطم سيارة تسلا سايبركاب في تكساس وسط توسع سيارات الأجرة الآلية",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
@@ -259,8 +302,9 @@
       "source_name": "TechCrunch",
       "published_at": "2026-12-17T22:16:36Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "تقول الدعوى القضائية إن غروك قدم نصائحًا للانتحار لرجل أضاع مدخراته في المقامرة",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
@@ -269,8 +313,9 @@
       "source_name": "The Verge",
       "published_at": "2026-12-17T22:00:03Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "ستحصل أجهزة Chromebook من Google على مختبر تطبيقات جديد لتشغيل تطبيقات Linux",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
@@ -279,8 +324,9 @@
       "source_name": "Ars Technica",
       "published_at": "2026-12-17T21:45:45Z",
       "category": "الذكاء الاصطناعي",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "ذكرت التقارير أن OpenAI تؤجل إطلاق مكبر الصوت الذكي بينما تدرس الاستخدام التجاري المحتمل",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
@@ -289,8 +335,9 @@
       "source_name": "WIRED",
       "published_at": "2026-12-17T21:19:42Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "لماذا يهتم المسؤولون الحكوميون بالحياة الجنسية للباحثين في مجال الذكاء الاصطناعي؟",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "Celebrate the holidays with this nanoscale Christmas tree",
@@ -299,18 +346,9 @@
       "source_name": "Ars Technica",
       "published_at": "2026-12-17T20:51:14Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
-    },
-    {
-      "title": "هل تتحول طفرة الذكاء الاصطناعي إلى أزمة اقتصادية عالمية؟",
-      "url": "https://techvoicearabia.com/ai-investment-boom-bubble-global-economic-crisis/",
-      "source": "techvoice",
-      "source_name": "تيك فويس عربية",
-      "published_at": "2026-12-17T20:48:35Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "هل تتحول طفرة الذكاء الاصطناعي إلى أزمة اقتصادية عالمية؟",
-      "translation_status": "original_ar"
+      "title_ar": "احتفل بالأعياد مع شجرة عيد الميلاد هذه ذات الحجم النانوي",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
@@ -319,8 +357,9 @@
       "source_name": "Ars Technica",
       "published_at": "2026-12-17T19:51:27Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "أبل ومايكرون تعلنان عن صفقة بقيمة 8.5 مليار دولار لشراء ذاكرة مصنوعة في أمريكا",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
@@ -329,28 +368,9 @@
       "source_name": "Ars Technica",
       "published_at": "2026-12-17T19:18:22Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
-    },
-    {
-      "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
-      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
-      "source": "arstechnica",
-      "source_name": "Ars Technica",
-      "published_at": "2026-12-17T18:46:25Z",
-      "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
-    },
-    {
-      "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
-      "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
-      "source": "wired",
-      "source_name": "WIRED",
-      "published_at": "2026-12-17T18:42:51Z",
-      "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "تعلن إل جي عن برنامج \"AI sidekick\" لشاشاتها لعام 2027",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
@@ -369,7 +389,7 @@
       "id": "aitnews",
       "name": "البوابة التقنية",
       "url": "https://aitnews.com/",
-      "active": false
+      "active": true
     },
     {
       "id": "techwd",
@@ -393,7 +413,7 @@
       "id": "technologyarabia",
       "name": "مجلة التقنية العربية",
       "url": "https://technologyarabia.com/",
-      "active": false
+      "active": true
     },
     {
       "id": "arrafni",
