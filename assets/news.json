@@ -1,7 +1,116 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T11:15:30Z",
+  "generated_at": "2026-12-18T14:26:51Z",
   "articles": [
+    {
+      "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
+      "url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-18T14:18:28Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تكشف المواصفات المسربة عن معالج وعمر بطارية أفضل لهاتف Google Pixel 11a",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Elizabeth Holmes seeks to overturn her conviction, claiming prosecutors suppressed evidence",
+      "url": "https://www.engadget.com/2350286/elizabeth-holmes-seeks-to-overturn-her-conviction-claiming-prosecutors-suppressed-evidence/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-18T13:33:53Z",
+      "category": "أخبار التقنية",
+      "title_ar": "إليزابيث هولمز تسعى لإلغاء إدانتها، مدعية أن المدعين العامين أخفوا الأدلة",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "How to adjust the onscreen keyboard on your iPad",
+      "url": "https://www.engadget.com/2344628/how-to-adjust-onscreen-keyboard-ipad/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-18T13:15:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "كيفية ضبط لوحة المفاتيح التي تظهر على الشاشة على جهاز iPad",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Foldable phones finally went mainstream in 2026",
+      "url": "https://www.engadget.com/2345821/foldable-phones-finally-went-mainstream-in-2026/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-18T13:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "أصبحت الهواتف القابلة للطي شائعة أخيرًا في عام 2026",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "هواوي تكشف تفاصيل متانة هاتف HUAWEI Pura X Max القابل للطي",
+      "url": "https://arabhardware.net/news/huawei-pura-x-max-durability",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-18T12:27:30Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "هواوي تكشف تفاصيل متانة هاتف HUAWEI Pura X Max القابل للطي",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
+      "url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
+      "source": "arstechnica",
+      "source_name": "Ars Technica",
+      "published_at": "2026-12-18T12:00:01Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تقرير الصواريخ: خطط إعادة الاستخدام في أوروبا لا تزال تتعثر، هل يمكننا إصلاح أزمة الإطلاق؟",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
+      "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+      "source": "wired",
+      "source_name": "WIRED",
+      "published_at": "2026-12-18T12:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "اتجهت Duolingo إلى \"الذكاء الاصطناعي أولاً\". بعض المستخدمين المتميزين يتركون المنصة بغضب",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "In 2026, we asked what TVs were really doing with our data",
+      "url": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-18T12:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "في عام 2026، سألنا ما الذي كانت أجهزة التلفزيون تفعله حقًا ببياناتنا",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "TP-Link changed its name to Arqorem in the US",
+      "url": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-18T11:55:56Z",
+      "category": "أخبار التقنية",
+      "title_ar": "غيّرت TP-Link اسمها إلى Arqorem في الولايات المتحدة",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Anthropic puts up $100 million for scientists to test possible AI biology discoveries",
+      "url": "https://www.engadget.com/2350237/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-18T11:19:43Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تخصص أنثروبيك 100 مليون دولار للعلماء لاختبار الاكتشافات البيولوجية المحتملة للذكاء الاصطناعي",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
     {
       "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
       "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
@@ -55,28 +164,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "Where to stream every first-round game of the 2026 College Football Playoff",
-      "url": "https://www.engadget.com/2350220/where-to-stream-2026-college-football-playoff-game-first-round/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-18T10:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "أين يمكنك مشاهدة كل مباراة من مباريات الجولة الأولى من التصفيات النهائية لكرة القدم الجامعية لعام 2026",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "ChatGPT on the Apple Watch gives you access to OpenAI's Dots personal agents",
-      "url": "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-18T09:02:13Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "يتيح لك ChatGPT على ساعة Apple Watch الوصول إلى الوكلاء الشخصيين لـ Dots من OpenAI",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
       "title": "ثغرة Dirty Wrap في Linux تمنح صلاحيات root خلال أقل من ثانية",
       "url": "https://3arrafni.com/tech-news/dirty-wrap-linux-root-exploit-patch",
       "source": "arrafni",
@@ -128,16 +215,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "سوريا.. الشرع يدعو الحكومة لتحسين الظروف المعيشية ومعالجة آثار الحرب",
-      "url": "https://www.aljazeera.net/news/2026/12/18/%d8%b3%d9%88%d8%b1%d9%8a%d8%a7-%d8%a7%d9%84%d8%b4%d8%b1%d8%b9-%d9%8a%d8%af%d8%b9%d9%88-%d8%a7%d9%84%d8%ad%d9%83%d9%88%d9%85%d8%a9-%d9%84%d8%aa%d8%ad%d8%b3%d9%8a%d9%86?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-18T06:59:54Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "سوريا.. الشرع يدعو الحكومة لتحسين الظروف المعيشية ومعالجة آثار الحرب",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "الكشف عن نظام الشراسة في Lords of the Fallen II | قرابة 50 حركة إعدام!",
       "url": "https://arabhardware.net/news/lords-of-the-fallen-2-aggression-system",
       "source": "hardware",
@@ -166,16 +243,6 @@
       "category": "الذكاء الاصطناعي",
       "title_ar": "مايكروسوفت: الذكاء الاصطناعي يحوّل الدعاية السياسية إلى صناعة ترفيهية وتجارية",
       "translation_status": "original_ar"
-    },
-    {
-      "title": "Block is fined nearly $1 billion for allowing Cash App to become 'a fast lane for dirty money'",
-      "url": "https://www.engadget.com/2350156/block-fined-1-billion-cash-app-fast-lane-for-dirty-money/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-18T06:11:10Z",
-      "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
     },
     {
       "title": "Meta تطلق Muse Video 2 لإنشاء فيديوهات AI مدتها 30 ثانية بصوت",
@@ -209,13 +276,13 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
       "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
       "source": "techcrunch",
       "source_name": "TechCrunch",
       "published_at": "2026-12-18T01:32:25Z",
       "category": "أخبار التقنية",
-      "title_ar": "تطلق شركة Thinking Machines نموذجها للذكاء الاصطناعي في الوقت الفعلي في معاينة محدودة، بعد حوالي سبعة أشهر من عرضه لأول مرة",
+      "title_ar": "تطلق شركة Thinking Machines نموذجها للذكاء الاصطناعي في الوقت الفعلي في معاينة محدودة",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
@@ -231,17 +298,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "Google knew schools and parents wouldn't like Gemini being forced on kids, report says",
-      "url": "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-18T00:09:49Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "وفقًا للتقرير، كانت غوغل تعلم أن المدارس وأولياء الأمور لن يحبوا فرض جيميني على الأطفال",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
       "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
       "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
       "source": "theverge",
@@ -249,28 +305,6 @@
       "published_at": "2026-12-17T23:52:44Z",
       "category": "أخبار التقنية",
       "title_ar": "مدينة نيويورك تصدر قانون حماية خدمات التوصيل الذي من شأنه أن يحد من خدمات التوصيل التي تقدمها جهات خارجية في أمازون",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
-      "url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-17T23:05:35Z",
-      "category": "أخبار التقنية",
-      "title_ar": "انسحاب دريم من معرض الإلكترونيات الاستهلاكية 2027 وسط مؤشرات على وجود مشاكل مالية",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Netflix will stream the World Cup in 2030 and 2034",
-      "url": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-17T23:04:20Z",
-      "category": "أخبار التقنية",
-      "title_ar": "ستقوم نتفليكس ببث كأس العالم في عامي 2030 و2034",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
@@ -307,17 +341,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
-      "url": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-17T22:00:03Z",
-      "category": "أخبار التقنية",
-      "title_ar": "ستحصل أجهزة Chromebook من Google على مختبر تطبيقات جديد لتشغيل تطبيقات Linux",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
       "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
       "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
       "source": "arstechnica",
@@ -325,28 +348,6 @@
       "published_at": "2026-12-17T21:45:45Z",
       "category": "الذكاء الاصطناعي",
       "title_ar": "ذكرت التقارير أن OpenAI تؤجل إطلاق مكبر الصوت الذكي بينما تدرس الاستخدام التجاري المحتمل",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
-      "url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
-      "source": "wired",
-      "source_name": "WIRED",
-      "published_at": "2026-12-17T21:19:42Z",
-      "category": "أخبار التقنية",
-      "title_ar": "لماذا يهتم المسؤولون الحكوميون بالحياة الجنسية للباحثين في مجال الذكاء الاصطناعي؟",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Celebrate the holidays with this nanoscale Christmas tree",
-      "url": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
-      "source": "arstechnica",
-      "source_name": "Ars Technica",
-      "published_at": "2026-12-17T20:51:14Z",
-      "category": "أخبار التقنية",
-      "title_ar": "احتفل بالأعياد مع شجرة عيد الميلاد هذه ذات الحجم النانوي",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
@@ -431,7 +432,7 @@
       "id": "aljazeera",
       "name": "الجزيرة نت",
       "url": "https://www.aljazeera.net/",
-      "active": true
+      "active": false
     },
     {
       "id": "bbc",
