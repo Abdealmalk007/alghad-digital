@@ -1,10 +1,35 @@
 {
   "version": 1,
-  "generated_at": "2026-12-17T17:11:41Z",
+  "generated_at": "2026-12-18T10:41:51Z",
   "topics": {
     "ai": {
       "title": "الذكاء الاصطناعي",
       "articles": [
+        {
+          "title": "Global post-election report",
+          "url": "https://openai.com/index/global-post-election-report",
+          "source": "openai",
+          "source_name": "OpenAI · ChatGPT",
+          "published_at": "2026-12-17T17:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": null,
+          "translation_status": "unavailable"
+        },
+        {
+          "title": "Introducing EmbeddingGemma for Biomedicine",
+          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+          "source": "googleai",
+          "source_name": "Google AI · Gemini",
+          "published_at": "2026-12-17T17:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": "نقدم لكم EmbeddingGemma للطب الحيوي",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
         {
           "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
           "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
@@ -67,19 +92,6 @@
           "official": true,
           "topic": "ai",
           "title_ar": "توسيع نطاق المحادثات الطبيعية مع Gemini Live 1 وGemini Live Duplex 1",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Introducing EmbeddingGemma for Biomedicine",
-          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-          "source": "googleai",
-          "source_name": "Google AI · Gemini",
-          "published_at": "2026-12-16T17:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "نقدم لكم EmbeddingGemma للطب الحيوي",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
@@ -188,19 +200,6 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "Dynamic Weird Machine Programming",
-          "url": "https://openai.com/index/dynamic-weird-machine-programming",
-          "source": "openai",
-          "source_name": "OpenAI · ChatGPT",
-          "published_at": "2026-12-15T18:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "البرمجة الديناميكية للآلة الغريبة",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
           "title": "A more helpful creative agent in Google Flow",
           "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
           "source": "googleai",
@@ -245,6 +244,30 @@
       "title": "الشركات التقنية الكبرى",
       "articles": [
         {
+          "title": "Samsung Brings Grand Theft Auto VI to Smart TVs via Xbox Cloud Gaming",
+          "url": "https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming",
+          "source": "samsung",
+          "source_name": "Samsung",
+          "published_at": "2026-12-18T08:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": null,
+          "translation_status": "unavailable"
+        },
+        {
+          "title": "Samsung and NVIDIA Collaborate To Bring HDR10+ GAMING to NVIDIA GeForce NOW",
+          "url": "https://news.samsung.com/global/samsung-and-nvidia-collaborate-to-bring-hdr10-gaming-to-nvidia-geforce-now",
+          "source": "samsung",
+          "source_name": "Samsung",
+          "published_at": "2026-12-18T08:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": null,
+          "translation_status": "unavailable"
+        },
+        {
           "title": "New Study Finds Samsung Galaxy Watch Helped Detect Signs of Moderate-to-Severe Sleep Apnea",
           "url": "https://news.samsung.com/global/new-study-finds-samsung-galaxy-watch-helped-detect-signs-of-moderate-to-severe-sleep-apnea",
           "source": "samsung",
@@ -256,6 +279,42 @@
           "title_ar": "دراسة جديدة تجد أن ساعة سامسونج جالكسي ساعدت في اكتشاف علامات انقطاع النفس الانسدادي النومي المتوسط إلى الشديد",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Here’s how we help cities time traffic lights to cut emissions.",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video/",
+          "source": "google",
+          "source_name": "Google",
+          "published_at": "2026-12-17T17:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": null,
+          "translation_status": "unavailable"
+        },
+        {
+          "title": "Google.org supports pediatric literacy in Georgia.",
+          "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/wellstar-small-talk-georgia-literacy/",
+          "source": "google",
+          "source_name": "Google",
+          "published_at": "2026-12-17T17:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": null,
+          "translation_status": "unavailable"
+        },
+        {
+          "title": "Inside our project to curb stop-and-go traffic",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction/",
+          "source": "google",
+          "source_name": "Google",
+          "published_at": "2026-12-17T17:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": null,
+          "translation_status": "unavailable"
         },
         {
           "title": "Google Play introduced more ways to reach, build, and grow in 2026.",
@@ -284,19 +343,6 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-          "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-          "source": "google",
-          "source_name": "Google",
-          "published_at": "2026-12-17T17:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "جرّب تطبيق Google Finance الجديد على نظام التشغيل iOS للحصول على بيانات السوق في الوقت الفعلي ورؤى فورية.",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
           "title": "Watch the 2026 MLS Cup live on Apple TV",
           "url": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/",
           "source": "apple",
@@ -310,19 +356,6 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "What artists taught us about creative tools in 2026",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-          "source": "google",
-          "source_name": "Google",
-          "published_at": "2026-12-17T14:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "ما علّمنا إياه الفنانون عن الأدوات الإبداعية في عام 2026",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
           "title": "Samsung To Showcase New Kitchen Lineup Aimed at Easing Everyday Tasks at CES 2027",
           "url": "https://news.samsung.com/global/samsung-to-showcase-new-kitchen-lineup-aimed-at-easing-everyday-tasks-at-ces-2027",
           "source": "samsung",
@@ -332,19 +365,6 @@
           "official": true,
           "topic": "companies",
           "title_ar": "ستعرض سامسونج مجموعة منتجات مطبخ جديدة تهدف إلى تسهيل المهام اليومية في معرض الإلكترونيات الاستهلاكية (CES) 2027",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-          "source": "google",
-          "source_name": "Google",
-          "published_at": "2026-12-16T20:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "توسيع نطاق المحادثات الطبيعية مع Gemini Live 1 وGemini Live Duplex 1",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
@@ -384,32 +404,6 @@
           "official": true,
           "topic": "companies",
           "title_ar": "مجموعة Apple Home متاحة اعتبارًا من اليوم",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Samsung Researchers Named IEEE Fellows for Contributions to Multimedia and Imaging Technologies",
-          "url": "https://news.samsung.com/global/samsung-researchers-named-ieee-fellows-for-contributions-to-multimedia-and-imaging-technologies",
-          "source": "samsung",
-          "source_name": "Samsung",
-          "published_at": "2026-12-16T08:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "تم اختيار باحثين من سامسونج كزملاء في معهد مهندسي الكهرباء والإلكترونيات (IEEE) تقديرًا لمساهماتهما في تقنيات الوسائط المتعددة والتصوير",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Samsung and Meritage Homes Partner To Bring Samsung Appliances to New Homes in Select US Markets",
-          "url": "https://news.samsung.com/global/samsung-and-meritage-homes-partner-to-bring-samsung-appliances-to-new-homes-in-select-us-markets",
-          "source": "samsung",
-          "source_name": "Samsung",
-          "published_at": "2026-12-16T08:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "سامسونج وMeritage Homes تتعاونان لتقديم أجهزة سامسونج إلى المنازل الجديدة في أسواق أمريكية مختارة",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
@@ -483,6 +477,30 @@
     "cars": {
       "title": "السيارات والتقنيات الحديثة",
       "articles": [
+        {
+          "title": "Tech Development at Toyota",
+          "url": "https://global.toyota/en/newsroom/corporate/45079086.html",
+          "source": "toyotaglobal",
+          "source_name": "Toyota Global",
+          "published_at": "2026-12-18T08:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": null,
+          "translation_status": "unavailable"
+        },
+        {
+          "title": "GAZOO Racing Announces 2027 Motorsport Program",
+          "url": "https://global.toyota/en/newsroom/corporate/45081116.html",
+          "source": "toyotaglobal",
+          "source_name": "Toyota Global",
+          "published_at": "2026-12-18T03:30:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": null,
+          "translation_status": "unavailable"
+        },
         {
           "title": "Tokyo-Hakone Ekiden: All Runner Management Vehicles to Be All-new Lexus BEVs",
           "url": "https://global.toyota/en/newsroom/corporate/45061000.html",
@@ -639,6 +657,18 @@
           "translation_provider": "MyMemory"
         },
         {
+          "title": "Porsche 911 GT3 R wins championships and races worldwide in 2026",
+          "url": "https://newsroom.porsche.com/en/2026/motorsports/porsche-gt3-r-season-2026-successes-43827.html",
+          "source": "porsche",
+          "source_name": "Porsche",
+          "published_at": "2026-11-25T08:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": null,
+          "translation_status": "unavailable"
+        },
+        {
           "title": "Launch of the New Camry in Japan",
           "url": "https://global.toyota/en/newsroom/toyota/44987481.html",
           "source": "toyotaglobal",
@@ -652,37 +682,11 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "Kevin Estre completes TOYOTA RACING's 2027 driver line-up",
-          "url": "https://global.toyota/en/newsroom/corporate/45024788.html",
-          "source": "toyotaglobal",
-          "source_name": "Toyota Global",
-          "published_at": "2026-11-20T08:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": "كيفن إستري يكمل تشكيلة سائقي تويوتا ريسينغ لعام 2027",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Subaru Corporation Announces Consolidated Financial Results for the First Half of FYE 2027",
-          "url": "https://www.subaru.co.jp/en/ir/library/results.html",
-          "source": "subaru",
-          "source_name": "Subaru",
-          "published_at": "2026-11-10T04:00:01Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": "تعلن شركة سوبارو عن النتائج المالية الموحدة للنصف الأول من السنة المالية المنتهية في عام 2027",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Live Now: TMC's FY2027 2Q Financial Results Press Briefing",
-          "url": "https://global.toyota/en/newsroom/corporate/44911706.html",
-          "source": "toyotaglobal",
-          "source_name": "Toyota Global",
-          "published_at": "2026-11-05T08:00:00Z",
+          "title": "Development of first all-electric 718 Boxster reaches the home straight",
+          "url": "https://newsroom.porsche.com/en/2026/products/porsche-all-electric-718-boxster-development-43799.html",
+          "source": "porsche",
+          "source_name": "Porsche",
+          "published_at": "2026-11-24T15:00:00Z",
           "language": "en",
           "official": true,
           "topic": "cars",
@@ -690,17 +694,16 @@
           "translation_status": "unavailable"
         },
         {
-          "title": "HONDA SHOWCASES ITS MOBILITY AND TECHNOLOGY STRENGTH AT EICMA 2026",
-          "url": "https://hondanews.eu/eu/en/cars/media/pressreleases/598538/honda-showcases-its-mobility-and-technology-strength-at-eicma-2026",
-          "source": "honda",
-          "source_name": "Honda",
-          "published_at": "2026-11-03T16:00:00Z",
+          "title": "Porsche presents new-generation dashcam",
+          "url": "https://newsroom.porsche.com/en/2026/products/porsche-dashcam-gen-2-43800.html",
+          "source": "porsche",
+          "source_name": "Porsche",
+          "published_at": "2026-11-24T08:00:00Z",
           "language": "en",
           "official": true,
           "topic": "cars",
-          "title_ar": "هوندا تعرض قوتها في مجال التنقل والتكنولوجيا في معرض إيكما 2026",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
+          "title_ar": null,
+          "translation_status": "unavailable"
         }
       ]
     }
@@ -853,8 +856,8 @@
       "topics": [
         "cars"
       ],
-      "feed_available": false,
-      "directory_only": true
+      "feed_available": true,
+      "directory_only": false
     },
     {
       "id": "subaru",
