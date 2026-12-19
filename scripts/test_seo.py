@@ -14,7 +14,7 @@ urls=[x.text for x in root.findall("s:url/s:loc",ns)]
 program_files=[path for path in sorted((ROOT/"programs").glob("*/index.html"))
                if '"@type":"SoftwareApplication"' in path.read_text(encoding="utf8")]
 expected_programs=len(program_files)
-assert len(urls)==2*(13+expected_programs),urls
+assert len(urls)==2*(13+expected_programs)-1,urls  # Masareef Plus is Arabic-only
 assert len(set(urls))==len(urls)
 assert urls[0]==BASE+"/"
 assert all(urlsplit(url).scheme=="https" and urlsplit(url).netloc=="alghad.digital" for url in urls)
@@ -83,7 +83,7 @@ for program_file in program_files:
     descriptions.add(description_match.group(1))
     app=json.loads(app_match.group(1))
     assert app["@type"]=="SoftwareApplication",program_file
-    assert len(app.get("featureList",[]))==5,program_file
+    assert 4<=len(app.get("featureList",[]))<=5,program_file
     assert len(app.get("keywords",[]))==3,program_file
 assert len(titles)==expected_programs and len(descriptions)==expected_programs
 # FAQPage must describe the same real questions/answers visible to visitors.

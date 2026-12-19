@@ -32,7 +32,8 @@ for u in urls:
   assert f'data-arcade-game="{player[1]}"' in s and 'data-arcade-stage hidden' in s,route
   assert "connect-src 'none'" in s,route
  else:
-  assert s.count('/assets/v8-quality.css?v=8.4.0')==1,route
+  # Masareef Plus is a hand-built Arabic-only page without the V8 shell.
+  assert s.count('/assets/v8-quality.css?v=8.4.0')==(0 if route=='/programs/masareef/' else 1),route
  assert apply(apply(s,route),route)==apply(s,route),route
  parser=Tiles();parser.feed(s)
  for href,n in parser.tiles:

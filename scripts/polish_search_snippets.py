@@ -9,8 +9,8 @@ import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parent.parent
 NS = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
 titles = {
-    "/programs/astool/": "ASTOOL | برنامج إدارة أسطول السيارات",
-    "/en/programs/astool/": "ASTOOL | Fleet Management Software",
+    "/programs/astool/": "تنزيل ASTOOL | برنامج إدارة أسطول السيارات",
+    "/en/programs/astool/": "Download ASTOOL | Fleet Management Software",
     '/programs/protech-music/': 'ProTech Music | مشغل صوتيات Android',
     '/en/programs/protech-music/': 'ProTech Music | Android Audio Player',
     '/programs/google-maps-reviews-tracker/': 'Google Maps Reviews Tracker | متابعة تقييمات Google',
@@ -24,21 +24,25 @@ titles = {
     "/protech/": "ProTech (بروتك) | مطور برامج وتطبيقات",
     "/en/free-windows-tools/": "Free Windows Utilities | Alghad Digital",
     "/en/programs/": "ProTech Software for Windows & Android",
-    "/en/programs/care/": "ProTech Windows Care | Windows Maintenance",
+    "/en/programs/care/": "Download ProTech Windows Care | Windows Maintenance",
     "/en/programs/download/": "Download Anything PRO | Android Downloads",
-    "/en/programs/kitchen/": "Kitchen CAD Pro | Kitchen Design Software",
-    "/en/programs/marble/": "Marble Delivery Pro | Delivery Management",
-    "/en/programs/quotes/": "ProTech Quotes & Contracts | Business Software",
-    "/en/programs/stone/": "ProTech Stone Manager | Stone Operations",
-    "/programs/care/": "ProTech Windows Care | برنامج صيانة وتحسين نظام Windows",
+    "/en/programs/kitchen/": "Download Kitchen CAD Pro | Kitchen Design Software",
+    "/en/programs/marble/": "Download Marble Delivery Pro | Delivery Management",
+    "/en/programs/quotes/": "Download ProTech Quotes & Contracts | Business Software",
+    "/en/programs/stone/": "Download ProTech Stone Manager | Stone Operations",
+    "/programs/care/": "تنزيل ProTech Windows Care | برنامج صيانة وتحسين نظام Windows",
     "/programs/download/": "Download Anything PRO | تطبيق تحميل الفيديو والصوت للأندرويد",
-    "/programs/hr/": "ProTech HR | برنامج إدارة الموارد البشرية والموظفين",
+    "/programs/hr/": "تنزيل ProTech HR | برنامج إدارة الموارد البشرية والموظفين",
     "/programs/kitchen/": "Kitchen CAD Pro | برنامج تصميم المطابخ ثنائي وثلاثي الأبعاد",
-    "/programs/marble/": "Marble Delivery Pro | برنامج إدارة وتسليم أعمال الرخام",
-    "/programs/quotes/": "ProTech Quotes & Contracts | برنامج عروض الأسعار والعقود",
-    "/programs/reports/": "Daily Work Reports | برنامج تقارير العمل اليومية",
-    "/programs/smart-excel/": "SmartExcelAnalyzer | برنامج تحليل بيانات Excel والإحصاءات",
-    "/programs/stone/": "ProTech Stone Manager | برنامج إدارة الرخام والبورسلان",
+    "/programs/marble/": "تنزيل Marble Delivery Pro | برنامج إدارة وتسليم أعمال الرخام",
+    "/programs/quotes/": "تنزيل ProTech Quotes & Contracts | برنامج عروض الأسعار والعقود",
+    "/programs/reports/": "تنزيل Daily Work Reports | برنامج تقارير العمل اليومية",
+    "/programs/smart-excel/": "تنزيل SmartExcelAnalyzer | برنامج تحليل بيانات Excel والإحصاءات",
+    "/programs/stone/": "تنزيل ProTech Stone Manager | برنامج إدارة الرخام والبورسلان",
+    "/programs/windows-ready/": "تنزيل ProTech Windows Ready | تنزيل برامج ما بعد الفورمات",
+    "/en/programs/windows-ready/": "Download ProTech Windows Ready | Portable App Downloads",
+    "/en/programs/hr/": "Download ProTech HR | Human Resources Management Software",
+    "/en/programs/reports/": "Download Daily Work Reports | Daily Work Reporting Software",
 }
 
 descriptions = {
@@ -51,22 +55,27 @@ descriptions = {
     "/": "الغد الرقمي (جيل الغد) يعرض برامج ProTech لويندوز وأندرويد: تحليل Excel وإدارة الموظفين والرخام والعقود، مع حالة الإصدار وروابطه الرسمية.",
     "/en/": "Explore ProTech software for Excel analysis, HR, contracts, stone management and reporting, with transparent release status and official downloads.",
     "/en/programs/": "Explore ProTech Windows and Android software for HR, quotations, contracts, stone management and reporting, with verified release information.",
-    "/en/programs/care/": "ProTech Windows Care provides Windows maintenance and optimization utilities. Explore features, release status and available Portable or Setup downloads.",
+    "/en/programs/kitchen/": "Download Kitchen CAD Pro for Windows kitchen design in 2D and 3D. Beta project, not approved for manufacturing or production use.",
+    "/en/programs/care/": "Download ProTech Windows Care: Windows maintenance and optimization utilities, with Portable or Setup builds and transparent Beta status.",
     "/en/programs/download/": "Download Anything PRO is an Android media downloader project. Explore its supported features, current release status and official download options.",
-    "/en/programs/quotes/": "ProTech Quotes & Contracts helps manage quotations, customer details, contracts and document templates. Review available beta features and releases.",
-    "/en/programs/smart-excel/": "SmartExcelAnalyzer helps analyze Excel spreadsheets and visualize data in desktop reports. Explore features and the latest available release.",
-    "/en/programs/stone/": "ProTech Stone Manager helps organize stone and porcelain jobs, customer records, inventory and reports. Review current release availability.",
-    "/en/programs/marble/": "Marble Delivery Pro organizes marble deliveries, customer details and project documentation. Discover its features and release information.",
-    "/en/programs/reports/": "Daily Work Reports helps organize daily tasks, project updates and printable reports. Explore its functionality and release status.",
-    "/programs/care/": "ProTech Windows Care برنامج صيانة وتحسين نظام Windows، مع أدوات عملية وواجهة عربية. راجع الميزات وروابط إصدارات Portable وSetup.",
-    "/programs/download/": "Download Anything PRO تطبيق تحميل الفيديو والصوت للأندرويد. تعرّف على أدوات التنزيل والتنظيم وحالة الإصدار والروابط الرسمية.",
-    "/programs/hr/": "ProTech HR برنامج إدارة الموارد البشرية والموظفين والحضور والإجازات والرواتب والتقارير لويندوز. استعرض خصائصه وحالة الإصدار.",
-    "/programs/kitchen/": "Kitchen CAD Pro برنامج تصميم المطابخ ثنائي وثلاثي الأبعاد، لتخطيط الخزائن والخامات ومخرجات التصنيع. المشروع قيد التطوير.",
-    "/programs/marble/": "Marble Delivery Pro برنامج إدارة وتسليم أعمال الرخام والطلبات والعملاء والمستندات والتقارير. راجع الميزات وحالة الإصدار.",
-    "/programs/quotes/": "ProTech Quotes & Contracts برنامج عروض الأسعار والعقود وقوالب المستندات وإدارة العملاء. تعرف على ميزات النسخ التجريبية.",
-    "/programs/reports/": "Daily Work Reports برنامج تقارير العمل اليومية والأنشطة والمشاريع مع التصدير والطباعة. استعرض الخصائص وحالة الإصدار.",
-    "/programs/smart-excel/": "SmartExcelAnalyzer برنامج تحليل بيانات Excel والإحصاءات وعرض المؤشرات والتقارير والرسوم على ويندوز. اطلع على الإصدار.",
-    "/programs/stone/": "ProTech Stone Manager برنامج إدارة الرخام والبورسلان والعملاء والمخزون والعقود والتقارير. راجع الميزات وحالة الإصدار.",
+    "/en/programs/quotes/": "Download ProTech Quotes & Contracts to manage quotations, customers, contracts and templates. Review Beta features and official releases.",
+    "/en/programs/smart-excel/": "Download SmartExcelAnalyzer helps analyze Excel spreadsheets and visualize data in desktop reports. Explore features and the latest available release.",
+    "/en/programs/stone/": "Download ProTech Stone Manager helps organize stone and porcelain jobs, customer records, inventory and reports. Review current release availability.",
+    "/en/programs/marble/": "Download Marble Delivery Pro organizes marble deliveries, customer details and project documentation. Discover its features and release information.",
+    "/en/programs/reports/": "Download Daily Work Reports helps organize daily tasks, project updates and printable reports. Explore its functionality and release status.",
+    "/programs/care/": "تنزيل ProTech Windows Care برنامج صيانة وتحسين نظام Windows، مع أدوات عملية وواجهة عربية. راجع الميزات وروابط إصدارات Portable وSetup.",
+    "/programs/download/": "تنزيل Download Anything PRO تطبيق تحميل الفيديو والصوت للأندرويد. تعرّف على أدوات التنزيل والتنظيم وحالة الإصدار والروابط الرسمية.",
+    "/programs/hr/": "تنزيل ProTech HR برنامج إدارة الموارد البشرية والموظفين والحضور والإجازات والرواتب والتقارير لويندوز. استعرض خصائصه وحالة الإصدار.",
+    "/programs/kitchen/": "تنزيل Kitchen CAD Pro برنامج تصميم المطابخ ثنائي وثلاثي الأبعاد، لتخطيط الخزائن والخامات ومخرجات التصنيع. المشروع قيد التطوير.",
+    "/programs/marble/": "تنزيل Marble Delivery Pro برنامج إدارة وتسليم أعمال الرخام والطلبات والعملاء والمستندات والتقارير. راجع الميزات وحالة الإصدار.",
+    "/programs/quotes/": "تنزيل ProTech Quotes & Contracts برنامج عروض الأسعار والعقود وقوالب المستندات وإدارة العملاء. تعرف على ميزات النسخ التجريبية.",
+    "/programs/reports/": "تنزيل Daily Work Reports برنامج تقارير العمل اليومية والأنشطة والمشاريع مع التصدير والطباعة. استعرض الخصائص وحالة الإصدار.",
+    "/programs/smart-excel/": "تنزيل SmartExcelAnalyzer برنامج تحليل بيانات Excel والإحصاءات وعرض المؤشرات والتقارير والرسوم على ويندوز. اطلع على الإصدار.",
+    "/programs/stone/": "تنزيل ProTech Stone Manager، برنامج إدارة الرخام والبورسلان والعملاء والمخزون والعقود والتقارير لويندوز. راجع الميزات وحالة الإصدار Beta.",
+    "/programs/windows-ready/": "تنزيل ProTech Windows Ready المحمول لويندوز 11: اختر برامج ما بعد الفورمات الأساسية ونزّلها من مصادرها الرسمية بعد معاينة القائمة. نسخة Preview.",
+    "/en/programs/windows-ready/": "Download ProTech Windows Ready, a portable Windows 11 utility to review and download essential apps from official sources. Preview build.",
+    "/en/programs/hr/": "Download ProTech HR for Windows: employee files, attendance, leave, payroll and HR reports with an Arabic interface. Beta release; installer is unsigned.",
+    "/en/programs/reports/": "Download Daily Work Reports for Windows and Android: customizable daily report fields, per-person productivity and merged PDF export. Beta release.",
 }
 
 # This final workflow step must retain the shared search identity metadata.
@@ -144,7 +153,7 @@ def main() -> None:
         url=element.text
         assert url and url.startswith("https://alghad.digital/")
         routes.append(url[len("https://alghad.digital"):])
-    assert len(routes)>=24 and len(routes)%2==0 and len(set(routes))==len(routes)
+    assert len(routes)>=24 and len(set(routes))==len(routes)
     priority_sections=[route for route in SNIPPETS if route.startswith("/software/") and route not in routes]
     routes.extend(priority_sections)
     assert set(titles).issubset(routes),set(titles)-set(routes)

@@ -42,7 +42,10 @@ for url in urls:
  if len(q.meta.get("description",""))<60 or len(q.meta.get("description",""))>210:issues.append(("meta-length",url,str(len(q.meta.get("description","")))))
  if q.meta.get("robots","").lower().find("noindex")>=0:issues.append(("noindex",url))
  if q.lang!=("en" if p.startswith("/en/") else "ar"):issues.append(("lang",url,q.lang))
- if not all(x in q.alternate for x in ["ar","en","x-default"]):issues.append(("hreflang-missing",url,str(q.alternate)))
+ if p=="/programs/masareef/":  # Arabic-only page: no English twin to declare
+  if q.alternate.get("ar")!=url or q.alternate.get("x-default")!=url or "en" in q.alternate:
+   issues.append(("hreflang-arabic-only",url,str(q.alternate)))
+ elif not all(x in q.alternate for x in ["ar","en","x-default"]):issues.append(("hreflang-missing",url,str(q.alternate)))
  else:
   en=url.replace("https://alghad.digital/","https://alghad.digital/en/",1) if not p.startswith("/en/") else url
   ar=url.replace("https://alghad.digital/en/","https://alghad.digital/",1) if p.startswith("/en/") else url

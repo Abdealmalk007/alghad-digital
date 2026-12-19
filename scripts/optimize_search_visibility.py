@@ -30,7 +30,7 @@ AR_HERO_IDENTITY = "الغد الرقمي يعرض برامج برو تك (ProTe
 # Published in 1fdc730f93b84e7ee96823d77e59ec9d88534189 on 2026-12-04.
 BRAND_CONTENT_LASTMOD = {
     "/": "2026-12-04",
-    "/programs/": "2026-12-04",
+    "/programs/": "2026-12-19",
     "/protech/": "2026-12-04",
 }
 EN_HERO_NOTE = (
@@ -188,8 +188,8 @@ def topical_sitemap_lastmod() -> None:
     ns = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
     tree = ET.parse(sitemap)
     urls = tree.findall(f"./{ns}url")
-    if len(urls) < 24 or len(urls) % 2:
-        raise ValueError(f"Expected paired Arabic/English canonical URLs, got {len(urls)}")
+    if len(urls) < 24:
+        raise ValueError(f"Expected canonical URLs, got {len(urls)}")
     updated = 0
     for node in urls:
         loc = node.findtext(f"{ns}loc", "")
@@ -201,8 +201,8 @@ def topical_sitemap_lastmod() -> None:
                 old = ET.SubElement(node, f"{ns}lastmod")
             old.text = date
             updated += 1
-        elif old is not None:
-            node.remove(old)
+        elif old is not None and not route.startswith("/programs/"):
+            node.remove(old)  # keep real program-content lastmod from build_seo
     ET.indent(tree, space="  ")
     text = ET.tostring(tree.getroot(), encoding="unicode")
     result = "<?xml version='1.0' encoding='utf8'?>\n" + text + "\n"

@@ -7,7 +7,7 @@ DOMAIN = 'https://alghad.digital'
 BRAND_AR = 'الغد الرقمي'
 BRAND_EN = 'Alghad Digital'
 SITE_ALIASES = [BRAND_EN, 'alghad.digital']
-SITEMAPS = ('sitemap.xml', 'software/sitemap.xml', 'articles/sitemap.xml', 'programs/sitemap.xml')
+SITEMAPS = ('sitemap.xml', 'software/sitemap.xml', 'articles/sitemap.xml')
 MASAREEF = '/programs/masareef/'
 
 HOME = {
@@ -118,18 +118,16 @@ def apply(source, route):
 
 
 def write_sitemaps(root):
-    """Index the actual Arabic-only release page without inventing a translation."""
+    """Write the sitemap index; Masareef Plus lives in the main sitemap."""
     namespaces = 'http://www.sitemaps.org/schemas/sitemap/0.9'
     ET.register_namespace('', namespaces)
     tag = '{' + namespaces + '}'
     product = root / MASAREEF.strip('/') / 'index.html'
     if not product.is_file() or f'rel="canonical" href="{DOMAIN+MASAREEF}"' not in product.read_text(encoding='utf-8'):
         raise ValueError('Masareef is not a canonical published page')
-    group = ET.Element(tag + 'urlset')
-    ET.SubElement(ET.SubElement(group,tag+'url'),tag+'loc').text = DOMAIN + MASAREEF
     index = ET.Element(tag + 'sitemapindex')
     for path in SITEMAPS:
         ET.SubElement(ET.SubElement(index,tag+'sitemap'),tag+'loc').text = DOMAIN + '/' + path
-    for path, doc in ((SITEMAPS[-1], group), ('sitemap-index.xml', index)):
+    for path, doc in (('sitemap-index.xml', index),):
         ET.indent(doc)
         (root / path).write_bytes(ET.tostring(doc,encoding='utf-8',xml_declaration=True)+b'\n')

@@ -49,7 +49,7 @@ for(const item of p){
   }
   assert.ok(Array.isArray(item.features)&&item.features.length>=3,item.id+": insufficient features");
   assert.ok(Array.isArray(item.platforms)&&item.platforms.length>=1);
-  assert.equal(item.displayStatus,item.id==="masareef"?"\u0645\u062a\u0627\u062d \u0644\u0644\u062a\u0646\u0632\u064a\u0644":item.id==="windows-ready"?"\u0646\u0633\u062e\u0629 \u0645\u062d\u0645\u0648\u0644\u0629 \u062a\u062c\u0631\u064a\u0628\u064a\u0629 \u063a\u064a\u0631 \u0645\u0648\u0642\u0651\u0639\u0629":item.id==="astool"?"Beta / Preview":item.id==="protech-music"?"Beta 0.4.7 — تجريبي وليس نهائيًا":item.id==="google-maps-reviews-tracker"?"Beta v46 · Setup + Portable":item.id==="kitchen"?"نسخة Beta للتجربة":item.id==="care"?"Portable Preview · غير موقّع":["smart-excel","stone","quotes"].includes(item.id)?"Beta · نسخة تجريبية":item.status==="public"?"مكتمل":"قريبًا جدًا");
+  assert.equal(item.displayStatus,item.id==="masareef"?"\u0645\u062a\u0627\u062d \u0644\u0644\u062a\u0646\u0632\u064a\u0644":item.id==="windows-ready"?"\u0646\u0633\u062e\u0629 \u0645\u062d\u0645\u0648\u0644\u0629 \u062a\u062c\u0631\u064a\u0628\u064a\u0629 \u063a\u064a\u0631 \u0645\u0648\u0642\u0651\u0639\u0629":item.id==="astool"?"Beta / Preview":item.id==="protech-music"?"Beta 0.4.9 — تجريبي وليس نهائيًا":item.id==="google-maps-reviews-tracker"?"Beta v46 · Setup + Portable":item.id==="kitchen"?"نسخة Beta للتجربة":item.id==="care"?"Portable Preview · غير موقّع":["smart-excel","stone","quotes","reports","hr","download","marble"].includes(item.id)?"Beta · نسخة تجريبية":item.status==="public"?"مكتمل":"قريبًا جدًا");
   assert.match(item.preview,/^assets\/previews\/[a-z0-9_-]+\.(?:svg|png)$/);
   if(item.preview.endsWith(".svg")){
     const svg=read(item.preview);

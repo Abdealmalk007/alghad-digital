@@ -121,6 +121,7 @@ TOPIC_TERMS: dict[str, str] = {
     "/programs/marble/": "رخام بورسلان marble porcelain تسليم delivery",
     "/programs/reports/": "تقارير reports daily اليومية",
     "/programs/download/": "تحميل تنزيل download downloader video فيديو صوت audio Android",
+    "/programs/masareef/": "مصاريف ميزانية مقاضي فواتير ديون التزامات expenses budget groceries bills debts Android تحميل تنزيل APK",
 }
 
 def enrich_translations_and_guides(records: list[dict]) -> int:
@@ -135,8 +136,10 @@ def enrich_translations_and_guides(records: list[dict]) -> int:
         base = route[3:] if route.startswith("/en/") else route
         equivalent = base if route.startswith("/en/") else "/en" + base
         sibling = pages.get(equivalent)
-        if sibling is None:
+        if sibling is None and route != "/programs/masareef/":
             raise ValueError(f"Missing bilingual canonical pair: {route}")
+        if sibling is None:
+            sibling = item  # Arabic-only Masareef Plus page
         # Pair titles, descriptions and body excerpts so Arabic and English
         # queries work from *either* locale without sending users off-site.
         aliases = [

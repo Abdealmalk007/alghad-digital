@@ -20,6 +20,11 @@ for f in ['sitemap.xml','software/sitemap.xml']:
  urls.extend(x.text for x in ET.parse(R/f).getroot().iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc'))
 for u in urls:
  route=u.removeprefix('https://alghad.digital');p=R/route.strip('/')/'index.html';s=p.read_text(encoding='utf8')
+ if route=='/programs/masareef/':
+  # Indexing the existing standalone Arabic page does not give it the shared footer.
+  assert s.count('SOCIAL_LINKS_BEGIN')==0 and '/assets/social-links.css?v=1' not in s,route
+  assert '<html lang="ar"' in s and 'SoftwareApplication' in s,route
+  continue
  assert s.count('SOCIAL_LINKS_BEGIN')==1 and s.count('/assets/social-links.css?v=1')==1,route
  q=Links();q.feed(s.split('<!-- SOCIAL_LINKS_BEGIN -->')[1].split('<!-- SOCIAL_LINKS_END -->')[0])
  assert q.links==[x['url'] for x in links],route

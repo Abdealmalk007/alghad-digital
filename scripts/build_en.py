@@ -34,33 +34,7 @@ spec.loader.exec_module(seo)
 def esc(v:object)->str:
     return html.escape(str(v if v is not None else ""),quote=True)
 
-CATALOG={
-    'windows-ready': ('Portable app downloads', 'Choose essential apps and queue downloads from official sources after Windows setup. Windows Ready itself is portable, and only installs selected apps after confirmation.', ['One portable EXE for Windows 11 x64', 'Arabic and English catalog, search and filters', 'Reviewable download and installation queue', 'Official publisher sources and WinGet', 'Office download through Microsoft; a valid license is required']),
- "astool":("Fleet management for Windows","Manage vehicles, drivers, fuel, maintenance, expenses and reports. Unsigned Beta for test data only; full backup and operating cards remain incomplete.",["Dashboard and analytics","Vehicles and drivers","Fuel and maintenance logs","PDF, Excel and CSV reports","Recorded document expiry alerts"]),
- "protech-music":("Android audio and music player", "Offline audio library, automatic folder categories, customizable playlists, queue/shuffle/repeat and device-supported EQ, bass and bounded loudness. Signed Android Beta; not a final build.",
-   ["Accessible audio discovery","WhatsApp, Downloads, Telegram and Recordings categories","Custom playlists and bulk sharing","Queue and repeat controls","Device-supported EQ/BassBoost with safe limits"]),
- "smart-excel":("Excel data analytics","Analyze spreadsheet data and present findings using desktop reports and visualizations.",
-   ["Excel data import","Data analysis and statistics","Charts and reports","Integrated 30.7.2 setup","Local login screen removed in update"]),
- "stone":("Stone and porcelain operations","Manage stone and porcelain projects, customers, material selections and operational reports.",
-   ["Customer and project records","Stone and porcelain selection","Inventory and production tracking","Invoices and job documents","Operational reports"]),
- "marble":("Marble delivery management","Track marble deliveries, project stages, client details and delivery documents.",
-   ["Delivery schedules","Customer and project records","Materials and measurements","Delivery documentation","Exportable reports"]),
- "reports":("Daily work reports","Record daily activities, organize project updates and share structured reports.",
-   ["Daily activity records","Structured report templates","Project progress tracking","Export and sharing","Team documentation"]),
- "hr":("Human resources management","Manage employee records, attendance, leave and HR workflows.",
-   ["Employee records","Attendance and leave","Payroll management","Expiry reminders","Reports and filters"]),
- "kitchen":("Kitchen design and manufacturing","Design kitchens and plan cabinets, layouts, materials and production outputs.",
-   ["Room layout and openings","Cabinet catalogues","Countertops and appliances","2D and 3D visualizations","Manufacturing documents"]),
- "download":("Android video and audio downloader","An Android media download and playback project with its release status shown transparently.",
-   ["Video and audio downloads","Playback controls","Playlists and favorites","Format and quality options","Media library organization"]),
- "care":("Portable Windows maintenance preview","v3.3.1 fixes responsive toolbar, RTL sidebar and Arabic labels. Includes a no-install Portable download and separate Setup launcher; neither is digitally signed. Setup installation and WinGet/AppX destructive actions remain unverified in a disposable VM.",
-   ["System information","Maintenance tools","Performance diagnostics","Optional Windows app cleanup","Recovery guidance"]),
-  "google-maps-reviews-tracker":("Google Maps reviews and branch reputation",
-    "Track branch ratings, customer feedback and reporting. Beta preview: Google Places returns limited review samples; verified owned branches require authorized Business Profile OAuth.",
-    ["Branch rating monitoring","Historical trends and comparisons","Review follow-up tools","CSV, Excel and PDF export","Official Google API adapters with access controls"]),
- "quotes":("Quotations and contracts","Customer RC3 Beta.3 adds required customer name, normalized Saudi mobile number, required address, customer search and immutable issued-document snapshots. QA tests passed; unsigned installer and third-party LGPL review remain open.",
-   ["Quotation templates","Customer name, Saudi mobile and address","Customer search and dossier","Immutable issued documents","Export and preview tools"]),
-}
+CATALOG={'windows-ready': ('Portable app downloads', 'A single portable EXE for Windows 11 x64 to set up your PC after installation: pick apps, preview the queue, then download, install or update only with your approval. Unsigned Preview build.', ['One portable EXE for Windows 11 x64, no ZIP or installer for the tool itself', 'Choose apps and preview the queue before anything runs', 'Download only, direct install, or update from one list', 'Updates check eligible packages first; nothing installs without approval', 'Per-app progress when available', 'Third-party apps automated via WinGet from official sources; Office needs a valid license']), 'astool': ('Fleet management for Windows', 'Manage vehicles, drivers, fuel, maintenance and fleet expenses with an updated dashboard, quick cost report and PDF, Excel and CSV export. Unsigned Beta for test data only.', ['Vehicles, drivers, fuel and maintenance records', 'Updated dashboard with key figures and a quick cost report', 'Sort expenses by driver or vehicle, highest or lowest', 'Car wash and oil-change shortcuts into maintenance and expense forms', 'Export reports as PDF, Excel and CSV', 'Document-expiry alerts and spreadsheet import after preview']), 'protech-music': ('Android audio and music player', 'Offline Android 8+ audio player that indexes every permitted audio file, even short voice notes, and sorts them by source app, with playlists, background playback and device-supported effects. Beta build, not production-ready.', ['Indexes all permitted audio via MediaStore, including short voice notes', 'Smart categories by source app (WhatsApp, Downloads, Recordings, Telegram and more), folders, search, filters, favorites and multi-select', 'Playlists: create, rename and reorder without deleting original files', 'Background playback, notification controls, speed control, sleep timer and EQ/BassBoost where supported', 'External file import, local synced lyrics, Arabic and English UI', 'Fast search index for large libraries and multi-track sharing']), 'smart-excel': ('Excel data analytics', 'Windows 10/11 app that analyzes an Excel file automatically on open: KPI dashboard, charts and interactive filters, search in any column and group by another, every category with no cap and full export. Unsigned Beta.', ['Automatic analysis on open with KPI dashboard, charts and interactive filters', 'Search in any column, group results by a different column', 'All employees, branches and colors with no cap, full CSV export', 'Separates money totals from meters and quantities; protects phone and contract numbers', 'Auto-detects headers and compatible tables without modifying the source; XLS, XLSX, XLSM, XLSB and CSV', 'Export PDF, Excel and JSON; Setup and Portable builds; Arabic RTL with optional English']), 'stone': ('Stone and porcelain operations', 'Windows app for marble and porcelain companies: customers, contracts, material catalogs, inventory, stocktaking, attachments, invoices and reports, with per-user data separation. Unsigned Beta.', ['Customers and contracts with material type, color, thickness and area', 'Catalogs for marble, porcelain, glue, slabs and honeycomb panels', 'Inbound, outbound and stocktaking with inventory reports', 'Photo and file attachments linked to jobs, company logo settings', 'Per-user data separation and invoice organization', 'Export and print reports as PDF, Excel and CSV']), 'marble': ('Marble delivery management', 'Arabic Windows app to manage marble deliveries and track contracts, customers, delivery statuses and dates, with a cross-filter analytics dashboard and fast report preview before export. Version 10.0.7, unsigned Beta.', ['Add, edit and archive delivery records; every field is optional', 'Analytics dashboard with cross-filters and full category breakdowns, no cap', 'Fast PDF preview with the same fields and filters, export in several formats', 'Backup, restore, attachments and activity log', 'Excel and CSV import, customizable report and table fields', 'Independent local database untouched by updates; Setup and Portable builds']), 'reports': ('Daily work reports', "Flexible Arabic daily work reports for Windows and Android: customize headings, sections and fields from scratch, track each person's productivity and export merged PDF reports. Beta build.", ['Full customization from zero: headings, sections, fields and choice lists', 'Per-person productivity by work type: weekly, monthly and all-time', 'Report calendar: open any past date or start a fresh day', 'Search employees by part of the name with Arabic matching', 'Merged sequential PDF reports', 'Unsaved-work protection, in-place updates with documented backups']), 'hr': ('Human resources management', 'Arabic Windows app for employee affairs: employee files, attendance, leave, payroll and reports, in installer and portable builds. Beta build; installer is unsigned.', ['Employee files and administrative records in one system', 'Attendance, leave and schedule tracking', 'Payroll calculations and HR reports with an Arabic interface', 'Two Windows builds: installer and portable']), 'kitchen': ('Kitchen design (in development)', 'Windows kitchen-design project still in Beta and not approved for manufacturing or production: it aims to combine room, openings, cabinets, marble, appliances and materials, with an organized catalog and a fixed 3D preview for trial only.', ['Target design flow: room, openings, cabinet catalog, marble, appliances, accessories, lighting and materials', 'Design and catalog stages in shared tabs, hideable panels to widen the drawing area', 'Organized catalog with item search and advanced template management', 'Fixed CPU-only 3D preview, not approved for manufacturing', 'Readable properties with wrapping titles, Arabic/English toggle', 'Sample kitchen for exploration']), 'download': ('Android media and downloads', 'Android app to manage downloads and local audio and video files with a built-in media player, library and local playlists, in universal and lighter ARM builds. Beta build; not all download sources are verified.', ['Manage audio, video and download files in one place', 'Built-in media player for audio and video', 'Local library and playlists for fast access', 'Two Android builds: universal multi-architecture and lighter ARM']), 'care': ('Windows diagnostics and maintenance', 'Windows diagnostics and organized maintenance in seven workspaces, with search, detailed reports, preview before running anything, and protection via backup and a verified restore point. Latest documented version 3.6.2 is an unsigned pre-release; downloadable files are currently 3.3.1.', ['Seven workspaces for diagnostics and organized maintenance tools', 'Searchable professional data views, Arabic and English UI, detailed reports', 'Select-all, multi-select and preview before execution', 'Backup plus a new verified restore point required before changes', 'Portable no-install build and separate installer; guarded package operations', 'Back, forward, home and refresh navigation inside the tool']), 'google-maps-reviews-tracker': ('Google Maps reviews and branch reputation', 'Windows app showing all saved branch reviews in full, even old ones, as cards or a table with precise filters, indicators, history and multi-format export. Unsigned Beta; live sync needs authorized OAuth.', ['All saved reviews in full, modern cards or table, owner replies when available', 'Filter by branch, rating, sentiment, reply status, period and text; search and true import-time sorting', 'Indicator dashboard, branch rating history and data-coverage view', 'Export Excel, CSV and PDF with text protection', 'Portable build with independent local data', 'Arabic and English UI, fast sorting and filtering, review management and alerts']), 'quotes': ('Quotations and contracts', 'Windows app for quotations, contracts and projects in a unified Arabic style: searchable customer files, Arabic templates, production and installation tracking, payments, statements and export. Unsigned Beta; no certified tax invoices yet, and the Qt LGPL license review is still open.', ['Searchable customer file by name, Saudi mobile and address; immutable issued-document snapshots', 'Editable, reusable Arabic quotation and contract templates', 'Customers, projects, measurements, inventory, production and installation tracking', 'Payments, non-tax commercial receipts and customer statements', 'Preview, print and export PDF, Word, Excel and CSV', 'SHA256-verified ZIP backups with safe restore'])}
 TOOLS={
  "everything":"Instant file and folder search for Windows.",
  "ventoy":"Create a multiboot USB drive using ISO files.",
@@ -114,7 +88,7 @@ def brand_card(product:dict,download:dict,wide:bool=False)->str:
         return ('<article class="en-product-card" data-product="masareef" data-category="public" data-search="Masareef Plus Android budget expenses">'
                 '<a class="en-product-image" href="/programs/masareef/" hreflang="ar"><img src="/assets/previews/masareef.svg" alt="Masareef Plus" width="960" height="540" loading="lazy" decoding="async"></a>'
                 '<div class="en-product-meta"><span class="en-state">Published</span><span>Android</span></div>'
-                '<h3><a href="/programs/masareef/" hreflang="ar">Masareef Plus</a></h3><p>Manage family expenses, bills and shopping lists on Android.</p>'
+                '<h3><a href="/programs/masareef/" hreflang="ar">Masareef Plus</a></h3><p>Android app to organize home expenses, groceries, bills, debts and obligations, fully local with no account, sharing Arabic reports as text or PDF after preview.</p>'
                 f'<div class="en-product-actions"><a class="program-details" href="/programs/masareef/" hreflang="ar">{details_label}</a>{action}</div></article>')
     tagline,summary,features=CATALOG[slug]
     badge="Beta / Preview" if preferred and published else ("Repository published" if published else "Coming soon")
@@ -397,6 +371,9 @@ def render_product(product:dict,downloads:dict,facts:dict)->None:
       </div><aside class="en-detail-image"><img src="/{esc(image)}" alt="Illustration of {esc(product['title'])}" width="960" height="540" loading="lazy"><p>Illustrative project artwork; not a verified application screenshot.</p></aside></div>
       {facts_html}
       {seo.program_documentation(product, english=True)}
+      <section class="en-info-block"><h2>Related ProTech software</h2><ul class="en-features">{''.join(
+        '<li>'+('<a href="/programs/masareef/" hreflang="ar">Masareef Plus — Android expense and budget app (Arabic page)</a>' if rid=='masareef' else internal('/en/programs/'+rid+'/', next(p['title'] for p in products if p['id']==rid)+' — '+CATALOG[rid][0]))+'</li>'
+        for rid in seo.RELATED_PROGRAMS.get(slug,[]) if rid in CATALOG or rid=='masareef')}</ul></section>
       <section class="en-info-block"><h2>Questions and release information</h2>
         <details><summary>Is this a final stable release?</summary><p>Current publicly downloadable files are marked Preview/Beta. Check release notes and test before production use.</p></details>
         <details><summary>How can I verify the download?</summary><p>Read the <a href="/en/security/">software safety guide</a> for SHA-256 verification and release checks.</p></details>
@@ -408,15 +385,19 @@ def render_product(product:dict,downloads:dict,facts:dict)->None:
         "publisher":{"@type":"Organization","name":"ProTech","url":DOMAIN+"/en/protech/"},
         "operatingSystem":", ".join(product["platforms"]),
         "applicationCategory":"BusinessApplication" if slug in {"stone","marble","reports","hr","quotes"} else "UtilitiesApplication",
-        "featureList":features}
+        "featureList":features,"inLanguage":"en"}
     if product.get("version") and product["version"]!="—":schema["softwareVersion"]=product["version"]
     if seo.safe_repo(product.get("github","")):schema["sameAs"]=product["github"]
     release=downloads.get(slug,{})
     preferred=next((x for x in release.get("files",[]) if x.get("recommended") and seo.safe_release(x.get("url",""),release.get("repository",""))),None)
     if preferred:schema["downloadUrl"]=preferred["url"]
+    breadcrumb={"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+        {"@type":"ListItem","position":1,"name":"Alghad Digital","item":DOMAIN+"/en/"},
+        {"@type":"ListItem","position":2,"name":"ProTech Software","item":DOMAIN+"/en/programs/"},
+        {"@type":"ListItem","position":3,"name":product["title"],"item":DOMAIN+"/en/programs/"+slug+"/"}]}
     page("/programs/"+slug+"/",product["title"]+" — "+tagline+" | ProTech",
          ('Portable Windows 11 utility for reviewing and downloading the apps you choose from official sources.' if slug=='windows-ready'
-          else f"{product['title']}: {summary} Release status, key features and official download links."),content,schema)
+          else f"{'Download ' if preferred else ''}{product['title']}: {summary} Release status, key features and official download links."),content,[schema,breadcrumb])
 
 def render_news(industry:dict)->None:
     for slug,(title,label,key,desc) in TOPICS.items():
@@ -504,15 +485,15 @@ def extend_sitemap()->None:
     top=tree.getroot()
     assert top.tag=="{"+ns+"}urlset"
     original=[e.findtext("{"+ns+"}loc") for e in top.findall("{"+ns+"}url")]
-    expected_ar={DOMAIN+x for x in PAGES}
-    if set(original)!=expected_ar or len(original)!=len(PAGES):
+    expected_ar={DOMAIN+x for x in PAGES}|{DOMAIN+"/programs/masareef/"}  # Arabic-only page
+    if set(original)!=expected_ar or len(original)!=len(PAGES)+1:
         raise ValueError("Arabic sitemap must match generated English page count")
     for path in PAGES:
         sub=ET.SubElement(top,"{"+ns+"}url")
         ET.SubElement(sub,"{"+ns+"}loc").text=DOMAIN+"/en/"+path.lstrip("/")
     ET.indent(tree,space="  ")
     tree.write(file,encoding="utf8",xml_declaration=True)
-    print("BILINGUAL_SITEMAP_URLS="+str(len(PAGES)*2))
+    print("BILINGUAL_SITEMAP_URLS="+str(len(PAGES)*2+1))
 
 def main()->None:
     global products,downloads

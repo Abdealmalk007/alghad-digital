@@ -144,7 +144,7 @@ def patch(route: str, products: dict[str,str]) -> None:
 def main() -> None:
     urls = SITEMAP_RE.findall((ROOT / "sitemap.xml").read_text(encoding="utf-8"))
     products = catalog()
-    expected_routes = 2 * (13 + len(set(products)-{"/programs/masareef/"}))
+    expected_routes = 2 * (13 + len(set(products)-{"/programs/masareef/"})) + 1  # Arabic-only Masareef
     if len(urls) != expected_routes or len(urls) != len(set(urls)):
         raise ValueError(f"Expected {expected_routes} unique bilingual canonical URLs, got {len(urls)}")
     for url in urls:

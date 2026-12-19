@@ -12,7 +12,7 @@ console.log("V6_PASS",JSON.stringify({pages:urls.length,priority,guidePages:prod
 // V6.2: identical vector mark, release data parity, bilingual brand cache invalidation.
 const facts=JSON.parse(read("assets/release-facts.json")).releases;
 assert.equal(read("favicon.svg"),read("assets/brand/dawn-g.svg"));
-for(const route of urls){const h=read(route+"index.html");assert.ok(h.includes("/favicon.svg?v=6"),route);assert.ok(h.includes("/favicon.ico?v=6"),route);}
+for(const route of urls){const h=read(route+"index.html");if(route==="programs/masareef/"){assert.ok(h.includes('href="/icon-192.png"'),route);continue;}assert.ok(h.includes("/favicon.svg?v=6"),route);assert.ok(h.includes("/favicon.ico?v=6"),route);}
 for(const prefix of ["","en/"]){
  const h=read(prefix+"index.html");
  const actual=[...h.matchAll(/data-v6-release="([^"]+)"/g)].map(m=>m[1]);

@@ -42,6 +42,23 @@ PROGRAM_SEARCH_INTENTS = {
     "quotes": "برنامج عروض الأسعار والعقود",
 }
 
+PROGRAM_CONTENT_LASTMOD = "2026-12-19"  # descriptions and SEO links updated
+RELATED_PROGRAMS = {
+    "smart-excel": ["hr", "reports", "google-maps-reviews-tracker"],
+    "reports": ["hr", "smart-excel", "astool"],
+    "hr": ["reports", "smart-excel", "astool"],
+    "download": ["protech-music", "masareef", "reports"],
+    "marble": ["stone", "quotes", "kitchen"],
+    "stone": ["marble", "quotes", "kitchen"],
+    "kitchen": ["stone", "marble", "quotes"],
+    "care": ["windows-ready", "smart-excel", "download"],
+    "quotes": ["stone", "marble", "hr"],
+    "google-maps-reviews-tracker": ["hr", "reports", "smart-excel"],
+    "protech-music": ["download", "masareef", "reports"],
+    "astool": ["hr", "reports", "google-maps-reviews-tracker"],
+    "windows-ready": ["care", "download", "smart-excel"],
+}
+
 PROGRAM_USE_CASES = {
     'windows-ready': ['تجهيز ويندوز ببرامج أساسية من مصادرها الرسمية', 'معاينة قائمة التنزيل والتثبيت قبل بدء التنفيذ', 'إدارة تنزيل البرامج المختارة من واجهة عربية أو إنجليزية'],
     "astool": ["إدارة السيارات والسائقين", "متابعة الوقود والصيانة", "تقارير المصروفات وتنبيهات المستندات"],
@@ -208,7 +225,7 @@ def page(*, title: str, description: str, canonical: str, content: str,
 """
 
 
-def render_product(product: dict, downloads: dict) -> None:
+def render_product(product: dict, downloads: dict, products: list | None = None) -> None:
     slug = product["id"]
     assert re.fullmatch("[a-z0-9-]+", slug)
     title = str(product["title"])
@@ -284,9 +301,15 @@ def render_product(product: dict, downloads: dict) -> None:
     intent = PROGRAM_SEARCH_INTENTS[slug]
     info = "Beta / Preview" if preferred else "مستودع منشور بلا تنزيل" if status else "قريبًا"
     keywords = ", ".join([title, "الغد الرقمي", "ProTech", platform, str(product.get("category", ""))])
-    meta = f'{title}، {intent} من ProTech (بروتك) على الغد الرقمي. {desc} الحالة: {info}.'
+    meta = f'{"تنزيل " if preferred else ""}{title}، {intent} من ProTech (بروتك) على الغد الرقمي. {desc} الحالة: {info}.'
     if slug == 'windows-ready':
         meta = 'نسخة محمولة من ProTech لتجهيز ويندوز 11. اختر البرامج الأساسية ونزّلها من مصادرها الرسمية، وراجع قائمة التنزيل قبل البدء.'
+    by_id = {p["id"]: p for p in (products or [])}
+    related_items = "".join(
+        f'<li><a href="../{rid}/">{esc(by_id[rid]["title"])} — {esc(PROGRAM_SEARCH_INTENTS.get(rid, "تطبيق إدارة المصاريف والميزانية للأندرويد"))}</a></li>'
+        for rid in RELATED_PROGRAMS.get(slug, []) if rid in by_id)
+    related_html = (f'<section class="more"><h2>برامج ذات صلة من ProTech</h2><ul class="features">{related_items}</ul></section>'
+                    if related_items else "")
     content = f"""
       <div class="breadcrumbs"><a href="../../">الغد الرقمي</a> / <a href="../">برامج ProTech</a> / {esc(title)}</div>
       <div class="product-layout">
@@ -297,6 +320,7 @@ def render_product(product: dict, downloads: dict) -> None:
           <p class="program-purpose">من يبحث عن {esc(intent)} يمكنه هنا التعرف على ميزات {esc(title)} وحالة إصداره الفعلية وروابطه الرسمية، دون عرض نسخ غير متاحة.</p>
           <div class="chips"><span>{esc(info)}</span><span>{esc(platform)}</span><span>الإصدار: {esc(product.get("version", "غير محدد"))}</span></div>
           <p class="long-description">{esc(details)}</p>
+
           <section class="more search-use-cases">
             <h2>ماذا ينجز {esc(title)}؟</h2>
             <p>صُممت صفحة البرنامج لتجيب بوضوح عن الاستخدامات التي يبحث عنها المستخدم قبل التنزيل أو طلب الدعم.</p>
@@ -323,6 +347,7 @@ def render_product(product: dict, downloads: dict) -> None:
         </section>
         <aside><img class="cover" width="960" height="540" src="../../{esc(image)}" alt="رسم توضيحي لبرنامج {esc(title)}"><p>الصورة توضيحية وليست لقطة فعلية من التطبيق.</p></aside>
       </div>
+      {related_html}
       <section class="more"><h2>استكشف برامجنا الأخرى</h2><p>تصفح <a href="../">جميع برامج ProTech</a>، أو تابع <a href="../../news/">أخبار التقنية</a> و<a href="../../free-windows-tools/">برامج Windows المجانية</a>.</p></section>
     """
     app_schema = {
@@ -336,6 +361,7 @@ def render_product(product: dict, downloads: dict) -> None:
         "operatingSystem": platform,
         "applicationCategory": "BusinessApplication" if slug in {"stone", "marble", "reports", "hr", "porcelain", "quotes"} else "UtilitiesApplication",
         "featureList": features[:5],
+        "inLanguage": "ar",
         "keywords": use_cases,
     }
     if product.get("version") and product["version"] != "—":
@@ -813,6 +839,8 @@ def update_sitemap(products: list) -> None:
     for url in urls:
         element=ET.SubElement(top,f"{{{ns}}}url")
         ET.SubElement(element,f"{{{ns}}}loc").text=DOMAIN+url
+        if url.startswith("/programs/"):
+            ET.SubElement(element,f"{{{ns}}}lastmod").text=PROGRAM_CONTENT_LASTMOD
     tree=ET.ElementTree(top)
     ET.indent(tree,space="  ")
     tree.write(ROOT/"sitemap.xml",encoding="utf-8",xml_declaration=True)
@@ -952,7 +980,7 @@ def main() -> None:
     assert not {"recorder","omar","reem"} & {x["id"] for x in products}
     generated=[p for p in products if p["id"]!="masareef"]
     write_program_guides(generated, downloads)
-    for product in generated:render_product(product,downloads)
+    for product in generated:render_product(product,downloads,products)
     render_catalog(products,downloads)
     render_windows_office()
     render_brand(generated,downloads)
@@ -961,7 +989,7 @@ def main() -> None:
         render_industry(industry,topic)
     render_tools(tools)
     update_home(products)
-    update_sitemap(generated)
+    update_sitemap(products)  # include Arabic-only Masareef Plus
     print("SEO_PAGES="+str(10+len(products))+" PROGRAMS="+str(len(products)))
 
 

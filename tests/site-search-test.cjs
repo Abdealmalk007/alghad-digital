@@ -36,7 +36,7 @@ assert.equal(idx.news_count,nNews);
 assert.equal(idx.records.length,canonicalPageCount+nNews);
 assert.equal(idx.records.filter(v=>v.kind==="page"||v.kind==="program").length,canonicalPageCount);
 assert.equal(idx.records.filter(v=>v.kind==="news").length,nNews);
-assert.equal(idx.records.filter(v=>v.kind==="program").length,generatedCount*2);
+assert.equal(idx.records.filter(v=>v.kind==="program").length,generatedCount*2+1);
 assert.equal(new Set(idx.records.map(v=>v.id)).size,canonicalPageCount+nNews,"No duplicate search record ids");
 for(const v of idx.records) {
   assert.match(v.url,/^\/(?:[a-z0-9-]+\/)*$/,"Search results must stay inside our website");
