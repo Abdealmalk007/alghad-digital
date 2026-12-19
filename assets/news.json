@@ -1,26 +1,299 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T16:44:35Z",
+  "generated_at": "2026-12-19T04:29:30Z",
   "articles": [
     {
-      "title": "Google drops AI version numbers, announces Gemini Helium as new lightweight option",
-      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-      "source": "arstechnica",
-      "source_name": "Ars Technica",
-      "published_at": "2026-12-18T16:33:45Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title": "هواتف Pixel 6a وPixel 7 و7 Pro تفقد التحديثات في 2027",
+      "url": "https://3arrafni.com/tech-news/pixel-6a-pixel-7-updates-end-2027",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-19T03:21:56Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "هواتف Pixel 6a وPixel 7 و7 Pro تفقد التحديثات في 2027",
+      "translation_status": "original_ar"
     },
     {
-      "title": "ChatGPT's voice mode can see now too",
-      "url": "https://www.engadget.com/2350512/chatgpts-voice-mode-can-see-now-too/",
+      "title": "Cybersecurity leaders are not alright",
+      "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-19T02:45:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "قادة الأمن السيبراني ليسوا بخير",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "YouTube Premium يضيف قائمة انتظار للتلفاز وأيقونات تطبيق مخصصة",
+      "url": "https://3arrafni.com/tech-news/youtube-premium-tv-video-queue-custom-app-icons",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-19T02:26:56Z",
+      "category": "البرامج والإنترنت",
+      "title_ar": "YouTube Premium يضيف قائمة انتظار للتلفاز وأيقونات تطبيق مخصصة",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Meta can use your Muse conversations to personalize ads on Facebook and Instagram",
+      "url": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/",
       "source": "engadget",
       "source_name": "Engadget",
-      "published_at": "2026-12-18T16:03:45Z",
+      "published_at": "2026-12-19T02:24:49Z",
+      "category": "أخبار التقنية",
+      "title_ar": "يمكن لشركة Meta استخدام محادثاتك مع Muse لتخصيص الإعلانات على Facebook وInstagram",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "PowerColor تكشف عن نسخة Relics Edition من كارت RX 9070 XT بنقوش خفية",
+      "url": "https://arabhardware.net/news/powercolor-red-devil-relics-edition",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-19T02:00:11Z",
+      "category": "أخبار التقنية",
+      "title_ar": "PowerColor تكشف عن نسخة Relics Edition من كارت RX 9070 XT بنقوش خفية",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "اختراق لدى شريك لـ Booking.com يكشف صور جوازات ووثائق هوية",
+      "url": "https://3arrafni.com/tech-news/booking-com-partner-data-breach-id-photos",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-19T01:31:56Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "اختراق لدى شريك لـ Booking.com يكشف صور جوازات ووثائق هوية",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "نسخة تجريبية مجانية من CONTROL Resonant وتتبع الأشعة يصل إلى Where Winds Meet",
+      "url": "https://3arrafni.com/tech-news/control-resonant-demo-dlss",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-19T01:11:17Z",
+      "category": "أخبار التقنية",
+      "title_ar": "نسخة تجريبية مجانية من CONTROL Resonant وتتبع الأشعة يصل إلى Where Winds Meet",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "What Colossal didn’t say about its dire wolves",
+      "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-19T01:10:18Z",
+      "category": "أخبار التقنية",
+      "title_ar": "ما لم تقل كولوسال عن ذئابها الرهيبة",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "GTA 6 تحصد ثماني كؤوس بلاتينية في جوائز مدونة PlayStation 2026",
+      "url": "https://arabhardware.net/news/ps-blog-goty-2026-winners",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-19T00:59:48Z",
+      "category": "أخبار التقنية",
+      "title_ar": "GTA 6 تحصد ثماني كؤوس بلاتينية في جوائز مدونة PlayStation 2026",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "برمجية GhostBroker الخبيثة تستهدف Android عبر تطبيق تداول مزيف",
+      "url": "https://3arrafni.com/tech-news/ghostbroker-android-malware-fake-trading-app",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-19T00:36:56Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "برمجية GhostBroker الخبيثة تستهدف Android عبر تطبيق تداول مزيف",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "جوجل تطلق Gemini Helium باستهلاك رموز إخراج أقل بأكثر من 40%!",
+      "url": "https://arabhardware.net/news/gemini-helium-launch",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-18T23:59:40Z",
       "category": "الذكاء الاصطناعي",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "جوجل تطلق Gemini Helium باستهلاك رموز إخراج أقل بأكثر من 40%!",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+      "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-18T23:47:42Z",
+      "category": "أخبار التقنية",
+      "title_ar": "يعالج دعم تطبيقات Linux إحدى أكبر مشاكل Googlebooks",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-18T23:43:27Z",
+      "category": "أخبار التقنية",
+      "title_ar": "نجم a16z مارتن كاسادو عن سبب عدم خوفنا من نهاية العالم الأمنية للذكاء الاصطناعي",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "6 tech gifts for the dad who has everything",
+      "url": "https://www.engadget.com/2351202/tech-gifts-for-dad-who-has-everything/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-18T23:36:58Z",
+      "category": "أخبار التقنية",
+      "title_ar": "6 هدايا تقنية للأب الذي يمتلك كل شيء",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+      "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+      "source": "arstechnica",
+      "source_name": "Ars Technica",
+      "published_at": "2026-12-18T23:23:02Z",
+      "category": "أخبار التقنية",
+      "title_ar": "يحول الكيميائيون ثاني أكسيد الكربون من الهواء إلى بلاستيك قابل لإعادة التدوير",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-18T23:04:08Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "التحكم الصوتي Skydive من ChatGPT متاح الآن على نظام التشغيل Windows",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "source": "arstechnica",
+      "source_name": "Ars Technica",
+      "published_at": "2026-12-18T22:55:08Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تعلمت محطة PBS \"دروسًا مهمة\" بعد فقدان الوصول إلى 50 تيرابايت من البيانات",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Fender changes its online store's instructions for AI agents after accusations of prompt injection",
+      "url": "https://www.engadget.com/2351172/fender-changes-its-online-stores-instructions-for-ai-shopping-assistants-after-accusations-of-prompt-injection/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-18T22:49:55Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تُغير شركة Fender تعليمات متجرها عبر الإنترنت للوكلاء العاملين بالذكاء الاصطناعي بعد اتهامات بالتلاعب بالموجه",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-18T22:19:44Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تدعو EFF شركة Google إلى السماح للجميع بإيقاف تشغيل الذكاء الاصطناعي في البحث، وإطلاق إضافة لإزالة الذكاء الاصطناعي",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "source": "arstechnica",
+      "source_name": "Ars Technica",
+      "published_at": "2026-12-18T21:59:31Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "أم تقاضي غوغل، وتقول إن جيميني حثّ ابنتها المراهقة على الهرب",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Why you shouldn't trust every CAPTCHA you see",
+      "url": "https://www.engadget.com/2344784/why-you-shouldnt-trust-every-captcha/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-18T21:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "لماذا يجب ألا تثق في كل رمز CAPTCHA تراه",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "غش وتزوير وتورط فائز بنوبل.. الذكاء الاصطناعي يكشف أزمة نزاهة في البحث العلمي",
+      "url": "https://www.aljazeera.net/news/2026/12/19/%d8%a3%d8%b2%d9%85%d8%a9-%d8%a7%d9%84%d9%86%d8%b2%d8%a7%d9%87%d8%a9-%d8%a7%d9%84%d8%b9%d9%84%d9%85%d9%8a%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-18T20:20:08Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "غش وتزوير وتورط فائز بنوبل.. الذكاء الاصطناعي يكشف أزمة نزاهة في البحث العلمي",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "مراجعة المبرد الهوائي Sudokoo SK700V MACH ومروحة MACH 120",
+      "url": "https://arabhardware.net/reviews/sudokoo-sk700v-mach-and-mach-120-review",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-18T19:39:39Z",
+      "category": "أخبار التقنية",
+      "title_ar": "مراجعة المبرد الهوائي Sudokoo SK700V MACH ومروحة MACH 120",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "4 أفلام عربية تنافس على جائزة المليون دولار للأفلام المولّدة بالذكاء الاصطناعي في دبي",
+      "url": "https://techvoicearabia.com/billion-followers-summit-ai-film-award-2027/",
+      "source": "techvoice",
+      "source_name": "تيك فويس عربية",
+      "published_at": "2026-12-18T19:23:56Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "4 أفلام عربية تنافس على جائزة المليون دولار للأفلام المولّدة بالذكاء الاصطناعي في دبي",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "الذكاء الاصطناعي يعيد تشكيل اقتصاد صنّاع المحتوى ومصادر دخل المبدعين",
+      "url": "https://techvoicearabia.com/ai-creator-economy-revenue-creativity-trust/",
+      "source": "techvoice",
+      "source_name": "تيك فويس عربية",
+      "published_at": "2026-12-18T18:46:38Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "الذكاء الاصطناعي يعيد تشكيل اقتصاد صنّاع المحتوى ومصادر دخل المبدعين",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "بحث جوجل دون ملخصات الذكاء الاصطناعي قريبًا للطلاب في المدرسة والمنزل",
+      "url": "https://arabhardware.net/news/google-search-family-link-ai",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-18T18:20:00Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "بحث جوجل دون ملخصات الذكاء الاصطناعي قريبًا للطلاب في المدرسة والمنزل",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "لم نشهد من قبل هذا العدد الهائل من الهجمات السيبرانية، فما أسبابها؟",
+      "url": "https://www.bbc.com/arabic/articles/ckvg22grlg9no?at_medium=RSS&at_campaign=rss",
+      "source": "bbc",
+      "source_name": "BBC عربي",
+      "published_at": "2026-12-18T18:12:40Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "لم نشهد من قبل هذا العدد الهائل من الهجمات السيبرانية، فما أسبابها؟",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "من كسوف الشمس إلى سقوط روبوت رياضي: 15 صورة مذهلة من عام 2026",
+      "url": "https://www.bbc.com/arabic/articles/c60rkkjl740ro?at_medium=RSS&at_campaign=rss",
+      "source": "bbc",
+      "source_name": "BBC عربي",
+      "published_at": "2026-12-18T17:16:04Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "من كسوف الشمس إلى سقوط روبوت رياضي: 15 صورة مذهلة من عام 2026",
+      "translation_status": "original_ar"
     },
     {
       "title": "A Kill Switch for AI Chips Is a Security Nightmare",
@@ -29,38 +302,9 @@
       "source_name": "WIRED",
       "published_at": "2026-12-18T16:00:00Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
-    },
-    {
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-18T16:00:00Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": null,
-      "translation_status": "unavailable"
-    },
-    {
-      "title": "Smartphones have been two-handed devices for years—wide foldables make it official",
-      "url": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/",
-      "source": "arstechnica",
-      "source_name": "Ars Technica",
-      "published_at": "2026-12-18T15:47:52Z",
-      "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
-    },
-    {
-      "title": "When is having two built-in drives better than one for your PC?",
-      "url": "https://www.engadget.com/2344699/when-two-drives-better-than-one-pc/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-18T15:45:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "مفتاح الإيقاف للرقاقات الذكية هو كابوس أمني",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "The Snap Specs are a disaster",
@@ -69,8 +313,9 @@
       "source_name": "The Verge",
       "published_at": "2026-12-18T14:39:32Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "نظارات سناب تشكل كارثة",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
@@ -80,59 +325,6 @@
       "published_at": "2026-12-18T14:18:28Z",
       "category": "أخبار التقنية",
       "title_ar": "تكشف المواصفات المسربة عن معالج وعمر بطارية أفضل لهاتف Google Pixel 11a",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Elizabeth Holmes seeks to overturn her conviction, claiming prosecutors suppressed evidence",
-      "url": "https://www.engadget.com/2350286/elizabeth-holmes-seeks-to-overturn-her-conviction-claiming-prosecutors-suppressed-evidence/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-18T13:33:53Z",
-      "category": "أخبار التقنية",
-      "title_ar": "إليزابيث هولمز تسعى لإلغاء إدانتها، مدعية أن المدعين العامين أخفوا الأدلة",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "How to adjust the onscreen keyboard on your iPad",
-      "url": "https://www.engadget.com/2344628/how-to-adjust-onscreen-keyboard-ipad/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-18T13:15:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "كيفية ضبط لوحة المفاتيح التي تظهر على الشاشة على جهاز iPad",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "ملخص الأسبوع | نموذج جديد من GPT وليدي غاغا شخصية في لعبة",
-      "url": "https://arabhardware.net/articles/weekly-news-third-december-2026",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-18T12:42:59Z",
-      "category": "أخبار التقنية",
-      "title_ar": "ملخص الأسبوع | نموذج جديد من GPT وليدي غاغا شخصية في لعبة",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "هواوي تكشف تفاصيل متانة هاتف HUAWEI Pura X Max القابل للطي",
-      "url": "https://arabhardware.net/news/huawei-pura-x-max-durability",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-18T12:27:30Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "هواوي تكشف تفاصيل متانة هاتف HUAWEI Pura X Max القابل للطي",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
-      "url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
-      "source": "arstechnica",
-      "source_name": "Ars Technica",
-      "published_at": "2026-12-18T12:00:01Z",
-      "category": "أخبار التقنية",
-      "title_ar": "تقرير الصواريخ: خطط إعادة الاستخدام في أوروبا لا تزال تتعثر، هل يمكننا إصلاح أزمة الإطلاق؟",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
@@ -148,100 +340,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "In 2026, we asked what TVs were really doing with our data",
-      "url": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-18T12:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "في عام 2026، سألنا ما الذي كانت أجهزة التلفزيون تفعله حقًا ببياناتنا",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "TP-Link changed its name to Arqorem in the US",
-      "url": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-18T11:55:56Z",
-      "category": "أخبار التقنية",
-      "title_ar": "غيّرت TP-Link اسمها إلى Arqorem في الولايات المتحدة",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-      "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
-      "source": "wired",
-      "source_name": "WIRED",
-      "published_at": "2026-12-18T11:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "أفضل 20 كتابًا عن التكنولوجيا والذكاء الاصطناعي والخيال العلمي، اختارها محررو مجلة وايرد",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "ملخص الأسبوع الثالث ديسمبر ٢٠٢٦: أحدث تقنيات الذكاء الاصطناعي والثغرات الأمنية تكشف النقاب",
-      "url": "https://3arrafni.com/tech-news/weekly-recap-2026-w51",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-18T10:30:15Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "ملخص الأسبوع الثالث ديسمبر ٢٠٢٦: أحدث تقنيات الذكاء الاصطناعي والثغرات الأمنية تكشف النقاب",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
-      "url": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
-      "source": "wired",
-      "source_name": "WIRED",
-      "published_at": "2026-12-18T10:30:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "يقول الخبراء إنه يمكنك أن تكون باحثًا في مجال الذكاء الاصطناعي متعدد العلاقات مع تصريح أمني سري للغاية",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "مايكروسوفت تحذر من خلل في تحديث ويندوز 11 قد يتطلب إعادة تثبيته",
-      "url": "https://arabhardware.net/news/windows-11-update-reinstall-fix",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-18T10:19:29Z",
-      "category": "البرامج والإنترنت",
-      "title_ar": "مايكروسوفت تحذر من خلل في تحديث ويندوز 11 قد يتطلب إعادة تثبيته",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "فتح الحجز المسبق لهاتف HONOR X90 Pro Max في الصين بمزايا رائدة",
-      "url": "https://arabhardware.net/news/honor-x90-pro-max-preorders",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-18T10:00:00Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "فتح الحجز المسبق لهاتف HONOR X90 Pro Max في الصين بمزايا رائدة",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "ثغرة Dirty Wrap في Linux تمنح صلاحيات root خلال أقل من ثانية",
-      "url": "https://3arrafni.com/tech-news/dirty-wrap-linux-root-exploit-patch",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-18T08:32:11Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "ثغرة Dirty Wrap في Linux تمنح صلاحيات root خلال أقل من ثانية",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "ثغرة في مصابيح Govee الذكية أتاحت التحكم في 14.8 مليون حساب",
-      "url": "https://3arrafni.com/tech-news/govee-smart-lights-flaw-15-million-accounts",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-18T07:37:11Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "ثغرة في مصابيح Govee الذكية أتاحت التحكم في 14.8 مليون حساب",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "Lawsuit accuses Grok of encouraging gambling and giving suicide instructions",
       "url": "https://www.engadget.com/2350161/lawsuit-accuses-grok-encouraging-gambling-giving-suicide-instructions/",
       "source": "engadget",
@@ -249,87 +347,6 @@
       "published_at": "2026-12-18T07:09:56Z",
       "category": "أخبار التقنية",
       "title_ar": "دعوى قضائية تتهم غروك بتشجيع المقامرة وإعطاء تعليمات للانتحار",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "اتصالات الإمارات تطلق مساعدي صوت بالذكاء الاصطناعي لتعزيز خدمة العملاء",
-      "url": "https://technologyarabia.com/archives/18489/etisalat-uae-ai-voice-assistants-rashid-noora/",
-      "source": "technologyarabia",
-      "source_name": "مجلة التقنية العربية",
-      "published_at": "2026-12-18T07:01:39Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "اتصالات الإمارات تطلق مساعدي صوت بالذكاء الاصطناعي لتعزيز خدمة العملاء",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "الكويت تعيد نشر مقال تفعيل أكثر من 40 ألف ترخيص لـ Microsoft Copilot في الجهات الحكومية",
-      "url": "https://technologyarabia.com/archives/18488/kuwait-40000-copilot-licenses-government-ai-2026/",
-      "source": "technologyarabia",
-      "source_name": "مجلة التقنية العربية",
-      "published_at": "2026-12-18T07:01:33Z",
-      "category": "أخبار التقنية",
-      "title_ar": "الكويت تعيد نشر مقال تفعيل أكثر من 40 ألف ترخيص لـ Microsoft Copilot في الجهات الحكومية",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "الكشف عن نظام الشراسة في Lords of the Fallen II | قرابة 50 حركة إعدام!",
-      "url": "https://arabhardware.net/news/lords-of-the-fallen-2-aggression-system",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-18T06:44:01Z",
-      "category": "أخبار التقنية",
-      "title_ar": "الكشف عن نظام الشراسة في Lords of the Fallen II | قرابة 50 حركة إعدام!",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "الاتحاد الأوروبي يغرّم TikTok 1.91 مليار يورو بسبب التصميم الإدماني",
-      "url": "https://3arrafni.com/tech-news/tiktok-eu-fine-addictive-design",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-18T06:42:11Z",
-      "category": "أخبار التقنية",
-      "title_ar": "الاتحاد الأوروبي يغرّم TikTok 1.91 مليار يورو بسبب التصميم الإدماني",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "مايكروسوفت: الذكاء الاصطناعي يحوّل الدعاية السياسية إلى صناعة ترفيهية وتجارية",
-      "url": "https://techvoicearabia.com/ai-political-propaganda-engagement-farming-microsoft-report/",
-      "source": "techvoice",
-      "source_name": "تيك فويس عربية",
-      "published_at": "2026-12-18T06:15:25Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "مايكروسوفت: الذكاء الاصطناعي يحوّل الدعاية السياسية إلى صناعة ترفيهية وتجارية",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Meta تطلق Muse Video 2 لإنشاء فيديوهات AI مدتها 30 ثانية بصوت",
-      "url": "https://3arrafni.com/tech-news/meta-muse-video-2-ai-videos-with-sound",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-18T05:47:11Z",
-      "category": "أخبار التقنية",
-      "title_ar": "Meta تطلق Muse Video 2 لإنشاء فيديوهات AI مدتها 30 ثانية بصوت",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "الاتحاد الأوروبي يغرّم تيك توك 1.9 مليار يورو بسبب ميزاته \"المسببة للإدمان\"",
-      "url": "https://www.bbc.com/arabic/articles/c6evrrppy9kdo?at_medium=RSS&at_campaign=rss",
-      "source": "bbc",
-      "source_name": "BBC عربي",
-      "published_at": "2026-12-18T02:51:56Z",
-      "category": "أخبار التقنية",
-      "title_ar": "الاتحاد الأوروبي يغرّم تيك توك 1.9 مليار يورو بسبب ميزاته \"المسببة للإدمان\"",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-18T02:01:55Z",
-      "category": "أخبار التقنية",
-      "title_ar": "مركز بيانات الذكاء الاصطناعي الضخم التابع لشركة ميتا يضع قانون التصاريح الجديد للكونغرس على المحك",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
@@ -345,17 +362,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-18T01:02:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "تتعارض طموحات الهند العميقة في مجال التكنولوجيا مع رغبة شركات رأس المال الاستثماري في المخاطرة",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
       "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
       "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
       "source": "arstechnica",
@@ -367,13 +373,13 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
-      "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-17T17:00:00Z",
+      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+      "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+      "source": "arstechnica",
+      "source_name": "Ars Technica",
+      "published_at": "2026-12-17T19:18:22Z",
       "category": "أخبار التقنية",
-      "title_ar": "تُقدّم Pool ميزة \"تسجيل الدخول باستخدام الصور\" لمنح التطبيقات وصولاً أكثر ذكاءً إلى معرض الصور الخاص بك",
+      "title_ar": "تعلن إل جي عن برنامج \"AI sidekick\" لشاشاتها لعام 2027",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     }
@@ -383,13 +389,13 @@
       "id": "aitnews",
       "name": "البوابة التقنية",
       "url": "https://aitnews.com/",
-      "active": false
+      "active": true
     },
     {
       "id": "techwd",
       "name": "عالم التقنية",
       "url": "https://www.tech-wd.com/wd/",
-      "active": false
+      "active": true
     },
     {
       "id": "hardware",
@@ -425,7 +431,7 @@
       "id": "aljazeera",
       "name": "الجزيرة نت",
       "url": "https://www.aljazeera.net/",
-      "active": false
+      "active": true
     },
     {
       "id": "bbc",
