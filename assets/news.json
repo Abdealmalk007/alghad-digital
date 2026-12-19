@@ -1,15 +1,85 @@
 {
   "version": 1,
-  "generated_at": "2026-12-19T04:29:30Z",
+  "generated_at": "2026-12-19T10:13:03Z",
   "articles": [
     {
-      "title": "هواتف Pixel 6a وPixel 7 و7 Pro تفقد التحديثات في 2027",
-      "url": "https://3arrafni.com/tech-news/pixel-6a-pixel-7-updates-end-2027",
+      "title": "Mistral تطلق نموذجي Mistral 5 Nano وFlash المفتوحي الأوزان",
+      "url": "https://3arrafni.com/tech-news/mistral-5-nano-flash-open-weight-models",
       "source": "arrafni",
       "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-19T03:21:56Z",
+      "published_at": "2026-12-19T08:51:56Z",
+      "category": "أخبار التقنية",
+      "title_ar": "Mistral تطلق نموذجي Mistral 5 Nano وFlash المفتوحي الأوزان",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Google تضيف Apps Lab لتشغيل تطبيقات Linux على Googlebook",
+      "url": "https://3arrafni.com/tech-news/googlebook-apps-lab-linux-apps",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-19T07:56:56Z",
+      "category": "البرامج والإنترنت",
+      "title_ar": "Google تضيف Apps Lab لتشغيل تطبيقات Linux على Googlebook",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "السعودية تبرم عقدين لتأمين الطاقة لمراكز بيانات HUMAIN عبر ست محطات متنقلة",
+      "url": "https://technologyarabia.com/archives/18493/saudi-humain-ai-data-centers-power-infrastructure-contracts/",
+      "source": "technologyarabia",
+      "source_name": "مجلة التقنية العربية",
+      "published_at": "2026-12-19T07:43:57Z",
+      "category": "أخبار التقنية",
+      "title_ar": "السعودية تبرم عقدين لتأمين الطاقة لمراكز بيانات HUMAIN عبر ست محطات متنقلة",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "السعودية تنتقل من تجارب الذكاء الاصطناعي إلى التوسع التجاري مع اقتراب تشغيل منطقة AWS السحابية",
+      "url": "https://technologyarabia.com/archives/18492/saudi-arabia-ai-deployment-aws-cloud-region-2026/",
+      "source": "technologyarabia",
+      "source_name": "مجلة التقنية العربية",
+      "published_at": "2026-12-19T07:43:52Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "السعودية تنتقل من تجارب الذكاء الاصطناعي إلى التوسع التجاري مع اقتراب تشغيل منطقة AWS السحابية",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "خزنة داتا سنترز تحصل على 1.33 مليار دولار لمراكز بيانات AI في الإمارات",
+      "url": "https://3arrafni.com/tech-news/khazna-data-centers-uae-ai-data-centers-financing",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-19T07:01:56Z",
+      "category": "أخبار التقنية",
+      "title_ar": "خزنة داتا سنترز تحصل على 1.33 مليار دولار لمراكز بيانات AI في الإمارات",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "ثغرة WeChat بلا نقرات تستغل طلبات الصداقة لاختراق هواتف Android",
+      "url": "https://3arrafni.com/tech-news/wechat-zero-click-android-friend-request-exploit",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-19T06:06:56Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "ثغرة WeChat بلا نقرات تستغل طلبات الصداقة لاختراق هواتف Android",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "طفرة تمويل الذكاء الاصطناعي في تايوان تواجه مخاطر متزايدة في 2027",
+      "url": "https://www.aljazeera.net/ebusiness/2026/12/19/%d8%b7%d9%81%d8%b1%d8%a9-%d8%aa%d9%85%d9%88%d9%8a%d9%84-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%81%d9%8a-%d8%aa%d8%a7%d9%8a%d9%88%d8%a7%d9%86?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-19T05:41:26Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "طفرة تمويل الذكاء الاصطناعي في تايوان تواجه مخاطر متزايدة في 2027",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Apple تضيف iPhone XS Max وiPhone 6s Plus إلى قائمة الأجهزة المتقادمة",
+      "url": "https://3arrafni.com/tech-news/iphone-xs-max-obsolete-repairs-ios-updates",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-19T05:11:56Z",
       "category": "الهواتف والأجهزة",
-      "title_ar": "هواتف Pixel 6a وPixel 7 و7 Pro تفقد التحديثات في 2027",
+      "title_ar": "Apple تضيف iPhone XS Max وiPhone 6s Plus إلى قائمة الأجهزة المتقادمة",
       "translation_status": "original_ar"
     },
     {
@@ -22,16 +92,6 @@
       "title_ar": "قادة الأمن السيبراني ليسوا بخير",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
-    },
-    {
-      "title": "YouTube Premium يضيف قائمة انتظار للتلفاز وأيقونات تطبيق مخصصة",
-      "url": "https://3arrafni.com/tech-news/youtube-premium-tv-video-queue-custom-app-icons",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-19T02:26:56Z",
-      "category": "البرامج والإنترنت",
-      "title_ar": "YouTube Premium يضيف قائمة انتظار للتلفاز وأيقونات تطبيق مخصصة",
-      "translation_status": "original_ar"
     },
     {
       "title": "Meta can use your Muse conversations to personalize ads on Facebook and Instagram",
@@ -55,26 +115,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "اختراق لدى شريك لـ Booking.com يكشف صور جوازات ووثائق هوية",
-      "url": "https://3arrafni.com/tech-news/booking-com-partner-data-breach-id-photos",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-19T01:31:56Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "اختراق لدى شريك لـ Booking.com يكشف صور جوازات ووثائق هوية",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "نسخة تجريبية مجانية من CONTROL Resonant وتتبع الأشعة يصل إلى Where Winds Meet",
-      "url": "https://3arrafni.com/tech-news/control-resonant-demo-dlss",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-19T01:11:17Z",
-      "category": "أخبار التقنية",
-      "title_ar": "نسخة تجريبية مجانية من CONTROL Resonant وتتبع الأشعة يصل إلى Where Winds Meet",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "What Colossal didn’t say about its dire wolves",
       "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
       "source": "techcrunch",
@@ -93,16 +133,6 @@
       "published_at": "2026-12-19T00:59:48Z",
       "category": "أخبار التقنية",
       "title_ar": "GTA 6 تحصد ثماني كؤوس بلاتينية في جوائز مدونة PlayStation 2026",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "برمجية GhostBroker الخبيثة تستهدف Android عبر تطبيق تداول مزيف",
-      "url": "https://3arrafni.com/tech-news/ghostbroker-android-malware-fake-trading-app",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-19T00:36:56Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "برمجية GhostBroker الخبيثة تستهدف Android عبر تطبيق تداول مزيف",
       "translation_status": "original_ar"
     },
     {
@@ -226,21 +256,11 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "غش وتزوير وتورط فائز بنوبل.. الذكاء الاصطناعي يكشف أزمة نزاهة في البحث العلمي",
-      "url": "https://www.aljazeera.net/news/2026/12/19/%d8%a3%d8%b2%d9%85%d8%a9-%d8%a7%d9%84%d9%86%d8%b2%d8%a7%d9%87%d8%a9-%d8%a7%d9%84%d8%b9%d9%84%d9%85%d9%8a%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-18T20:20:08Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "غش وتزوير وتورط فائز بنوبل.. الذكاء الاصطناعي يكشف أزمة نزاهة في البحث العلمي",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "مراجعة المبرد الهوائي Sudokoo SK700V MACH ومروحة MACH 120",
       "url": "https://arabhardware.net/reviews/sudokoo-sk700v-mach-and-mach-120-review",
       "source": "hardware",
       "source_name": "عرب هاردوير",
-      "published_at": "2026-12-18T19:39:39Z",
+      "published_at": "2026-12-18T19:39:00Z",
       "category": "أخبار التقنية",
       "title_ar": "مراجعة المبرد الهوائي Sudokoo SK700V MACH ومروحة MACH 120",
       "translation_status": "original_ar"
@@ -273,26 +293,6 @@
       "published_at": "2026-12-18T18:20:00Z",
       "category": "الذكاء الاصطناعي",
       "title_ar": "بحث جوجل دون ملخصات الذكاء الاصطناعي قريبًا للطلاب في المدرسة والمنزل",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "لم نشهد من قبل هذا العدد الهائل من الهجمات السيبرانية، فما أسبابها؟",
-      "url": "https://www.bbc.com/arabic/articles/ckvg22grlg9no?at_medium=RSS&at_campaign=rss",
-      "source": "bbc",
-      "source_name": "BBC عربي",
-      "published_at": "2026-12-18T18:12:40Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "لم نشهد من قبل هذا العدد الهائل من الهجمات السيبرانية، فما أسبابها؟",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "من كسوف الشمس إلى سقوط روبوت رياضي: 15 صورة مذهلة من عام 2026",
-      "url": "https://www.bbc.com/arabic/articles/c60rkkjl740ro?at_medium=RSS&at_campaign=rss",
-      "source": "bbc",
-      "source_name": "BBC عربي",
-      "published_at": "2026-12-18T17:16:04Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "من كسوف الشمس إلى سقوط روبوت رياضي: 15 صورة مذهلة من عام 2026",
       "translation_status": "original_ar"
     },
     {
