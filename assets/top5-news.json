@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-19T10:13:10Z",
-  "source_news_updated": "2026-12-19T10:13:03Z",
-  "source_industry_updated": "2026-12-19T10:13:06Z",
+  "generated_at": "2026-12-19T10:44:05Z",
+  "source_news_updated": "2026-12-19T10:43:59Z",
+  "source_industry_updated": "2026-12-19T10:44:02Z",
   "timezone": "Asia/Riyadh",
   "max_items": 5,
   "max_age_days": 7,
@@ -13,7 +13,7 @@
         "source": "neowin",
         "source_name": "Neowin",
         "published_at": "2026-12-18T10:54:01Z",
-        "fetched_at": "2026-12-19T10:13:10Z",
+        "fetched_at": "2026-12-19T10:44:05Z",
         "original_title": "Nvidia GeForce NOW is getting a cloud gaming first with HDR10+ GAMING",
         "title_en": "Nvidia GeForce NOW is getting a cloud gaming first with HDR10+ GAMING",
         "title_ar": "ستحصل منصة Nvidia GeForce NOW على أول تجربة ألعاب سحابية مع HDR10+ GAMING",
@@ -22,7 +22,7 @@
         "id": "482912b88ecda152",
         "category": "computers",
         "rank": 1,
-        "ranking_score": 51.45,
+        "ranking_score": 51.33,
         "image_url": null,
         "translation_status_ar": "machine_cached"
       },
@@ -31,7 +31,7 @@
         "source": "samsung",
         "source_name": "Samsung",
         "published_at": "2026-12-18T08:00:00Z",
-        "fetched_at": "2026-12-19T10:13:06Z",
+        "fetched_at": "2026-12-19T10:44:02Z",
         "original_title": "Samsung and NVIDIA Collaborate To Bring HDR10+ GAMING to NVIDIA GeForce NOW",
         "title_en": "Samsung and NVIDIA Collaborate To Bring HDR10+ GAMING to NVIDIA GeForce NOW",
         "title_ar": "تتعاون سامسونج وNVIDIA لتقديم تقنية HDR10+ GAMING إلى NVIDIA GeForce NOW",
@@ -40,7 +40,7 @@
         "id": "7a1a90fad8eba03f",
         "category": "computers",
         "rank": 2,
-        "ranking_score": 68.76,
+        "ranking_score": 68.63,
         "image_url": null
       },
       {
@@ -48,7 +48,7 @@
         "source": "samsung",
         "source_name": "Samsung",
         "published_at": "2026-12-16T14:00:00Z",
-        "fetched_at": "2026-12-19T10:13:06Z",
+        "fetched_at": "2026-12-19T10:44:02Z",
         "original_title": "Samsung and KDDI Deepen Strategic Partnership To Advance AI-Driven Network Evolution",
         "title_en": "Samsung and KDDI Deepen Strategic Partnership To Advance AI-Driven Network Evolution",
         "title_ar": "تعمل سامسونج وKDDI على تعميق الشراكة الاستراتيجية للنهوض بتطور الشبكات المدفوع بالذكاء الاصطناعي",
@@ -57,7 +57,7 @@
         "id": "b72a55d102e26249",
         "category": "computers",
         "rank": 3,
-        "ranking_score": 58.76,
+        "ranking_score": 58.63,
         "image_url": null
       },
       {
@@ -65,7 +65,7 @@
         "source": "neowin",
         "source_name": "Neowin",
         "published_at": "2026-12-18T07:06:02Z",
-        "fetched_at": "2026-12-19T10:13:10Z",
+        "fetched_at": "2026-12-19T10:44:05Z",
         "original_title": "Googlebooks can now run desktop Linux apps, including GIMP and LibreOffice",
         "title_en": "Googlebooks can now run desktop Linux apps, including GIMP and LibreOffice",
         "title_ar": "يمكن لأجهزة Chromebook الآن تشغيل تطبيقات Linux للكمبيوتر المكتبي، بما في ذلك GIMP وLibreOffice",
@@ -74,7 +74,7 @@
         "id": "458562764056189c",
         "category": "computers",
         "rank": 4,
-        "ranking_score": 50.54,
+        "ranking_score": 50.42,
         "image_url": null,
         "translation_status_ar": "machine_cached"
       }
@@ -85,7 +85,7 @@
         "source": "arrafni",
         "source_name": "عرفني دوت كوم",
         "published_at": "2026-12-19T06:06:56Z",
-        "fetched_at": "2026-12-19T10:13:03Z",
+        "fetched_at": "2026-12-19T10:43:59Z",
         "original_title": "ثغرة WeChat بلا نقرات تستغل طلبات الصداقة لاختراق هواتف Android",
         "title_en": "A zero-click WeChat vulnerability exploits friend requests to hack Android phones",
         "title_ar": "ثغرة WeChat بلا نقرات تستغل طلبات الصداقة لاختراق هواتف Android",
@@ -94,33 +94,16 @@
         "id": "a1da8711ca55ca1d",
         "category": "android",
         "rank": 1,
-        "ranking_score": 56.02,
+        "ranking_score": 55.9,
         "image_url": null,
-        "translation_status_en": "machine"
-      },
-      {
-        "url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
-        "source": "theverge",
-        "source_name": "The Verge",
-        "published_at": "2026-12-18T14:18:28Z",
-        "fetched_at": "2026-12-19T10:13:03Z",
-        "original_title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
-        "title_en": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
-        "title_ar": "تكشف المواصفات المسربة عن معالج وعمر بطارية أفضل لهاتف Google Pixel 11a",
-        "summary_en": "",
-        "summary_ar": "",
-        "id": "3bbb431df6768a53",
-        "category": "android",
-        "rank": 2,
-        "ranking_score": 55.26,
-        "image_url": null
+        "translation_status_en": "machine_cached"
       },
       {
         "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
         "source": "bleeping",
         "source_name": "BleepingComputer",
         "published_at": "2026-12-17T17:32:37Z",
-        "fetched_at": "2026-12-19T10:13:10Z",
+        "fetched_at": "2026-12-19T10:44:05Z",
         "original_title": "Germany sends Android device alerts to Keenadu malware victims",
         "title_en": "Germany sends Android device alerts to Keenadu malware victims",
         "title_ar": "ترسل ألمانيا تنبيهات أجهزة Android إلى ضحايا البرامج الضارة Keenadu",
@@ -128,8 +111,8 @@
         "summary_ar": "",
         "id": "3ca778241461d5be",
         "category": "android",
-        "rank": 3,
-        "ranking_score": 51.32,
+        "rank": 2,
+        "ranking_score": 51.19,
         "image_url": null,
         "translation_status_ar": "machine_cached"
       }
@@ -140,7 +123,7 @@
         "source": "windowsblog",
         "source_name": "Microsoft Windows Blog",
         "published_at": "2026-12-18T17:15:49Z",
-        "fetched_at": "2026-12-19T10:13:10Z",
+        "fetched_at": "2026-12-19T10:44:05Z",
         "original_title": "Moving to post-quantum cryptography with Windows",
         "title_en": "Moving to post-quantum cryptography with Windows",
         "title_ar": "الانتقال إلى التشفير ما بعد الكم مع نظام التشغيل Windows",
@@ -149,7 +132,7 @@
         "id": "18c7efa0c58b385b",
         "category": "windows",
         "rank": 1,
-        "ranking_score": 70.96,
+        "ranking_score": 70.84,
         "image_url": null,
         "translation_status_ar": "machine_cached"
       },
@@ -158,7 +141,7 @@
         "source": "theverge",
         "source_name": "The Verge",
         "published_at": "2026-12-18T23:04:08Z",
-        "fetched_at": "2026-12-19T10:13:03Z",
+        "fetched_at": "2026-12-19T10:43:59Z",
         "original_title": "ChatGPT’s Skydive voice control is now on Windows",
         "title_en": "ChatGPT’s Skydive voice control is now on Windows",
         "title_ar": "التحكم الصوتي Skydive من ChatGPT متاح الآن على نظام التشغيل Windows",
@@ -167,7 +150,7 @@
         "id": "a6e5a764e5dc6f4a",
         "category": "windows",
         "rank": 2,
-        "ranking_score": 57.35,
+        "ranking_score": 57.22,
         "image_url": null
       },
       {
@@ -175,7 +158,7 @@
         "source": "neowin",
         "source_name": "Neowin",
         "published_at": "2026-12-19T08:40:01Z",
-        "fetched_at": "2026-12-19T10:13:10Z",
+        "fetched_at": "2026-12-19T10:44:05Z",
         "original_title": "Microsoft confirms Windows 11 27H2 could bring a much needed improvement to drivers",
         "title_en": "Microsoft confirms Windows 11 27H2 could bring a much needed improvement to drivers",
         "title_ar": "تؤكد مايكروسوفت أن نظام التشغيل ويندوز 11 الإصدار 27H2 قد يجلب تحسينًا مطلوبًا بشدة لبرامج التشغيل",
@@ -184,16 +167,16 @@
         "id": "bd8ca73e546565b5",
         "category": "windows",
         "rank": 3,
-        "ranking_score": 56.63,
+        "ranking_score": 56.51,
         "image_url": null,
-        "translation_status_ar": "machine"
+        "translation_status_ar": "machine_cached"
       },
       {
         "url": "https://www.neowin.net/news/openai-brings-chatgpts-skydive-to-windows-offers-free-access-to-plus-users/",
         "source": "neowin",
         "source_name": "Neowin",
         "published_at": "2026-12-19T08:10:01Z",
-        "fetched_at": "2026-12-19T10:13:10Z",
+        "fetched_at": "2026-12-19T10:44:05Z",
         "original_title": "OpenAI brings ChatGPT's Skydive to Windows, offers free access to Plus users",
         "title_en": "OpenAI brings ChatGPT's Skydive to Windows, offers free access to Plus users",
         "title_ar": "تقدم OpenAI تطبيق Skydive من ChatGPT لنظام التشغيل Windows، وتوفر الوصول المجاني لمستخدمي Plus",
@@ -202,16 +185,16 @@
         "id": "235de30870bf9c84",
         "category": "windows",
         "rank": 4,
-        "ranking_score": 56.51,
+        "ranking_score": 56.39,
         "image_url": null,
-        "translation_status_ar": "machine"
+        "translation_status_ar": "machine_cached"
       },
       {
         "url": "https://blogs.windows.com/windowsdeveloper/2026/12/16/announcing-the-microsoft-store-awards-2026-winners/",
         "source": "windowsblog",
         "source_name": "Microsoft Windows Blog",
         "published_at": "2026-12-16T17:00:50Z",
-        "fetched_at": "2026-12-19T10:13:10Z",
+        "fetched_at": "2026-12-19T10:44:05Z",
         "original_title": "Announcing the Microsoft Store Awards 2026 winners",
         "title_en": "Announcing the Microsoft Store Awards 2026 winners",
         "title_ar": "إعلان الفائزين بجوائز متجر Microsoft لعام 2026",
@@ -220,7 +203,7 @@
         "id": "25348f6c142008a4",
         "category": "windows",
         "rank": 5,
-        "ranking_score": 59.47,
+        "ranking_score": 59.35,
         "image_url": null,
         "translation_status_ar": "machine_cached"
       }
@@ -231,7 +214,7 @@
         "source": "arrafni",
         "source_name": "عرفني دوت كوم",
         "published_at": "2026-12-19T05:11:56Z",
-        "fetched_at": "2026-12-19T10:13:03Z",
+        "fetched_at": "2026-12-19T10:43:59Z",
         "original_title": "Apple تضيف iPhone XS Max وiPhone 6s Plus إلى قائمة الأجهزة المتقادمة",
         "title_en": "Apple adds the iPhone XS Max and iPhone 6s Plus to its list of obsolete devices",
         "title_ar": "Apple تضيف iPhone XS Max وiPhone 6s Plus إلى قائمة الأجهزة المتقادمة",
@@ -240,16 +223,16 @@
         "id": "197ca2f7fb17f4d9",
         "category": "apple",
         "rank": 1,
-        "ranking_score": 63.8,
+        "ranking_score": 63.68,
         "image_url": null,
-        "translation_status_en": "machine"
+        "translation_status_en": "machine_cached"
       },
       {
         "url": "https://www.macrumors.com/2026/12/18/chatgpt-dots-new-iphone-mac-apple-watch-features/",
         "source": "macrumors",
         "source_name": "MacRumors",
         "published_at": "2026-12-18T15:46:59Z",
-        "fetched_at": "2026-12-19T10:13:10Z",
+        "fetched_at": "2026-12-19T10:44:05Z",
         "original_title": "ChatGPT Dots Get Three New Features on iPhone, Mac, and Apple Watch",
         "title_en": "ChatGPT Dots Get Three New Features on iPhone, Mac, and Apple Watch",
         "title_ar": "تحصل نقاط ChatGPT على ثلاث ميزات جديدة على أجهزة iPhone وMac وApple Watch",
@@ -258,7 +241,7 @@
         "id": "5223ef31c6929ebe",
         "category": "apple",
         "rank": 2,
-        "ranking_score": 60.61,
+        "ranking_score": 60.49,
         "image_url": null,
         "translation_status_ar": "machine_cached"
       },
@@ -267,7 +250,7 @@
         "source": "macrumors",
         "source_name": "MacRumors",
         "published_at": "2026-12-18T20:40:17Z",
-        "fetched_at": "2026-12-19T10:13:10Z",
+        "fetched_at": "2026-12-19T10:44:05Z",
         "original_title": "Apple Ordered to Pay $2 in Legal Dispute",
         "title_en": "Apple Ordered to Pay $2 in Legal Dispute",
         "title_ar": "",
@@ -276,7 +259,7 @@
         "id": "e5eb9bdbc5129acb",
         "category": "apple",
         "rank": 3,
-        "ranking_score": 53.77,
+        "ranking_score": 53.65,
         "image_url": null
       },
       {
@@ -284,7 +267,7 @@
         "source": "neowin",
         "source_name": "Neowin",
         "published_at": "2026-12-18T18:00:01Z",
-        "fetched_at": "2026-12-19T10:13:10Z",
+        "fetched_at": "2026-12-19T10:44:05Z",
         "original_title": "Grab 5 mystery tech gadgets plus a 1-in-500 shot at a Switch 2, Xbox, or iPhone 17 Pro",
         "title_en": "Grab 5 mystery tech gadgets plus a 1-in-500 shot at a Switch 2, Xbox, or iPhone 17 Pro",
         "title_ar": "احصل على 5 أجهزة تقنية غامضة بالإضافة إلى فرصة 1 من 500 للفوز بجهاز Switch 2 أو Xbox أو iPhone 17 Pro",
@@ -293,7 +276,7 @@
         "id": "028d9601e1c4ff62",
         "category": "apple",
         "rank": 4,
-        "ranking_score": 53.14,
+        "ranking_score": 53.02,
         "image_url": null,
         "translation_status_ar": "machine_cached"
       },
@@ -302,7 +285,7 @@
         "source": "neowin",
         "source_name": "Neowin",
         "published_at": "2026-12-18T14:46:01Z",
-        "fetched_at": "2026-12-19T10:13:10Z",
+        "fetched_at": "2026-12-19T10:44:05Z",
         "original_title": "Microsoft is finally bringing Outlook calendar widgets to the iPhone lock screen",
         "title_en": "Microsoft is finally bringing Outlook calendar widgets to the iPhone lock screen",
         "title_ar": "تقدم مايكروسوفت أخيرًا أدوات عرض تقويم أوتلوك إلى شاشة قفل الآيفون",
@@ -311,18 +294,35 @@
         "id": "2708188d8ca06cce",
         "category": "apple",
         "rank": 5,
-        "ranking_score": 52.37,
+        "ranking_score": 52.25,
         "image_url": null,
         "translation_status_ar": "machine_cached"
       }
     ],
     "tech": [
       {
+        "url": "https://www.engadget.com/2351351/us-soldier-polymarket-maduro-bet-convicted-wire-fraud/",
+        "source": "engadget",
+        "source_name": "Engadget",
+        "published_at": "2026-12-19T10:10:37Z",
+        "fetched_at": "2026-12-19T10:43:59Z",
+        "original_title": "US soldier who won $400,000 on Polymarket from Maduro bet convicted of wire fraud",
+        "title_en": "US soldier who won $400,000 on Polymarket from Maduro bet convicted of wire fraud",
+        "title_ar": "إدانة جندي أمريكي فاز بمبلغ 400000 دولار على Polymarket من رهان مادورو بالاحتيال الإلكتروني",
+        "summary_en": "",
+        "summary_ar": "",
+        "id": "3ca22965e7a5bb88",
+        "category": "tech",
+        "rank": 1,
+        "ranking_score": 59.87,
+        "image_url": null
+      },
+      {
         "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
         "source": "bleeping",
         "source_name": "BleepingComputer",
         "published_at": "2026-12-18T22:41:27Z",
-        "fetched_at": "2026-12-19T10:13:10Z",
+        "fetched_at": "2026-12-19T10:44:05Z",
         "original_title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
         "title_en": "Quest Diagnostics breach exposes health data of 2.45 million patients",
         "title_ar": "خرق أمني في شركة كويست دياغنوستيكس يكشف عن البيانات الصحية لـ 2.45 مليون مريض",
@@ -330,8 +330,8 @@
         "summary_ar": "",
         "id": "d457d4f47937b0f7",
         "category": "tech",
-        "rank": 1,
-        "ranking_score": 58.26,
+        "rank": 2,
+        "ranking_score": 58.13,
         "image_url": null,
         "translation_status_ar": "machine_cached"
       },
@@ -340,7 +340,7 @@
         "source": "techcrunch",
         "source_name": "TechCrunch",
         "published_at": "2026-12-19T02:45:00Z",
-        "fetched_at": "2026-12-19T10:13:03Z",
+        "fetched_at": "2026-12-19T10:43:59Z",
         "original_title": "Cybersecurity leaders are not alright",
         "title_en": "Cybersecurity leaders are not alright",
         "title_ar": "قادة الأمن السيبراني ليسوا بخير",
@@ -348,8 +348,8 @@
         "summary_ar": "",
         "id": "25becf849cd36dac",
         "category": "tech",
-        "rank": 2,
-        "ranking_score": 58.22,
+        "rank": 3,
+        "ranking_score": 58.1,
         "image_url": null
       },
       {
@@ -357,7 +357,7 @@
         "source": "engadget",
         "source_name": "Engadget",
         "published_at": "2026-12-19T02:24:49Z",
-        "fetched_at": "2026-12-19T10:13:03Z",
+        "fetched_at": "2026-12-19T10:43:59Z",
         "original_title": "Meta can use your Muse conversations to personalize ads on Facebook and Instagram",
         "title_en": "Meta can use your Muse conversations to personalize ads on Facebook and Instagram",
         "title_ar": "يمكن لشركة Meta استخدام محادثاتك مع Muse لتخصيص الإعلانات على Facebook وInstagram",
@@ -365,8 +365,8 @@
         "summary_ar": "",
         "id": "c86a1f069786b10b",
         "category": "tech",
-        "rank": 3,
-        "ranking_score": 58.14,
+        "rank": 4,
+        "ranking_score": 58.02,
         "image_url": null
       },
       {
@@ -374,7 +374,7 @@
         "source": "techcrunch",
         "source_name": "TechCrunch",
         "published_at": "2026-12-19T01:10:18Z",
-        "fetched_at": "2026-12-19T10:13:03Z",
+        "fetched_at": "2026-12-19T10:43:59Z",
         "original_title": "What Colossal didn’t say about its dire wolves",
         "title_en": "What Colossal didn’t say about its dire wolves",
         "title_ar": "ما لم تقل كولوسال عن ذئابها الرهيبة",
@@ -382,27 +382,9 @@
         "summary_ar": "",
         "id": "3dc5165d151c1d7d",
         "category": "tech",
-        "rank": 4,
-        "ranking_score": 57.85,
-        "image_url": null
-      },
-      {
-        "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-        "source": "bleeping",
-        "source_name": "BleepingComputer",
-        "published_at": "2026-12-18T20:12:09Z",
-        "fetched_at": "2026-12-19T10:13:10Z",
-        "original_title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-        "title_en": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-        "title_ar": "شركات الطاقة البولندية العملاقة تتعرض لهجمات إلكترونية تعطل مبيعات محطات الوقود",
-        "summary_en": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
-        "summary_ar": "",
-        "id": "a0648b0097d0a2f4",
-        "category": "tech",
         "rank": 5,
-        "ranking_score": 57.66,
-        "image_url": null,
-        "translation_status_ar": "machine"
+        "ranking_score": 57.72,
+        "image_url": null
       }
     ],
     "emerging": [
@@ -411,7 +393,7 @@
         "source": "neowin",
         "source_name": "Neowin",
         "published_at": "2026-12-19T07:28:02Z",
-        "fetched_at": "2026-12-19T10:13:10Z",
+        "fetched_at": "2026-12-19T10:44:05Z",
         "original_title": "Microsoft accelerates its post-quantum cryptography transition by two years",
         "title_en": "Microsoft accelerates its post-quantum cryptography transition by two years",
         "title_ar": "تسارع مايكروسوفت انتقالها إلى التشفير ما بعد الكموم بمقدار عامين",
@@ -420,9 +402,9 @@
         "id": "48ac05737165e587",
         "category": "emerging",
         "rank": 1,
-        "ranking_score": 56.34,
+        "ranking_score": 56.22,
         "image_url": null,
-        "translation_status_ar": "machine"
+        "translation_status_ar": "machine_cached"
       }
     ],
     "cars": [
@@ -431,7 +413,7 @@
         "source": "caranddriver",
         "source_name": "Car and Driver",
         "published_at": "2026-12-18T21:46:19Z",
-        "fetched_at": "2026-12-19T10:13:10Z",
+        "fetched_at": "2026-12-19T10:44:05Z",
         "original_title": "Genesis Is Considering Multiple Engines for the Magma GT, Including a Racing-Derived V-8",
         "title_en": "Genesis Is Considering Multiple Engines for the Magma GT, Including a Racing-Derived V-8",
         "title_ar": "تدرس جينيسيس استخدام محركات متعددة لسيارة ماغما جي تي، بما في ذلك محرك V-8 مستمد من عالم السباقات",
@@ -440,7 +422,7 @@
         "id": "e5236dcc4526b692",
         "category": "cars",
         "rank": 1,
-        "ranking_score": 70.04,
+        "ranking_score": 69.91,
         "image_url": null,
         "translation_status_ar": "machine_cached"
       },
@@ -449,7 +431,7 @@
         "source": "motor1",
         "source_name": "Motor1",
         "published_at": "2026-12-18T18:39:47Z",
-        "fetched_at": "2026-12-19T10:13:10Z",
+        "fetched_at": "2026-12-19T10:44:05Z",
         "original_title": "Watch Two Trucks And An SUV Fail Crash Tests",
         "title_en": "Watch Two Trucks And An SUV Fail Crash Tests",
         "title_ar": "شاهد فشل شاحنتين وسيارة دفع رباعي في اختبارات التصادم",
@@ -458,7 +440,7 @@
         "id": "f0dbf076c0a438aa",
         "category": "cars",
         "rank": 2,
-        "ranking_score": 69.3,
+        "ranking_score": 69.17,
         "image_url": null,
         "translation_status_ar": "machine_cached"
       },
@@ -467,7 +449,7 @@
         "source": "motor1",
         "source_name": "Motor1",
         "published_at": "2026-12-18T18:30:00Z",
-        "fetched_at": "2026-12-19T10:13:10Z",
+        "fetched_at": "2026-12-19T10:44:05Z",
         "original_title": "Volvo's European Factory Will Soon Build Cars From Other Brands",
         "title_en": "Volvo's European Factory Will Soon Build Cars From Other Brands",
         "title_ar": "سيقوم مصنع فولفو الأوروبي قريبًا بتصنيع سيارات من علامات تجارية أخرى",
@@ -476,7 +458,7 @@
         "id": "ec42857b9c9f1af2",
         "category": "cars",
         "rank": 3,
-        "ranking_score": 69.26,
+        "ranking_score": 69.13,
         "image_url": null,
         "translation_status_ar": "machine_cached"
       },
@@ -485,7 +467,7 @@
         "source": "caranddriver",
         "source_name": "Car and Driver",
         "published_at": "2026-12-18T17:00:00Z",
-        "fetched_at": "2026-12-19T10:13:10Z",
+        "fetched_at": "2026-12-19T10:44:05Z",
         "original_title": "Hyundai Is Going Racing with a Front-Engine, Rear-Drive Sports Car",
         "title_en": "Hyundai Is Going Racing with a Front-Engine, Rear-Drive Sports Car",
         "title_ar": "هيونداي ستشارك في السباقات بسيارة رياضية بمحرك أمامي ودفع خلفي",
@@ -494,7 +476,7 @@
         "id": "b492f500ad658f8f",
         "category": "cars",
         "rank": 4,
-        "ranking_score": 68.9,
+        "ranking_score": 68.78,
         "image_url": null,
         "translation_status_ar": "machine_cached"
       },
@@ -503,7 +485,7 @@
         "source": "insideevs",
         "source_name": "InsideEVs",
         "published_at": "2026-12-18T16:07:55Z",
-        "fetched_at": "2026-12-19T10:13:10Z",
+        "fetched_at": "2026-12-19T10:44:05Z",
         "original_title": "Colorado Boosts EV Purchase Incentives To Up To $7,500—If You're Lucky",
         "title_en": "Colorado Boosts EV Purchase Incentives To Up To $7,500—If You're Lucky",
         "title_ar": "كولورادو ترفع حوافز شراء السيارات الكهربائية إلى ما يصل إلى 7500 دولار - إذا كنت محظوظًا",
@@ -512,7 +494,7 @@
         "id": "6067ab5be1dc2ca8",
         "category": "cars",
         "rank": 5,
-        "ranking_score": 68.69,
+        "ranking_score": 68.57,
         "image_url": null,
         "translation_status_ar": "machine_cached"
       }
@@ -523,7 +505,7 @@
         "source": "arrafni",
         "source_name": "عرفني دوت كوم",
         "published_at": "2026-12-19T07:56:56Z",
-        "fetched_at": "2026-12-19T10:13:03Z",
+        "fetched_at": "2026-12-19T10:43:59Z",
         "original_title": "Google تضيف Apps Lab لتشغيل تطبيقات Linux على Googlebook",
         "title_en": "Google adds Apps Lab to run Linux apps on Chromebook",
         "title_ar": "Google تضيف Apps Lab لتشغيل تطبيقات Linux على Googlebook",
@@ -532,16 +514,16 @@
         "id": "40807ce872d4bc26",
         "category": "software",
         "rank": 1,
-        "ranking_score": 56.46,
+        "ranking_score": 56.34,
         "image_url": null,
-        "translation_status_en": "machine"
+        "translation_status_en": "machine_cached"
       },
       {
         "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
         "source": "arstechnica",
         "source_name": "Ars Technica",
         "published_at": "2026-12-17T19:18:22Z",
-        "fetched_at": "2026-12-19T10:13:03Z",
+        "fetched_at": "2026-12-19T10:43:59Z",
         "original_title": "LG announces \"AI sidekick\" software for its 2027 monitors",
         "title_en": "LG announces \"AI sidekick\" software for its 2027 monitors",
         "title_ar": "تعلن إل جي عن برنامج \"AI sidekick\" لشاشاتها لعام 2027",
@@ -550,7 +532,7 @@
         "id": "ea46a6670cc52a49",
         "category": "software",
         "rank": 2,
-        "ranking_score": 50.73,
+        "ranking_score": 50.61,
         "image_url": null
       }
     ],
@@ -560,7 +542,7 @@
         "source": "google",
         "source_name": "Google",
         "published_at": "2026-12-18T16:00:00Z",
-        "fetched_at": "2026-12-19T10:13:06Z",
+        "fetched_at": "2026-12-19T10:44:02Z",
         "original_title": "Introducing Gemini Helium",
         "title_en": "Introducing Gemini Helium",
         "title_ar": "نقدم لكم Gemini Helium",
@@ -569,7 +551,7 @@
         "id": "d5f66f509930544b",
         "category": "ai",
         "rank": 1,
-        "ranking_score": 86.66,
+        "ranking_score": 86.54,
         "image_url": null
       },
       {
@@ -577,7 +559,7 @@
         "source": "googleai",
         "source_name": "Google AI · Gemini",
         "published_at": "2026-12-18T16:00:00Z",
-        "fetched_at": "2026-12-19T10:13:06Z",
+        "fetched_at": "2026-12-19T10:44:02Z",
         "original_title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
         "title_en": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
         "title_ar": "استعراض Google لعام 2026: إنجازات بحثية لعصر الوكلاء",
@@ -586,7 +568,7 @@
         "id": "5deaeedc4f145dbf",
         "category": "ai",
         "rank": 2,
-        "ranking_score": 86.66,
+        "ranking_score": 86.54,
         "image_url": null
       },
       {
@@ -594,7 +576,7 @@
         "source": "openai",
         "source_name": "OpenAI · ChatGPT",
         "published_at": "2026-12-18T11:30:00Z",
-        "fetched_at": "2026-12-19T10:13:06Z",
+        "fetched_at": "2026-12-19T10:44:02Z",
         "original_title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
         "title_en": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
         "title_ar": "البقاء على اطلاع: قياس الإشراف البشري على أبحاث الذكاء الاصطناعي بوساطة الوكيل",
@@ -603,7 +585,7 @@
         "id": "88f5bfc0a828ea1a",
         "category": "ai",
         "rank": 3,
-        "ranking_score": 77.59,
+        "ranking_score": 77.47,
         "image_url": null
       },
       {
@@ -611,7 +593,7 @@
         "source": "neowin",
         "source_name": "Neowin",
         "published_at": "2026-12-19T05:52:01Z",
-        "fetched_at": "2026-12-19T10:13:10Z",
+        "fetched_at": "2026-12-19T10:44:05Z",
         "original_title": "Google's Gemini Helium matches Claude Opus 5.5 at a third of the cost",
         "title_en": "Google's Gemini Helium matches Claude Opus 5.5 at a third of the cost",
         "title_ar": "يتطابق Gemini Helium من Google مع Claude Opus 5.5 بثلث التكلفة",
@@ -620,16 +602,16 @@
         "id": "eea50447a54107c3",
         "category": "ai",
         "rank": 4,
-        "ranking_score": 63.96,
+        "ranking_score": 63.84,
         "image_url": null,
-        "translation_status_ar": "machine"
+        "translation_status_ar": "machine_cached"
       },
       {
         "url": "https://www.neowin.net/news/openai-ups-chatgpts-voice-model-game-with-gptlive12/",
         "source": "neowin",
         "source_name": "Neowin",
         "published_at": "2026-12-18T17:40:01Z",
-        "fetched_at": "2026-12-19T10:13:10Z",
+        "fetched_at": "2026-12-19T10:44:05Z",
         "original_title": "OpenAI ups ChatGPT's voice model game with GPT‑Live‑1.2",
         "title_en": "OpenAI ups ChatGPT's voice model game with GPT‑Live‑1.2",
         "title_ar": "OpenAI ترفع مستوى نموذج الصوت في ChatGPT مع GPT‑Live‑1.2",
@@ -638,7 +620,7 @@
         "id": "ad28d1a68452fb25",
         "category": "ai",
         "rank": 5,
-        "ranking_score": 61.06,
+        "ranking_score": 60.94,
         "image_url": null,
         "translation_status_ar": "machine_cached"
       }
@@ -649,7 +631,7 @@
         "source": "bleeping",
         "source_name": "BleepingComputer",
         "published_at": "2026-12-18T11:24:48Z",
-        "fetched_at": "2026-12-19T10:13:10Z",
+        "fetched_at": "2026-12-19T10:44:05Z",
         "original_title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
         "title_en": "New Barracuda ESG vulnerability exploited in zero-day attacks",
         "title_ar": "تم استغلال ثغرة أمنية جديدة في بوابة أمان البريد الإلكتروني (ESG) من Barracuda في هجمات يوم الصفر",
@@ -658,7 +640,7 @@
         "id": "f9a8b23a89fb60bd",
         "category": "security",
         "rank": 1,
-        "ranking_score": 63.57,
+        "ranking_score": 63.45,
         "image_url": null,
         "translation_status_ar": "machine_cached"
       },
@@ -667,7 +649,7 @@
         "source": "bleeping",
         "source_name": "BleepingComputer",
         "published_at": "2026-12-18T21:11:31Z",
-        "fetched_at": "2026-12-19T10:13:10Z",
+        "fetched_at": "2026-12-19T10:44:05Z",
         "original_title": "FreshBooks takes accounting platform offline after security threat",
         "title_en": "FreshBooks takes accounting platform offline after security threat",
         "title_ar": "فريش بوكس تسحب منصة المحاسبة من الإنترنت بعد تهديد أمني",
@@ -676,7 +658,7 @@
         "id": "a9d9c2845c9fdb0b",
         "category": "security",
         "rank": 2,
-        "ranking_score": 57.9,
+        "ranking_score": 57.78,
         "image_url": null,
         "translation_status_ar": "machine_cached"
       },
@@ -685,7 +667,7 @@
         "source": "techcrunch",
         "source_name": "TechCrunch",
         "published_at": "2026-12-18T23:43:27Z",
-        "fetched_at": "2026-12-19T10:13:03Z",
+        "fetched_at": "2026-12-19T10:43:59Z",
         "original_title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
         "title_en": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
         "title_ar": "نجم a16z مارتن كاسادو عن سبب عدم خوفنا من نهاية العالم الأمنية للذكاء الاصطناعي",
@@ -694,7 +676,7 @@
         "id": "d28fc1877bc1c49f",
         "category": "security",
         "rank": 3,
-        "ranking_score": 57.5,
+        "ranking_score": 57.38,
         "image_url": null
       },
       {
@@ -702,7 +684,7 @@
         "source": "wired",
         "source_name": "WIRED",
         "published_at": "2026-12-18T16:00:00Z",
-        "fetched_at": "2026-12-19T10:13:03Z",
+        "fetched_at": "2026-12-19T10:43:59Z",
         "original_title": "A Kill Switch for AI Chips Is a Security Nightmare",
         "title_en": "A Kill Switch for AI Chips Is a Security Nightmare",
         "title_ar": "مفتاح الإيقاف للرقاقات الذكية هو كابوس أمني",
@@ -711,7 +693,7 @@
         "id": "2802f0cbd2141c50",
         "category": "security",
         "rank": 4,
-        "ranking_score": 55.66,
+        "ranking_score": 55.54,
         "image_url": null
       },
       {
@@ -719,7 +701,7 @@
         "source": "macrumors",
         "source_name": "MacRumors",
         "published_at": "2026-12-19T01:15:37Z",
-        "fetched_at": "2026-12-19T10:13:10Z",
+        "fetched_at": "2026-12-19T10:44:05Z",
         "original_title": "Govee Security Flaws Exposed 37 Million Smart Home Devices",
         "title_en": "Govee Security Flaws Exposed 37 Million Smart Home Devices",
         "title_ar": "كشفت الثغرات الأمنية في Govee عن 37 مليون جهاز منزلي ذكي",
@@ -728,9 +710,9 @@
         "id": "d0ea9cedc0bb6ebd",
         "category": "security",
         "rank": 5,
-        "ranking_score": 54.87,
+        "ranking_score": 54.74,
         "image_url": null,
-        "translation_status_ar": "machine"
+        "translation_status_ar": "machine_cached"
       }
     ],
     "smartphones": [
@@ -739,7 +721,7 @@
         "source": "macrumors",
         "source_name": "MacRumors",
         "published_at": "2026-12-18T17:02:00Z",
-        "fetched_at": "2026-12-19T10:13:10Z",
+        "fetched_at": "2026-12-19T10:44:05Z",
         "original_title": "10 New Things Your iPhone Can Do in iOS 27.3",
         "title_en": "10 New Things Your iPhone Can Do in iOS 27.3",
         "title_ar": "10 أشياء جديدة يمكن لجهاز الآيفون الخاص بك القيام بها في نظام التشغيل iOS 27.3",
@@ -748,16 +730,16 @@
         "id": "3a7f68356d8921e7",
         "category": "smartphones",
         "rank": 1,
-        "ranking_score": 52.91,
+        "ranking_score": 52.79,
         "image_url": null,
-        "translation_status_ar": "machine"
+        "translation_status_ar": "machine_cached"
       },
       {
         "url": "https://www.neowin.net/news/chatgpt-dots-come-to-apple-watch-and-gain-support-for-native-iphone-apps/",
         "source": "neowin",
         "source_name": "Neowin",
         "published_at": "2026-12-18T03:58:02Z",
-        "fetched_at": "2026-12-19T10:13:10Z",
+        "fetched_at": "2026-12-19T10:44:05Z",
         "original_title": "ChatGPT Dots come to Apple Watch and gain support for native iPhone apps",
         "title_en": "ChatGPT Dots come to Apple Watch and gain support for native iPhone apps",
         "title_ar": "تطبيق ChatGPT Dots يصل إلى ساعة أبل ويكتسب دعمًا لتطبيقات الآيفون الأصلية",
@@ -766,7 +748,7 @@
         "id": "400e74f7ebb7769e",
         "category": "smartphones",
         "rank": 2,
-        "ranking_score": 49.8,
+        "ranking_score": 49.67,
         "image_url": null,
         "translation_status_ar": "machine_cached"
       },
@@ -775,7 +757,7 @@
         "source": "macrumors",
         "source_name": "MacRumors",
         "published_at": "2026-12-18T00:46:09Z",
-        "fetched_at": "2026-12-19T10:13:10Z",
+        "fetched_at": "2026-12-19T10:44:05Z",
         "original_title": "iPhone 18e Could Get 6.3-Inch Display and Dynamic Island",
         "title_en": "iPhone 18e Could Get 6.3-Inch Display and Dynamic Island",
         "title_ar": "قد يحصل هاتف iPhone 18e على شاشة مقاس 6.3 بوصة وDynamic Island",
@@ -784,7 +766,7 @@
         "id": "310ab85bf74d754c",
         "category": "smartphones",
         "rank": 3,
-        "ranking_score": 49.04,
+        "ranking_score": 48.91,
         "image_url": null,
         "translation_status_ar": "machine_cached"
       }

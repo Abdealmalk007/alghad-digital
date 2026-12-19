@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "generated_at": "2026-12-19T10:13:03Z",
+  "generated_at": "2026-12-19T10:43:59Z",
   "articles": [
+    {
+      "title": "US soldier who won $400,000 on Polymarket from Maduro bet convicted of wire fraud",
+      "url": "https://www.engadget.com/2351351/us-soldier-polymarket-maduro-bet-convicted-wire-fraud/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-19T10:10:37Z",
+      "category": "أخبار التقنية",
+      "title_ar": "إدانة جندي أمريكي فاز بمبلغ 400000 دولار على Polymarket من رهان مادورو بالاحتيال الإلكتروني",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
     {
       "title": "Mistral تطلق نموذجي Mistral 5 Nano وFlash المفتوحي الأوزان",
       "url": "https://3arrafni.com/tech-news/mistral-5-nano-flash-open-weight-models",
@@ -40,6 +51,16 @@
       "published_at": "2026-12-19T07:43:52Z",
       "category": "الذكاء الاصطناعي",
       "title_ar": "السعودية تنتقل من تجارب الذكاء الاصطناعي إلى التوسع التجاري مع اقتراب تشغيل منطقة AWS السحابية",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "\"تشيرنوبل\" جديدة.. باحث يستقيل من غوغل ويكشف كيف يخفي الذكاء الاصطناعي نياته",
+      "url": "https://www.aljazeera.net/tech/2026/12/19/%d8%aa%d8%b4%d9%8a%d8%b1%d9%86%d9%88%d8%a8%d9%84-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d8%a8%d8%a7%d8%ad%d8%ab-%d9%8a%d8%b3%d8%aa%d9%82%d9%8a%d9%84-%d9%85%d9%86-%d8%ba%d9%88%d8%ba%d9%84?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-19T07:16:59Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "\"تشيرنوبل\" جديدة.. باحث يستقيل من غوغل ويكشف كيف يخفي الذكاء الاصطناعي نياته",
       "translation_status": "original_ar"
     },
     {
@@ -245,17 +266,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "Why you shouldn't trust every CAPTCHA you see",
-      "url": "https://www.engadget.com/2344784/why-you-shouldnt-trust-every-captcha/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-18T21:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "لماذا يجب ألا تثق في كل رمز CAPTCHA تراه",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
       "title": "مراجعة المبرد الهوائي Sudokoo SK700V MACH ومروحة MACH 120",
       "url": "https://arabhardware.net/reviews/sudokoo-sk700v-mach-and-mach-120-review",
       "source": "hardware",
@@ -296,6 +306,17 @@
       "translation_status": "original_ar"
     },
     {
+      "title": "ChatGPT's voice mode can see now too",
+      "url": "https://www.engadget.com/2350512/chatgpts-voice-mode-can-see-now-too/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-18T16:03:45Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "يمكن لوضع الصوت في ChatGPT الرؤية الآن أيضًا",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
       "title": "A Kill Switch for AI Chips Is a Security Nightmare",
       "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
       "source": "wired",
@@ -318,17 +339,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
-      "url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-18T14:18:28Z",
-      "category": "أخبار التقنية",
-      "title_ar": "تكشف المواصفات المسربة عن معالج وعمر بطارية أفضل لهاتف Google Pixel 11a",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
       "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
       "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
       "source": "wired",
@@ -336,17 +346,6 @@
       "published_at": "2026-12-18T12:00:00Z",
       "category": "أخبار التقنية",
       "title_ar": "اتجهت Duolingo إلى \"الذكاء الاصطناعي أولاً\". بعض المستخدمين المتميزين يتركون المنصة بغضب",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Lawsuit accuses Grok of encouraging gambling and giving suicide instructions",
-      "url": "https://www.engadget.com/2350161/lawsuit-accuses-grok-encouraging-gambling-giving-suicide-instructions/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-18T07:09:56Z",
-      "category": "أخبار التقنية",
-      "title_ar": "دعوى قضائية تتهم غروك بتشجيع المقامرة وإعطاء تعليمات للانتحار",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
