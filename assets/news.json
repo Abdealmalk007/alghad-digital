@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "generated_at": "2026-12-20T10:17:37Z",
+  "generated_at": "2026-12-20T10:47:13Z",
   "articles": [
+    {
+      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+      "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+      "source": "wired",
+      "source_name": "WIRED",
+      "published_at": "2026-12-20T10:30:00Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "لقد تركت Skydive من OpenAI يعمل بحرية على هاتفي الآيفون—وبالكاد تمكنت من مواكبته",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
     {
       "title": "TAMM Marketplace يتيح شراء وتأمين ونقل ملكية السيارات المستعملة بأبوظبي",
       "url": "https://3arrafni.com/tech-news/tamm-marketplace-used-cars-abu-dhabi-1",
@@ -27,7 +38,7 @@
       "url": "https://arabhardware.net/news/huawei-saudi-gaming-community-2026",
       "source": "hardware",
       "source_name": "عرب هاردوير",
-      "published_at": "2026-12-20T07:55:10Z",
+      "published_at": "2026-12-20T07:55:00Z",
       "category": "أخبار التقنية",
       "title_ar": "هواوي تستعرض دروس 2026 من مجتمع الألعاب في السعودية",
       "translation_status": "original_ar"
@@ -342,17 +353,6 @@
       "published_at": "2026-12-18T23:47:42Z",
       "category": "أخبار التقنية",
       "title_ar": "يعالج دعم تطبيقات Linux إحدى أكبر مشاكل Googlebooks",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
-      "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-      "source": "wired",
-      "source_name": "WIRED",
-      "published_at": "2026-12-18T16:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "مفتاح الإيقاف للرقاقات الذكية هو كابوس أمني",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
