@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-20T10:47:16Z",
+  "generated_at": "2026-12-20T13:49:55Z",
   "topics": {
     "ai": {
       "title": "الذكاء الاصطناعي",
@@ -665,19 +665,6 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "Porsche 911 GT3 R wins championships and races worldwide in 2026",
-          "url": "https://newsroom.porsche.com/en/2026/motorsports/porsche-gt3-r-season-2026-successes-43827.html",
-          "source": "porsche",
-          "source_name": "Porsche",
-          "published_at": "2026-11-25T08:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": "بورشه 911 جي تي 3 آر تفوز بالبطولات والسباقات في جميع أنحاء العالم في عام 2026",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
           "title": "Launch of the New Camry in Japan",
           "url": "https://global.toyota/en/newsroom/toyota/44987481.html",
           "source": "toyotaglobal",
@@ -691,28 +678,15 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "Development of first all-electric 718 Boxster reaches the home straight",
-          "url": "https://newsroom.porsche.com/en/2026/products/porsche-all-electric-718-boxster-development-43799.html",
-          "source": "porsche",
-          "source_name": "Porsche",
-          "published_at": "2026-11-24T15:00:00Z",
+          "title": "Subaru Corporation Announces Consolidated Financial Results for the First Half of FYE 2027",
+          "url": "https://www.subaru.co.jp/en/ir/library/results.html",
+          "source": "subaru",
+          "source_name": "Subaru",
+          "published_at": "2026-11-10T04:00:01Z",
           "language": "en",
           "official": true,
           "topic": "cars",
-          "title_ar": "اقتراب تطوير أول سيارة بورشه 718 بوكستر كهربائية بالكامل من خط النهاية",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Porsche presents new-generation dashcam",
-          "url": "https://newsroom.porsche.com/en/2026/products/porsche-dashcam-gen-2-43800.html",
-          "source": "porsche",
-          "source_name": "Porsche",
-          "published_at": "2026-11-24T08:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": "بورشه تقدّم كاميرا لوحة القيادة من الجيل الجديد",
+          "title_ar": "تعلن شركة سوبارو عن النتائج المالية الموحدة للنصف الأول من السنة المالية المنتهية في 2027",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         }
@@ -867,8 +841,8 @@
       "topics": [
         "cars"
       ],
-      "feed_available": true,
-      "directory_only": false
+      "feed_available": false,
+      "directory_only": true
     },
     {
       "id": "subaru",

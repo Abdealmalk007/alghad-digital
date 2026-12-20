@@ -1,7 +1,91 @@
 {
   "version": 1,
-  "generated_at": "2026-12-20T10:47:13Z",
+  "generated_at": "2026-12-20T13:49:53Z",
   "articles": [
+    {
+      "title": "مايكروسوفت تسرّع تغيير التشفير.. ما الذي تخشاه على بياناتك؟",
+      "url": "https://techvoicearabia.com/microsoft-post-quantum-encryption-2027/",
+      "source": "techvoice",
+      "source_name": "تيك فويس عربية",
+      "published_at": "2026-12-20T13:30:16Z",
+      "category": "البرامج والإنترنت",
+      "title_ar": "مايكروسوفت تسرّع تغيير التشفير.. ما الذي تخشاه على بياناتك؟",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "9 cool Googlebook tricks new owners should know",
+      "url": "https://www.engadget.com/2345374/googlebook-tricks-new-owners-should-know/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-20T13:30:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "9 حيل رائعة من Googlebook يجب أن يعرفها المالكون الجدد",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "What is the meaning of a blue dot next to an Android text message?",
+      "url": "https://www.engadget.com/2345352/what-blue-dot-on-android-texts-means/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-20T13:15:00Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "ما معنى النقطة الزرقاء بجانب رسالة نصية على نظام التشغيل أندرويد؟",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Why are long-lasting electronics rarely sold these days?",
+      "url": "https://www.engadget.com/2345025/why-long-lasting-electronics-rarely-sold/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-20T13:15:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "لماذا نادرًا ما تُباع الأجهزة الإلكترونية طويلة الأمد في الوقت الحاضر؟",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "كيفية استخدام كاميرا ومشاركة شاشة ChatGPT Voice مع GPT-Live-1.2",
+      "url": "https://3arrafni.com/tech-news/chatgpt-voice-gpt-live-1-2-camera-screen-sharing",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-20T12:36:47Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "كيفية استخدام كاميرا ومشاركة شاشة ChatGPT Voice مع GPT-Live-1.2",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+      "source": "arstechnica",
+      "source_name": "Ars Technica",
+      "published_at": "2026-12-20T12:05:36Z",
+      "category": "أخبار التقنية",
+      "title_ar": "ما الذي تسبب في الحرارة والعواصف غير العادية لعام 2026؟ النينيو ليس سوى جزء من الإجابة.",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Apple وMicron توقعان صفقة بـ8.5 مليار دولار لذاكرة مودمات iPhone",
+      "url": "https://3arrafni.com/tech-news/apple-micron-8-5-billion-memory-deal",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-20T11:41:47Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "Apple وMicron توقعان صفقة بـ8.5 مليار دولار لذاكرة مودمات iPhone",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Windows 11 يغيّر السكون والإسبات لتسريع الاستيقاظ وتقليل استهلاك البطارية",
+      "url": "https://3arrafni.com/tech-news/windows-11-adaptive-sleep-hibernate",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-20T10:46:47Z",
+      "category": "البرامج والإنترنت",
+      "title_ar": "Windows 11 يغيّر السكون والإسبات لتسريع الاستيقاظ وتقليل استهلاك البطارية",
+      "translation_status": "original_ar"
+    },
     {
       "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
       "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
@@ -14,6 +98,26 @@
       "translation_provider": "MyMemory"
     },
     {
+      "title": "بسبب أسعار المعالجات.. هواتف أندرويد ستكون أغلى في العام المقبل",
+      "url": "https://www.aljazeera.net/tech/2026/12/20/%d8%a8%d8%b3%d8%a8%d8%a8-%d8%a3%d8%b3%d8%b9%d8%a7%d8%b1-%d8%a7%d9%84%d9%85%d8%b9%d8%a7%d9%84%d8%ac%d8%a7%d8%aa-%d9%87%d9%88%d8%a7%d8%aa%d9%81-%d8%a3%d9%86%d8%af%d8%b1%d9%88%d9%8a%d8%af?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-20T10:00:00Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "بسبب أسعار المعالجات.. هواتف أندرويد ستكون أغلى في العام المقبل",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Galaxy Store يحذّر من تطبيقات المطورين غير الموثقين قبل قواعد Android الجديدة",
+      "url": "https://3arrafni.com/tech-news/galaxy-store-unverified-developer-warning",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-20T09:51:47Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "Galaxy Store يحذّر من تطبيقات المطورين غير الموثقين قبل قواعد Android الجديدة",
+      "translation_status": "original_ar"
+    },
+    {
       "title": "TAMM Marketplace يتيح شراء وتأمين ونقل ملكية السيارات المستعملة بأبوظبي",
       "url": "https://3arrafni.com/tech-news/tamm-marketplace-used-cars-abu-dhabi-1",
       "source": "arrafni",
@@ -24,13 +128,33 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "تحذير من برمجية Keenadu الخبيثة المثبتة مسبقاً على أجهزة Android اللوحية",
-      "url": "https://3arrafni.com/tech-news/keenadu-android-malware-cheap-tablets",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-20T08:01:47Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "تحذير من برمجية Keenadu الخبيثة المثبتة مسبقاً على أجهزة Android اللوحية",
+      "title": "للمرة الثانية.. مايكروسوفت تسرّع موعد الانتقال إلى التشفير ما بعد الكمي",
+      "url": "https://www.aljazeera.net/tech/2026/12/20/%d9%84%d9%84%d9%85%d8%b1%d8%a9-%d8%a7%d9%84%d8%ab%d8%a7%d9%86%d9%8a%d8%a9-%d9%85%d8%a7%d9%8a%d9%83%d8%b1%d9%88%d8%b3%d9%88%d9%81%d8%aa-%d8%aa%d8%b3%d8%b1%d8%b9-%d9%85%d9%88%d8%b9%d8%af?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-20T08:38:55Z",
+      "category": "البرامج والإنترنت",
+      "title_ar": "للمرة الثانية.. مايكروسوفت تسرّع موعد الانتقال إلى التشفير ما بعد الكمي",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "الذكاء الاصطناعي في دولة والتلوث بسببه في ثانية.. من يدفع ثمن تضررك؟",
+      "url": "https://www.aljazeera.net/science/2026/12/20/%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%81%d9%8a-%d8%af%d9%88%d9%84%d8%a9-%d9%88%d8%a7%d9%84%d8%aa%d9%84%d9%88%d8%ab?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-20T08:17:55Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "الذكاء الاصطناعي في دولة والتلوث بسببه في ثانية.. من يدفع ثمن تضررك؟",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "أحدهما مدير شركة تقنية.. قتيلان بانفجار سيارة بضواحي طهران وتقديرات تشير لعملية اغتيال",
+      "url": "https://www.aljazeera.net/news/2026/12/20/%d8%b9%d8%a7%d8%ac%d9%84-%d9%88%d9%83%d8%a7%d9%84%d8%a9-%d9%85%d9%87%d8%b1-%d8%a7%d9%86%d9%81%d8%ac%d8%a7%d8%b1-%d9%85%d8%b1%d9%83%d8%a8%d8%aa%d9%8a%d9%86-%d9%81%d9%8a-%d8%a3%d9%85%d9%8a%d8%b1?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-20T08:10:36Z",
+      "category": "أخبار التقنية",
+      "title_ar": "أحدهما مدير شركة تقنية.. قتيلان بانفجار سيارة بضواحي طهران وتقديرات تشير لعملية اغتيال",
       "translation_status": "original_ar"
     },
     {
@@ -54,16 +178,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "تحديث Chrome 159 يصلح 16 ثغرة أمنية جديدة.. حدّث المتصفح الآن",
-      "url": "https://3arrafni.com/tech-news/chrome-159-security-update-16-fixes",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-20T07:06:47Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "تحديث Chrome 159 يصلح 16 ثغرة أمنية جديدة.. حدّث المتصفح الآن",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "إيبوري تعزز حضورها الإقليمي من دبي وتعيّن أليكس سامرز عضوًا منتدبًا",
       "url": "https://aitnews.com/2026/12/20/%d8%a5%d9%8a%d8%a8%d9%88%d8%b1%d9%8a-%d8%aa%d8%b9%d8%b2%d8%b2-%d8%ad%d8%b6%d9%88%d8%b1%d9%87%d8%a7-%d8%a7%d9%84%d8%a5%d9%82%d9%84%d9%8a%d9%85%d9%8a-%d9%85%d9%86-%d8%af%d8%a8%d9%8a/",
       "source": "aitnews",
@@ -71,46 +185,6 @@
       "published_at": "2026-12-20T06:54:28Z",
       "category": "أخبار التقنية",
       "title_ar": "إيبوري تعزز حضورها الإقليمي من دبي وتعيّن أليكس سامرز عضوًا منتدبًا",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "جيميناي هيليوم.. برمجة أسرع بتكلفة أقل",
-      "url": "https://www.aljazeera.net/tech/2026/12/20/%d8%ac%d9%8a%d9%85%d9%8a%d9%86%d8%a7%d9%8a-%d9%87%d9%8a%d9%84%d9%8a%d9%88%d9%85-%d8%a8%d8%b1%d9%85%d8%ac%d8%a9-%d8%a3%d8%b3%d8%b1%d8%b9-%d8%a8%d8%aa%d9%83%d9%84%d9%81%d8%a9-%d8%a3%d9%82%d9%84?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-20T06:19:26Z",
-      "category": "البرامج والإنترنت",
-      "title_ar": "جيميناي هيليوم.. برمجة أسرع بتكلفة أقل",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "ChatGPT Skydive يصل إلى Windows مع تجربة Plus مجانية لمدة ساعة",
-      "url": "https://3arrafni.com/tech-news/chatgpt-skydive-windows-plus-free-trial",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-20T06:11:47Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "ChatGPT Skydive يصل إلى Windows مع تجربة Plus مجانية لمدة ساعة",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Google تطلق Gemini Helium السريع مجاناً في تطبيق Gemini",
-      "url": "https://3arrafni.com/tech-news/google-gemini-helium-launch",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-20T05:16:47Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "Google تطلق Gemini Helium السريع مجاناً في تطبيق Gemini",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "أدوبي تمنح المصممين زر إيقاف الذكاء الاصطناعي التوليدي",
-      "url": "https://www.aljazeera.net/tech/2026/12/20/%d8%a3%d8%af%d9%88%d8%a8%d9%8a-%d8%aa%d9%85%d9%86%d8%ad-%d8%a7%d9%84%d9%85%d8%b5%d9%85%d9%85%d9%8a%d9%86-%d8%b2%d8%b1-%d8%a5%d9%8a%d9%82%d8%a7%d9%81-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-20T04:43:14Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "أدوبي تمنح المصممين زر إيقاف الذكاء الاصطناعي التوليدي",
       "translation_status": "original_ar"
     },
     {
@@ -125,17 +199,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "What does it mean when your Roku player has a red light?",
-      "url": "https://www.engadget.com/2345343/red-light-on-roku-player-meaning/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-20T01:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "ماذا يعني عندما يكون مشغّل Roku الخاص بك به ضوء أحمر؟",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
       "title": "These Chromebooks will stop getting updates in 2027",
       "url": "https://www.engadget.com/2345332/chromebooks-stop-getting-updates-2027/",
       "source": "engadget",
@@ -143,28 +206,6 @@
       "published_at": "2026-12-20T00:30:00Z",
       "category": "أخبار التقنية",
       "title_ar": "ستتوقف أجهزة Chromebook هذه عن تلقي التحديثات في عام 2027",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "9 things you should never do with lithium-ion batteries",
-      "url": "https://www.engadget.com/2345023/lithium-ion-batteries-things-you-should-never-do/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-20T00:15:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "9 أشياء يجب ألا تفعلها أبدًا مع بطاريات الليثيوم أيون",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "You can turn your old DVD player into a media center using Raspberry Pi",
-      "url": "https://www.engadget.com/2345330/turn-old-dvd-player-into-media-center-using-raspberry-pi/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-20T00:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "يمكنك تحويل مشغّل أقراص DVD القديم إلى مركز وسائط باستخدام Raspberry Pi",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
@@ -284,46 +325,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "هل تطلق سامسونج Galaxy S27 FE قريبًا؟ رصد أول دليل رسمي للهاتف الجديد",
-      "url": "https://www.tech-wd.com/wd/2026/12/19/%d9%87%d9%84-%d8%aa%d8%b7%d9%84%d9%82-%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%d8%ac-galaxy-s27-fe-%d9%82%d8%b1%d9%8a%d8%a8%d9%8b%d8%a7%d8%9f-%d8%b1%d8%b5%d8%af-%d8%a3%d9%88%d9%84-%d8%af%d9%84%d9%8a%d9%84/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-19T17:41:43Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "هل تطلق سامسونج Galaxy S27 FE قريبًا؟ رصد أول دليل رسمي للهاتف الجديد",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "تحديث جديد لهواتف Galaxy S25 في ديسمبر 2026 مع إعدادات مكالمات 5G",
-      "url": "https://www.tech-wd.com/wd/2026/12/19/%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-%d8%ac%d8%af%d9%8a%d8%af-%d9%84%d9%87%d9%88%d8%a7%d8%aa%d9%81-galaxy-s25-%d9%81%d9%8a-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1-2026-%d9%85%d8%b9-%d8%a5%d8%b9%d8%af%d8%a7/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-19T17:38:10Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "تحديث جديد لهواتف Galaxy S25 في ديسمبر 2026 مع إعدادات مكالمات 5G",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "شاومي تبدأ اختبارات HyperOS 4.1 Beta لعشرة أجهزة بميزات أمان وتحكم صوتي جديدة",
-      "url": "https://www.tech-wd.com/wd/2026/12/19/%d8%b4%d8%a7%d9%88%d9%85%d9%8a-%d8%aa%d8%a8%d8%af%d8%a3-%d8%a7%d8%ae%d8%aa%d8%a8%d8%a7%d8%b1%d8%a7%d8%aa-hyperos-4-1-beta-%d9%84%d8%b9%d8%b4%d8%b1%d8%a9-%d8%a3%d8%ac%d9%87%d8%b2%d8%a9-%d8%a8%d9%85/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-19T17:35:23Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "شاومي تبدأ اختبارات HyperOS 4.1 Beta لعشرة أجهزة بميزات أمان وتحكم صوتي جديدة",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "آيفون Air 2 بكاميرتين وتصميم أكثر سمكًا.. تسريبات تكشف تغييرات مرتقبة",
-      "url": "https://techvoicearabia.com/iphone-air-2-leaks-dual-camera-battery-specs/",
-      "source": "techvoice",
-      "source_name": "تيك فويس عربية",
-      "published_at": "2026-12-19T17:34:49Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "آيفون Air 2 بكاميرتين وتصميم أكثر سمكًا.. تسريبات تكشف تغييرات مرتقبة",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "The year AI got better, and the backlash got worse",
       "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
       "source": "theverge",
@@ -357,6 +358,17 @@
       "translation_provider": "MyMemory"
     },
     {
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "source": "arstechnica",
+      "source_name": "Ars Technica",
+      "published_at": "2026-12-18T21:59:31Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "أم تقاضي غوغل، وتقول إن جيميني حثّ ابنتها المراهقة على الهرب",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
       "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
       "url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
       "source": "arstechnica",
@@ -364,17 +376,6 @@
       "published_at": "2026-12-18T12:00:01Z",
       "category": "أخبار التقنية",
       "title_ar": "تقرير الصواريخ: خطط إعادة الاستخدام في أوروبا لا تزال تتعثر، هل يمكننا إصلاح أزمة الإطلاق؟",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
-      "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
-      "source": "arstechnica",
-      "source_name": "Ars Technica",
-      "published_at": "2026-12-17T19:51:27Z",
-      "category": "أخبار التقنية",
-      "title_ar": "أبل ومايكرون تعلنان عن صفقة بقيمة 8.5 مليار دولار لشراء ذاكرة مصنوعة في أمريكا",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     }
