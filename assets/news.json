@@ -1,7 +1,29 @@
 {
   "version": 1,
-  "generated_at": "2026-12-21T12:07:39Z",
+  "generated_at": "2026-12-21T12:55:28Z",
   "articles": [
+    {
+      "title": "Senate unanimously passes bill to curb AI chip exports amid China concerns",
+      "url": "https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-21T12:34:08Z",
+      "category": "أخبار التقنية",
+      "title_ar": "مجلس الشيوخ يقر بالإجماع مشروع قانون للحد من صادرات رقاقات الذكاء الاصطناعي وسط مخاوف بشأن الصين",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Xbox and Skydance team up to make a Halo movie and Warcraft TV series",
+      "url": "https://www.engadget.com/2352039/xbox-and-skydance-team-up-to-make-a-halo-movie-and-warcraft-tv-series/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-21T12:31:22Z",
+      "category": "أخبار التقنية",
+      "title_ar": "يتعاون Xbox وSkydance لإنتاج فيلم Halo ومسلسل Warcraft التلفزيوني",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
     {
       "title": "“The answer is no”: What comes next after Americans voted against data centers?",
       "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
@@ -89,6 +111,16 @@
       "translation_status": "original_ar"
     },
     {
+      "title": "حراس شخصيون وهواتف مؤقتة.. كيف تواجه شركات الدفاع الأوروبية التهديدات الروسية؟",
+      "url": "https://www.aljazeera.net/news/2026/12/21/%d8%ad%d8%b1%d8%a7%d8%b3-%d8%b4%d8%ae%d8%b5%d9%8a%d9%88%d9%86-%d9%88%d9%87%d9%88%d8%a7%d8%aa%d9%81-%d9%85%d8%a4%d9%82%d8%aa%d8%a9-%d9%83%d9%8a%d9%81-%d8%aa%d9%88%d8%a7%d8%ac%d9%87?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-21T09:12:57Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "حراس شخصيون وهواتف مؤقتة.. كيف تواجه شركات الدفاع الأوروبية التهديدات الروسية؟",
+      "translation_status": "original_ar"
+    },
+    {
       "title": "جروب آي بي تكشف عن خمسة توقعات للأمن السيبراني في 2027",
       "url": "https://aitnews.com/2026/12/21/%d8%b3%d8%b1%d9%82%d8%a9-%d8%a3%d8%b1%d8%b5%d8%af%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-2027/",
       "source": "aitnews",
@@ -96,6 +128,16 @@
       "published_at": "2026-12-21T09:09:31Z",
       "category": "الأمن السيبراني",
       "title_ar": "جروب آي بي تكشف عن خمسة توقعات للأمن السيبراني في 2027",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "يقرؤه البشر وتعجز عنه الآلات.. خط جديد لمواجهة الذكاء الاصطناعي",
+      "url": "https://www.aljazeera.net/tech/2026/12/21/%d9%8a%d9%82%d8%b1%d8%a3%d9%87-%d8%a7%d9%84%d8%a8%d8%b4%d8%b1-%d9%88%d8%aa%d8%b9%d8%ac%d8%b2-%d8%b9%d9%86%d9%87-%d8%a7%d9%84%d8%a2%d9%84%d8%a7%d8%aa-%d8%ae%d8%b7-%d8%ac%d8%af%d9%8a%d8%af?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-21T09:00:00Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "يقرؤه البشر وتعجز عنه الآلات.. خط جديد لمواجهة الذكاء الاصطناعي",
       "translation_status": "original_ar"
     },
     {
@@ -116,16 +158,6 @@
       "published_at": "2026-12-21T07:31:14Z",
       "category": "الذكاء الاصطناعي",
       "title_ar": "OpenAI تعلّق استخدام نموذج EIM1 لانحراف وكلائه عن مهمتهم",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "الإنذار الهاتفي.. هل ينقل المغرب إلى مرحلة جديدة في تدبير المخاطر الطبيعية؟",
-      "url": "https://www.aljazeera.net/science/2026/12/21/%d8%a7%d9%84%d8%a5%d9%86%d8%b0%d8%a7%d8%b1-%d8%a7%d9%84%d9%87%d8%a7%d8%aa%d9%81%d9%8a-%d9%87%d9%84-%d9%8a%d9%86%d9%82%d9%84-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d8%a5%d9%84%d9%89?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-21T07:27:23Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "الإنذار الهاتفي.. هل ينقل المغرب إلى مرحلة جديدة في تدبير المخاطر الطبيعية؟",
       "translation_status": "original_ar"
     },
     {
@@ -170,17 +202,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "This website sells Apple products you can't buy from Apple itself",
-      "url": "https://www.engadget.com/2345214/apple-unsold-products/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-21T01:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "يبيع هذا الموقع منتجات أبل التي لا يمكنك شراؤها من أبل نفسها",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
       "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
       "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
       "source": "techcrunch",
@@ -188,6 +209,17 @@
       "published_at": "2026-12-21T01:00:00Z",
       "category": "أخبار التقنية",
       "title_ar": "في الهند، تجاوزت تطبيقات علم التنجيم تطبيقات المواعدة، بدعم من الذكاء الاصطناعي",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "This website sells Apple products you can't buy from Apple itself",
+      "url": "https://www.engadget.com/2345214/apple-unsold-products/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-21T01:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "يبيع هذا الموقع منتجات أبل التي لا يمكنك شراؤها من أبل نفسها",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
@@ -213,16 +245,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "8 popular '90s gadgets you can still experience today",
-      "url": "https://www.engadget.com/2345578/popular-1990s-gadgets-can-experience-today/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-21T00:15:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
-    },
-    {
       "title": "مجلس الشيوخ الأمريكي يقر قيودًا جديدة على تصدير رقائق الذكاء الاصطناعي",
       "url": "https://arabhardware.net/news/senate-chip-export-control-bills",
       "source": "hardware",
@@ -231,17 +253,6 @@
       "category": "الذكاء الاصطناعي",
       "title_ar": "مجلس الشيوخ الأمريكي يقر قيودًا جديدة على تصدير رقائق الذكاء الاصطناعي",
       "translation_status": "original_ar"
-    },
-    {
-      "title": "How to back up your Android phone files to a USB flash drive",
-      "url": "https://www.engadget.com/2345233/how-to-back-up-android-phone-files-usb-flash-drive/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-21T00:00:00Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "كيفية إنشاء نسخة احتياطية من ملفات هاتفك الذي يعمل بنظام التشغيل أندرويد على محرك أقراص فلاش USB",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
     },
     {
       "title": "HONOR وفريق Falcons يطلقان بطولة HONOR Pro Challenge للعبة PUBG MOBILE",
@@ -335,16 +346,6 @@
       "title_ar": "المتعة التي لا تُقدّر حق قدرها لراديو الإنترنت",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
-    },
-    {
-      "title": "اختراق Konami قد يكشف بيانات 2.24 مليون عميل في اليابان",
-      "url": "https://3arrafni.com/tech-news/konami-style-data-breach",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-20T18:06:47Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "اختراق Konami قد يكشف بيانات 2.24 مليون عميل في اليابان",
-      "translation_status": "original_ar"
     },
     {
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
