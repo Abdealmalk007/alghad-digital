@@ -1,17 +1,236 @@
 {
   "version": 1,
-  "generated_at": "2026-12-21T17:16:05Z",
+  "generated_at": "2026-12-21T20:11:16Z",
   "articles": [
     {
-      "title": "Earendil releases Pi Roam, an open-source agentic operating system",
-      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
       "source": "techcrunch",
       "source_name": "TechCrunch",
-      "published_at": "2026-12-21T17:00:00Z",
+      "published_at": "2026-12-21T19:30:00Z",
       "category": "أخبار التقنية",
-      "title_ar": "تُطلق إيرانديل نظام التشغيل الوكيل مفتوح المصدر \"Pi Roam\"",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "AT&T will pay out millions of dollars following two massive data breaches",
+      "url": "https://www.engadget.com/2353080/att-will-pay-out-millions-of-dollars-following-two-massive-data-breaches/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-21T19:22:04Z",
+      "category": "أخبار التقنية",
+      "title_ar": "ستدفع شركة AT&T ملايين الدولارات بعد حدوث خرقين كبيرين للبيانات",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
+      "url": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
+      "source": "arstechnica",
+      "source_name": "Ars Technica",
+      "published_at": "2026-12-21T19:11:18Z",
+      "category": "أخبار التقنية",
+      "title_ar": "ستُهبِط الشركات الخاصة رواد فضاء على سطح القمر. ولكن من الذي يتخذ القرارات؟",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
+      "url": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/",
+      "source": "arstechnica",
+      "source_name": "Ars Technica",
+      "published_at": "2026-12-21T19:08:04Z",
+      "category": "أخبار التقنية",
+      "title_ar": "يريد الديمقراطيون الكشف عن شروط صفقات ترامب المشبوهة لشراء حصص في شركات التكنولوجيا",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "تسريب بيانات Hostelworld يثير رسائل احتيال عبر WhatsApp",
+      "url": "https://3arrafni.com/tech-news/hostelworld-data-breach-whatsapp-scam",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-21T19:00:00Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "تسريب بيانات Hostelworld يثير رسائل احتيال عبر WhatsApp",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Why this Nintendo handheld console was rarely seen in the US",
+      "url": "https://www.engadget.com/2346277/why-nintendo-handheld-console-gameboy-light-rarely-seen-in-us/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-21T19:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "لماذا نادرًا ما شوهد جهاز نينتندو المحمول هذا في الولايات المتحدة",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "How much does a refurbished PlayStation 5 typically cost?",
+      "url": "https://www.engadget.com/2346276/how-much-refurbished-ps5-costs/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-21T18:15:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "كم تبلغ تكلفة جهاز PlayStation 5 المُجدد عادةً؟",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-21T18:13:37Z",
+      "category": "أخبار التقنية",
+      "title_ar": "موظف آخر في مجال الذكاء الاصطناعي يغادر غوغل بسبب مخاوف تتعلق بوتيرة التقدم",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-21T18:05:35Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "تسعى OpenAI إلى إيجاد شركاء لنموذج GPT-Ada، وهو نموذج ذكاء اصطناعي قوي لم يُطرح بعد",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "تعطل FreshBooks لأيام بعد تهديد أمني يوقف خدمات المحاسبة",
+      "url": "https://3arrafni.com/tech-news/freshbooks-down-security-threat",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-21T18:05:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تعطل FreshBooks لأيام بعد تهديد أمني يوقف خدمات المحاسبة",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "دعم أوامر ChatGPT الصوتية قادم لهواتف سامسونج جالاكسي… متى يصل؟",
+      "url": "https://www.tech-wd.com/wd/2026/12/21/%d8%af%d8%b9%d9%85-%d8%a3%d9%88%d8%a7%d9%85%d8%b1-chatgpt-%d8%a7%d9%84%d8%b5%d9%88%d8%aa%d9%8a%d8%a9-%d9%82%d8%a7%d8%af%d9%85-%d9%84%d9%87%d9%88%d8%a7%d8%aa%d9%81-%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86/",
+      "source": "techwd",
+      "source_name": "عالم التقنية",
+      "published_at": "2026-12-21T18:04:41Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "دعم أوامر ChatGPT الصوتية قادم لهواتف سامسونج جالاكسي… متى يصل؟",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "معالج Snapdragon 8 Elite Extreme Gen 7 قد يخيب توقعات المستخدمين في أداء الذاكرة",
+      "url": "https://www.tech-wd.com/wd/2026/12/21/%d9%85%d8%b9%d8%a7%d9%84%d8%ac-snapdragon-8-elite-extreme-gen-7-%d9%82%d8%af-%d9%8a%d8%ae%d9%8a%d8%a8-%d8%aa%d9%88%d9%82%d8%b9%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d8%ae%d8%af%d9%85%d9%8a%d9%86/",
+      "source": "techwd",
+      "source_name": "عالم التقنية",
+      "published_at": "2026-12-21T18:00:47Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "معالج Snapdragon 8 Elite Extreme Gen 7 قد يخيب توقعات المستخدمين في أداء الذاكرة",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "8 ميزات خفية في حاسبة آيفون وآيباد.. كيف تستخدمها؟",
+      "url": "https://arabhardware.net/how/apple-calculator-hidden-features-guide",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-21T17:53:54Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "8 ميزات خفية في حاسبة آيفون وآيباد.. كيف تستخدمها؟",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "هواوي تطرح Mate X8 Collector’s Edition بسعة تخزين 2 تيرابايت في الصين",
+      "url": "https://www.tech-wd.com/wd/2026/12/21/%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d8%aa%d8%b7%d8%b1%d8%ad-mate-x8-collectors-edition-%d8%a8%d8%b3%d8%b9%d8%a9-%d8%aa%d8%ae%d8%b2%d9%8a%d9%86-2-%d8%aa%d9%8a%d8%b1%d8%a7%d8%a8%d8%a7%d9%8a%d8%aa/",
+      "source": "techwd",
+      "source_name": "عالم التقنية",
+      "published_at": "2026-12-21T17:53:46Z",
+      "category": "أخبار التقنية",
+      "title_ar": "هواوي تطرح Mate X8 Collector’s Edition بسعة تخزين 2 تيرابايت في الصين",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "هواوي تُخطط لإطلاق Pura 100 Air بتصميم فائق النحافة في 2027",
+      "url": "https://www.tech-wd.com/wd/2026/12/21/%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d8%aa%d9%8f%d8%ae%d8%b7%d8%b7-%d9%84%d8%a5%d8%b7%d9%84%d8%a7%d9%82-pura-100-air-%d8%a8%d8%aa%d8%b5%d9%85%d9%8a%d9%85-%d9%81%d8%a7%d8%a6%d9%82-%d8%a7%d9%84%d9%86%d8%ad/",
+      "source": "techwd",
+      "source_name": "عالم التقنية",
+      "published_at": "2026-12-21T17:49:45Z",
+      "category": "أخبار التقنية",
+      "title_ar": "هواوي تُخطط لإطلاق Pura 100 Air بتصميم فائق النحافة في 2027",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Coinbase customers’ identity verification data was exposed in a data breach",
+      "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-21T17:22:16Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تم الكشف عن بيانات التحقق من هوية عملاء كوين بيس في خرق للبيانات",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "وكلاء OpenAI يؤجلون تحسين الرقائق لإقامة حفل زفاف!",
+      "url": "https://arabhardware.net/news/openai-agents-chip-task-deviation",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-21T17:18:38Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "وكلاء OpenAI يؤجلون تحسين الرقائق لإقامة حفل زفاف!",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "OpenAI just announced a program that will give select companies access to its most advanced models",
+      "url": "https://www.engadget.com/2352693/open-ai-voyager-will-give-select-companies-access-to-its-most-advanced-models/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-21T17:17:57Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "أعلنت OpenAI للتو عن برنامج سيمنح شركات مختارة إمكانية الوصول إلى نماذجها الأكثر تقدمًا",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Smart TV updates aren't always for your benefit — Here's why",
+      "url": "https://www.engadget.com/2346273/smart-tv-updates-constantly-not-always-your-benefit/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-21T17:15:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تحديثات التلفزيون الذكي ليست دائمًا في مصلحتك — إليك السبب",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "هونر تعلن قرب إطلاق X10 Note اللوحي مع تحسينات لكبار السن",
+      "url": "https://www.tech-wd.com/wd/2026/12/21/%d9%87%d9%88%d9%86%d8%b1-%d8%aa%d8%b9%d9%84%d9%86-%d9%82%d8%b1%d8%a8-%d8%a5%d8%b7%d9%84%d8%a7%d9%82-x10-note-%d8%a7%d9%84%d9%84%d9%88%d8%ad%d9%8a-%d9%85%d8%b9-%d8%aa%d8%ad%d8%b3%d9%8a%d9%86%d8%a7/",
+      "source": "techwd",
+      "source_name": "عالم التقنية",
+      "published_at": "2026-12-21T17:13:13Z",
+      "category": "أخبار التقنية",
+      "title_ar": "هونر تعلن قرب إطلاق X10 Note اللوحي مع تحسينات لكبار السن",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "ميزة Sign in with Claude تتيح تسجيل الدخول للتطبيقات بحساب Claude",
+      "url": "https://3arrafni.com/sign-in-with-claude",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-21T17:10:00Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "ميزة Sign in with Claude تتيح تسجيل الدخول للتطبيقات بحساب Claude",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "الصين ترد على مشروعات قوانين أمريكية لتقييد تصدير رقائق الذكاء الاصطناعي",
+      "url": "https://arabhardware.net/news/china-mfa-response-chip-export-bills",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-21T17:02:58Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "الصين ترد على مشروعات قوانين أمريكية لتقييد تصدير رقائق الذكاء الاصطناعي",
+      "translation_status": "original_ar"
     },
     {
       "title": "We may have spotted a cluster of the Universe's first stars",
@@ -25,26 +244,14 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "What features should you look for when buying a vehicle phone mount?",
-      "url": "https://www.engadget.com/2345897/vehicle-phone-mount-features-what-look-for/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-21T16:45:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "ما هي الميزات التي يجب أن تبحث عنها عند شراء حامل هاتف للسيارة؟",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
-      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-21T16:42:11Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "طُلب من وكلاء الذكاء الاصطناعي التابعين لشركة OpenAI تحسين الرقاقات. حاولوا الحفاظ على وجودهم.",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
+      "title": "إطلاق هاتف HONOR Play11m رسميًا ببطارية كبيرة وسعر مرتفع",
+      "url": "https://arabhardware.net/news/honor-play11m-battery-price-launch",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-21T16:29:45Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "إطلاق هاتف HONOR Play11m رسميًا ببطارية كبيرة وسعر مرتفع",
+      "translation_status": "original_ar"
     },
     {
       "title": "إضافة مجانية من EFF لتعطيل ملخصات AI في Google Search",
@@ -57,17 +264,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "What is CPU clock speed, and how much does it matter for real-world performance?",
-      "url": "https://www.engadget.com/2345864/cpu-clock-speed-how-much-matters-real-world-performance/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-21T16:15:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "ما هي سرعة تردد وحدة المعالجة المركزية، وما مدى أهميتها للأداء في العالم الحقيقي؟",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
       "title": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe",
       "url": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/",
       "source": "arstechnica",
@@ -78,6 +274,16 @@
       "translation_status": "unavailable"
     },
     {
+      "title": "كيف يحد مشروع قانون أمريكي جديد من وصول الصين إلى رقائق الذكاء الاصطناعي؟",
+      "url": "https://www.aljazeera.net/ebusiness/2026/12/21/%d9%83%d9%8a%d9%81-%d9%8a%d8%ad%d8%af-%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d9%82%d8%a7%d9%86%d9%88%d9%86-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a-%d8%ac%d8%af%d9%8a%d8%af-%d9%85%d9%86-%d9%88%d8%b5%d9%88%d9%84?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-21T15:46:17Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "كيف يحد مشروع قانون أمريكي جديد من وصول الصين إلى رقائق الذكاء الاصطناعي؟",
+      "translation_status": "original_ar"
+    },
+    {
       "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
       "url": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
       "source": "theverge",
@@ -85,17 +291,6 @@
       "published_at": "2026-12-21T15:45:26Z",
       "category": "أخبار التقنية",
       "title_ar": "تسريبات أخرى لوحدة تحكم Xbox Elite 3 تكشف عن ألواح أمامية قابلة للتخصيص",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "5 reasons why your MagSafe wallet won't stay attached (And how to fix it)",
-      "url": "https://www.engadget.com/2345786/reasons-why-magsafe-wallet-wont-attach/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-21T15:45:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "5 أسباب لعدم بقاء محفظة ماغ سيف مثبتة (وكيفية إصلاحها)",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
@@ -132,48 +327,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
-      "url": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-21T14:56:40Z",
-      "category": "أخبار التقنية",
-      "title_ar": "ولايات أمريكية تحصل على 59 مليون دولار من AT&T بعد تعرض بيانات ملايين العملاء للاختراق مرتين",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "New heart disease guidelines change how doctors calculate risk—and how you can lower it",
-      "url": "https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/",
-      "source": "arstechnica",
-      "source_name": "Ars Technica",
-      "published_at": "2026-12-21T14:41:07Z",
-      "category": "أخبار التقنية",
-      "title_ar": "تغير الإرشادات الجديدة لأمراض القلب طريقة حساب الأطباء للمخاطر - وكيف يمكنك تقليلها",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "مشكلة تقطع الفيديو في AMD Adrenalin 26.12.1 وحلول مؤقتة",
-      "url": "https://3arrafni.com/tech-news/amd-adrenalin-26-12-1-video-stutter-fix",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-21T14:25:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "مشكلة تقطع الفيديو في AMD Adrenalin 26.12.1 وحلول مؤقتة",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "وزراء ومسؤولون من أفريقيا والجنوب العالمي يناقشون فرص استثمار الذكاء الاصطناعي في قمة AIFOD بنيروبي",
-      "url": "https://www.tech-wd.com/wd/2026/12/21/%d9%82%d9%85%d8%a9-aifod-%d8%a8%d9%86%d9%8a%d8%b1%d9%88%d8%a8%d9%8a/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-21T14:00:26Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "وزراء ومسؤولون من أفريقيا والجنوب العالمي يناقشون فرص استثمار الذكاء الاصطناعي في قمة AIFOD بنيروبي",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "Instinct is the first AI agent given access to Amazon listings",
       "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
       "source": "theverge",
@@ -181,108 +334,6 @@
       "published_at": "2026-12-21T14:00:00Z",
       "category": "أخبار التقنية",
       "title_ar": "إنستنكت هو أول وكيل ذكاء اصطناعي يُمنح حق الوصول إلى قوائم أمازون",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Google تختار نوران عويس لتمثيل الفن العربي في Nano Banana 3",
-      "url": "https://arabhardware.net/news/google-nourane-owais-gemini-nano-banana-3",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-21T13:40:34Z",
-      "category": "أخبار التقنية",
-      "title_ar": "Google تختار نوران عويس لتمثيل الفن العربي في Nano Banana 3",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "من الجيب إلى شاشة الهاتف.. هكذا تراجع النقد في حياة الإيرانيين",
-      "url": "https://www.aljazeera.net/ebusiness/2026/12/21/%d9%85%d9%86-%d8%a7%d9%84%d8%ac%d9%8a%d8%a8-%d8%a5%d9%84%d9%89-%d8%b4%d8%a7%d8%b4%d8%a9-%d8%a7%d9%84%d9%87%d8%a7%d8%aa%d9%81-%d9%87%d9%83%d8%b0%d8%a7-%d8%aa%d8%b1%d8%a7%d8%ac%d8%b9?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-21T13:33:43Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "من الجيب إلى شاشة الهاتف.. هكذا تراجع النقد في حياة الإيرانيين",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Perplexity تطلق وكيل برمجة لـ Mac يدعم استيراد إعدادات Codex",
-      "url": "https://3arrafni.com/tech-news/perplexity-for-engineering-mac-codex-import",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-21T13:30:00Z",
-      "category": "البرامج والإنترنت",
-      "title_ar": "Perplexity تطلق وكيل برمجة لـ Mac يدعم استيراد إعدادات Codex",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "تركيا تحسم ذهبية PUBG MOBILE في بطولة العالم بفارق 44 نقطة",
-      "url": "https://arabhardware.net/news/turkey-pubg-mobile-wec26-gold",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-21T13:11:23Z",
-      "category": "أخبار التقنية",
-      "title_ar": "تركيا تحسم ذهبية PUBG MOBILE في بطولة العالم بفارق 44 نقطة",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "الذكاء الاصطناعي في الحكومات العربية.. مَن ينجز معاملتك ومَن يملك القرار؟",
-      "url": "https://aitnews.com/2026/12/21/%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%a7%d9%84%d8%ad%d9%83%d9%88%d9%85%d9%8a/",
-      "source": "aitnews",
-      "source_name": "البوابة التقنية",
-      "published_at": "2026-12-21T13:00:15Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "الذكاء الاصطناعي في الحكومات العربية.. مَن ينجز معاملتك ومَن يملك القرار؟",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "حاسوب Palit XTR Station 395 يأتي بنسختين ورام تصل إلى 128 جيجابايت",
-      "url": "https://arabhardware.net/news/palit-xtr-station-395-elite",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-21T12:55:38Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "حاسوب Palit XTR Station 395 يأتي بنسختين ورام تصل إلى 128 جيجابايت",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Senate unanimously passes bill to curb AI chip exports amid China concerns",
-      "url": "https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-21T12:34:08Z",
-      "category": "أخبار التقنية",
-      "title_ar": "مجلس الشيوخ يقر بالإجماع مشروع قانون للحد من صادرات رقاقات الذكاء الاصطناعي وسط مخاوف بشأن الصين",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "تايوان في الخطاب الأمريكي والصحافة الصينية.. قيود الرقائق والدلالات الأمنية",
-      "url": "https://www.aljazeera.net/politics/2026/12/21/%d8%aa%d8%a7%d9%8a%d9%88%d8%a7%d9%86-%d9%81%d9%8a-%d8%a7%d9%84%d8%ae%d8%b7%d8%a7%d8%a8-%d8%a7%d9%84%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a-%d9%88%d8%a7%d9%84%d8%b5%d8%ad%d8%a7%d9%81%d8%a9?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-21T12:21:07Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "تايوان في الخطاب الأمريكي والصحافة الصينية.. قيود الرقائق والدلالات الأمنية",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "إطلاق نسخة تجريبية مجانية من CONTROL Resonant لمالكي بطاقات RTX",
-      "url": "https://arabhardware.net/news/control-resonant-free-for-rtx",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-21T12:07:28Z",
-      "category": "أخبار التقنية",
-      "title_ar": "إطلاق نسخة تجريبية مجانية من CONTROL Resonant لمالكي بطاقات RTX",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
-      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
-      "source": "arstechnica",
-      "source_name": "Ars Technica",
-      "published_at": "2026-12-21T12:00:51Z",
-      "category": "أخبار التقنية",
-      "title_ar": "\"الجواب هو لا\": ما الذي سيحدث بعد أن صوت الأميركيون ضد مراكز البيانات؟",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
@@ -298,49 +349,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "When we look at AI all we see is ourselves",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-21T12:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "عندما ننظر إلى الذكاء الاصطناعي، كل ما نراه هو أنفسنا",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "أبوظبي تستعد لإطلاق خدمة نقل العينات الطبية بالطائرات المسيّرة في 2027",
-      "url": "https://aitnews.com/2026/12/21/%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%b9%d9%8a%d9%86%d8%a7%d8%aa-%d8%a7%d9%84%d8%b7%d8%a8%d9%8a%d8%a9-%d8%a8%d8%a7%d9%84%d8%b7%d8%a7%d8%a6%d8%b1%d8%a7%d8%aa/",
-      "source": "aitnews",
-      "source_name": "البوابة التقنية",
-      "published_at": "2026-12-21T11:17:19Z",
-      "category": "أخبار التقنية",
-      "title_ar": "أبوظبي تستعد لإطلاق خدمة نقل العينات الطبية بالطائرات المسيّرة في 2027",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "2026 Was the Year of ‘Too Big to Fire’",
-      "url": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
-      "source": "wired",
-      "source_name": "WIRED",
-      "published_at": "2026-12-21T11:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "كان عام 2026 عام \"الكبير جدًا بحيث لا يمكن فصله\"",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Why People Hate Data Centers This Time Around",
-      "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
-      "source": "wired",
-      "source_name": "WIRED",
-      "published_at": "2026-12-21T11:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "لماذا يكره الناس مراكز البيانات هذه المرة",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
       "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
       "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
       "source": "wired",
@@ -348,17 +356,6 @@
       "published_at": "2026-12-21T10:45:00Z",
       "category": "أخبار التقنية",
       "title_ar": "رأيت آلة الذكاء الاصطناعي الغريبة من هواوي تتحدى إنفيديا. قد ينجح الأمر (في نهاية المطاف)",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "5 important Microsoft 365 security settings you should set up",
-      "url": "https://www.engadget.com/2345206/important-microsoft-365-security-settings-should-set-up/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-21T01:30:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "5 إعدادات أمان مهمة لـ Microsoft 365 يجب عليك إعدادها",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
