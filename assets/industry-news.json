@@ -1,10 +1,49 @@
 {
   "version": 1,
-  "generated_at": "2026-12-21T12:55:35Z",
+  "generated_at": "2026-12-21T17:16:08Z",
   "topics": {
     "ai": {
       "title": "الذكاء الاصطناعي",
       "articles": [
+        {
+          "title": "Introducing OpenAI Voyager",
+          "url": "https://openai.com/index/voyager",
+          "source": "openai",
+          "source_name": "OpenAI · ChatGPT",
+          "published_at": "2026-12-21T14:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": "نقدم لكم OpenAI Voyager",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "GPT-Ada helps physicists make progress on decades-old problems",
+          "url": "https://openai.com/index/gpt-ada-physics",
+          "source": "openai",
+          "source_name": "OpenAI · ChatGPT",
+          "published_at": "2026-12-21T06:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": "يساعد GPT-Ada الفيزيائيين على إحراز تقدم في حل المشكلات التي طال أمدها لعقود",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "The next generation of game development",
+          "url": "https://openai.com/index/next-generation-game-development",
+          "source": "openai",
+          "source_name": "OpenAI · ChatGPT",
+          "published_at": "2026-12-21T05:44:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": "الجيل التالي من تطوير الألعاب",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
         {
           "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
           "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
@@ -54,45 +93,6 @@
           "official": true,
           "topic": "ai",
           "title_ar": "كيف أنشأنا واجهة المستخدم الذكية في ChatGPT",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Introducing GPT-Live-1.2 with full-duplex video",
-          "url": "https://openai.com/index/introducing-gpt-live-1-2",
-          "source": "openai",
-          "source_name": "OpenAI · ChatGPT",
-          "published_at": "2026-12-18T08:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "نقدم لكم GPT-Live-1.2 مع فيديو ثنائي الاتجاه كامل",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-          "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-          "source": "openai",
-          "source_name": "OpenAI · ChatGPT",
-          "published_at": "2026-12-18T00:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "كيف تستخدم شركة ثروات صغيرة ChatGPT وCodex وDots",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-          "url": "https://openai.com/business/customer-stories/qodo",
-          "source": "openai",
-          "source_name": "OpenAI · ChatGPT",
-          "published_at": "2026-12-18T00:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "تراجع Qodo التعليمات البرمجية بسرعة أكبر بمقدار 1.5 مرة مع عدد رموز أقل بنسبة 50%",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
@@ -162,19 +162,6 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "Generate more AI videos in Google Vids through January 31",
-          "url": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/",
-          "source": "google",
-          "source_name": "Google",
-          "published_at": "2026-12-16T17:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "أنشئ المزيد من مقاطع الفيديو بالذكاء الاصطناعي في Google Vids حتى 31 يناير",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
           "title": "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.",
           "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
           "source": "google",
@@ -184,6 +171,19 @@
           "official": true,
           "topic": "ai",
           "title_ar": "اجعل التعلم أكثر جاذبية مع النظرات العامة الصوتية الغامرة في دفتر ملاحظات Gemini.",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Generate more AI videos in Google Vids through January 31",
+          "url": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/",
+          "source": "google",
+          "source_name": "Google",
+          "published_at": "2026-12-16T17:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": "أنشئ المزيد من مقاطع الفيديو بالذكاء الاصطناعي في Google Vids حتى 31 يناير",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
@@ -244,6 +244,19 @@
     "companies": {
       "title": "الشركات التقنية الكبرى",
       "articles": [
+        {
+          "title": "Spot market shifts faster with Google Trends in Ask Advisor.",
+          "url": "https://blog.google/products/marketingplatform/analytics/google-trends-ask-advisor/",
+          "source": "google",
+          "source_name": "Google",
+          "published_at": "2026-12-21T17:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": "يتغير السوق الفوري بشكل أسرع مع Google Trends في Ask Advisor.",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
         {
           "title": "Samsung Unveils ‘The First Look 2027’ Teaser",
           "url": "https://news.samsung.com/global/samsung-unveils-the-first-look-2027-teaser",
@@ -345,19 +358,6 @@
           "official": true,
           "topic": "companies",
           "title_ar": "تدعم Google.org محو الأمية للأطفال في جورجيا.",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Inside our project to curb stop-and-go traffic",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction/",
-          "source": "google",
-          "source_name": "Google",
-          "published_at": "2026-12-17T17:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "داخل مشروعنا للحد من حركة المرور المتقطعة",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
@@ -665,19 +665,6 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "Porsche 911 GT3 R wins championships and races worldwide in 2026",
-          "url": "https://newsroom.porsche.com/en/2026/motorsports/porsche-gt3-r-season-2026-successes-43827.html",
-          "source": "porsche",
-          "source_name": "Porsche",
-          "published_at": "2026-11-25T08:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": "بورشه 911 جي تي 3 آر تفوز بالبطولات والسباقات في جميع أنحاء العالم في عام 2026",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
           "title": "Launch of the New Camry in Japan",
           "url": "https://global.toyota/en/newsroom/toyota/44987481.html",
           "source": "toyotaglobal",
@@ -691,28 +678,15 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "Development of first all-electric 718 Boxster reaches the home straight",
-          "url": "https://newsroom.porsche.com/en/2026/products/porsche-all-electric-718-boxster-development-43799.html",
-          "source": "porsche",
-          "source_name": "Porsche",
-          "published_at": "2026-11-24T15:00:00Z",
+          "title": "Subaru Corporation Announces Consolidated Financial Results for the First Half of FYE 2027",
+          "url": "https://www.subaru.co.jp/en/ir/library/results.html",
+          "source": "subaru",
+          "source_name": "Subaru",
+          "published_at": "2026-11-10T04:00:01Z",
           "language": "en",
           "official": true,
           "topic": "cars",
-          "title_ar": "اقتراب تطوير أول سيارة بورشه 718 بوكستر كهربائية بالكامل من خط النهاية",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Porsche presents new-generation dashcam",
-          "url": "https://newsroom.porsche.com/en/2026/products/porsche-dashcam-gen-2-43800.html",
-          "source": "porsche",
-          "source_name": "Porsche",
-          "published_at": "2026-11-24T08:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": "بورشه تقدّم الجيل الجديد من كاميرات لوحة القيادة",
+          "title_ar": "تعلن شركة سوبارو عن النتائج المالية الموحدة للنصف الأول من السنة المالية المنتهية في عام 2027",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         }
@@ -867,8 +841,8 @@
       "topics": [
         "cars"
       ],
-      "feed_available": true,
-      "directory_only": false
+      "feed_available": false,
+      "directory_only": true
     },
     {
       "id": "subaru",
