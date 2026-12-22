@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-22T12:39:19Z",
+  "generated_at": "2026-12-22T15:20:18Z",
   "topics": {
     "ai": {
       "title": "الذكاء الاصطناعي",
@@ -15,6 +15,19 @@
           "official": true,
           "topic": "ai",
           "title_ar": "ستكشف سامسونج عن أجهزة Bespoke AI الجديدة المصممة لتحسين استخدام المساحة والوقت في معرض CES 2027",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Bringing real-time security oversight to AI agents",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+          "source": "google",
+          "source_name": "Google",
+          "published_at": "2026-12-22T14:30:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": "توفير الإشراف الأمني في الوقت الفعلي للوكلاء العاملين بالذكاء الاصطناعي",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
@@ -54,6 +67,19 @@
           "official": true,
           "topic": "ai",
           "title_ar": "[مقال افتتاحي] الثقة: أساس الرفيق الحقيقي للذكاء الاصطناعي",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Opening an OpenAI Office in Canada",
+          "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+          "source": "openai",
+          "source_name": "OpenAI · ChatGPT",
+          "published_at": "2026-12-22T00:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": "افتتاح مكتب OpenAI في كندا",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
@@ -119,19 +145,6 @@
           "official": true,
           "topic": "ai",
           "title_ar": "تحصل Hebbia على الإجابة الصحيحة في 40% خطوات أقل مع GPT-6.3",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-          "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-          "source": "openai",
-          "source_name": "OpenAI · ChatGPT",
-          "published_at": "2026-12-21T00:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "نقدم نماذج GPT‑6.2 Cyber وCyber-Critical في Daybreak",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
@@ -225,19 +238,6 @@
           "title_ar": "توسيع نطاق المحادثات الطبيعية مع Gemini Live 1 وGemini Live Duplex 1",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.",
-          "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
-          "source": "google",
-          "source_name": "Google",
-          "published_at": "2026-12-16T17:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "اجعل التعلم أكثر جاذبية مع النظرات العامة الصوتية الغامرة في دفتر ملاحظات Gemini.",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
         }
       ]
     },
@@ -254,6 +254,19 @@
           "official": true,
           "topic": "companies",
           "title_ar": "ستكشف سامسونج عن أجهزة Bespoke AI الجديدة المصممة لتحسين استخدام المساحة والوقت في معرض CES 2027",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Bringing real-time security oversight to AI agents",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+          "source": "google",
+          "source_name": "Google",
+          "published_at": "2026-12-22T14:30:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": "توفير الإشراف الأمني في الوقت الفعلي للوكلاء العاملين بالذكاء الاصطناعي",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
@@ -358,19 +371,6 @@
           "official": true,
           "topic": "companies",
           "title_ar": "نقدم لكم Gemini Helium",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Here’s how we help cities time traffic lights to cut emissions.",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video/",
-          "source": "google",
-          "source_name": "Google",
-          "published_at": "2026-12-17T17:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "إليك كيف نساعد المدن في ضبط توقيت إشارات المرور لتقليل الانبعاثات.",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
@@ -665,6 +665,19 @@
           "translation_provider": "MyMemory"
         },
         {
+          "title": "Porsche 911 GT3 R wins championships and races worldwide in 2026",
+          "url": "https://newsroom.porsche.com/en/2026/motorsports/porsche-gt3-r-season-2026-successes-43827.html",
+          "source": "porsche",
+          "source_name": "Porsche",
+          "published_at": "2026-11-25T08:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "بورشه 911 جي تي 3 آر تفوز بالبطولات والسباقات في جميع أنحاء العالم في عام 2026",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
           "title": "Launch of the New Camry in Japan",
           "url": "https://global.toyota/en/newsroom/toyota/44987481.html",
           "source": "toyotaglobal",
@@ -678,16 +691,30 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "Subaru Corporation Announces Consolidated Financial Results for the First Half of FYE 2027",
-          "url": "https://www.subaru.co.jp/en/ir/library/results.html",
-          "source": "subaru",
-          "source_name": "Subaru",
-          "published_at": "2026-11-10T04:00:01Z",
+          "title": "Development of first all-electric 718 Boxster reaches the home straight",
+          "url": "https://newsroom.porsche.com/en/2026/products/porsche-all-electric-718-boxster-development-43799.html",
+          "source": "porsche",
+          "source_name": "Porsche",
+          "published_at": "2026-11-24T15:00:00Z",
           "language": "en",
           "official": true,
           "topic": "cars",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "اقتراب تطوير أول سيارة 718 بوكستر كهربائية بالكامل من خط النهاية",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Porsche presents new-generation dashcam",
+          "url": "https://newsroom.porsche.com/en/2026/products/porsche-dashcam-gen-2-43800.html",
+          "source": "porsche",
+          "source_name": "Porsche",
+          "published_at": "2026-11-24T08:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "بورشه تقدّم الجيل الجديد من كاميرات لوحة القيادة",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
         }
       ]
     }
@@ -840,8 +867,8 @@
       "topics": [
         "cars"
       ],
-      "feed_available": false,
-      "directory_only": true
+      "feed_available": true,
+      "directory_only": false
     },
     {
       "id": "subaru",
