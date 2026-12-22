@@ -828,6 +828,24 @@
     "ar:29dbfc406775fcca19cd85ac06721f7583009f11d062169660b7709dbd9a63e3": "كوين بيس تكشف عن خرق لبيانات الموردين يكشف عن معلومات التحقق من اعرف عميلك (KYC)",
     "en:34f7f1db4a19e304a2366b56305c06eb7550c55c13811cd21247a47d8c132143": "Hostelworld data leak triggers WhatsApp scam messages",
     "ar:378a38af92dcacd4b497628f9633c4ffaf9886bcf3fbc95672005c6d58dda90f": "أبل تُصدر نظام التشغيل iOS 27.3.1 مع إصلاحات أمنية",
-    "en:d07c151dbb88f5ae83c2df4153c07d3158ff5468bb81ae590d545a92ce9f1077": "The HONOR Play11m is officially launched with a large battery and a high price."
+    "en:d07c151dbb88f5ae83c2df4153c07d3158ff5468bb81ae590d545a92ce9f1077": "The HONOR Play11m is officially launched with a large battery and a high price.",
+    "ar:202d9412b893872ee71d1c5bd120e0e3d644fecd79e1624df6b7fae070a492c2": "يتيح هجوم المتصفح \"GPUScope\" لعلامات تبويب متصفح الويب الخاص بك التجسس على بعضها البعض من خلال وحدة معالجة الرسومات (GPU) الخاصة بك",
+    "ar:5d7c345f7ddec09bad140fc095efd7ff4e94793b0c09224b146a30afa1bbef7b": "سيتم إغلاق متصفح Arc لأجهزة Mac وWindows اليوم",
+    "ar:b67e3db6838cd863fb56b632d943da58f4f6a0d4f1b1fba9cc06cc3e1c949230": "صورة ISO رسمية لنظام التشغيل Windows 11 من مايكروسوفت مدعومة بشكل أصلي على جهاز PS5 من سوني باستخدام هذه الأداة",
+    "ar:e3d6aef79ff34c6d370caa15c67871ee577d56b1da393af2dc7d304a75a6efb9": "مايكروسوفت تصدر خلفيات مجانية شبيهة بخلفية \"Bliss\" لأعضاء برنامج Windows Insiders",
+    "en:9cd7498b05ae84affba98e7aa560cf26ab9142ebb0a99e1fbdc400be53a8dcaa": "Windows 11 ends support for Legacy BIOS: How to find out if your device is affected",
+    "ar:4f8066fc17926bf5a707f43afdaf5f57dc4a4e4d56bdd43e0aea1354ee75def7": "أبل تصدر تصحيحات لثغرة يوم الصفر في MobileBackup التي تم استغلالها في الهجمات",
+    "en:f6de4fb63bba2d1a39785aa83b5f6b35461055db499d659dcae1b0b74d34af52": "Japan to open up iPhone notification replies to other smartwatches in 2027",
+    "ar:6ccf50df5e0d06c29fbafa87676b450567f7434c32154f21007c91217463c7c3": "إيفانتي تغلق خدمات إدارة خدمات تكنولوجيا المعلومات السحابية بعد هجوم إلكتروني مدفوع بالذكاء الاصطناعي",
+    "en:495e04282fe6271bfd2c9f3ecc16a6e32569373a6f4fb371dfe3d66503faf1d4": "Intel capitalizes on NVIDIA's setbacks in China... A new chip attracts tech giants",
+    "ar:05fb5c049c8011838e37d1665fef7defaa02afe51de4db3ac7cc417f41545391": "تستخدم التقنية الجديدة من ZF مكبرات الصوت في سيارتك لإلغاء ضوضاء الطريق",
+    "ar:4580c4cbcfeb307e2f3af051066fd0d281a702f6406ce19863dc12a3c7722c1a": "فقدت سيارة تسلا موديل 3 هذه 4% فقط من صحة البطارية بعد قطع مسافة 31000 ميل في شمال كندا المتجمد",
+    "ar:ed57c67886eed886021d3142912fea20f93cb66927a9af912629ca0cde1e83fa": "من المتوقع أن تنخفض مبيعات السيارات الكهربائية بنسبة 24% في عام 2026",
+    "ar:d8d86b04f99e8343f52f8c1203abcfb365dfa62fee453f1a51c765aa53020130": "تم تأكيد إنتاج هوندا HRC سيفيك تايب R القوية، وستُعرض لأول مرة في معرض طوكيو للسيارات",
+    "ar:3bdbedb6781cb4f2ef879865d1d2ef650c14643a8647d55687eed99ab63a6407": "حوّلت أستون مارتن سيارة ألعاب فيديو إلى سيارة منافسة في رالي داكار",
+    "ar:6713d0d8056a642606c85e833e41fb0d6b5dc962b6a0057bf3957c7459bd701f": "أوقفَت OpenAI مؤقتًا نموذج الذكاء الاصطناعي التجريبي بعد أن خطط الوكلاء لحفل زفاف وانحرفوا عن المهمة",
+    "ar:b6e461e451a02c465051f0373fee73f5cab4e565a00e7e4b24695e99016c10f8": "خرق بيانات Yazio يكشف عن البيانات الشخصية لـ 26.5 مليون مستخدم",
+    "ar:9eb0643deff9236ec51cdf8df906033e5a051b32cae6f082a11d9576811866ca": "تستخدم حملة التصيد الاحتيالي الخاصة بشركة DHL مئات النطاقات المتناوبة للتهرب من الاكتشاف",
+    "ar:083dacda537a03579da588f19b3cb7c161446171b7321609bc4d530f10cb5b17": "يتفوق GPT-6.2 Cyber من OpenAI على Gemini Titanium من Google مع استخدام عدد رموز مخرجات أقل بنسبة 80%"
   }
 }
