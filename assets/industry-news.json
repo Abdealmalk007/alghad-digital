@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-22T15:20:18Z",
+  "generated_at": "2026-12-22T17:56:46Z",
   "topics": {
     "ai": {
       "title": "الذكاء الاصطناعي",
@@ -15,6 +15,19 @@
           "official": true,
           "topic": "ai",
           "title_ar": "ستكشف سامسونج عن أجهزة Bespoke AI الجديدة المصممة لتحسين استخدام المساحة والوقت في معرض CES 2027",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "GM is building its new in-car OnStar assistant with Google Cloud and Gemini",
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+          "source": "google",
+          "source_name": "Google",
+          "published_at": "2026-12-22T16:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": "تعمل جنرال موتورز على تطوير مساعدها الجديد OnStar داخل السيارة باستخدام Google Cloud وGemini",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
@@ -225,19 +238,6 @@
           "title_ar": "ما علّمنا إياه الفنانون عن الأدوات الإبداعية في عام 2026",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-          "source": "google",
-          "source_name": "Google",
-          "published_at": "2026-12-16T20:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "توسيع نطاق المحادثات الطبيعية مع Gemini Live 1 وGemini Live Duplex 1",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
         }
       ]
     },
@@ -254,6 +254,19 @@
           "official": true,
           "topic": "companies",
           "title_ar": "ستكشف سامسونج عن أجهزة Bespoke AI الجديدة المصممة لتحسين استخدام المساحة والوقت في معرض CES 2027",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "GM is building its new in-car OnStar assistant with Google Cloud and Gemini",
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+          "source": "google",
+          "source_name": "Google",
+          "published_at": "2026-12-22T16:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": "تعمل جنرال موتورز على تطوير مساعدها الجديد OnStar داخل السيارة باستخدام Google Cloud وGemini",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
@@ -358,19 +371,6 @@
           "official": true,
           "topic": "companies",
           "title_ar": "استعراض Google لعام 2026: إنجازات بحثية لعصر الوكلاء",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Introducing Gemini Helium",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-          "source": "google",
-          "source_name": "Google",
-          "published_at": "2026-12-18T16:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "نقدم لكم Gemini Helium",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
