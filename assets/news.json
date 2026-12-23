@@ -1,7 +1,147 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T12:16:04Z",
+  "generated_at": "2026-12-23T15:15:12Z",
   "articles": [
+    {
+      "title": "Slate starts truck production, says deliveries will start in 2026",
+      "url": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
+      "source": "arstechnica",
+      "source_name": "Ars Technica",
+      "published_at": "2026-12-23T14:41:35Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "Meta Muse متاح الآن في السعودية والإمارات.. ما مزاياه وكيف تستخدمه مجاناً؟",
+      "url": "https://www.tech-wd.com/wd/2026/12/23/meta-muse-%d9%85%d8%aa%d8%a7%d8%ad-%d8%a7%d9%84%d8%a2%d9%86-%d9%81%d9%8a-%d8%a7%d9%84%d8%b3%d8%b9%d9%88%d8%af%d9%8a%d8%a9-%d9%88%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d8%b1%d8%a7%d8%aa-%d9%85%d8%a7-%d9%85/",
+      "source": "techwd",
+      "source_name": "عالم التقنية",
+      "published_at": "2026-12-23T14:36:35Z",
+      "category": "أخبار التقنية",
+      "title_ar": "Meta Muse متاح الآن في السعودية والإمارات.. ما مزاياه وكيف تستخدمه مجاناً؟",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "جوجل تمنح المدارس وأولياء الأمور خيار تعطيل الذكاء الاصطناعي في محرك البحث",
+      "url": "https://www.tech-wd.com/wd/2026/12/23/%d8%ac%d9%88%d8%ac%d9%84-%d8%aa%d9%85%d9%86%d8%ad-%d8%a7%d9%84%d9%85%d8%af%d8%a7%d8%b1%d8%b3-%d9%88%d8%a3%d9%88%d9%84%d9%8a%d8%a7%d8%a1-%d8%a7%d9%84%d8%a3%d9%85%d9%88%d8%b1-%d8%ae%d9%8a%d8%a7%d8%b1/",
+      "source": "techwd",
+      "source_name": "عالم التقنية",
+      "published_at": "2026-12-23T14:31:41Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "جوجل تمنح المدارس وأولياء الأمور خيار تعطيل الذكاء الاصطناعي في محرك البحث",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
+      "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-23T14:24:32Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "سامسونج تؤكد وصول سطوع شاشات QD-OLED إلى 5200 شمعة في 2027",
+      "url": "https://www.tech-wd.com/wd/2026/12/23/%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%d8%ac-%d8%aa%d8%a4%d9%83%d8%af-%d9%88%d8%b5%d9%88%d9%84-%d8%b3%d8%b7%d9%88%d8%b9-%d8%b4%d8%a7%d8%b4%d8%a7%d8%aa-qd-oled-%d8%a5%d9%84%d9%89-5200-%d8%b4%d9%85%d8%b9/",
+      "source": "techwd",
+      "source_name": "عالم التقنية",
+      "published_at": "2026-12-23T14:23:01Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "سامسونج تؤكد وصول سطوع شاشات QD-OLED إلى 5200 شمعة في 2027",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Huawei تقدم 3 أساور من اللؤلؤ لساعة Watch GT 7 بالتعاون مع HELAS",
+      "url": "https://www.tech-wd.com/wd/2026/12/23/huawei-%d8%aa%d9%82%d8%af%d9%85-3-%d8%a3%d8%b3%d8%a7%d9%88%d8%b1-%d9%85%d9%86-%d8%a7%d9%84%d9%84%d8%a4%d9%84%d8%a4-%d9%84%d8%b3%d8%a7%d8%b9%d8%a9-watch-gt-7-%d8%a8%d8%a7%d9%84%d8%aa%d8%b9%d8%a7%d9%88/",
+      "source": "techwd",
+      "source_name": "عالم التقنية",
+      "published_at": "2026-12-23T14:13:51Z",
+      "category": "أخبار التقنية",
+      "title_ar": "Huawei تقدم 3 أساور من اللؤلؤ لساعة Watch GT 7 بالتعاون مع HELAS",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "تسريبات تكشف تصميم الكاميرات الخلفية لهاتف iPhone Duo 2 القابل للطي",
+      "url": "https://www.tech-wd.com/wd/2026/12/23/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8%d8%a7%d8%aa-%d8%aa%d9%83%d8%b4%d9%81-%d8%aa%d8%b5%d9%85%d9%8a%d9%85-%d8%a7%d9%84%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%ae%d9%84%d9%81%d9%8a%d8%a9/",
+      "source": "techwd",
+      "source_name": "عالم التقنية",
+      "published_at": "2026-12-23T14:08:57Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "تسريبات تكشف تصميم الكاميرات الخلفية لهاتف iPhone Duo 2 القابل للطي",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
+      "url": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-23T13:30:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "Android Auto is finally getting widgets — here's what we know so far",
+      "url": "https://www.engadget.com/2354962/android-auto-getting-widgets-what-we-know/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-23T13:15:00Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "The year wearables got creepy",
+      "url": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-23T13:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "Tech's biggest winners of 2026",
+      "url": "https://www.engadget.com/2354734/tech-biggest-winners-of-2026/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-23T13:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "Meta is glasslighting me on smart glasses privacy",
+      "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-23T12:30:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "Inmagine Encore.. أداة تعيد إنتاج مشاهد الفيديو بشخصيات وأماكن جديدة",
+      "url": "https://techvoicearabia.com/inmagine-encore-ai-video-motion-transfer/",
+      "source": "techvoice",
+      "source_name": "تيك فويس عربية",
+      "published_at": "2026-12-23T12:23:55Z",
+      "category": "أخبار التقنية",
+      "title_ar": "Inmagine Encore.. أداة تعيد إنتاج مشاهد الفيديو بشخصيات وأماكن جديدة",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "الذكاء الاصطناعي يعيد تحليل التسجيلات القديمة.. وتتبع حركة العين يثير مخاوف بشأن الخصوصية",
+      "url": "https://techvoicearabia.com/ai-gaze-tracking-lip-reading-digital-privacy/",
+      "source": "techvoice",
+      "source_name": "تيك فويس عربية",
+      "published_at": "2026-12-23T12:22:46Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "الذكاء الاصطناعي يعيد تحليل التسجيلات القديمة.. وتتبع حركة العين يثير مخاوف بشأن الخصوصية",
+      "translation_status": "original_ar"
+    },
     {
       "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
       "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
@@ -25,6 +165,26 @@
       "translation_provider": "MyMemory"
     },
     {
+      "title": "تطبيق Google Antigravity يصل إلى أندرويد وآيفون في مصر والسعودية",
+      "url": "https://arabhardware.net/news/google-antigravity-mobile",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-23T11:53:26Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "تطبيق Google Antigravity يصل إلى أندرويد وآيفون في مصر والسعودية",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "توفير 96% من الطاقة.. خدعة رياضية تقدم \"حلا سحريا\" لمشكلة الذكاء الاصطناعي",
+      "url": "https://www.aljazeera.net/science/2026/12/23/96-%d8%aa%d9%88%d9%81%d9%8a%d8%b1-%d9%84%d9%84%d8%b7%d8%a7%d9%82%d8%a9-%d9%87%d9%84-%d9%88%d8%ac%d8%af-%d8%a7%d9%84%d8%b9%d9%84%d9%85%d8%a7%d8%a1-%d8%a7%d9%84%d8%ad%d9%84?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-23T11:48:13Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "توفير 96% من الطاقة.. خدعة رياضية تقدم \"حلا سحريا\" لمشكلة الذكاء الاصطناعي",
+      "translation_status": "original_ar"
+    },
+    {
       "title": "Samsung Display teases bigger and brighter QD-OLED TVs for CES 2027",
       "url": "https://www.engadget.com/2355057/samsung-display-bigger-and-brighter-qd-oled-ces-2027/",
       "source": "engadget",
@@ -34,6 +194,16 @@
       "title_ar": "سامسونج ديسبلاي تُشوق لأجهزة تلفزيون QD-OLED أكبر وأكثر سطوعًا لمعرض الإلكترونيات الاستهلاكية 2027",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
+    },
+    {
+      "title": "إعادة ضبط استهلاك Claude تنتهي صباح 25 ديسمبر بتوقيت القاهرة",
+      "url": "https://arabhardware.net/news/claude-usage-reset-deadline",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-23T11:29:00Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "إعادة ضبط استهلاك Claude تنتهي صباح 25 ديسمبر بتوقيت القاهرة",
+      "translation_status": "original_ar"
     },
     {
       "title": "This $99 phone has a vibe-codable OS",
@@ -68,23 +238,23 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "جامعة أبوظبي تسجل براءتي اختراع في الحوسبة الكمومية والإلكترونيات",
-      "url": "https://aitnews.com/2026/12/23/%d8%ac%d8%a7%d9%85%d8%b9%d8%a9-%d8%a3%d8%a8%d9%88%d8%b8%d8%a8%d9%8a-%d8%a8%d8%b1%d8%a7%d8%a1%d8%a7%d8%aa-%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d8%b9/",
-      "source": "aitnews",
-      "source_name": "البوابة التقنية",
-      "published_at": "2026-12-23T10:00:50Z",
-      "category": "أخبار التقنية",
-      "title_ar": "جامعة أبوظبي تسجل براءتي اختراع في الحوسبة الكمومية والإلكترونيات",
+      "title": "فيوليت.. هاتف مفتوح يضع الذكاء الاصطناعي مكان متجر التطبيقات",
+      "url": "https://www.aljazeera.net/tech/2026/12/23/%d9%81%d9%8a%d9%88%d9%84%d9%8a%d8%aa-%d9%87%d8%a7%d8%aa%d9%81-%d9%85%d9%81%d8%aa%d9%88%d8%ad-%d9%8a%d8%b6%d8%b9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-23T10:01:01Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "فيوليت.. هاتف مفتوح يضع الذكاء الاصطناعي مكان متجر التطبيقات",
       "translation_status": "original_ar"
     },
     {
-      "title": "دعوى أمريكية تتهم روبلوكس ورئيسها بتضليل الأهل بشأن سلامة الأطفال",
-      "url": "https://aitnews.com/2026/12/23/%d8%af%d8%b9%d9%88%d9%89-%d8%b1%d9%88%d8%a8%d9%84%d9%88%d9%83%d8%b3-%d8%b3%d9%84%d8%a7%d9%85%d8%a9-%d8%a7%d9%84%d8%a3%d8%b7%d9%81%d8%a7%d9%84/",
-      "source": "aitnews",
-      "source_name": "البوابة التقنية",
-      "published_at": "2026-12-23T09:30:39Z",
-      "category": "أخبار التقنية",
-      "title_ar": "دعوى أمريكية تتهم روبلوكس ورئيسها بتضليل الأهل بشأن سلامة الأطفال",
+      "title": "الهواتف الذكية ومسؤوليات جديدة تقود المسنين إلى مقاعد الدراسة في غزة",
+      "url": "https://www.aljazeera.net/politics/2026/12/23/%d9%85%d8%af%d8%b1%d8%b3%d8%a9-%d8%aa%d8%b9%d9%84%d9%8a%d9%85-%d8%ba%d8%b2%d8%a9-%d9%81%d9%84%d8%b3%d8%b7%d9%8a%d9%86-%d8%a7%d8%ad%d8%aa%d9%84%d8%a7%d9%84-%d8%a3%d9%85%d9%8a%d8%a9?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-23T09:59:06Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "الهواتف الذكية ومسؤوليات جديدة تقود المسنين إلى مقاعد الدراسة في غزة",
       "translation_status": "original_ar"
     },
     {
@@ -95,46 +265,6 @@
       "published_at": "2026-12-23T09:13:06Z",
       "category": "أخبار التقنية",
       "title_ar": "الصين تتحدى القبة الذهبية الأميركية بإختبر صاروخًي في الفضاء",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "3 ناقلات غاز قطرية عملاقة تتعرض للاستهداف خلال 16 يوما.. ماذا تكشف بيانات الملاحة؟",
-      "url": "https://www.aljazeera.net/news/2026/12/23/3-%d9%86%d8%a7%d9%82%d9%84%d8%a7%d8%aa-%d8%ba%d8%a7%d8%b2-%d9%82%d8%b7%d8%b1%d9%8a%d8%a9-%d8%b9%d9%85%d9%84%d8%a7%d9%82%d8%a9-%d8%aa%d8%aa%d8%b9%d8%b1%d8%b6?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-23T08:55:19Z",
-      "category": "أخبار التقنية",
-      "title_ar": "3 ناقلات غاز قطرية عملاقة تتعرض للاستهداف خلال 16 يوما.. ماذا تكشف بيانات الملاحة؟",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "حرب الرقائق تتسع.. الصين تتحدى وأوروبا تعترض",
-      "url": "https://www.aljazeera.net/politics/2026/12/23/%d8%ad%d8%b1%d8%a8-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d8%a6%d9%82-%d8%aa%d8%aa%d8%b3%d8%b9-%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%aa%d8%aa%d8%ad%d8%af%d9%89-%d9%88%d8%a3%d9%88%d8%b1%d9%88%d8%a8%d8%a7?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-23T08:34:32Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "حرب الرقائق تتسع.. الصين تتحدى وأوروبا تعترض",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "هل يفلت الذكاء الاصطناعي من الرقابة البشرية؟ دراسة تكشف ثغرات داخل أنثروبيك",
-      "url": "https://aitnews.com/2026/12/23/%d8%a7%d8%ae%d8%aa%d8%a8%d8%a7%d8%b1-%d8%b1%d9%82%d8%a7%d8%a8%d8%a9-%d8%a3%d9%86%d8%ab%d8%b1%d9%88%d8%a8%d9%8a%d9%83-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d9%88%d9%83%d9%84%d8%a7%d8%a1/",
-      "source": "aitnews",
-      "source_name": "البوابة التقنية",
-      "published_at": "2026-12-23T08:30:06Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "هل يفلت الذكاء الاصطناعي من الرقابة البشرية؟ دراسة تكشف ثغرات داخل أنثروبيك",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "ترمب: قيود تصدير الرقائق قد تضر بصناعتها في أمريكا",
-      "url": "https://www.aljazeera.net/ebusiness/2026/12/23/%d8%aa%d8%b1%d9%85%d8%a8-%d9%82%d9%8a%d9%88%d8%af-%d8%aa%d8%b5%d8%af%d9%8a%d8%b1-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d8%a6%d9%82-%d9%82%d8%af-%d8%aa%d8%b6%d8%b1-%d8%a8%d8%b5%d9%86%d8%a7%d8%b9%d8%a9?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-23T07:43:47Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "ترمب: قيود تصدير الرقائق قد تضر بصناعتها في أمريكا",
       "translation_status": "original_ar"
     },
     {
@@ -158,37 +288,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "إنفيديا تعتزم تأجير بعض أنظمة الذكاء الاصطناعي لتتبّع رقاقاتها",
-      "url": "https://aitnews.com/2026/12/23/%d8%a5%d9%86%d9%81%d9%8a%d8%af%d9%8a%d8%a7-%d8%aa%d8%a3%d8%ac%d9%8a%d8%b1-%d8%a3%d9%86%d8%b8%d9%85%d8%a9-%d8%a7%d9%84%d8%ad%d9%88%d8%b3%d8%a8%d8%a9/",
-      "source": "aitnews",
-      "source_name": "البوابة التقنية",
-      "published_at": "2026-12-23T07:30:37Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "إنفيديا تعتزم تأجير بعض أنظمة الذكاء الاصطناعي لتتبّع رقاقاتها",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Grammarly agrees to pay up to $3.5 million to settle lawsuit over 'expert review' AI tool",
-      "url": "https://www.engadget.com/2354978/grammarly-settle-lawsuit-expert-review-ai-tool/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-23T07:12:08Z",
-      "category": "أخبار التقنية",
-      "title_ar": "توافق Grammarly على دفع ما يصل إلى 3.5 مليون دولار لتسوية دعوى قضائية تتعلق بأداة الذكاء الاصطناعي \"المراجعة من قبل الخبراء\"",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "سامسونج ديسبلاي ترفع ذروة سطوع لوحات QD-OLED إلى 5200 شمعة",
-      "url": "https://aitnews.com/2026/12/23/%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%d8%ac-%d8%b3%d8%b7%d9%88%d8%b9-%d9%84%d9%88%d8%ad%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d9%84%d9%81%d8%a7%d8%b2/",
-      "source": "aitnews",
-      "source_name": "البوابة التقنية",
-      "published_at": "2026-12-23T07:10:09Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "سامسونج ديسبلاي ترفع ذروة سطوع لوحات QD-OLED إلى 5200 شمعة",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
       "url": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
       "source": "wired",
@@ -200,76 +299,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "مؤرخ فرنسي: \"دبلوماسية السيلفي\" استسلام لا يفيد أهل غزة",
-      "url": "https://www.aljazeera.net/politics/2026/12/23/%d9%85%d8%a4%d8%b1%d8%ae-%d9%81%d8%b1%d9%86%d8%b3%d9%8a-%d8%af%d8%a8%d9%84%d9%88%d9%85%d8%a7%d8%b3%d9%8a%d8%a9-%d8%a7%d9%84%d8%b3%d9%8a%d9%84%d9%81%d9%8a-%d8%a7%d8%b3%d8%aa%d8%b3%d9%84%d8%a7%d9%85?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-23T06:48:13Z",
-      "category": "أخبار التقنية",
-      "title_ar": "مؤرخ فرنسي: \"دبلوماسية السيلفي\" استسلام لا يفيد أهل غزة",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "ستارشيب تعود إلى الأرض.. كيف التقطت سبيس إكس الصاروخ بمرحلتَيه؟",
-      "url": "https://techvoicearabia.com/spacex-starship-flight-16-full-recovery/",
-      "source": "techvoice",
-      "source_name": "تيك فويس عربية",
-      "published_at": "2026-12-23T06:43:26Z",
-      "category": "أخبار التقنية",
-      "title_ar": "ستارشيب تعود إلى الأرض.. كيف التقطت سبيس إكس الصاروخ بمرحلتَيه؟",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Suno Studio 2.1 يتيح تأليف الموسيقى التصويرية بالتزامن مع مشاهد الفيديو",
-      "url": "https://techvoicearabia.com/suno-studio-2-1-ai-video-music-scoring/",
-      "source": "techvoice",
-      "source_name": "تيك فويس عربية",
-      "published_at": "2026-12-23T05:32:10Z",
-      "category": "أخبار التقنية",
-      "title_ar": "Suno Studio 2.1 يتيح تأليف الموسيقى التصويرية بالتزامن مع مشاهد الفيديو",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "PwC: حقوق الملكية الفكرية تقود صفقات الإعلام والترفيه في 2027",
-      "url": "https://techvoicearabia.com/media-entertainment-ip-acquisitions-2027-pwc/",
-      "source": "techvoice",
-      "source_name": "تيك فويس عربية",
-      "published_at": "2026-12-23T05:02:03Z",
-      "category": "أخبار التقنية",
-      "title_ar": "PwC: حقوق الملكية الفكرية تقود صفقات الإعلام والترفيه في 2027",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "CES 2027: لوحة QD-OLED من Samsung Display بذروة سطوع 5200 شمعة",
-      "url": "https://arabhardware.net/news/samsung-display-qd-oled-5200-nits",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-23T04:45:50Z",
-      "category": "أخبار التقنية",
-      "title_ar": "CES 2027: لوحة QD-OLED من Samsung Display بذروة سطوع 5200 شمعة",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Xbox توضح سبب عطل 22 ديسمبر: خوادم سحابية فقدت تزامنها",
-      "url": "https://arabhardware.net/news/xbox-outage-cause",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-23T04:35:33Z",
-      "category": "أخبار التقنية",
-      "title_ar": "Xbox توضح سبب عطل 22 ديسمبر: خوادم سحابية فقدت تزامنها",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "باحثان يحذّران من مخاطر إجبار الذكاء الاصطناعي على تنفيذ مهام مستحيلة",
-      "url": "https://techvoicearabia.com/ai-training-safety-digital-hells/",
-      "source": "techvoice",
-      "source_name": "تيك فويس عربية",
-      "published_at": "2026-12-23T04:16:10Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "باحثان يحذّران من مخاطر إجبار الذكاء الاصطناعي على تنفيذ مهام مستحيلة",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "SpaceX recovers its entire Starship launch vehicle for the first time",
       "url": "https://www.engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time/",
       "source": "engadget",
@@ -279,27 +308,6 @@
       "title_ar": "سبيس إكس تستعيد مركبتها الإطلاقية ستار شيب بأكملها لأول مرة",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
-    },
-    {
-      "title": "How to clear the cache on your Apple TV",
-      "url": "https://www.engadget.com/2347941/how-to-clear-cache-apple-tv/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-23T01:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "كيفية مسح ذاكرة التخزين المؤقت على جهاز Apple TV",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "تحديث iOS 27.3.1 يعالج ثغرة ربما استُغلت في هجمات متقدمة",
-      "url": "https://3arrafni.com/tech-news/ios-27-3-1-security-update",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-22T23:45:13Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "تحديث iOS 27.3.1 يعالج ثغرة ربما استُغلت في هجمات متقدمة",
-      "translation_status": "original_ar"
     },
     {
       "title": "Google Home received an update in time for Christmas: Here's what's different",
@@ -366,17 +374,6 @@
       "title_ar": "تطلب منظمة هندية غير ربحية من هيئة تنظيم المنافسة حظر Muse على واتساب ما لم يُسمح بمساعدي الذكاء الاصطناعي المنافسين",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
-      "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-21T21:42:20Z",
-      "category": "أخبار التقنية",
-      "title_ar": "تم إطلاق نظام التشغيل Linux 7.4 مع دعم HDMI 2.1 لبطاقات رسومات AMD",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
     }
   ],
   "sources": [
@@ -384,7 +381,7 @@
       "id": "aitnews",
       "name": "البوابة التقنية",
       "url": "https://aitnews.com/",
-      "active": true
+      "active": false
     },
     {
       "id": "techwd",
@@ -408,7 +405,7 @@
       "id": "technologyarabia",
       "name": "مجلة التقنية العربية",
       "url": "https://technologyarabia.com/",
-      "active": true
+      "active": false
     },
     {
       "id": "arrafni",
