@@ -1,7 +1,40 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T11:46:32Z",
+  "generated_at": "2026-12-23T12:16:04Z",
   "articles": [
+    {
+      "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
+      "source": "arstechnica",
+      "source_name": "Ars Technica",
+      "published_at": "2026-12-23T12:00:55Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تستشهد إدارة ترامب بقانون BAAJA لرفض دعوى قضائية تتعلق بمقابر قبيلة واشنطن",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Ars Technica's top video games of 2026",
+      "url": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
+      "source": "arstechnica",
+      "source_name": "Ars Technica",
+      "published_at": "2026-12-23T12:00:48Z",
+      "category": "أخبار التقنية",
+      "title_ar": "أفضل ألعاب الفيديو من آرس تكنيكا لعام 2026",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Samsung Display teases bigger and brighter QD-OLED TVs for CES 2027",
+      "url": "https://www.engadget.com/2355057/samsung-display-bigger-and-brighter-qd-oled-ces-2027/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-23T11:47:23Z",
+      "category": "أخبار التقنية",
+      "title_ar": "سامسونج ديسبلاي تُشوق لأجهزة تلفزيون QD-OLED أكبر وأكثر سطوعًا لمعرض الإلكترونيات الاستهلاكية 2027",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
     {
       "title": "This $99 phone has a vibe-codable OS",
       "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
@@ -62,6 +95,16 @@
       "published_at": "2026-12-23T09:13:06Z",
       "category": "أخبار التقنية",
       "title_ar": "الصين تتحدى القبة الذهبية الأميركية بإختبر صاروخًي في الفضاء",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "3 ناقلات غاز قطرية عملاقة تتعرض للاستهداف خلال 16 يوما.. ماذا تكشف بيانات الملاحة؟",
+      "url": "https://www.aljazeera.net/news/2026/12/23/3-%d9%86%d8%a7%d9%82%d9%84%d8%a7%d8%aa-%d8%ba%d8%a7%d8%b2-%d9%82%d8%b7%d8%b1%d9%8a%d8%a9-%d8%b9%d9%85%d9%84%d8%a7%d9%82%d8%a9-%d8%aa%d8%aa%d8%b9%d8%b1%d8%b6?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-23T08:55:19Z",
+      "category": "أخبار التقنية",
+      "title_ar": "3 ناقلات غاز قطرية عملاقة تتعرض للاستهداف خلال 16 يوما.. ماذا تكشف بيانات الملاحة؟",
       "translation_status": "original_ar"
     },
     {
@@ -177,16 +220,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "بقيودها الجديدة.. هل تحمي أنثروبيك الذكاء الاصطناعي أم تحتكر أدواته؟",
-      "url": "https://www.aljazeera.net/tech/2026/12/23/%d9%87%d9%84-%d8%aa%d8%ad%d9%85%d9%8a-%d8%a3%d9%86%d8%ab%d8%b1%d9%88%d8%a8%d9%8a%d9%83-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%a3%d9%85?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-23T06:08:39Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "بقيودها الجديدة.. هل تحمي أنثروبيك الذكاء الاصطناعي أم تحتكر أدواته؟",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "Suno Studio 2.1 يتيح تأليف الموسيقى التصويرية بالتزامن مع مشاهد الفيديو",
       "url": "https://techvoicearabia.com/suno-studio-2-1-ai-video-music-scoring/",
       "source": "techvoice",
@@ -259,17 +292,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "One UI 9's best privacy feature is buried where almost no one will find it",
-      "url": "https://www.engadget.com/2347938/one-ui-9-best-privacy-feature-buried/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-23T00:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "أفضل ميزة للخصوصية في One UI 9 مخفية حيث لن يعثر عليها أحد تقريبًا",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
       "title": "تحديث iOS 27.3.1 يعالج ثغرة ربما استُغلت في هجمات متقدمة",
       "url": "https://3arrafni.com/tech-news/ios-27-3-1-security-update",
       "source": "arrafni",
@@ -291,17 +313,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
-      "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
-      "source": "arstechnica",
-      "source_name": "Ars Technica",
-      "published_at": "2026-12-22T23:14:44Z",
-      "category": "أخبار التقنية",
-      "title_ar": "ناسا تحدد مواعيد نزهات فضائية طارئة للمحطة الفضائية بسبب مشكلة حرارية",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
       "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
       "source": "theverge",
@@ -309,17 +320,6 @@
       "published_at": "2026-12-22T22:54:35Z",
       "category": "أخبار التقنية",
       "title_ar": "تُسوي غرامرلي دعوى قضائية من مؤلفين بشأن ميزة \"مراجعة الخبراء\" المدعومة بالذكاء الاصطناعي",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
-      "url": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
-      "source": "arstechnica",
-      "source_name": "Ars Technica",
-      "published_at": "2026-12-22T20:54:28Z",
-      "category": "أخبار التقنية",
-      "title_ar": "مساعدون غير عاديون: عمال تقليم الأشجار بواسطة طائرات الهليكوبتر وروبوتات السكك الحديدية المزودة بمنشار سلاسل",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
