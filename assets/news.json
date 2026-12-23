@@ -1,16 +1,135 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T15:15:12Z",
+  "generated_at": "2026-12-23T17:52:16Z",
   "articles": [
     {
-      "title": "Slate starts truck production, says deliveries will start in 2026",
-      "url": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
+      "title": "Researchers find many papers have randomly generated data",
+      "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
       "source": "arstechnica",
       "source_name": "Ars Technica",
-      "published_at": "2026-12-23T14:41:35Z",
+      "published_at": "2026-12-23T17:50:51Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "وجد الباحثون أن العديد من الأبحاث تحتوي على بيانات تم إنشاؤها عشوائيًا",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+      "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+      "source": "arstechnica",
+      "source_name": "Ars Technica",
+      "published_at": "2026-12-23T17:22:03Z",
+      "category": "أخبار التقنية",
+      "title_ar": "من المتوقع أن يزداد أزمة الرقائق سوءًا في عام 2027 حيث يحذر ترامب من \"حرب تجارية واسعة النطاق\"",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Roku's home screen is recommending Fox apps following acquisition",
+      "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
+      "source": "arstechnica",
+      "source_name": "Ars Technica",
+      "published_at": "2026-12-23T17:20:38Z",
+      "category": "أخبار التقنية",
+      "title_ar": "توصي الشاشة الرئيسية لـ Roku بتطبيقات Fox بعد الاستحواذ",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
+      "url": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-23T16:46:55Z",
+      "category": "أخبار التقنية",
+      "title_ar": "سيراقب موقد سامسونج الجديد قدرك حتى لا يفيض",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-23T16:43:29Z",
+      "category": "أخبار التقنية",
+      "title_ar": "أفادت Cloudflare عن زيادة بنسبة 3000% في مكالمات الاستجابة للهجمات الإلكترونية في ديسمبر مع بدء اختراق الذكاء الاصطناعي",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "متجر Epic Games يقدم لعبة Fortune Seller مجانًا حتى 24 ديسمبر",
+      "url": "https://arabhardware.net/news/fortune-seller-free-epic-games",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-23T16:40:22Z",
+      "category": "أخبار التقنية",
+      "title_ar": "متجر Epic Games يقدم لعبة Fortune Seller مجانًا حتى 24 ديسمبر",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "That AI wearable you don't like just got worse (again)",
+      "url": "https://www.engadget.com/2355367/that-ai-wearable-you-dont-like-just-got-worse-again/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-23T16:14:04Z",
+      "category": "أخبار التقنية",
+      "title_ar": "ذلك الجهاز القابل للارتداء المزود بالذكاء الاصطناعي الذي لا يعجبك أصبح أسوأ (مرة أخرى)",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "US AI regulations, from principles to (a lack of) actions",
+      "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+      "source": "arstechnica",
+      "source_name": "Ars Technica",
+      "published_at": "2026-12-23T16:01:07Z",
+      "category": "أخبار التقنية",
+      "title_ar": "لوائح الذكاء الاصطناعي في الولايات المتحدة، من المبادئ إلى (الافتقار إلى) الإجراءات",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "This $99 'phone' comes with six apps and lets you vibe code the rest",
+      "url": "https://www.engadget.com/2355340/this-99-phone-comes-with-six-apps-and-lets-you-vibe-code-the-rest/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-23T16:00:54Z",
+      "category": "أخبار التقنية",
+      "title_ar": "يأتي هذا \"الهاتف\" الذي يبلغ سعره 99 دولارًا مع ستة تطبيقات ويتيح لك برمجة الباقي باستخدام رموز الاهتزاز",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Handy tech tips that will get you through TSA faster this holiday season",
+      "url": "https://www.engadget.com/2348211/tsa-tricks-tsa-faster-holiday-season/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-23T15:45:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "نصائح تقنية مفيدة ستساعدك على اجتياز إجراءات إدارة أمن النقل (TSA) بشكل أسرع خلال موسم الأعياد هذا",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "صندوق مصر السيادي يدرس الاستثمار في أبراج المحمول مع بنية تاورز",
+      "url": "https://arabhardware.net/news/egypt-sovereign-fund-benya-shared-towers",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-23T15:14:23Z",
+      "category": "أخبار التقنية",
+      "title_ar": "صندوق مصر السيادي يدرس الاستثمار في أبراج المحمول مع بنية تاورز",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "تسريبات: vivo تطور هاتفًا ببطارية تصل إلى 15000 مللي أمبير",
+      "url": "https://arabhardware.net/news/vivo-phone-15000mah-battery-leak",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-23T15:00:16Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "تسريبات: vivo تطور هاتفًا ببطارية تصل إلى 15000 مللي أمبير",
+      "translation_status": "original_ar"
     },
     {
       "title": "Meta Muse متاح الآن في السعودية والإمارات.. ما مزاياه وكيف تستخدمه مجاناً؟",
@@ -39,8 +158,9 @@
       "source_name": "TechCrunch",
       "published_at": "2026-12-23T14:24:32Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "داخل مصنع لوسيد، حيث تولد السيارات الكهربائية الفاخرة وسيارات الأجرة الآلية جنبًا إلى جنب",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "سامسونج تؤكد وصول سطوع شاشات QD-OLED إلى 5200 شمعة في 2027",
@@ -50,6 +170,16 @@
       "published_at": "2026-12-23T14:23:01Z",
       "category": "الهواتف والأجهزة",
       "title_ar": "سامسونج تؤكد وصول سطوع شاشات QD-OLED إلى 5200 شمعة في 2027",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "عدوّان في ساحات القتال باليمن.. أخوان تجمعهما المحبة عبر الهاتف",
+      "url": "https://www.aljazeera.net/news/2026/12/23/%d8%b9%d8%af%d9%88%d8%a7%d9%86-%d9%81%d9%8a-%d8%b3%d8%a7%d8%ad%d8%a7%d8%aa-%d8%a7%d9%84%d9%82%d8%aa%d8%a7%d9%84-%d8%a8%d8%a7%d9%84%d9%8a%d9%85%d9%86-%d8%a3%d8%ae%d9%88%d8%a7%d9%86?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-23T14:18:30Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "عدوّان في ساحات القتال باليمن.. أخوان تجمعهما المحبة عبر الهاتف",
       "translation_status": "original_ar"
     },
     {
@@ -73,24 +203,45 @@
       "translation_status": "original_ar"
     },
     {
+      "title": "ROG في GITEX 2026 | جهاز Zephyrus Duo للبث وSCAR 18 بشاشة 4K و240 هرتز",
+      "url": "https://arabhardware.net/articles/asus-rog-gitex-2026",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-23T13:47:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "ROG في GITEX 2026 | جهاز Zephyrus Duo للبث وSCAR 18 بشاشة 4K و240 هرتز",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "CES 2027: LG تكشف عن شاشة webOS الرئيسية الجديدة لتلفزيونات 2027",
+      "url": "https://arabhardware.net/news/lg-webos-home-2027-tvs",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-23T13:43:54Z",
+      "category": "أخبار التقنية",
+      "title_ar": "CES 2027: LG تكشف عن شاشة webOS الرئيسية الجديدة لتلفزيونات 2027",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "حرارة الذكاء الاصطناعي تصنع سوقا بقيمة 38 مليار دولار",
+      "url": "https://www.aljazeera.net/ebusiness/2026/12/23/%d8%ad%d8%b1%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%aa%d8%b5%d9%86%d8%b9-%d8%b3%d9%88%d9%82%d8%a7?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-23T13:30:13Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "حرارة الذكاء الاصطناعي تصنع سوقا بقيمة 38 مليار دولار",
+      "translation_status": "original_ar"
+    },
+    {
       "title": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
       "url": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
       "source": "theverge",
       "source_name": "The Verge",
       "published_at": "2026-12-23T13:30:00Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
-    },
-    {
-      "title": "Android Auto is finally getting widgets — here's what we know so far",
-      "url": "https://www.engadget.com/2354962/android-auto-getting-widgets-what-we-know/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-23T13:15:00Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "اختبرتُ خمسة من أحدث منافسي جهاز MacBook Neo — وهي جيدة بشكل مدهش",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "The year wearables got creepy",
@@ -99,18 +250,9 @@
       "source_name": "The Verge",
       "published_at": "2026-12-23T13:00:00Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
-    },
-    {
-      "title": "Tech's biggest winners of 2026",
-      "url": "https://www.engadget.com/2354734/tech-biggest-winners-of-2026/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-23T13:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "السنة التي أصبحت فيها الأجهزة القابلة للارتداء مخيفة",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "Meta is glasslighting me on smart glasses privacy",
@@ -119,8 +261,9 @@
       "source_name": "The Verge",
       "published_at": "2026-12-23T12:30:00Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "ميتا تخدعني بشأن خصوصية النظارات الذكية",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "Inmagine Encore.. أداة تعيد إنتاج مشاهد الفيديو بشخصيات وأماكن جديدة",
@@ -154,79 +297,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "Ars Technica's top video games of 2026",
-      "url": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
-      "source": "arstechnica",
-      "source_name": "Ars Technica",
-      "published_at": "2026-12-23T12:00:48Z",
-      "category": "أخبار التقنية",
-      "title_ar": "أفضل ألعاب الفيديو من آرس تكنيكا لعام 2026",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "تطبيق Google Antigravity يصل إلى أندرويد وآيفون في مصر والسعودية",
-      "url": "https://arabhardware.net/news/google-antigravity-mobile",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-23T11:53:26Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "تطبيق Google Antigravity يصل إلى أندرويد وآيفون في مصر والسعودية",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "توفير 96% من الطاقة.. خدعة رياضية تقدم \"حلا سحريا\" لمشكلة الذكاء الاصطناعي",
-      "url": "https://www.aljazeera.net/science/2026/12/23/96-%d8%aa%d9%88%d9%81%d9%8a%d8%b1-%d9%84%d9%84%d8%b7%d8%a7%d9%82%d8%a9-%d9%87%d9%84-%d9%88%d8%ac%d8%af-%d8%a7%d9%84%d8%b9%d9%84%d9%85%d8%a7%d8%a1-%d8%a7%d9%84%d8%ad%d9%84?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-23T11:48:13Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "توفير 96% من الطاقة.. خدعة رياضية تقدم \"حلا سحريا\" لمشكلة الذكاء الاصطناعي",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Samsung Display teases bigger and brighter QD-OLED TVs for CES 2027",
-      "url": "https://www.engadget.com/2355057/samsung-display-bigger-and-brighter-qd-oled-ces-2027/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-23T11:47:23Z",
-      "category": "أخبار التقنية",
-      "title_ar": "سامسونج ديسبلاي تُشوق لأجهزة تلفزيون QD-OLED أكبر وأكثر سطوعًا لمعرض الإلكترونيات الاستهلاكية 2027",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "إعادة ضبط استهلاك Claude تنتهي صباح 25 ديسمبر بتوقيت القاهرة",
-      "url": "https://arabhardware.net/news/claude-usage-reset-deadline",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-23T11:29:00Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "إعادة ضبط استهلاك Claude تنتهي صباح 25 ديسمبر بتوقيت القاهرة",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "This $99 phone has a vibe-codable OS",
-      "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-23T10:39:56Z",
-      "category": "أخبار التقنية",
-      "title_ar": "يحتوي هذا الهاتف الذي يبلغ سعره 99 دولارًا على نظام تشغيل قابل للترميز بالاهتزاز",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "OPPO تطلق هاتفي Reno17 و Reno17 F في إندونيسيا | المواصفات والأسعار",
-      "url": "https://arabhardware.net/news/oppo-reno17-f-indonesia-launch",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-23T10:36:06Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "OPPO تطلق هاتفي Reno17 و Reno17 F في إندونيسيا | المواصفات والأسعار",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
       "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
       "source": "wired",
@@ -238,26 +308,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "فيوليت.. هاتف مفتوح يضع الذكاء الاصطناعي مكان متجر التطبيقات",
-      "url": "https://www.aljazeera.net/tech/2026/12/23/%d9%81%d9%8a%d9%88%d9%84%d9%8a%d8%aa-%d9%87%d8%a7%d8%aa%d9%81-%d9%85%d9%81%d8%aa%d9%88%d8%ad-%d9%8a%d8%b6%d8%b9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-23T10:01:01Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "فيوليت.. هاتف مفتوح يضع الذكاء الاصطناعي مكان متجر التطبيقات",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "الهواتف الذكية ومسؤوليات جديدة تقود المسنين إلى مقاعد الدراسة في غزة",
-      "url": "https://www.aljazeera.net/politics/2026/12/23/%d9%85%d8%af%d8%b1%d8%b3%d8%a9-%d8%aa%d8%b9%d9%84%d9%8a%d9%85-%d8%ba%d8%b2%d8%a9-%d9%81%d9%84%d8%b3%d8%b7%d9%8a%d9%86-%d8%a7%d8%ad%d8%aa%d9%84%d8%a7%d9%84-%d8%a3%d9%85%d9%8a%d8%a9?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-23T09:59:06Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "الهواتف الذكية ومسؤوليات جديدة تقود المسنين إلى مقاعد الدراسة في غزة",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "الصين تتحدى القبة الذهبية الأميركية بإختبر صاروخًي في الفضاء",
       "url": "https://techvoicearabia.com/china-space-interceptor-test-golden-dome-race/",
       "source": "techvoice",
@@ -265,26 +315,6 @@
       "published_at": "2026-12-23T09:13:06Z",
       "category": "أخبار التقنية",
       "title_ar": "الصين تتحدى القبة الذهبية الأميركية بإختبر صاروخًي في الفضاء",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "استوديو PlatinumGames يؤكد توقف تطوير لعبة Project G.G. حاليًا",
-      "url": "https://arabhardware.net/news/platinumgames-project-gg-on-hold",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-23T07:42:20Z",
-      "category": "أخبار التقنية",
-      "title_ar": "استوديو PlatinumGames يؤكد توقف تطوير لعبة Project G.G. حاليًا",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "الكشف عن Steelslayer | توسعة مجانية ثانية للعبة Silksong في 2027",
-      "url": "https://arabhardware.net/news/hollow-knight-silksong-steelslayer-free-expansion",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-23T07:31:53Z",
-      "category": "أخبار التقنية",
-      "title_ar": "الكشف عن Steelslayer | توسعة مجانية ثانية للعبة Silksong في 2027",
       "translation_status": "original_ar"
     },
     {
@@ -332,17 +362,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
-      "url": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
-      "source": "arstechnica",
-      "source_name": "Ars Technica",
-      "published_at": "2026-12-22T19:55:05Z",
-      "category": "أخبار التقنية",
-      "title_ar": "الولايات المتحدة تكشف عن لائحة اتهام تكشف عن هوية اثنين من المتهمين بأنهما من قراصنة ShinyHunters الرئيسيين",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
       "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
       "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
       "source": "wired",
@@ -350,17 +369,6 @@
       "published_at": "2026-12-22T18:00:43Z",
       "category": "أخبار التقنية",
       "title_ar": "هناك أخبار جيدة وأخبار سيئة في تقرير التصحيح مفتوح المصدر الجديد من Anthropic",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Uber and WeRide expand self-driving vehicle partnership to London",
-      "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-22T17:21:13Z",
-      "category": "أخبار التقنية",
-      "title_ar": "توسِّع أوبر وWeRide نطاق شراكتهما في مجال وسائل التنقُّل ذاتية القيادة لتشمل لندن",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
@@ -405,7 +413,7 @@
       "id": "technologyarabia",
       "name": "مجلة التقنية العربية",
       "url": "https://technologyarabia.com/",
-      "active": false
+      "active": true
     },
     {
       "id": "arrafni",
