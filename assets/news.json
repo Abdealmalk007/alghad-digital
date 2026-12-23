@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T11:15:56Z",
+  "generated_at": "2026-12-23T11:46:32Z",
   "articles": [
     {
       "title": "This $99 phone has a vibe-codable OS",
@@ -62,6 +62,16 @@
       "published_at": "2026-12-23T09:13:06Z",
       "category": "أخبار التقنية",
       "title_ar": "الصين تتحدى القبة الذهبية الأميركية بإختبر صاروخًي في الفضاء",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "حرب الرقائق تتسع.. الصين تتحدى وأوروبا تعترض",
+      "url": "https://www.aljazeera.net/politics/2026/12/23/%d8%ad%d8%b1%d8%a8-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d8%a6%d9%82-%d8%aa%d8%aa%d8%b3%d8%b9-%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%aa%d8%aa%d8%ad%d8%af%d9%89-%d9%88%d8%a3%d9%88%d8%b1%d9%88%d8%a8%d8%a7?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-23T08:34:32Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "حرب الرقائق تتسع.. الصين تتحدى وأوروبا تعترض",
       "translation_status": "original_ar"
     },
     {
@@ -303,16 +313,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "Apple تصلح تسريب عنوان IP عبر Private Relay في macOS 27.3.1",
-      "url": "https://3arrafni.com/tech-news/macos-27-3-1-private-relay-ip-leak-fix",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-22T22:50:13Z",
-      "category": "أخبار التقنية",
-      "title_ar": "Apple تصلح تسريب عنوان IP عبر Private Relay في macOS 27.3.1",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
       "url": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
       "source": "arstechnica",
@@ -408,7 +408,7 @@
       "id": "technologyarabia",
       "name": "مجلة التقنية العربية",
       "url": "https://technologyarabia.com/",
-      "active": false
+      "active": true
     },
     {
       "id": "arrafni",
