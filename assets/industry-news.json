@@ -1,10 +1,62 @@
 {
   "version": 1,
-  "generated_at": "2026-12-22T17:56:46Z",
+  "generated_at": "2026-12-23T11:15:58Z",
   "topics": {
     "ai": {
       "title": "الذكاء الاصطناعي",
       "articles": [
+        {
+          "title": "[Infographic] From Smart TV to AI Screens: Samsung Opens a New Chapter for Television",
+          "url": "https://news.samsung.com/global/infographic-from-smart-tv-to-ai-screens-samsung-opens-a-new-chapter-for-television",
+          "source": "samsung",
+          "source_name": "Samsung",
+          "published_at": "2026-12-23T08:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": "[إنفوجرافيك] من التلفزيون الذكي إلى شاشات الذكاء الاصطناعي: سامسونج تفتح فصلًا جديدًا للتلفزيون",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "How we’re partnering with Japan’s creative community to build AI responsibly",
+          "url": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026/",
+          "source": "google",
+          "source_name": "Google",
+          "published_at": "2026-12-23T02:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": "كيف نتعاون مع المجتمع الإبداعي في اليابان لبناء الذكاء الاصطناعي بمسؤولية",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "How we got Gemini back to the frontier",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+          "source": "google",
+          "source_name": "Google",
+          "published_at": "2026-12-22T19:20:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": "كيف أعِدنا Gemini إلى الحدود",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates",
+          "source": "openai",
+          "source_name": "OpenAI · ChatGPT",
+          "published_at": "2026-12-22T19:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": "أصبح ChatGPT الجديد للخدمات المالية أكثر ذكاءً مع GPT-6.3 Astra",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
         {
           "title": "Samsung To Unveil New Bespoke AI Appliances Designed To Make Better Use of Space and Time at CES 2027",
           "url": "https://news.samsung.com/global/samsung-to-unveil-new-bespoke-ai-appliances-designed-to-make-better-use-of-space-and-time-at-ces-2027",
@@ -41,6 +93,19 @@
           "official": true,
           "topic": "ai",
           "title_ar": "توفير الإشراف الأمني في الوقت الفعلي للوكلاء العاملين بالذكاء الاصطناعي",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "An update on OpenAI’s approach to safety cases",
+          "url": "https://openai.com/index/openai-safety-cases-update",
+          "source": "openai",
+          "source_name": "OpenAI · ChatGPT",
+          "published_at": "2026-12-22T12:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": "تحديث حول نهج OpenAI في حالات السلامة",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
@@ -136,32 +201,6 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "The next generation of game development",
-          "url": "https://openai.com/index/next-generation-game-development",
-          "source": "openai",
-          "source_name": "OpenAI · ChatGPT",
-          "published_at": "2026-12-21T05:44:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "الجيل التالي من تطوير الألعاب",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-          "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-          "source": "openai",
-          "source_name": "OpenAI · ChatGPT",
-          "published_at": "2026-12-21T00:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "تحصل Hebbia على الإجابة الصحيحة في 40% خطوات أقل مع GPT-6.3",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
           "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
           "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
           "source": "googleai",
@@ -199,51 +238,51 @@
           "title_ar": "نقدم لكم EmbeddingGemma للطب الحيوي",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-          "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-          "source": "googleai",
-          "source_name": "Google AI · Gemini",
-          "published_at": "2026-12-17T17:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "جرّب تطبيق Google Finance الجديد على نظام التشغيل iOS للحصول على بيانات السوق في الوقت الفعلي ورؤى فورية.",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "A new fund to help scientists validate AI-generated ideas",
-          "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
-          "source": "google",
-          "source_name": "Google",
-          "published_at": "2026-12-17T17:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "صندوق جديد لمساعدة العلماء على التحقق من صحة الأفكار التي يولدها الذكاء الاصطناعي",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "What artists taught us about creative tools in 2026",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-          "source": "googleai",
-          "source_name": "Google AI · Gemini",
-          "published_at": "2026-12-17T14:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "ما علّمنا إياه الفنانون عن الأدوات الإبداعية في عام 2026",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
         }
       ]
     },
     "companies": {
       "title": "الشركات التقنية الكبرى",
       "articles": [
+        {
+          "title": "[Infographic] From Smart TV to AI Screens: Samsung Opens a New Chapter for Television",
+          "url": "https://news.samsung.com/global/infographic-from-smart-tv-to-ai-screens-samsung-opens-a-new-chapter-for-television",
+          "source": "samsung",
+          "source_name": "Samsung",
+          "published_at": "2026-12-23T08:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": "[إنفوجرافيك] من التلفزيون الذكي إلى شاشات الذكاء الاصطناعي: سامسونج تفتح فصلًا جديدًا للتلفزيون",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "How we’re partnering with Japan’s creative community to build AI responsibly",
+          "url": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026/",
+          "source": "google",
+          "source_name": "Google",
+          "published_at": "2026-12-23T02:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": "كيف نتعاون مع المجتمع الإبداعي في اليابان لبناء الذكاء الاصطناعي بمسؤولية",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "How we got Gemini back to the frontier",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+          "source": "google",
+          "source_name": "Google",
+          "published_at": "2026-12-22T19:20:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": "كيف أعِدنا Gemini إلى الحدود",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
         {
           "title": "Samsung To Unveil New Bespoke AI Appliances Designed To Make Better Use of Space and Time at CES 2027",
           "url": "https://news.samsung.com/global/samsung-to-unveil-new-bespoke-ai-appliances-designed-to-make-better-use-of-space-and-time-at-ces-2027",
@@ -323,19 +362,6 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "Samsung Unveils New Soundbar Lineup Ahead of CES 2027, Led by Flagship HW-Q1000J",
-          "url": "https://news.samsung.com/global/samsung-unveils-new-soundbar-lineup-ahead-of-ces-2027-led-by-flagship-hw-q1000j",
-          "source": "samsung",
-          "source_name": "Samsung",
-          "published_at": "2026-12-22T08:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "سامسونج تكشف عن تشكيلة مكبرات الصوت الجديدة قبل معرض CES 2027، بقيادة الطراز الرائد HW-Q1000J",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
           "title": "Spot market shifts faster with Google Trends in Ask Advisor.",
           "url": "https://blog.google/products/marketingplatform/analytics/google-trends-ask-advisor/",
           "source": "google",
@@ -345,32 +371,6 @@
           "official": true,
           "topic": "companies",
           "title_ar": "يتغير السوق الفوري بشكل أسرع مع Google Trends في Ask Advisor.",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "70 of our most helpful tips and prompts of 2026",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-          "source": "google",
-          "source_name": "Google",
-          "published_at": "2026-12-21T16:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "70 من أكثر نصائحنا وإرشاداتنا فائدة لعام 2026",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-          "source": "google",
-          "source_name": "Google",
-          "published_at": "2026-12-18T16:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "استعراض Google لعام 2026: إنجازات بحثية لعصر الوكلاء",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
@@ -483,6 +483,19 @@
     "cars": {
       "title": "السيارات والتقنيات الحديثة",
       "articles": [
+        {
+          "title": "Toyota Announces Full-Scale Renovation of Motomachi Plant",
+          "url": "https://global.toyota/en/newsroom/corporate/45103686.html",
+          "source": "toyotaglobal",
+          "source_name": "Toyota Global",
+          "published_at": "2026-12-23T03:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "تويوتا تعلن عن تجديد شامل لمصنع موتوماتشي",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
         {
           "title": "[Additional Image Uploaded] Tech Development at Toyota",
           "url": "https://global.toyota/en/newsroom/corporate/45079086.html",
@@ -665,54 +678,15 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "Porsche 911 GT3 R wins championships and races worldwide in 2026",
-          "url": "https://newsroom.porsche.com/en/2026/motorsports/porsche-gt3-r-season-2026-successes-43827.html",
-          "source": "porsche",
-          "source_name": "Porsche",
-          "published_at": "2026-11-25T08:00:00Z",
+          "title": "Subaru Corporation Announces Consolidated Financial Results for the First Half of FYE 2027",
+          "url": "https://www.subaru.co.jp/en/ir/library/results.html",
+          "source": "subaru",
+          "source_name": "Subaru",
+          "published_at": "2026-11-10T04:00:01Z",
           "language": "en",
           "official": true,
           "topic": "cars",
-          "title_ar": "بورشه 911 جي تي 3 آر تفوز بالبطولات والسباقات في جميع أنحاء العالم في عام 2026",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Launch of the New Camry in Japan",
-          "url": "https://global.toyota/en/newsroom/toyota/44987481.html",
-          "source": "toyotaglobal",
-          "source_name": "Toyota Global",
-          "published_at": "2026-11-25T04:30:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": "إطلاق سيارة كامري الجديدة في اليابان",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Development of first all-electric 718 Boxster reaches the home straight",
-          "url": "https://newsroom.porsche.com/en/2026/products/porsche-all-electric-718-boxster-development-43799.html",
-          "source": "porsche",
-          "source_name": "Porsche",
-          "published_at": "2026-11-24T15:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": "اقتراب تطوير أول سيارة 718 بوكستر كهربائية بالكامل من خط النهاية",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Porsche presents new-generation dashcam",
-          "url": "https://newsroom.porsche.com/en/2026/products/porsche-dashcam-gen-2-43800.html",
-          "source": "porsche",
-          "source_name": "Porsche",
-          "published_at": "2026-11-24T08:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": "بورشه تقدّم الجيل الجديد من كاميرات لوحة القيادة",
+          "title_ar": "تعلن شركة سوبارو عن النتائج المالية الموحدة للنصف الأول من السنة المالية المنتهية في عام 2027",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         }
@@ -867,8 +841,8 @@
       "topics": [
         "cars"
       ],
-      "feed_available": true,
-      "directory_only": false
+      "feed_available": false,
+      "directory_only": true
     },
     {
       "id": "subaru",
