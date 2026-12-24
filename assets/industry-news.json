@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T17:52:18Z",
+  "generated_at": "2026-12-24T11:47:16Z",
   "topics": {
     "ai": {
       "title": "الذكاء الاصطناعي",
@@ -41,6 +41,19 @@
           "official": true,
           "topic": "ai",
           "title_ar": "إضفاء الحيوية على العوالم",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "A Sonnet for Another Machine",
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+          "source": "openai",
+          "source_name": "OpenAI · ChatGPT",
+          "published_at": "2026-12-23T00:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": "سوناتا لآلة أخرى",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
@@ -188,19 +201,6 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "Introducing OpenAI Voyager",
-          "url": "https://openai.com/index/voyager",
-          "source": "openai",
-          "source_name": "OpenAI · ChatGPT",
-          "published_at": "2026-12-21T14:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "نقدم لكم OpenAI Voyager",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
           "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
           "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
           "source": "googleai",
@@ -244,6 +244,19 @@
     "companies": {
       "title": "الشركات التقنية الكبرى",
       "articles": [
+        {
+          "title": "Samsung TV Plus Brings ‘The Nutcracker’ and ‘NANTA’ to 30 Countries",
+          "url": "https://news.samsung.com/global/samsung-tv-plus-brings-the-nutcracker-and-nanta-to-30-countries",
+          "source": "samsung",
+          "source_name": "Samsung",
+          "published_at": "2026-12-24T08:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": "Samsung TV Plus تعرض \"The Nutcracker\" و\"NANTA\" في 30 دولة",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
         {
           "title": "[Infographic] From Smart TV to AI Screens: Samsung Opens a New Chapter for Television",
           "url": "https://news.samsung.com/global/infographic-from-smart-tv-to-ai-screens-samsung-opens-a-new-chapter-for-television",
@@ -345,19 +358,6 @@
           "official": true,
           "topic": "companies",
           "title_ar": "[الفائز بجائزة CES Innovation Awards® 2027] LPDDR5X SOCAMM2: وحدة خادم ذكاء اصطناعي مدمجة مدعومة بذاكرة محمولة منخفضة الطاقة",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "[Editorial] Trust: The Foundation of a True AI Companion",
-          "url": "https://news.samsung.com/global/editorial-trust-the-foundation-of-a-true-ai-companion",
-          "source": "samsung",
-          "source_name": "Samsung",
-          "published_at": "2026-12-22T08:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "[مقال افتتاحي] الثقة: أساس الرفيق الحقيقي للذكاء الاصطناعي",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
@@ -484,15 +484,41 @@
       "title": "السيارات والتقنيات الحديثة",
       "articles": [
         {
-          "title": "Community involvement: Porsche looks back on two international initiatives",
-          "url": "https://newsroom.porsche.com/en/2026/sustainability/porsche-join-the-porsche-ride-training-recruitment-center-philippines--44052.html",
-          "source": "porsche",
-          "source_name": "Porsche",
-          "published_at": "2026-12-23T08:00:00Z",
+          "title": "Subaru Corporation Announces Production, Japan Sales and Export Results for November 2026",
+          "url": "https://www.subaru.co.jp/news-en/2026_12_24_114006/",
+          "source": "subaru",
+          "source_name": "Subaru",
+          "published_at": "2026-12-24T06:00:00Z",
           "language": "en",
           "official": true,
           "topic": "cars",
-          "title_ar": "المشاركة المجتمعية: تستذكر بورشه مبادرتين دوليتين",
+          "title_ar": "تعلن شركة سوبارو عن نتائج الإنتاج والمبيعات في اليابان والصادرات لشهر نوفمبر 2026",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Sales, Production, and Export Results for November 2026",
+          "url": "https://global.toyota/en/company/profile/production-sales-figures/202611.html",
+          "source": "toyotaglobal",
+          "source_name": "Toyota Global",
+          "published_at": "2026-12-24T04:30:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "نتائج المبيعات والإنتاج والتصدير لشهر نوفمبر 2026",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "GAZOO Racing to Exhibit at Tokyo Auto Salon 2027",
+          "url": "https://global.toyota/en/newsroom/corporate/45099625.html",
+          "source": "toyotaglobal",
+          "source_name": "Toyota Global",
+          "published_at": "2026-12-24T04:30:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "ستشارك غازو ريسينغ في معرض طوكيو للسيارات 2027",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
@@ -523,44 +549,6 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "Sports car DNA on runners: the Porsche 911 meets its on-snow match",
-          "url": "https://newsroom.porsche.com/en/2026/scene-passion/porsche-911-carrera-4-gts-sledge-morerod-43976.html",
-          "source": "porsche",
-          "source_name": "Porsche",
-          "published_at": "2026-12-22T08:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": "الحمض النووي للسيارات الرياضية على الزلاجات: سيارة بورشه 911 تلتقي بنظيرتها على الثلج",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Porsche congratulates Manfred Schurti on his 85th birthday",
-          "url": "https://newsroom.porsche.com/en/2026/history/porsche-manfred-schurti-85th-birthday-44043.html",
-          "source": "porsche",
-          "source_name": "Porsche",
-          "published_at": "2026-12-21T08:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": null,
-          "translation_status": "unavailable"
-        },
-        {
-          "title": "Boxster Christmas Special: the fourth generation",
-          "url": "https://newsroom.porsche.com/en/2026/history/porsche-boxster-christmas-special-982-44021.html",
-          "source": "porsche",
-          "source_name": "Porsche",
-          "published_at": "2026-12-20T08:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": "عرض عيد الميلاد الخاص لسيارة بوكستر: الجيل الرابع",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
           "title": "Driving Possibilities Across Southern Nevada: Serving Up Healthy Hearts and Minds",
           "url": "https://pressroom.toyota.com/driving-possibilities-across-southern-nevada-serving-up-healthy-hearts-and-minds/",
           "source": "toyota",
@@ -587,19 +575,6 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "Sunday Drives: a Porsche 356 Christmas vacation",
-          "url": "https://newsroom.porsche.com/en/2026/scene-passion/porsche-sunday-drives-florida-mark-pribanic-43965.html",
-          "source": "porsche",
-          "source_name": "Porsche",
-          "published_at": "2026-12-18T08:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": "جولات يوم الأحد: عطلة عيد الميلاد مع سيارة بورشه 356",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
           "title": "GAZOO Racing Announces 2027 Motorsport Program",
           "url": "https://global.toyota/en/newsroom/corporate/45081116.html",
           "source": "toyotaglobal",
@@ -609,19 +584,6 @@
           "official": true,
           "topic": "cars",
           "title_ar": "تعلن غازو ريسينغ عن برنامج رياضة السيارات لعام 2027",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Tokyo-Hakone Ekiden: All Runner Management Vehicles to Be All-new Lexus BEVs",
-          "url": "https://global.toyota/en/newsroom/corporate/45061000.html",
-          "source": "toyotaglobal",
-          "source_name": "Toyota Global",
-          "published_at": "2026-12-17T04:30:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": "سباق طوكيو-هاكوني إيكيدن: جميع مركبات إدارة العدائين ستكون مركبات لكزس كهربائية بالكامل جديدة كليًا",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
@@ -712,6 +674,45 @@
           "official": true,
           "topic": "cars",
           "title_ar": "إشعار بشأن حالة إعادة شراء الأسهم",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Subaru Corporation Announces Production, Japan Sales and Export Results for October 2026",
+          "url": "https://www.subaru.co.jp/news-en/2026_11_27_134928/",
+          "source": "subaru",
+          "source_name": "Subaru",
+          "published_at": "2026-11-27T06:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "تعلن شركة سوبارو عن نتائج الإنتاج والمبيعات في اليابان والصادرات لشهر أكتوبر 2026",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Porsche 911 GT3 R wins championships and races worldwide in 2026",
+          "url": "https://newsroom.porsche.com/en/2026/motorsports/porsche-gt3-r-season-2026-successes-43827.html",
+          "source": "porsche",
+          "source_name": "Porsche",
+          "published_at": "2026-11-25T08:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "بورشه 911 جي تي 3 آر تفوز بالبطولات والسباقات في جميع أنحاء العالم في عام 2026",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Development of first all-electric 718 Boxster reaches the home straight",
+          "url": "https://newsroom.porsche.com/en/2026/products/porsche-all-electric-718-boxster-development-43799.html",
+          "source": "porsche",
+          "source_name": "Porsche",
+          "published_at": "2026-11-24T15:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "اقتراب تطوير أول سيارة 718 بوكستر كهربائية بالكامل من خط النهاية",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         }
