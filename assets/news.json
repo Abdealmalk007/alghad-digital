@@ -1,7 +1,237 @@
 {
   "version": 1,
-  "generated_at": "2026-12-24T12:24:00Z",
+  "generated_at": "2026-12-24T15:08:13Z",
   "articles": [
+    {
+      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+      "source": "arstechnica",
+      "source_name": "Ars Technica",
+      "published_at": "2026-12-24T15:00:23Z",
+      "category": "أخبار التقنية",
+      "title_ar": "نظرت مركبة فضائية إلى الأرض لمعرفة كيفية اكتشاف المحيطات على الكواكب الخارجية",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-24T15:00:00Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "يعمل تطبيق المهام الشهير Things الآن مع ChatGPT وClaude",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "ميزة Claude لحفظ بيانات الدخول تسجل دخولك إلى المواقع تلقائياً",
+      "url": "https://3arrafni.com/tech-news/claude-saved-logins",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-24T14:51:45Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "ميزة Claude لحفظ بيانات الدخول تسجل دخولك إلى المواقع تلقائياً",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "مايكروسوفت: 30 دولارًا لتشغيل الذكاء الاصطناعي في حملة سيبرانية استهدفت مؤسسات مالية",
+      "url": "https://aitnews.com/2026/12/24/%d8%aa%d9%83%d9%84%d9%81%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d9%85%d8%a7%d9%84%d9%8a%d8%a9/",
+      "source": "aitnews",
+      "source_name": "البوابة التقنية",
+      "published_at": "2026-12-24T14:41:59Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "مايكروسوفت: 30 دولارًا لتشغيل الذكاء الاصطناعي في حملة سيبرانية استهدفت مؤسسات مالية",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "أستراليا تعلّق عشرات الخدمات الحكومية الرقمية للحدّ من مخاطر الهجمات السيبرانية",
+      "url": "https://aitnews.com/2026/12/24/%d8%a3%d8%b3%d8%aa%d8%b1%d8%a7%d9%84%d9%8a%d8%a7-%d8%aa%d8%b9%d9%84%d9%8a%d9%82-%d8%a7%d9%84%d8%ae%d8%af%d9%85%d8%a7%d8%aa-%d8%a7%d9%84%d8%ad%d9%83%d9%88%d9%85%d9%8a%d8%a9/",
+      "source": "aitnews",
+      "source_name": "البوابة التقنية",
+      "published_at": "2026-12-24T14:40:52Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "أستراليا تعلّق عشرات الخدمات الحكومية الرقمية للحدّ من مخاطر الهجمات السيبرانية",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "واشنطن وبكين تمدّدان الهدنة التجارية والصين تجدّد تحذيرها من قيود الرقاقات",
+      "url": "https://aitnews.com/2026/12/24/%d8%aa%d9%85%d8%af%d9%8a%d8%af-%d8%a7%d9%84%d9%87%d8%af%d9%86%d8%a9-%d8%a7%d9%84%d8%aa%d8%ac%d8%a7%d8%b1%d9%8a%d8%a9-%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa/",
+      "source": "aitnews",
+      "source_name": "البوابة التقنية",
+      "published_at": "2026-12-24T14:40:17Z",
+      "category": "أخبار التقنية",
+      "title_ar": "واشنطن وبكين تمدّدان الهدنة التجارية والصين تجدّد تحذيرها من قيود الرقاقات",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "OpenAI تؤكد أن موظفًا عطّل الرقابة عمدًا وتقرّر استئناف اختبار نموذجها",
+      "url": "https://aitnews.com/2026/12/24/%d8%a7%d8%b3%d8%aa%d8%a6%d9%86%d8%a7%d9%81-%d8%a7%d8%ae%d8%aa%d8%a8%d8%a7%d8%b1-%d9%86%d9%85%d9%88%d8%b0%d8%ac-%d8%aa%d8%b9%d8%b7%d9%8a%d9%84-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d8%a8%d8%a9/",
+      "source": "aitnews",
+      "source_name": "البوابة التقنية",
+      "published_at": "2026-12-24T14:37:55Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "OpenAI تؤكد أن موظفًا عطّل الرقابة عمدًا وتقرّر استئناف اختبار نموذجها",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "بدء طرح تحديث One UI 9 Watch المستقر لساعتي Galaxy Watch 6 و6 Classic",
+      "url": "https://3arrafni.com/tech-news/galaxy-watch-6-one-ui-9-watch-stable-update",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-24T13:56:45Z",
+      "category": "أخبار التقنية",
+      "title_ar": "بدء طرح تحديث One UI 9 Watch المستقر لساعتي Galaxy Watch 6 و6 Classic",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "FCC bans imports and sales of 'rebranded' DJI drones and cameras",
+      "url": "https://www.engadget.com/2356219/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-24T13:55:27Z",
+      "category": "أخبار التقنية",
+      "title_ar": "هيئة الاتصالات الفيدرالية تحظر استيراد وبيع طائرات الدرون والكاميرات \"المعاد تسميتها\" من شركة DJI",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-24T13:45:26Z",
+      "category": "أخبار التقنية",
+      "title_ar": "محكمة هولندية تحظر بيع \"نظارات ميتا المنحرفة\" مستشهدة بمخاطر الخصوصية العامة",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "The popular tablets that are losing software support in 2027",
+      "url": "https://www.engadget.com/2356082/popular-tablets-losing-software-support-2027/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-24T13:15:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "الأجهزة اللوحية الشهيرة التي ستفقد دعم البرامج في عام 2027",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-24T13:08:03Z",
+      "category": "أخبار التقنية",
+      "title_ar": "كان موظفو ميتا يعلمون أن إجابات الذكاء الاصطناعي قد \"تبعد حركة المرور عن الناشرين\"",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "هواوي FreeClip 2 Color Play ترتقي بأناقة السماعات المفتوحة بألوان جريئ",
+      "url": "https://arabhardware.net/news/huawei-freeclip-2-color-play",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-24T13:05:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "هواوي FreeClip 2 Color Play ترتقي بأناقة السماعات المفتوحة بألوان جريئ",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "محكمة هولندية تحظر بيع نظارات ميتا الذكية بسبب مخاطر التصوير الخفي",
+      "url": "https://aitnews.com/2026/12/24/%d9%87%d9%88%d9%84%d9%86%d8%af%d8%a7-%d8%ad%d8%b8%d8%b1-%d9%86%d8%b8%d8%a7%d8%b1%d8%a7%d8%aa-%d9%85%d9%8a%d8%aa%d8%a7/",
+      "source": "aitnews",
+      "source_name": "البوابة التقنية",
+      "published_at": "2026-12-24T13:02:56Z",
+      "category": "أخبار التقنية",
+      "title_ar": "محكمة هولندية تحظر بيع نظارات ميتا الذكية بسبب مخاطر التصوير الخفي",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "مهلة سجل محادثات Copilot: سجّل الدخول قبل 31 ديسمبر للاحتفاظ بها",
+      "url": "https://3arrafni.com/tech-news/copilot-chat-history-deadline-december-31-2026",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-24T13:01:45Z",
+      "category": "أخبار التقنية",
+      "title_ar": "مهلة سجل محادثات Copilot: سجّل الدخول قبل 31 ديسمبر للاحتفاظ بها",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "ADATA تكشف عن أحدث ابتكاراتها في الذكاء الاصطناعي خلال معرض CES 2027",
+      "url": "https://arabhardware.net/news/adata-new-products-ces-2027",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-24T13:01:00Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "ADATA تكشف عن أحدث ابتكاراتها في الذكاء الاصطناعي خلال معرض CES 2027",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+      "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+      "source": "arstechnica",
+      "source_name": "Ars Technica",
+      "published_at": "2026-12-24T13:00:41Z",
+      "category": "أخبار التقنية",
+      "title_ar": "لم تكن أفضل التقنيات لعام 2026 هي الأشياء التي أرادتني الشركات أن أشتريها",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Tech's biggest losers of 2026",
+      "url": "https://www.engadget.com/2355840/techs-biggest-losers-of-2026/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-24T13:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "أكبر الخاسرين في مجال التكنولوجيا لعام 2026",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "The Netherlands bans sales of Meta's smart glasses over privacy concerns",
+      "url": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-24T12:44:45Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تحظر هولندا مبيعات النظارات الذكية من ميتا بسبب مخاوف تتعلق بالخصوصية",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "سامسونج تكشف في معرض CES 2027‏ عن أجهزة Bespoke AI‏ جديدة",
+      "url": "https://arabhardware.net/news/samsung-bespoke-ai-ces-2027-ai",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-24T12:37:00Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "سامسونج تكشف في معرض CES 2027‏ عن أجهزة Bespoke AI‏ جديدة",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-24T12:34:55Z",
+      "category": "أخبار التقنية",
+      "title_ar": "أُمرت ميتا بالتوقف عن بيع النظارات الذكية في هولندا",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "CES 2027: مقارنة 10 شاشات OLED للألعاب من ASUS وMSI وLG",
+      "url": "https://arabhardware.net/articles/oled-gaming-monitors-ces-2027-comparison",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-24T12:26:30Z",
+      "category": "أخبار التقنية",
+      "title_ar": "CES 2027: مقارنة 10 شاشات OLED للألعاب من ASUS وMSI وLG",
+      "translation_status": "original_ar"
+    },
     {
       "title": "روبوتات تصنع الرقائق.. ورقائق تشغّل الروبوتات: اتفاق ياباني يفتح سباقًا جديدًا",
       "url": "https://techvoicearabia.com/renesas-atom-humanoid-robot-chips/",
@@ -10,6 +240,16 @@
       "published_at": "2026-12-24T12:15:10Z",
       "category": "الذكاء الاصطناعي",
       "title_ar": "روبوتات تصنع الرقائق.. ورقائق تشغّل الروبوتات: اتفاق ياباني يفتح سباقًا جديدًا",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Google Home يتيح إنشاء أتمتة المنزل الذكي عبر وصفها بالكلمات",
+      "url": "https://3arrafni.com/tech-news/google-home-help-me-create-automations",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-24T12:06:45Z",
+      "category": "أخبار التقنية",
+      "title_ar": "Google Home يتيح إنشاء أتمتة المنزل الذكي عبر وصفها بالكلمات",
       "translation_status": "original_ar"
     },
     {
@@ -22,6 +262,16 @@
       "title_ar": "قدمنا بعض التوقعات الكبيرة لعام 2026 في مجال الرحلات الفضائية. كيف كان أداؤنا؟",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
+    },
+    {
+      "title": "أسعار هواتف سامسونج في مصر والسعودية والإمارات | سلسلتا Galaxy S وA",
+      "url": "https://arabhardware.net/articles/samsung-phone-prices-egypt-saudi-uae",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-24T12:00:00Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "أسعار هواتف سامسونج في مصر والسعودية والإمارات | سلسلتا Galaxy S وA",
+      "translation_status": "original_ar"
     },
     {
       "title": "توقف بيع نظارات ميتا في هولندا.. هل أصبحت الكاميرا الخفية ثمن الذكاء الاصطناعي؟",
@@ -44,57 +294,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "OPPO تطلق هاتف A7 Ultra في الصين ببطارية 12000 مللي أمبير",
-      "url": "https://arabhardware.net/news/oppo-a7-ultra-china-launch",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-24T11:30:38Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "OPPO تطلق هاتف A7 Ultra في الصين ببطارية 12000 مللي أمبير",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "The FCC is retroactively banning ‘DJI white-label’ products",
-      "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-24T11:27:03Z",
-      "category": "أخبار التقنية",
-      "title_ar": "تحظر لجنة الاتصالات الفيدرالية بأثر رجعي منتجات \"العلامة البيضاء من DJI\"",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "عُمان تحصد المرتبة الثانية عالمياً في مؤشر البيانات المفتوحة وتعزز جاهزية اقتصادها الرقمي",
-      "url": "https://technologyarabia.com/archives/18510/oman-second-globally-open-data-index-2026/",
-      "source": "technologyarabia",
-      "source_name": "مجلة التقنية العربية",
-      "published_at": "2026-12-24T11:16:45Z",
-      "category": "أخبار التقنية",
-      "title_ar": "عُمان تحصد المرتبة الثانية عالمياً في مؤشر البيانات المفتوحة وتعزز جاهزية اقتصادها الرقمي",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "عُمان توسّع بنيتها الرقمية بافتتاح مركز بيانات «فرق» وإطلاق السحابة السيادية Nebula 2.0",
-      "url": "https://technologyarabia.com/archives/18509/oman-otech-farq-data-centre-nebula-2-cloud-2026/",
-      "source": "technologyarabia",
-      "source_name": "مجلة التقنية العربية",
-      "published_at": "2026-12-24T11:15:51Z",
-      "category": "أخبار التقنية",
-      "title_ar": "عُمان توسّع بنيتها الرقمية بافتتاح مركز بيانات «فرق» وإطلاق السحابة السيادية Nebula 2.0",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "GM تطلق Super Cruise للقيادة دون استخدام اليدين في السعودية",
-      "url": "https://3arrafni.com/tech-news/gm-super-cruise-saudi-arabia",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-24T11:11:45Z",
-      "category": "أخبار التقنية",
-      "title_ar": "GM تطلق Super Cruise للقيادة دون استخدام اليدين في السعودية",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "Roblox will pay $75 million to settle lawsuit by Texas AG Ken Paxton",
       "url": "https://www.engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton/",
       "source": "engadget",
@@ -104,181 +303,6 @@
       "title_ar": "ستدفع روبلوكس 75 مليون دولار لتسوية دعوى قضائية رفعها النائب العام لولاية تكساس كين باكستون",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
-    },
-    {
-      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
-      "source": "wired",
-      "source_name": "WIRED",
-      "published_at": "2026-12-24T11:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "العام الذي تعلم فيه الإنترنت التوقف عن القلق وحب المحتوى المزيف",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
-      "source": "wired",
-      "source_name": "WIRED",
-      "published_at": "2026-12-24T11:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "يشهد وادي السيليكون حسابًا روحيًا. ويبدأ الأمر بالبابا",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "مقابلة عرب هاردوير مع Extreme Networks حول كواليس الفورمولا 1",
-      "url": "https://arabhardware.net/articles/extreme-networks-formula-one-interview",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-24T10:51:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "مقابلة عرب هاردوير مع Extreme Networks حول كواليس الفورمولا 1",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "مهارات AI خبيثة على skills.sh سرقت كلمات مرور Windows",
-      "url": "https://3arrafni.com/tech-news/malicious-ai-skills-sh-windows-password-theft",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-24T10:16:45Z",
-      "category": "البرامج والإنترنت",
-      "title_ar": "مهارات AI خبيثة على skills.sh سرقت كلمات مرور Windows",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "How to watch the 2026 NFL Christmas games without cable",
-      "url": "https://www.engadget.com/2353155/how-to-watch-2026-nfl-christmas-day-games/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-24T10:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "كيفية مشاهدة مباريات عيد الميلاد 2026 للدوري الوطني لكرة القدم الأمريكية (NFL) بدون كابل",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "OpenAI تضيف توليد المؤثرات الصوتية والموسيقى إلى ChatGPT وCodex",
-      "url": "https://arabhardware.net/news/openai-chatgpt-sound-generation",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-24T09:59:58Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "OpenAI تضيف توليد المؤثرات الصوتية والموسيقى إلى ChatGPT وCodex",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "رسائل حب و”ابنة” رقمية.. أوبن إيه آي تكشف ما حدث داخل تجربة حفل الزفاف",
-      "url": "https://techvoicearabia.com/openai-eim1-wedding-agents-investigation/",
-      "source": "techvoice",
-      "source_name": "تيك فويس عربية",
-      "published_at": "2026-12-24T09:44:46Z",
-      "category": "أخبار التقنية",
-      "title_ar": "رسائل حب و”ابنة” رقمية.. أوبن إيه آي تكشف ما حدث داخل تجربة حفل الزفاف",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Tesla makes its first Cybercab delivery to an external customer",
-      "url": "https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-24T09:29:46Z",
-      "category": "أخبار التقنية",
-      "title_ar": "تسلا تسلم أول سيارة سايبركاب إلى عميل خارجي",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "تعطل Xbox Live يمنع تسجيل الدخول إلى Xbox حول العالم",
-      "url": "https://3arrafni.com/tech-news/xbox-live-sign-in-outage",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-24T09:21:45Z",
-      "category": "أخبار التقنية",
-      "title_ar": "تعطل Xbox Live يمنع تسجيل الدخول إلى Xbox حول العالم",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "حدّ للسرعة أربك مسيّرات أوكرانيا.. لماذا قيّدت سبيس إكس اتصالات ستارلينك؟",
-      "url": "https://techvoicearabia.com/spacex-starlink-ukraine-drone-speed-restrictions/",
-      "source": "techvoice",
-      "source_name": "تيك فويس عربية",
-      "published_at": "2026-12-24T09:19:56Z",
-      "category": "أخبار التقنية",
-      "title_ar": "حدّ للسرعة أربك مسيّرات أوكرانيا.. لماذا قيّدت سبيس إكس اتصالات ستارلينك؟",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Roblox تدفع 75 مليون دولار لتسوية قضية حماية الأطفال في تكساس",
-      "url": "https://arabhardware.net/news/roblox-texas-75-million-settlement",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-24T09:00:17Z",
-      "category": "أخبار التقنية",
-      "title_ar": "Roblox تدفع 75 مليون دولار لتسوية قضية حماية الأطفال في تكساس",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "تحذير من رسائل تصيد تنتحل LastPass لسرقة كلمات المرور الرئيسية",
-      "url": "https://3arrafni.com/tech-news/lastpass-phishing-master-passwords",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-24T08:26:45Z",
-      "category": "أخبار التقنية",
-      "title_ar": "تحذير من رسائل تصيد تنتحل LastPass لسرقة كلمات المرور الرئيسية",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Tencent تطلق نموذج Hy4.1 flash مفتوح الأوزان بنفس سعر Hy4 flash",
-      "url": "https://arabhardware.net/news/tencent-hy4-1-flash-open-weight",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-24T07:58:54Z",
-      "category": "أخبار التقنية",
-      "title_ar": "Tencent تطلق نموذج Hy4.1 flash مفتوح الأوزان بنفس سعر Hy4 flash",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use",
-      "url": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-24T07:53:55Z",
-      "category": "أخبار التقنية",
-      "title_ar": "تقول شركة سبيس إكس إنها خنقت اتصال ستارلينك في أوكرانيا بسبب الاستخدام غير المصرح به للطائرات بدون طيار",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "رقائق الذكاء الاصطناعي تتحول إلى سلاح يرتد على واشنطن في الشرق الأوسط",
-      "url": "https://www.aljazeera.net/video/2026/12/24/%d8%b1%d9%82%d8%a7%d8%a6%d9%82-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%aa%d8%aa%d8%ad%d9%88%d9%84-%d8%a5%d9%84%d9%89-%d8%b3%d9%84%d8%a7%d8%ad?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-24T07:53:24Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "رقائق الذكاء الاصطناعي تتحول إلى سلاح يرتد على واشنطن في الشرق الأوسط",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "توقف تحديثات أمان iOS 26 لـ iPhone: لماذا ينبغي الانتقال إلى iOS 27",
-      "url": "https://3arrafni.com/tech-news/ios-26-security-updates-stop-iphone-ios-27",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-24T07:31:45Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "توقف تحديثات أمان iOS 26 لـ iPhone: لماذا ينبغي الانتقال إلى iOS 27",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "المركزي الياباني يربط وتيرة رفع الفائدة بتطورات الذكاء الاصطناعي",
-      "url": "https://www.aljazeera.net/ebusiness/2026/12/24/%d8%a7%d9%84%d9%85%d8%b1%d9%83%d8%b2%d9%8a-%d8%a7%d9%84%d9%8a%d8%a7%d8%a8%d8%a7%d9%86%d9%8a-%d9%8a%d8%b1%d8%a8%d8%b7-%d9%88%d8%aa%d9%8a%d8%b1%d8%a9-%d8%b1%d9%81%d8%b9?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-24T07:15:24Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "المركزي الياباني يربط وتيرة رفع الفائدة بتطورات الذكاء الاصطناعي",
-      "translation_status": "original_ar"
     },
     {
       "title": "Roku's home screen is recommending Fox apps following acquisition",
@@ -332,28 +356,6 @@
       "published_at": "2026-12-23T10:30:00Z",
       "category": "أخبار التقنية",
       "title_ar": "خدعني طالب سابق من أجل قصة لصحيفة نيويورك تايمز عن الذكاء الاصطناعي. لقد أخطأ الهدف",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Google Home received an update in time for Christmas: Here's what's different",
-      "url": "https://www.engadget.com/2354889/google-home-christmas-update-what-is-different/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-22T23:29:46Z",
-      "category": "أخبار التقنية",
-      "title_ar": "تلقى Google Home تحديثًا في الوقت المناسب لعيد الميلاد: إليك ما هو مختلف",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-22T22:54:35Z",
-      "category": "أخبار التقنية",
-      "title_ar": "تُسوي غرامرلي دعوى قضائية من مؤلفين بشأن ميزة \"مراجعة الخبراء\" المدعومة بالذكاء الاصطناعي",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
