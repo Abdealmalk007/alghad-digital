@@ -1,7 +1,38 @@
 {
   "version": 1,
-  "generated_at": "2026-12-24T11:47:14Z",
+  "generated_at": "2026-12-24T12:24:00Z",
   "articles": [
+    {
+      "title": "روبوتات تصنع الرقائق.. ورقائق تشغّل الروبوتات: اتفاق ياباني يفتح سباقًا جديدًا",
+      "url": "https://techvoicearabia.com/renesas-atom-humanoid-robot-chips/",
+      "source": "techvoice",
+      "source_name": "تيك فويس عربية",
+      "published_at": "2026-12-24T12:15:10Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "روبوتات تصنع الرقائق.. ورقائق تشغّل الروبوتات: اتفاق ياباني يفتح سباقًا جديدًا",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+      "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+      "source": "arstechnica",
+      "source_name": "Ars Technica",
+      "published_at": "2026-12-24T12:00:10Z",
+      "category": "أخبار التقنية",
+      "title_ar": "قدمنا بعض التوقعات الكبيرة لعام 2026 في مجال الرحلات الفضائية. كيف كان أداؤنا؟",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "توقف بيع نظارات ميتا في هولندا.. هل أصبحت الكاميرا الخفية ثمن الذكاء الاصطناعي؟",
+      "url": "https://techvoicearabia.com/meta-sglasses-netherlands-court-privacy-ban/",
+      "source": "techvoice",
+      "source_name": "تيك فويس عربية",
+      "published_at": "2026-12-24T11:48:31Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "توقف بيع نظارات ميتا في هولندا.. هل أصبحت الكاميرا الخفية ثمن الذكاء الاصطناعي؟",
+      "translation_status": "original_ar"
+    },
     {
       "title": "اختراق شركة كهرباء يكشف مخططات عسكرية.. ماذا تسرّب في كوريا الجنوبية؟",
       "url": "https://techvoicearabia.com/south-korea-kepco-hack-military-documents/",
@@ -51,6 +82,16 @@
       "published_at": "2026-12-24T11:15:51Z",
       "category": "أخبار التقنية",
       "title_ar": "عُمان توسّع بنيتها الرقمية بافتتاح مركز بيانات «فرق» وإطلاق السحابة السيادية Nebula 2.0",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "GM تطلق Super Cruise للقيادة دون استخدام اليدين في السعودية",
+      "url": "https://3arrafni.com/tech-news/gm-super-cruise-saudi-arabia",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-24T11:11:45Z",
+      "category": "أخبار التقنية",
+      "title_ar": "GM تطلق Super Cruise للقيادة دون استخدام اليدين في السعودية",
       "translation_status": "original_ar"
     },
     {
@@ -238,48 +279,6 @@
       "category": "الذكاء الاصطناعي",
       "title_ar": "المركزي الياباني يربط وتيرة رفع الفائدة بتطورات الذكاء الاصطناعي",
       "translation_status": "original_ar"
-    },
-    {
-      "title": "تقسيط Apple Pay متاح في الإمارات عبر بطاقات ويو الائتمانية",
-      "url": "https://3arrafni.com/tech-news/apple-pay-installments-uae-wio",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-24T06:36:45Z",
-      "category": "أخبار التقنية",
-      "title_ar": "تقسيط Apple Pay متاح في الإمارات عبر بطاقات ويو الائتمانية",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "اليابان تقلص أسطولها البحري.. هل تستطيع المسيّرات سد الفجوة مع الصين؟",
-      "url": "https://techvoicearabia.com/japan-navy-drones-china-fleet/",
-      "source": "techvoice",
-      "source_name": "تيك فويس عربية",
-      "published_at": "2026-12-24T06:27:29Z",
-      "category": "أخبار التقنية",
-      "title_ar": "اليابان تقلص أسطولها البحري.. هل تستطيع المسيّرات سد الفجوة مع الصين؟",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "In Memoriam: Clint Eastwood",
-      "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
-      "source": "arstechnica",
-      "source_name": "Ars Technica",
-      "published_at": "2026-12-23T23:10:59Z",
-      "category": "أخبار التقنية",
-      "title_ar": "في ذكرى: كلينت إيستوود",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-23T22:19:38Z",
-      "category": "أخبار التقنية",
-      "title_ar": "يقترح سام ألتمان وكالةً اتحادية جديدة، ويقول إن سلامة الذكاء الاصطناعي \"تتطلب اهتمام الحكومة الاتحادية\"",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
     },
     {
       "title": "Roku's home screen is recommending Fox apps following acquisition",
