@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T15:16:05Z",
+  "generated_at": "2026-12-25T17:40:11Z",
   "articles": [
+    {
+      "title": "لعبة DEATHLOOP مجانًا على Epic Games Store حتى 26 ديسمبر",
+      "url": "https://arabhardware.net/news/deathloop-free-epic-games",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-25T16:42:06Z",
+      "category": "أخبار التقنية",
+      "title_ar": "لعبة DEATHLOOP مجانًا على Epic Games Store حتى 26 ديسمبر",
+      "translation_status": "original_ar"
+    },
     {
       "title": "10 مليارات دولار وراء ذاكرة الذكاء الاصطناعي.. ما خطة “إس كي هاينكس”؟",
       "url": "https://techvoicearabia.com/sk-hynix-10-billion-ai-semiconductor-fund/",
@@ -73,6 +83,16 @@
       "translation_status": "original_ar"
     },
     {
+      "title": "هجوم إلكتروني على الحكومة اليابانية يتسبب في تسريب بيانات 300 ألف شخص",
+      "url": "https://www.aljazeera.net/news/2026/12/25/%d9%87%d8%ac%d9%88%d9%85-%d8%a5%d9%84%d9%83%d8%aa%d8%b1%d9%88%d9%86%d9%8a-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%ad%d9%83%d9%88%d9%85%d8%a9-%d8%a7%d9%84%d9%8a%d8%a7%d8%a8%d8%a7%d9%86%d9%8a%d8%a9?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-25T13:50:26Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "هجوم إلكتروني على الحكومة اليابانية يتسبب في تسريب بيانات 300 ألف شخص",
+      "translation_status": "original_ar"
+    },
+    {
       "title": "مركبة Curiosity تسجل أطول مهمة عاملة على سطح المريخ",
       "url": "https://3arrafni.com/tech-news/curiosity-longest-operating-mars-surface-mission",
       "source": "arrafni",
@@ -83,15 +103,24 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "5 ways Apple's accessibility features have updated with iOS 27",
-      "url": "https://www.engadget.com/2356414/apple-accessibility-features-updated-with-ios-27/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-25T13:15:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "5 طرق تم تحديث ميزات إمكانية الوصول من Apple من خلالها مع نظام التشغيل iOS 27",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
+      "title": "كوريا الجنوبية تشتبه في اختراق بالذكاء الاصطناعي لبيانات 860 ألف مسافر",
+      "url": "https://arabhardware.net/news/korea-customs-declaration-breach",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-25T13:41:16Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "كوريا الجنوبية تشتبه في اختراق بالذكاء الاصطناعي لبيانات 860 ألف مسافر",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "وزيرة كندية تدعو مواطنيها للاستعداد لهجمات سيبرانية وكوارث طبيعية",
+      "url": "https://www.aljazeera.net/news/2026/12/25/%d9%83%d9%86%d8%af%d8%a7-%d8%af%d8%b9%d9%88%d8%a9-%d8%b1%d8%b3%d9%85%d9%8a%d8%a9-%d9%84%d9%84%d8%a7%d8%b3%d8%aa%d8%b9%d8%af%d8%a7%d8%af-%d9%84%d8%a7%d8%b6%d8%b7%d8%b1%d8%a7%d8%a8%d8%a7%d8%aa?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-25T13:12:04Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "وزيرة كندية تدعو مواطنيها للاستعداد لهجمات سيبرانية وكوارث طبيعية",
+      "translation_status": "original_ar"
     },
     {
       "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
@@ -122,6 +151,16 @@
       "published_at": "2026-12-25T12:30:04Z",
       "category": "البرامج والإنترنت",
       "title_ar": "Speechless.. تطبيق يحول حركة الشفاه إلى نص دون استخدام الميكروفون",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "\"شبكات\".. مقتل شاب أردني على يد قاصر و\"زفاف\" وكلاء الذكاء الاصطناعي",
+      "url": "https://www.aljazeera.net/video/networks/2026/12/25/%d8%b4%d8%a8%d9%83%d8%a7%d8%aa-%d8%ac%d8%b1%d9%8a%d9%85%d8%a9-%d8%b5%d8%a7%d8%af%d9%85%d8%a9-%d9%81%d9%8a-%d8%a7%d9%84%d8%a3%d8%b1%d8%af%d9%86-%d9%88%d8%b2%d9%81%d8%a7%d9%81?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-25T12:15:57Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "\"شبكات\".. مقتل شاب أردني على يد قاصر و\"زفاف\" وكلاء الذكاء الاصطناعي",
       "translation_status": "original_ar"
     },
     {
@@ -176,17 +215,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "X's free users can now post long-form articles",
-      "url": "https://www.engadget.com/2356544/x-free-users-long-form-articles/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-25T11:02:53Z",
-      "category": "أخبار التقنية",
-      "title_ar": "يمكن للمستخدمين المجانيين لمنصة X الآن نشر مقالات طويلة",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
       "title": "انقطاع Yahoo Mail عشية عيد الميلاد بسبب مركز بيانات في دبلن",
       "url": "https://3arrafni.com/tech-news/yahoo-mail-outage-dublin-power-cut",
       "source": "arrafni",
@@ -228,58 +256,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "بابا الفاتيكان: وتيرة التقدم التكنولوجي تتطلب \"صحوة لضمائرنا\"",
-      "url": "https://www.aljazeera.net/news/2026/12/25/%d8%a7%d9%84%d8%a8%d8%a7%d8%a8%d8%a7-%d9%84%d9%8a%d9%88-%d9%8a%d8%ad%d8%b0%d8%b1-%d9%85%d8%ac%d8%af%d8%af%d8%a7-%d9%85%d9%86-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-25T09:51:49Z",
-      "category": "أخبار التقنية",
-      "title_ar": "بابا الفاتيكان: وتيرة التقدم التكنولوجي تتطلب \"صحوة لضمائرنا\"",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "مخاوف من حرب تجارية مع تقييد صادرات الرقائق الأمريكية للصين",
-      "url": "https://www.aljazeera.net/ebusiness/2026/12/25/%d9%85%d8%ae%d8%a7%d9%88%d9%81-%d9%85%d9%86-%d8%ad%d8%b1%d8%a8-%d8%aa%d8%ac%d8%a7%d8%b1%d9%8a%d8%a9-%d9%85%d8%b9-%d8%aa%d9%82%d9%8a%d9%8a%d8%af-%d8%b5%d8%a7%d8%af%d8%b1%d8%a7%d8%aa?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-25T09:28:28Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "مخاوف من حرب تجارية مع تقييد صادرات الرقائق الأمريكية للصين",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "iCAUR赞助利雅得汽车文化盛会 The Gathering，展示V27多元个性化改装方案",
-      "url": "https://technologyarabia.com/archives/18521/icaur%e8%b5%9e%e5%8a%a9%e5%88%a9%e9%9b%85%e5%be%97%e6%b1%bd%e8%bd%a6%e6%96%87%e5%8c%96%e7%9b%9b%e4%bc%9a-the-gathering%ef%bc%8c%e5%b1%95%e7%a4%bav27%e5%a4%9a%e5%85%83%e4%b8%aa%e6%80%a7%e5%8c%96/",
-      "source": "technologyarabia",
-      "source_name": "مجلة التقنية العربية",
-      "published_at": "2026-12-25T05:25:35Z",
-      "category": "أخبار التقنية",
-      "title_ar": "ترعى iCAUR مهرجان الرياض للسيارات \"ذا غاذرينغ\"، وتعرض حلول التعديل المتنوعة والمخصصة لطراز V27",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "iCAUR Sponsors The Gathering in Riyadh",
-      "url": "https://technologyarabia.com/archives/18516/icaur-sponsors-the-gathering-in-riyadh/",
-      "source": "technologyarabia",
-      "source_name": "مجلة التقنية العربية",
-      "published_at": "2026-12-25T05:21:47Z",
-      "category": "أخبار التقنية",
-      "title_ar": "المعهد الدولي للتحكيم والقانون التجاري الدولي (iCAUR) يرعى اللقاء في الرياض",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "iCAUR ترعى فعالية The Gathering في الرياض",
-      "url": "https://technologyarabia.com/archives/18511/icaur-%d8%aa%d8%b1%d8%b9%d9%89-%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a9-the-gathering-%d9%81%d9%8a-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/",
-      "source": "technologyarabia",
-      "source_name": "مجلة التقنية العربية",
-      "published_at": "2026-12-25T05:19:19Z",
-      "category": "أخبار التقنية",
-      "title_ar": "iCAUR ترعى فعالية The Gathering في الرياض",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "ترامب يؤكد أنه سيوقع مشروع قيود تصدير الرقائق رغم تحفظاته!",
       "url": "https://arabhardware.net/news/trump-sign-chip-export-bill",
       "source": "hardware",
@@ -288,6 +264,36 @@
       "category": "الهواتف والأجهزة",
       "title_ar": "ترامب يؤكد أنه سيوقع مشروع قيود تصدير الرقائق رغم تحفظاته!",
       "translation_status": "original_ar"
+    },
+    {
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-24T22:32:42Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+      "source": "arstechnica",
+      "source_name": "Ars Technica",
+      "published_at": "2026-12-24T18:44:38Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-24T16:38:02Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
     },
     {
       "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
@@ -308,17 +314,6 @@
       "published_at": "2026-12-24T13:08:03Z",
       "category": "أخبار التقنية",
       "title_ar": "كان موظفو ميتا يعلمون أن إجابات الذكاء الاصطناعي قد \"تبعد حركة المرور عن الناشرين\"",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Roblox will pay $75 million to settle lawsuit by Texas AG Ken Paxton",
-      "url": "https://www.engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-24T11:05:54Z",
-      "category": "أخبار التقنية",
-      "title_ar": "ستدفع روبلوكس 75 مليون دولار لتسوية دعوى قضائية رفعها النائب العام لولاية تكساس كين باكستون",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
@@ -407,7 +402,7 @@
       "id": "technologyarabia",
       "name": "مجلة التقنية العربية",
       "url": "https://technologyarabia.com/",
-      "active": true
+      "active": false
     },
     {
       "id": "arrafni",
@@ -461,7 +456,7 @@
       "id": "engadget",
       "name": "Engadget",
       "url": "https://www.engadget.com/",
-      "active": true
+      "active": false
     },
     {
       "id": "unlimit",

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T15:16:08Z",
+  "generated_at": "2026-12-25T17:40:14Z",
   "topics": {
     "ai": {
       "title": "الذكاء الاصطناعي",
@@ -453,19 +453,6 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "AMD Announces Executive Appointments and Leadership Transitions to Support Next Phase of Growth",
-          "url": "https://ir.amd.com/news-events/press-releases/detail/1309/amd-announces-executive-appointments-and-leadership-transitions-to-support-next-phase-of-growth",
-          "source": "amd",
-          "source_name": "AMD",
-          "published_at": "2026-12-08T21:05:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "تعلن AMD عن تعيينات تنفيذية وتغييرات في القيادة لدعم المرحلة التالية من النمو",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
           "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
           "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
           "source": "nvidia",
@@ -477,6 +464,18 @@
           "title_ar": "يعمل كمبيوتر Perplexity على حوسبة NVIDIA المعززة، مما يزيد من الإنتاجية في NVIDIA",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
+        },
+        {
+          "title": "AI safety can’t wait—We need bold action now to protect the public",
+          "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+          "source": "microsoft",
+          "source_name": "Microsoft",
+          "published_at": "2026-12-08T12:00:02Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": null,
+          "translation_status": "unavailable"
         }
       ]
     },
@@ -776,8 +775,8 @@
       "topics": [
         "companies"
       ],
-      "feed_available": true,
-      "directory_only": false
+      "feed_available": false,
+      "directory_only": true
     },
     {
       "id": "apple",
