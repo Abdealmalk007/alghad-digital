@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-24T17:40:21Z",
+  "generated_at": "2026-12-25T11:41:32Z",
   "topics": {
     "ai": {
       "title": "الذكاء الاصطناعي",
@@ -484,6 +484,19 @@
       "title": "السيارات والتقنيات الحديثة",
       "articles": [
         {
+          "title": "TMC Announces Revisions to Executive and Senior Professional / Senior Management Employee Positions",
+          "url": "https://global.toyota/en/newsroom/corporate/45112067.html",
+          "source": "toyotaglobal",
+          "source_name": "Toyota Global",
+          "published_at": "2026-12-25T04:30:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "تعلن TMC عن تعديلات على مناصب الموظفين التنفيذيين والموظفين المتخصصين/الإداريين العليا",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
           "title": "Subaru Corporation Announces Production, Japan Sales and Export Results for November 2026",
           "url": "https://www.subaru.co.jp/news-en/2026_12_24_114006/",
           "source": "subaru",
@@ -571,19 +584,6 @@
           "official": true,
           "topic": "cars",
           "title_ar": "أسعار المجموعة الكاملة من تويوتا",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "GAZOO Racing Announces 2027 Motorsport Program",
-          "url": "https://global.toyota/en/newsroom/corporate/45081116.html",
-          "source": "toyotaglobal",
-          "source_name": "Toyota Global",
-          "published_at": "2026-12-18T03:30:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": "تعلن غازو ريسينغ عن برنامج رياضة السيارات لعام 2027",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
