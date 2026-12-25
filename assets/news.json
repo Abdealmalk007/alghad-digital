@@ -1,7 +1,170 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T12:09:30Z",
+  "generated_at": "2026-12-25T15:16:05Z",
   "articles": [
+    {
+      "title": "10 مليارات دولار وراء ذاكرة الذكاء الاصطناعي.. ما خطة “إس كي هاينكس”؟",
+      "url": "https://techvoicearabia.com/sk-hynix-10-billion-ai-semiconductor-fund/",
+      "source": "techvoice",
+      "source_name": "تيك فويس عربية",
+      "published_at": "2026-12-25T14:40:04Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "10 مليارات دولار وراء ذاكرة الذكاء الاصطناعي.. ما خطة “إس كي هاينكس”؟",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "هواوي تؤكد موعد إطلاق Nova 17 وترقب لأول هاتف بشاشة عريضة ضمن السلسلة",
+      "url": "https://www.tech-wd.com/wd/2026/12/25/%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d8%aa%d8%a4%d9%83%d8%af-%d9%85%d9%88%d8%b9%d8%af-%d8%a5%d8%b7%d9%84%d8%a7%d9%82-nova-17-%d9%88%d8%aa%d8%b1%d9%82%d8%a8-%d9%84%d8%a3%d9%88%d9%84-%d9%87%d8%a7%d8%aa%d9%81/",
+      "source": "techwd",
+      "source_name": "عالم التقنية",
+      "published_at": "2026-12-25T14:35:28Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "هواوي تؤكد موعد إطلاق Nova 17 وترقب لأول هاتف بشاشة عريضة ضمن السلسلة",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "بثلاثة ألوان وذاكرة 12 جيجابايت.. هواوي تفتح حجز Nova 17 View بالصين",
+      "url": "https://www.tech-wd.com/wd/2026/12/25/%d8%a8%d8%ab%d9%84%d8%a7%d8%ab%d8%a9-%d8%a3%d9%84%d9%88%d8%a7%d9%86-%d9%88%d8%b0%d8%a7%d9%83%d8%b1%d8%a9-12-%d8%ac%d9%8a%d8%ac%d8%a7%d8%a8%d8%a7%d9%8a%d8%aa-%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d8%aa/",
+      "source": "techwd",
+      "source_name": "عالم التقنية",
+      "published_at": "2026-12-25T14:31:02Z",
+      "category": "أخبار التقنية",
+      "title_ar": "بثلاثة ألوان وذاكرة 12 جيجابايت.. هواوي تفتح حجز Nova 17 View بالصين",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "هواوي تطلق ساعة ذكية تراقب ضغط الدم على مدار 24 ساعة ببطارية تدوم 6 أيام",
+      "url": "https://www.tech-wd.com/wd/2026/12/25/%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d8%aa%d8%b7%d9%84%d9%82-%d8%b3%d8%a7%d8%b9%d8%a9-%d8%b0%d9%83%d9%8a%d8%a9-%d8%aa%d8%b1%d8%a7%d9%82%d8%a8-%d8%b6%d8%ba%d8%b7-%d8%a7%d9%84%d8%af%d9%85-%d8%b9%d9%84%d9%89/",
+      "source": "techwd",
+      "source_name": "عالم التقنية",
+      "published_at": "2026-12-25T14:27:30Z",
+      "category": "أخبار التقنية",
+      "title_ar": "هواوي تطلق ساعة ذكية تراقب ضغط الدم على مدار 24 ساعة ببطارية تدوم 6 أيام",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "تويوتا تعتمد أنظمة هواوي لمساعدة السائق لأول مرة في الصين",
+      "url": "https://www.tech-wd.com/wd/2026/12/25/%d8%aa%d9%88%d9%8a%d9%88%d8%aa%d8%a7-%d8%aa%d8%b9%d8%aa%d9%85%d8%af-%d8%a3%d9%86%d8%b8%d9%85%d8%a9-%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d9%84%d9%85%d8%b3%d8%a7%d8%b9%d8%af%d8%a9-%d8%a7%d9%84%d8%b3%d8%a7/",
+      "source": "techwd",
+      "source_name": "عالم التقنية",
+      "published_at": "2026-12-25T14:24:38Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تويوتا تعتمد أنظمة هواوي لمساعدة السائق لأول مرة في الصين",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "هواوي تراهن على كفاءة الطاقة والتصوير في معالج Kirin 9015S",
+      "url": "https://www.tech-wd.com/wd/2026/12/25/%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d8%aa%d8%b1%d8%a7%d9%87%d9%86-%d8%b9%d9%84%d9%89-%d9%83%d9%81%d8%a7%d8%a1%d8%a9-%d8%a7%d9%84%d8%b7%d8%a7%d9%82%d8%a9-%d9%88%d8%a7%d9%84%d8%aa%d8%b5%d9%88%d9%8a%d8%b1/",
+      "source": "techwd",
+      "source_name": "عالم التقنية",
+      "published_at": "2026-12-25T14:10:46Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "هواوي تراهن على كفاءة الطاقة والتصوير في معالج Kirin 9015S",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "عطل في تبريد محطة الفضاء يرسل رائدي فضاء إلى الخارج!",
+      "url": "https://techvoicearabia.com/iss-cooling-pump-spacewalk-ammonia-repair/",
+      "source": "techvoice",
+      "source_name": "تيك فويس عربية",
+      "published_at": "2026-12-25T13:50:37Z",
+      "category": "أخبار التقنية",
+      "title_ar": "عطل في تبريد محطة الفضاء يرسل رائدي فضاء إلى الخارج!",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "مركبة Curiosity تسجل أطول مهمة عاملة على سطح المريخ",
+      "url": "https://3arrafni.com/tech-news/curiosity-longest-operating-mars-surface-mission",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-25T13:46:45Z",
+      "category": "أخبار التقنية",
+      "title_ar": "مركبة Curiosity تسجل أطول مهمة عاملة على سطح المريخ",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "5 ways Apple's accessibility features have updated with iOS 27",
+      "url": "https://www.engadget.com/2356414/apple-accessibility-features-updated-with-ios-27/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-25T13:15:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "5 طرق تم تحديث ميزات إمكانية الوصول من Apple من خلالها مع نظام التشغيل iOS 27",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-25T13:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "جربت مشروب نغروني بقيمة 300 دولار من آدم موسيري، وللأسف فهو لذيذ جدًا",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "سعر HONOR Magic9 Pro Max في الإمارات والسعودية ومواعيد الشحن",
+      "url": "https://3arrafni.com/tech-news/honor-magic9-pro-max-uae-saudi-price",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-25T12:51:45Z",
+      "category": "أخبار التقنية",
+      "title_ar": "سعر HONOR Magic9 Pro Max في الإمارات والسعودية ومواعيد الشحن",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Speechless.. تطبيق يحول حركة الشفاه إلى نص دون استخدام الميكروفون",
+      "url": "https://techvoicearabia.com/speechless-ai-silent-lip-reading-dictation/",
+      "source": "techvoice",
+      "source_name": "تيك فويس عربية",
+      "published_at": "2026-12-25T12:30:04Z",
+      "category": "البرامج والإنترنت",
+      "title_ar": "Speechless.. تطبيق يحول حركة الشفاه إلى نص دون استخدام الميكروفون",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "فيزا: الإمارات تتصدر كثافة ريادة الأعمال المدعومة بالذكاء الاصطناعي والإنفاق على المستقلين يتزايد عالمياً",
+      "url": "https://techvoicearabia.com/visa-ai-builders-uae-freelance-economy-2026/",
+      "source": "techvoice",
+      "source_name": "تيك فويس عربية",
+      "published_at": "2026-12-25T12:15:54Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "فيزا: الإمارات تتصدر كثافة ريادة الأعمال المدعومة بالذكاء الاصطناعي والإنفاق على المستقلين يتزايد عالمياً",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "أسعار الرامات ووحدات SSD في مصر والسعودية | هل تشتري الآن أم تنتظر؟",
+      "url": "https://arabhardware.net/articles/ram-ssd-prices-egypt-saudi",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-25T12:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "أسعار الرامات ووحدات SSD في مصر والسعودية | هل تشتري الآن أم تنتظر؟",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-25T12:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "جنسن هوانغ والجانب المظلم من أسطورة المؤسس",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "تحديث Pebble يضيف Find My Phone والوضع الداكن ويحسن البطارية",
+      "url": "https://3arrafni.com/tech-news/pebble-software-update-find-my-phone-dark-mode-battery",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-25T11:56:45Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تحديث Pebble يضيف Find My Phone والوضع الداكن ويحسن البطارية",
+      "translation_status": "original_ar"
+    },
     {
       "title": "باحثون في MIT يطورون بكتيريا لتحويل النفايات البلاستيكية إلى بروتينات وفيتامينات",
       "url": "https://techvoicearabia.com/mit-plastic-waste-food-ingredients/",
@@ -10,16 +173,6 @@
       "published_at": "2026-12-25T11:56:25Z",
       "category": "أخبار التقنية",
       "title_ar": "باحثون في MIT يطورون بكتيريا لتحويل النفايات البلاستيكية إلى بروتينات وفيتامينات",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "الإنترنت مفتوح أمامك.. فلماذا تعجز الأدوات الذكية عن قراءة بياناته؟",
-      "url": "https://techvoicearabia.com/ai-access-public-web-data-oxylabs-index-2026/",
-      "source": "techvoice",
-      "source_name": "تيك فويس عربية",
-      "published_at": "2026-12-25T11:08:37Z",
-      "category": "البرامج والإنترنت",
-      "title_ar": "الإنترنت مفتوح أمامك.. فلماذا تعجز الأدوات الذكية عن قراءة بياناته؟",
       "translation_status": "original_ar"
     },
     {
@@ -75,63 +228,23 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "Windows 11 يستعد لتعريف NVMe أصلي قد يسرّع أقراص SSD",
-      "url": "https://3arrafni.com/tech-news/windows-11-native-nvme-driver",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-25T10:06:45Z",
-      "category": "البرامج والإنترنت",
-      "title_ar": "Windows 11 يستعد لتعريف NVMe أصلي قد يسرّع أقراص SSD",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Hermes Agent 1.1 يضيف أدوات لإنتاج الفيديو والتحكم بالحاسوب",
-      "url": "https://techvoicearabia.com/hermes-agent-1-1-video-computer-use-automation/",
-      "source": "techvoice",
-      "source_name": "تيك فويس عربية",
-      "published_at": "2026-12-25T09:35:18Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "Hermes Agent 1.1 يضيف أدوات لإنتاج الفيديو والتحكم بالحاسوب",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Wando Studio 1.1 يضيف أدوات لإنشاء الكتب وتوليد الصور بدقة تصل إلى 8K",
-      "url": "https://techvoicearabia.com/wando-studio-1-1-ai-image-design-book-maker/",
-      "source": "techvoice",
-      "source_name": "تيك فويس عربية",
-      "published_at": "2026-12-25T09:34:21Z",
+      "title": "بابا الفاتيكان: وتيرة التقدم التكنولوجي تتطلب \"صحوة لضمائرنا\"",
+      "url": "https://www.aljazeera.net/news/2026/12/25/%d8%a7%d9%84%d8%a8%d8%a7%d8%a8%d8%a7-%d9%84%d9%8a%d9%88-%d9%8a%d8%ad%d8%b0%d8%b1-%d9%85%d8%ac%d8%af%d8%af%d8%a7-%d9%85%d9%86-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-25T09:51:49Z",
       "category": "أخبار التقنية",
-      "title_ar": "Wando Studio 1.1 يضيف أدوات لإنشاء الكتب وتوليد الصور بدقة تصل إلى 8K",
+      "title_ar": "بابا الفاتيكان: وتيرة التقدم التكنولوجي تتطلب \"صحوة لضمائرنا\"",
       "translation_status": "original_ar"
     },
     {
-      "title": "2026 نقطة تحول في تكنولوجيا الموضة.. الذكاء الاصطناعي يعيد تشكيل تجربة التسوق",
-      "url": "https://techvoicearabia.com/fashion-tech-2026-ai-shopping-agents/",
-      "source": "techvoice",
-      "source_name": "تيك فويس عربية",
-      "published_at": "2026-12-25T09:33:21Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "2026 نقطة تحول في تكنولوجيا الموضة.. الذكاء الاصطناعي يعيد تشكيل تجربة التسوق",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "برمجية WA Sync تستولي على حسابات WhatsApp عبر فواتير مزيفة في Windows",
-      "url": "https://3arrafni.com/tech-news/wa-sync-whatsapp-fake-invoices-windows",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-25T09:11:45Z",
-      "category": "البرامج والإنترنت",
-      "title_ar": "برمجية WA Sync تستولي على حسابات WhatsApp عبر فواتير مزيفة في Windows",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "اختراق Yotpo يكشف بيانات عملاء IKEA وCasio وCoop",
-      "url": "https://3arrafni.com/tech-news/yotpo-data-breach-ikea-casio-coop",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-25T08:16:45Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "اختراق Yotpo يكشف بيانات عملاء IKEA وCasio وCoop",
+      "title": "مخاوف من حرب تجارية مع تقييد صادرات الرقائق الأمريكية للصين",
+      "url": "https://www.aljazeera.net/ebusiness/2026/12/25/%d9%85%d8%ae%d8%a7%d9%88%d9%81-%d9%85%d9%86-%d8%ad%d8%b1%d8%a8-%d8%aa%d8%ac%d8%a7%d8%b1%d9%8a%d8%a9-%d9%85%d8%b9-%d8%aa%d9%82%d9%8a%d9%8a%d8%af-%d8%b5%d8%a7%d8%af%d8%b1%d8%a7%d8%aa?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-25T09:28:28Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "مخاوف من حرب تجارية مع تقييد صادرات الرقائق الأمريكية للصين",
       "translation_status": "original_ar"
     },
     {
@@ -177,101 +290,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-24T22:32:42Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "دفاعًا عن وكلاء الذكاء الاصطناعي الشعراء المناهضين للرأسمالية من OpenAI",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "4 new Tesla models making their debut in 2027",
-      "url": "https://www.engadget.com/2356089/tesla-new-models-debut-2027/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-24T21:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "4 طرازات جديدة من تسلا ستظهر لأول مرة في عام 2027",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "مصر تستهدف رفع صادراتها الرقمية إلى 12 مليار دولار بحلول 2030",
-      "url": "https://arabhardware.net/news/egypt-digital-exports-target",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-24T19:39:46Z",
-      "category": "أخبار التقنية",
-      "title_ar": "مصر تستهدف رفع صادراتها الرقمية إلى 12 مليار دولار بحلول 2030",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "LG تجمع محتوى منصات البث في شاشة واحدة بتلفزيوناتها الجديدة",
-      "url": "https://www.tech-wd.com/wd/2026/12/24/lg-%d8%aa%d8%ac%d9%85%d8%b9-%d9%85%d8%ad%d8%aa%d9%88%d9%89-%d9%85%d9%86%d8%b5%d8%a7%d8%aa-%d8%a7%d9%84%d8%a8%d8%ab-%d9%81%d9%8a-%d8%b4%d8%a7%d8%b4%d8%a9-%d9%88%d8%a7%d8%ad%d8%af%d8%a9-%d8%a8%d8%aa/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-24T19:23:36Z",
-      "category": "أخبار التقنية",
-      "title_ar": "LG تجمع محتوى منصات البث في شاشة واحدة بتلفزيوناتها الجديدة",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
-      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
-      "source": "arstechnica",
-      "source_name": "Ars Technica",
-      "published_at": "2026-12-24T18:44:38Z",
-      "category": "أخبار التقنية",
-      "title_ar": "احتفل بالمخلوقات البرية والغريبة في الطبيعة مع \"الحيوانات الغريبة\"",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "قلادة Friend تتسوّق نيابة عن مستخدميها مقابل 12 ألف دولار سنوياً",
-      "url": "https://www.tech-wd.com/wd/2026/12/24/%d9%82%d9%84%d8%a7%d8%af%d8%a9-friend-%d8%aa%d8%aa%d8%b3%d9%88%d9%91%d9%82-%d9%86%d9%8a%d8%a7%d8%a8%d8%a9-%d8%b9%d9%86-%d9%85%d8%b3%d8%aa%d8%ae%d8%af%d9%85%d9%8a%d9%87%d8%a7-%d9%85%d9%82%d8%a7%d8%a8/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-24T18:05:10Z",
-      "category": "أخبار التقنية",
-      "title_ar": "قلادة Friend تتسوّق نيابة عن مستخدميها مقابل 12 ألف دولار سنوياً",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "PaperCut تحذر من هجمات بالذكاء الاصطناعي على خوادم إدارة الطباعة",
-      "url": "https://arabhardware.net/news/papercut-ai-assisted-attacks-warning",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-24T17:57:16Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "PaperCut تحذر من هجمات بالذكاء الاصطناعي على خوادم إدارة الطباعة",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "4 downsides of using solar thermal energy you should know about",
-      "url": "https://www.engadget.com/2349952/downsides-of-using-solar-thermal-energy/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-24T17:45:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "4 سلبيات لاستخدام الطاقة الشمسية الحرارية يجب أن تعرفها",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-24T16:38:02Z",
-      "category": "أخبار التقنية",
-      "title_ar": "يتتبع Maven Pet العلامات الحيوية لكلبك حتى تتمكن من تحليلها باستخدام الذكاء الاصطناعي",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
       "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
       "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
       "source": "techcrunch",
@@ -279,17 +297,6 @@
       "published_at": "2026-12-24T15:40:17Z",
       "category": "أخبار التقنية",
       "title_ar": "روبلوكس تدفع 75 مليون دولار لتسوية دعوى سلامة الأطفال في تكساس",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "The popular tablets that are losing software support in 2027",
-      "url": "https://www.engadget.com/2356082/popular-tablets-losing-software-support-2027/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-24T13:15:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "الأجهزة اللوحية الشهيرة التي ستفقد دعم البرامج في عام 2027",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
@@ -334,17 +341,6 @@
       "published_at": "2026-12-23T16:43:29Z",
       "category": "أخبار التقنية",
       "title_ar": "أفادت Cloudflare عن زيادة بنسبة 3000% في مكالمات الاستجابة للهجمات الإلكترونية في ديسمبر مع بدء اختراق الذكاء الاصطناعي",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Meta is glasslighting me on smart glasses privacy",
-      "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-23T12:30:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "ميتا تخدعني بشأن خصوصية النظارات الذكية",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
@@ -429,7 +425,7 @@
       "id": "aljazeera",
       "name": "الجزيرة نت",
       "url": "https://www.aljazeera.net/",
-      "active": false
+      "active": true
     },
     {
       "id": "bbc",
