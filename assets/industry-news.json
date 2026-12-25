@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T11:41:32Z",
+  "generated_at": "2026-12-25T12:09:33Z",
   "topics": {
     "ai": {
       "title": "الذكاء الاصطناعي",
@@ -536,6 +536,19 @@
           "translation_provider": "MyMemory"
         },
         {
+          "title": "Community involvement: Porsche looks back on two international initiatives",
+          "url": "https://newsroom.porsche.com/en/2026/sustainability/porsche-join-the-porsche-ride-training-recruitment-center-philippines--44052.html",
+          "source": "porsche",
+          "source_name": "Porsche",
+          "published_at": "2026-12-23T08:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "مشاركة المجتمع: تستذكر بورشه مبادرتين دوليتين",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
           "title": "Toyota Announces Full-Scale Renovation of Motomachi Plant",
           "url": "https://global.toyota/en/newsroom/corporate/45103686.html",
           "source": "toyotaglobal",
@@ -562,6 +575,44 @@
           "translation_provider": "MyMemory"
         },
         {
+          "title": "Sports car DNA on runners: the Porsche 911 meets its on-snow match",
+          "url": "https://newsroom.porsche.com/en/2026/scene-passion/porsche-911-carrera-4-gts-sledge-morerod-43976.html",
+          "source": "porsche",
+          "source_name": "Porsche",
+          "published_at": "2026-12-22T08:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "الحمض النووي للسيارات الرياضية على الزلاجات: سيارة بورشه 911 تلتقي بنظيرتها على الثلج",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Porsche congratulates Manfred Schurti on his 85th birthday",
+          "url": "https://newsroom.porsche.com/en/2026/history/porsche-manfred-schurti-85th-birthday-44043.html",
+          "source": "porsche",
+          "source_name": "Porsche",
+          "published_at": "2026-12-21T08:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": null,
+          "translation_status": "unavailable"
+        },
+        {
+          "title": "Boxster Christmas Special: the fourth generation",
+          "url": "https://newsroom.porsche.com/en/2026/history/porsche-boxster-christmas-special-982-44021.html",
+          "source": "porsche",
+          "source_name": "Porsche",
+          "published_at": "2026-12-20T08:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "عرض عيد الميلاد الخاص لسيارة بوكستر: الجيل الرابع",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
           "title": "Driving Possibilities Across Southern Nevada: Serving Up Healthy Hearts and Minds",
           "url": "https://pressroom.toyota.com/driving-possibilities-across-southern-nevada-serving-up-healthy-hearts-and-minds/",
           "source": "toyota",
@@ -584,6 +635,19 @@
           "official": true,
           "topic": "cars",
           "title_ar": "أسعار المجموعة الكاملة من تويوتا",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Sunday Drives: a Porsche 356 Christmas vacation",
+          "url": "https://newsroom.porsche.com/en/2026/scene-passion/porsche-sunday-drives-florida-mark-pribanic-43965.html",
+          "source": "porsche",
+          "source_name": "Porsche",
+          "published_at": "2026-12-18T08:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "جولات يوم الأحد: عطلة عيد الميلاد مع سيارة بورشه 356",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
@@ -650,71 +714,6 @@
           "topic": "cars",
           "title_ar": null,
           "translation_status": "unavailable"
-        },
-        {
-          "title": "2027 SUBARU Motorsport Activities",
-          "url": "https://www.subaru.co.jp/news-en/2026_12_06_195055/",
-          "source": "subaru",
-          "source_name": "Subaru",
-          "published_at": "2026-12-06T08:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": "أنشطة سباقات السيارات لشركة SUBARU لعام 2027",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Notice Regarding the Status of Share Repurchase",
-          "url": "https://www.subaru.co.jp/news-en/2026_12_01_151829/",
-          "source": "subaru",
-          "source_name": "Subaru",
-          "published_at": "2026-12-01T06:30:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": "إشعار بشأن حالة إعادة شراء الأسهم",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Subaru Corporation Announces Production, Japan Sales and Export Results for October 2026",
-          "url": "https://www.subaru.co.jp/news-en/2026_11_27_134928/",
-          "source": "subaru",
-          "source_name": "Subaru",
-          "published_at": "2026-11-27T06:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": "تعلن شركة سوبارو عن نتائج الإنتاج والمبيعات في اليابان والصادرات لشهر أكتوبر 2026",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Porsche 911 GT3 R wins championships and races worldwide in 2026",
-          "url": "https://newsroom.porsche.com/en/2026/motorsports/porsche-gt3-r-season-2026-successes-43827.html",
-          "source": "porsche",
-          "source_name": "Porsche",
-          "published_at": "2026-11-25T08:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": "بورشه 911 جي تي 3 آر تفوز بالبطولات والسباقات في جميع أنحاء العالم في عام 2026",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Development of first all-electric 718 Boxster reaches the home straight",
-          "url": "https://newsroom.porsche.com/en/2026/products/porsche-all-electric-718-boxster-development-43799.html",
-          "source": "porsche",
-          "source_name": "Porsche",
-          "published_at": "2026-11-24T15:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": "اقتراب تطوير أول سيارة 718 بوكستر كهربائية بالكامل من خط النهاية",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
         }
       ]
     }

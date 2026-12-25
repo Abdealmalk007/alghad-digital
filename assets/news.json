@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T11:41:30Z",
+  "generated_at": "2026-12-25T12:09:30Z",
   "articles": [
+    {
+      "title": "باحثون في MIT يطورون بكتيريا لتحويل النفايات البلاستيكية إلى بروتينات وفيتامينات",
+      "url": "https://techvoicearabia.com/mit-plastic-waste-food-ingredients/",
+      "source": "techvoice",
+      "source_name": "تيك فويس عربية",
+      "published_at": "2026-12-25T11:56:25Z",
+      "category": "أخبار التقنية",
+      "title_ar": "باحثون في MIT يطورون بكتيريا لتحويل النفايات البلاستيكية إلى بروتينات وفيتامينات",
+      "translation_status": "original_ar"
+    },
     {
       "title": "الإنترنت مفتوح أمامك.. فلماذا تعجز الأدوات الذكية عن قراءة بياناته؟",
       "url": "https://techvoicearabia.com/ai-access-public-web-data-oxylabs-index-2026/",
@@ -22,6 +32,16 @@
       "title_ar": "يمكن للمستخدمين المجانيين لمنصة X الآن نشر مقالات طويلة",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
+    },
+    {
+      "title": "انقطاع Yahoo Mail عشية عيد الميلاد بسبب مركز بيانات في دبلن",
+      "url": "https://3arrafni.com/tech-news/yahoo-mail-outage-dublin-power-cut",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-25T11:01:45Z",
+      "category": "أخبار التقنية",
+      "title_ar": "انقطاع Yahoo Mail عشية عيد الميلاد بسبب مركز بيانات في دبلن",
+      "translation_status": "original_ar"
     },
     {
       "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
@@ -115,16 +135,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "ثغرة غير مرقعة في Windows SMB: خطوات Microsoft للحماية المؤقتة",
-      "url": "https://3arrafni.com/tech-news/windows-smb-flaw-microsoft-mitigations",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-25T07:21:45Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "ثغرة غير مرقعة في Windows SMB: خطوات Microsoft للحماية المؤقتة",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "iCAUR赞助利雅得汽车文化盛会 The Gathering，展示V27多元个性化改装方案",
       "url": "https://technologyarabia.com/archives/18521/icaur%e8%b5%9e%e5%8a%a9%e5%88%a9%e9%9b%85%e5%be%97%e6%b1%bd%e8%bd%a6%e6%96%87%e5%8c%96%e7%9b%9b%e4%bc%9a-the-gathering%ef%bc%8c%e5%b1%95%e7%a4%bav27%e5%a4%9a%e5%85%83%e4%b8%aa%e6%80%a7%e5%8c%96/",
       "source": "technologyarabia",
@@ -164,16 +174,6 @@
       "published_at": "2026-12-25T04:43:12Z",
       "category": "الهواتف والأجهزة",
       "title_ar": "ترامب يؤكد أنه سيوقع مشروع قيود تصدير الرقائق رغم تحفظاته!",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Fortytwo تطلق Laser Blue لخفض استهلاك الرموز في مهام الذكاء الاصطناعي",
-      "url": "https://techvoicearabia.com/fortytwo-%d8%aa%d8%b7%d9%84%d9%82-laser-blue-%d9%84%d8%ae%d9%81%d8%b6-%d8%a7%d8%b3%d8%aa%d9%87%d9%84%d8%a7%d9%83-%d8%a7%d9%84%d8%b1%d9%85%d9%88%d8%b2-%d9%81%d9%8a-%d9%85%d9%87%d8%a7%d9%85-%d8%a7%d9%84/",
-      "source": "techvoice",
-      "source_name": "تيك فويس عربية",
-      "published_at": "2026-12-25T02:02:16Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "Fortytwo تطلق Laser Blue لخفض استهلاك الرموز في مهام الذكاء الاصطناعي",
       "translation_status": "original_ar"
     },
     {
