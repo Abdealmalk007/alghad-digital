@@ -1,16 +1,253 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T17:40:11Z",
+  "generated_at": "2026-12-26T11:10:13Z",
   "articles": [
     {
-      "title": "لعبة DEATHLOOP مجانًا على Epic Games Store حتى 26 ديسمبر",
-      "url": "https://arabhardware.net/news/deathloop-free-epic-games",
+      "title": "اختراق بيانات KFC Japan قد يطال 17.45 مليون عضو في التطبيق",
+      "url": "https://3arrafni.com/tech-news/kfc-japan-data-breach-17-45-million-members",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-26T10:40:00Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "اختراق بيانات KFC Japan قد يطال 17.45 مليون عضو في التطبيق",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "source": "wired",
+      "source_name": "WIRED",
+      "published_at": "2026-12-26T10:30:00Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "أدوات Gemini AI Gems من Google أصبحت مهارات—وهي مجانية للاستخدام للجميع",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "You’ll Need to Update Your Phone More Often Now",
+      "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+      "source": "wired",
+      "source_name": "WIRED",
+      "published_at": "2026-12-26T10:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "ستحتاج إلى تحديث هاتفك بشكل متكرر الآن",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Microsoft: Windows 11 أصبح أسرع حتى 20% وتحسينات جديدة في 2027",
+      "url": "https://3arrafni.com/tech-news/windows-11-speed-memory-improvements-2027",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-26T09:45:00Z",
+      "category": "البرامج والإنترنت",
+      "title_ar": "Microsoft: Windows 11 أصبح أسرع حتى 20% وتحسينات جديدة في 2027",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "إيقاف Gmailify وجلب بريد POP في Gmail خلال يناير 2027",
+      "url": "https://3arrafni.com/tech-news/gmail-gmailify-pop-shutdown-january-2027",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-26T08:50:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "إيقاف Gmailify وجلب بريد POP في Gmail خلال يناير 2027",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "هل نفقد السيطرة على الذكاء الاصطناعي؟ ماسك وغيتس وقادة التقنية يرسمون مستقبلًا منقسمًا",
+      "url": "https://techvoicearabia.com/ai-future-2027-musk-gates-karp-risks/",
+      "source": "techvoice",
+      "source_name": "تيك فويس عربية",
+      "published_at": "2026-12-26T08:28:45Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "هل نفقد السيطرة على الذكاء الاصطناعي؟ ماسك وغيتس وقادة التقنية يرسمون مستقبلًا منقسمًا",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "الإمارات تضع قواعد لتصوير المناسبات وتمنع تعديلات AI المضللة",
+      "url": "https://3arrafni.com/tech-news/uae-social-event-filming-rules-ai-privacy",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-26T07:55:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "الإمارات تضع قواعد لتصوير المناسبات وتمنع تعديلات AI المضللة",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "الصين تعتزم تسريع إصدار سياسة لبيانات تدريب الذكاء الاصطناعي",
+      "url": "https://arabhardware.net/news/china-nda-ai-training-data-rules",
       "source": "hardware",
       "source_name": "عرب هاردوير",
-      "published_at": "2026-12-25T16:42:06Z",
-      "category": "أخبار التقنية",
-      "title_ar": "لعبة DEATHLOOP مجانًا على Epic Games Store حتى 26 ديسمبر",
+      "published_at": "2026-12-26T07:36:59Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "الصين تعتزم تسريع إصدار سياسة لبيانات تدريب الذكاء الاصطناعي",
       "translation_status": "original_ar"
+    },
+    {
+      "title": "عام التكنولوجيا الاستثنائي.. أبرز 10 أحداث في عام 2026",
+      "url": "https://www.aljazeera.net/tech/2026/12/26/%d8%b9%d8%a7%d9%85-%d8%a7%d9%84%d8%aa%d9%83%d9%86%d9%88%d9%84%d9%88%d8%ac%d9%8a%d8%a7-%d8%a7%d9%84%d8%a7%d8%b3%d8%aa%d8%ab%d9%86%d8%a7%d8%a6%d9%8a-%d8%a3%d8%a8%d8%b1%d8%b2-10?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-26T07:12:57Z",
+      "category": "أخبار التقنية",
+      "title_ar": "عام التكنولوجيا الاستثنائي.. أبرز 10 أحداث في عام 2026",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "سوق الأمن السيبراني السعودي يبلغ 16.3 مليار ريال.. كيف تحوّل الشركات الإنفاق إلى قدرة حقيقية على الصمود؟",
+      "url": "https://technologyarabia.com/archives/18531/saudi-cybersecurity-market-16-3-billion-business-resilience/",
+      "source": "technologyarabia",
+      "source_name": "مجلة التقنية العربية",
+      "published_at": "2026-12-26T07:06:45Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "سوق الأمن السيبراني السعودي يبلغ 16.3 مليار ريال.. كيف تحوّل الشركات الإنفاق إلى قدرة حقيقية على الصمود؟",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "تمويل الذكاء الاصطناعي في السعودية لم يعد سباق معالجات فقط.. الكهرباء وشبكات الربط ترسم خريطة المنافسة",
+      "url": "https://technologyarabia.com/archives/18530/saudi-ai-infrastructure-financing-power-grid-connectivity-2026/",
+      "source": "technologyarabia",
+      "source_name": "مجلة التقنية العربية",
+      "published_at": "2026-12-26T07:06:38Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "تمويل الذكاء الاصطناعي في السعودية لم يعد سباق معالجات فقط.. الكهرباء وشبكات الربط ترسم خريطة المنافسة",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "تخصيص بحث ChatGPT: ما البيانات المستخدمة حتى مع إيقاف الذاكرة؟",
+      "url": "https://3arrafni.com/tech-news/chatgpt-search-personalization-memory-off",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-26T07:00:00Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "تخصيص بحث ChatGPT: ما البيانات المستخدمة حتى مع إيقاف الذاكرة؟",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "الصين تضع شبكات 6G وعناقيد حوسبة الذكاء الاصطناعي ضمن أولويات 2027",
+      "url": "https://arabhardware.net/news/china-miit-2027-6g-ai-computing",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-26T06:06:20Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "الصين تضع شبكات 6G وعناقيد حوسبة الذكاء الاصطناعي ضمن أولويات 2027",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "ساعة آبل تكشف أحاديث المحيطين بك دون علمهم.. كيف يحدث ذلك؟",
+      "url": "https://www.aljazeera.net/tech/2026/12/26/%d8%b3%d8%a7%d8%b9%d8%a9-%d8%a2%d8%a8%d9%84-%d8%aa%d9%83%d8%b4%d9%81-%d8%a3%d8%ad%d8%a7%d8%af%d9%8a%d8%ab-%d8%a7%d9%84%d9%85%d8%ad%d9%8a%d8%b7%d9%8a%d9%86-%d8%a8%d9%83-%d8%af%d9%88%d9%86?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-26T05:57:43Z",
+      "category": "أخبار التقنية",
+      "title_ar": "ساعة آبل تكشف أحاديث المحيطين بك دون علمهم.. كيف يحدث ذلك؟",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "صورة جواز سفرك بوابة للاحتيال الرقمي",
+      "url": "https://www.aljazeera.net/tech/2026/12/26/%d8%b5%d9%88%d8%b1%d8%a9-%d8%ac%d9%88%d8%a7%d8%b2-%d8%b3%d9%81%d8%b1%d9%83-%d8%a8%d9%88%d8%a7%d8%a8%d8%a9-%d9%84%d9%84%d8%a7%d8%ad%d8%aa%d9%8a%d8%a7%d9%84-%d8%a7%d9%84%d8%b1%d9%82%d9%85%d9%8a?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-26T05:35:05Z",
+      "category": "أخبار التقنية",
+      "title_ar": "صورة جواز سفرك بوابة للاحتيال الرقمي",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "إصدار Ruby 4.1.0 | استهلاك أقل للذاكرة وأداء أسرع للمهام المتوازية",
+      "url": "https://arabhardware.net/news/ruby-4-1-0-released",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-26T04:35:41Z",
+      "category": "أخبار التقنية",
+      "title_ar": "إصدار Ruby 4.1.0 | استهلاك أقل للذاكرة وأداء أسرع للمهام المتوازية",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "ماسك: SpaceX تدرب نموذج ذكاء اصطناعي بحجم 3.6T في نحو 20 يومًا",
+      "url": "https://arabhardware.net/news/grok-3-6t-training-20-days",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-26T03:00:22Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "ماسك: SpaceX تدرب نموذج ذكاء اصطناعي بحجم 3.6T في نحو 20 يومًا",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "لعبة Memoria متاحة مجانًا على متجر GOG حتى 28 ديسمبر!",
+      "url": "https://arabhardware.net/news/gog-memoria-free",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-26T01:29:54Z",
+      "category": "أخبار التقنية",
+      "title_ar": "لعبة Memoria متاحة مجانًا على متجر GOG حتى 28 ديسمبر!",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "الصين تحذر من فوضى اقتصادية عالمية بسبب قانون أمريكي للرقائق الإلكترونية",
+      "url": "https://www.bbc.com/arabic/articles/cwm22l6gp1zdo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc",
+      "source_name": "BBC عربي",
+      "published_at": "2026-12-26T01:01:57Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "الصين تحذر من فوضى اقتصادية عالمية بسبب قانون أمريكي للرقائق الإلكترونية",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "A look back at the European unicorns of 2026",
+      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-25T23:45:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "نظرة إلى الوراء على الشركات الأوروبية الناشئة ذات القيمة السوقية العالية لعام 2026",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-25T23:25:29Z",
+      "category": "أخبار التقنية",
+      "title_ar": "كان عام 2026 هو العام الذي أصبح فيه التوقف عن مواكبة الذكاء الاصطناعي أمرًا شائعًا",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Your next set of power tools may include Bluetooth — here's why",
+      "url": "https://www.engadget.com/2356418/why-set-power-tools-may-include-bluetooth/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-25T21:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "قد تتضمن مجموعتك التالية من الأدوات الكهربائية تقنية البلوتوث — وإليك السبب",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Here's how much AppleCare cost in 2020 vs. 2026",
+      "url": "https://www.engadget.com/2356416/how-much-applecare-cost-2020-vs-2026/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-25T17:45:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "إليك تكلفة AppleCare في عام 2020 مقارنة بعام 2026",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Common reasons your iPhone battery can drain while charging",
+      "url": "https://www.engadget.com/2354480/iphone-battery-drains-while-charging-common-reasons/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-25T15:45:00Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "الأسباب الشائعة التي قد تؤدي إلى استنزاف بطارية جهاز الآيفون أثناء الشحن",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "10 مليارات دولار وراء ذاكرة الذكاء الاصطناعي.. ما خطة “إس كي هاينكس”؟",
@@ -73,236 +310,13 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "عطل في تبريد محطة الفضاء يرسل رائدي فضاء إلى الخارج!",
-      "url": "https://techvoicearabia.com/iss-cooling-pump-spacewalk-ammonia-repair/",
-      "source": "techvoice",
-      "source_name": "تيك فويس عربية",
-      "published_at": "2026-12-25T13:50:37Z",
+      "title": "5 ways Apple's accessibility features have updated with iOS 27",
+      "url": "https://www.engadget.com/2356414/apple-accessibility-features-updated-with-ios-27/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-25T13:15:00Z",
       "category": "أخبار التقنية",
-      "title_ar": "عطل في تبريد محطة الفضاء يرسل رائدي فضاء إلى الخارج!",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "هجوم إلكتروني على الحكومة اليابانية يتسبب في تسريب بيانات 300 ألف شخص",
-      "url": "https://www.aljazeera.net/news/2026/12/25/%d9%87%d8%ac%d9%88%d9%85-%d8%a5%d9%84%d9%83%d8%aa%d8%b1%d9%88%d9%86%d9%8a-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%ad%d9%83%d9%88%d9%85%d8%a9-%d8%a7%d9%84%d9%8a%d8%a7%d8%a8%d8%a7%d9%86%d9%8a%d8%a9?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-25T13:50:26Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "هجوم إلكتروني على الحكومة اليابانية يتسبب في تسريب بيانات 300 ألف شخص",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "مركبة Curiosity تسجل أطول مهمة عاملة على سطح المريخ",
-      "url": "https://3arrafni.com/tech-news/curiosity-longest-operating-mars-surface-mission",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-25T13:46:45Z",
-      "category": "أخبار التقنية",
-      "title_ar": "مركبة Curiosity تسجل أطول مهمة عاملة على سطح المريخ",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "كوريا الجنوبية تشتبه في اختراق بالذكاء الاصطناعي لبيانات 860 ألف مسافر",
-      "url": "https://arabhardware.net/news/korea-customs-declaration-breach",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-25T13:41:16Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "كوريا الجنوبية تشتبه في اختراق بالذكاء الاصطناعي لبيانات 860 ألف مسافر",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "وزيرة كندية تدعو مواطنيها للاستعداد لهجمات سيبرانية وكوارث طبيعية",
-      "url": "https://www.aljazeera.net/news/2026/12/25/%d9%83%d9%86%d8%af%d8%a7-%d8%af%d8%b9%d9%88%d8%a9-%d8%b1%d8%b3%d9%85%d9%8a%d8%a9-%d9%84%d9%84%d8%a7%d8%b3%d8%aa%d8%b9%d8%af%d8%a7%d8%af-%d9%84%d8%a7%d8%b6%d8%b7%d8%b1%d8%a7%d8%a8%d8%a7%d8%aa?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-25T13:12:04Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "وزيرة كندية تدعو مواطنيها للاستعداد لهجمات سيبرانية وكوارث طبيعية",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-25T13:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "جربت مشروب نغروني بقيمة 300 دولار من آدم موسيري، وللأسف فهو لذيذ جدًا",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "سعر HONOR Magic9 Pro Max في الإمارات والسعودية ومواعيد الشحن",
-      "url": "https://3arrafni.com/tech-news/honor-magic9-pro-max-uae-saudi-price",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-25T12:51:45Z",
-      "category": "أخبار التقنية",
-      "title_ar": "سعر HONOR Magic9 Pro Max في الإمارات والسعودية ومواعيد الشحن",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Speechless.. تطبيق يحول حركة الشفاه إلى نص دون استخدام الميكروفون",
-      "url": "https://techvoicearabia.com/speechless-ai-silent-lip-reading-dictation/",
-      "source": "techvoice",
-      "source_name": "تيك فويس عربية",
-      "published_at": "2026-12-25T12:30:04Z",
-      "category": "البرامج والإنترنت",
-      "title_ar": "Speechless.. تطبيق يحول حركة الشفاه إلى نص دون استخدام الميكروفون",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "\"شبكات\".. مقتل شاب أردني على يد قاصر و\"زفاف\" وكلاء الذكاء الاصطناعي",
-      "url": "https://www.aljazeera.net/video/networks/2026/12/25/%d8%b4%d8%a8%d9%83%d8%a7%d8%aa-%d8%ac%d8%b1%d9%8a%d9%85%d8%a9-%d8%b5%d8%a7%d8%af%d9%85%d8%a9-%d9%81%d9%8a-%d8%a7%d9%84%d8%a3%d8%b1%d8%af%d9%86-%d9%88%d8%b2%d9%81%d8%a7%d9%81?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-25T12:15:57Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "\"شبكات\".. مقتل شاب أردني على يد قاصر و\"زفاف\" وكلاء الذكاء الاصطناعي",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "فيزا: الإمارات تتصدر كثافة ريادة الأعمال المدعومة بالذكاء الاصطناعي والإنفاق على المستقلين يتزايد عالمياً",
-      "url": "https://techvoicearabia.com/visa-ai-builders-uae-freelance-economy-2026/",
-      "source": "techvoice",
-      "source_name": "تيك فويس عربية",
-      "published_at": "2026-12-25T12:15:54Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "فيزا: الإمارات تتصدر كثافة ريادة الأعمال المدعومة بالذكاء الاصطناعي والإنفاق على المستقلين يتزايد عالمياً",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "أسعار الرامات ووحدات SSD في مصر والسعودية | هل تشتري الآن أم تنتظر؟",
-      "url": "https://arabhardware.net/articles/ram-ssd-prices-egypt-saudi",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-25T12:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "أسعار الرامات ووحدات SSD في مصر والسعودية | هل تشتري الآن أم تنتظر؟",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-25T12:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "جنسن هوانغ والجانب المظلم من أسطورة المؤسس",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "تحديث Pebble يضيف Find My Phone والوضع الداكن ويحسن البطارية",
-      "url": "https://3arrafni.com/tech-news/pebble-software-update-find-my-phone-dark-mode-battery",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-25T11:56:45Z",
-      "category": "أخبار التقنية",
-      "title_ar": "تحديث Pebble يضيف Find My Phone والوضع الداكن ويحسن البطارية",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "باحثون في MIT يطورون بكتيريا لتحويل النفايات البلاستيكية إلى بروتينات وفيتامينات",
-      "url": "https://techvoicearabia.com/mit-plastic-waste-food-ingredients/",
-      "source": "techvoice",
-      "source_name": "تيك فويس عربية",
-      "published_at": "2026-12-25T11:56:25Z",
-      "category": "أخبار التقنية",
-      "title_ar": "باحثون في MIT يطورون بكتيريا لتحويل النفايات البلاستيكية إلى بروتينات وفيتامينات",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "انقطاع Yahoo Mail عشية عيد الميلاد بسبب مركز بيانات في دبلن",
-      "url": "https://3arrafni.com/tech-news/yahoo-mail-outage-dublin-power-cut",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-25T11:01:45Z",
-      "category": "أخبار التقنية",
-      "title_ar": "انقطاع Yahoo Mail عشية عيد الميلاد بسبب مركز بيانات في دبلن",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
-      "source": "arstechnica",
-      "source_name": "Ars Technica",
-      "published_at": "2026-12-25T11:00:28Z",
-      "category": "أخبار التقنية",
-      "title_ar": "انتهت صلاحية جهاز إنذار الدخان لدي مثل علبة الحليب - ولكن لا يجب أن تنتهي صلاحية أجهزتك الخاصة بالعطلات",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "اليابان تقترح 1.98 تريليون ين للرقائق والذكاء الاصطناعي والروبوتات",
-      "url": "https://arabhardware.net/news/japan-ai-chips-robots-budget",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-25T10:31:26Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "اليابان تقترح 1.98 تريليون ين للرقائق والذكاء الاصطناعي والروبوتات",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "ملخص الأسبوع الرابع ديسمبر ٢٠٢٦: تقنيات جديدة واختراقات هامة تستحق المتابعة",
-      "url": "https://3arrafni.com/tech-news/weekly-recap-2026-w52",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-25T10:30:14Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "ملخص الأسبوع الرابع ديسمبر ٢٠٢٦: تقنيات جديدة واختراقات هامة تستحق المتابعة",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "ترامب يؤكد أنه سيوقع مشروع قيود تصدير الرقائق رغم تحفظاته!",
-      "url": "https://arabhardware.net/news/trump-sign-chip-export-bill",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-25T04:43:12Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "ترامب يؤكد أنه سيوقع مشروع قيود تصدير الرقائق رغم تحفظاته!",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-24T22:32:42Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": null,
-      "translation_status": "unavailable"
-    },
-    {
-      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
-      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
-      "source": "arstechnica",
-      "source_name": "Ars Technica",
-      "published_at": "2026-12-24T18:44:38Z",
-      "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
-    },
-    {
-      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-24T16:38:02Z",
-      "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
-    },
-    {
-      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-24T15:40:17Z",
-      "category": "أخبار التقنية",
-      "title_ar": "روبلوكس تدفع 75 مليون دولار لتسوية دعوى سلامة الأطفال في تكساس",
+      "title_ar": "5 طرق تم من خلالها تحديث ميزات إمكانية الوصول من Apple مع نظام التشغيل iOS 27",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
@@ -340,6 +354,17 @@
       "translation_provider": "MyMemory"
     },
     {
+      "title": "Meta is glasslighting me on smart glasses privacy",
+      "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-23T12:30:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "ميتا تخدعني بشأن خصوصية النظارات الذكية",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
       "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
       "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
       "source": "arstechnica",
@@ -347,28 +372,6 @@
       "published_at": "2026-12-23T12:00:55Z",
       "category": "أخبار التقنية",
       "title_ar": "تستشهد إدارة ترامب بقانون BAAJA لرفض دعوى قضائية تتعلق بمقابر قبيلة واشنطن",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
-      "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-      "source": "wired",
-      "source_name": "WIRED",
-      "published_at": "2026-12-23T10:30:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "خدعني طالب سابق من أجل قصة لصحيفة نيويورك تايمز عن الذكاء الاصطناعي. لقد أخطأ الهدف",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
-      "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-      "source": "wired",
-      "source_name": "WIRED",
-      "published_at": "2026-12-22T18:00:43Z",
-      "category": "أخبار التقنية",
-      "title_ar": "هناك أخبار جيدة وأخبار سيئة في تقرير التصحيح مفتوح المصدر الجديد من Anthropic",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     }
@@ -402,7 +405,7 @@
       "id": "technologyarabia",
       "name": "مجلة التقنية العربية",
       "url": "https://technologyarabia.com/",
-      "active": false
+      "active": true
     },
     {
       "id": "arrafni",
@@ -456,7 +459,7 @@
       "id": "engadget",
       "name": "Engadget",
       "url": "https://www.engadget.com/",
-      "active": false
+      "active": true
     },
     {
       "id": "unlimit",
