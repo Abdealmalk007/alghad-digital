@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-26T11:10:13Z",
+  "generated_at": "2026-12-26T11:38:46Z",
   "articles": [
     {
       "title": "اختراق بيانات KFC Japan قد يطال 17.45 مليون عضو في التطبيق",
@@ -10,6 +10,16 @@
       "published_at": "2026-12-26T10:40:00Z",
       "category": "الأمن السيبراني",
       "title_ar": "اختراق بيانات KFC Japan قد يطال 17.45 مليون عضو في التطبيق",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Ant Group تطلق نموذج Ling-3.3-flash مفتوح الأوزان بسياق مليون رمز",
+      "url": "https://arabhardware.net/news/ant-group-ling-3-3-flash",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-26T10:37:49Z",
+      "category": "أخبار التقنية",
+      "title_ar": "Ant Group تطلق نموذج Ling-3.3-flash مفتوح الأوزان بسياق مليون رمز",
       "translation_status": "original_ar"
     },
     {
@@ -175,16 +185,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "لعبة Memoria متاحة مجانًا على متجر GOG حتى 28 ديسمبر!",
-      "url": "https://arabhardware.net/news/gog-memoria-free",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-26T01:29:54Z",
-      "category": "أخبار التقنية",
-      "title_ar": "لعبة Memoria متاحة مجانًا على متجر GOG حتى 28 ديسمبر!",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "الصين تحذر من فوضى اقتصادية عالمية بسبب قانون أمريكي للرقائق الإلكترونية",
       "url": "https://www.bbc.com/arabic/articles/cwm22l6gp1zdo?at_medium=RSS&at_campaign=rss",
       "source": "bbc",
@@ -300,16 +300,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "هواوي تراهن على كفاءة الطاقة والتصوير في معالج Kirin 9015S",
-      "url": "https://www.tech-wd.com/wd/2026/12/25/%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d8%aa%d8%b1%d8%a7%d9%87%d9%86-%d8%b9%d9%84%d9%89-%d9%83%d9%81%d8%a7%d8%a1%d8%a9-%d8%a7%d9%84%d8%b7%d8%a7%d9%82%d8%a9-%d9%88%d8%a7%d9%84%d8%aa%d8%b5%d9%88%d9%8a%d8%b1/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-25T14:10:46Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "هواوي تراهن على كفاءة الطاقة والتصوير في معالج Kirin 9015S",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "5 ways Apple's accessibility features have updated with iOS 27",
       "url": "https://www.engadget.com/2356414/apple-accessibility-features-updated-with-ios-27/",
       "source": "engadget",
@@ -317,6 +307,17 @@
       "published_at": "2026-12-25T13:15:00Z",
       "category": "أخبار التقنية",
       "title_ar": "5 طرق تم من خلالها تحديث ميزات إمكانية الوصول من Apple مع نظام التشغيل iOS 27",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-24T15:40:17Z",
+      "category": "أخبار التقنية",
+      "title_ar": "روبلوكس تدفع 75 مليون دولار لتسوية دعوى قضائية تتعلق بسلامة الأطفال في تكساس",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
