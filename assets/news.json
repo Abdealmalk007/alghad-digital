@@ -1,7 +1,137 @@
 {
   "version": 1,
-  "generated_at": "2026-12-26T11:38:46Z",
+  "generated_at": "2026-12-26T14:28:23Z",
   "articles": [
+    {
+      "title": "7 types of home appliances you can power with a 3000 watt-hour solar generator",
+      "url": "https://www.engadget.com/2352519/home-appliances-can-power-with-3000-wh-solar-generator/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-26T14:15:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "Think twice before letting your phone or laptop batteries fully discharge",
+      "url": "https://www.engadget.com/2352512/avoid-fully-discharging-phone-laptop-battery/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-26T14:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "6 changes coming to Android phones in 2027",
+      "url": "https://www.engadget.com/2352505/android-phones-upcoming-changes-2027/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-26T13:45:00Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "New laws were supposed to stop spam calls, so why are you getting more of them?",
+      "url": "https://www.engadget.com/2352323/why-are-spam-calls-getting-worse/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-26T13:30:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "سلسلة Redmi Note 18 تصل ببطارية 10,080mAh في Pro Max",
+      "url": "https://3arrafni.com/tech-news/redmi-note-18-series-prices-specs-pro-max-battery",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-26T13:25:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "سلسلة Redmi Note 18 تصل ببطارية 10,080mAh في Pro Max",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "ملخص الأسبوع | عطل خوادم Xbox، هواتف أوبو جديدة، والمزيد",
+      "url": "https://arabhardware.net/articles/weekly-news-4-december-2026",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-26T12:59:37Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "ملخص الأسبوع | عطل خوادم Xbox، هواتف أوبو جديدة، والمزيد",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "أسعار ومواصفات Huawei Pura X Max في السعودية والإمارات",
+      "url": "https://3arrafni.com/tech-news/huawei-pura-x-max-uae-saudi-price-specs",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-26T12:30:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "أسعار ومواصفات Huawei Pura X Max في السعودية والإمارات",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "تعديل جديد يقلل وقت تحميل GTA 6 بنسبة 67% ويشغلها خلال 12.5 ثانية",
+      "url": "https://arabhardware.net/news/gta-6-pc-mod-slashes-load-times-by-67-from-38-3-to-12-5-seconds",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-26T12:25:42Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تعديل جديد يقلل وقت تحميل GTA 6 بنسبة 67% ويشغلها خلال 12.5 ثانية",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "هواوي تكشف عن شريحة Hi3322V بمعمارية RISC-V للساعات الذكية",
+      "url": "https://arabhardware.net/news/hisilicon-hi3322v-risc-v-chip",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-26T12:08:28Z",
+      "category": "أخبار التقنية",
+      "title_ar": "هواوي تكشف عن شريحة Hi3322V بمعمارية RISC-V للساعات الذكية",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "متطلبات تشغيل أبرز ألعاب 2027 على الكمبيوتر | أي كارت شاشة يكفيك؟",
+      "url": "https://arabhardware.net/articles/pc-requirements-2027-games",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-26T12:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "متطلبات تشغيل أبرز ألعاب 2027 على الكمبيوتر | أي كارت شاشة يكفيك؟",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "مُستخدم يكسر سرعة Ryzen 5 3500X بلوحة B450 وتبريد مائي عادي",
+      "url": "https://arabhardware.net/news/overclocker-to-achieve-4-825-ghz-on-ryzen-5-3500x-using-b450",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-26T11:57:35Z",
+      "category": "أخبار التقنية",
+      "title_ar": "مُستخدم يكسر سرعة Ryzen 5 3500X بلوحة B450 وتبريد مائي عادي",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "اختراق Coinbase في عيد الميلاد يستنزف نحو 80 مليون دولار",
+      "url": "https://3arrafni.com/tech-news/coinbase-christmas-deposit-bug-hack",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-26T11:35:00Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "اختراق Coinbase في عيد الميلاد يستنزف نحو 80 مليون دولار",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "صراع الرقائق الإلكترونية.. معركة كسر عظم بين أمريكا والصين",
+      "url": "https://www.aljazeera.net/ebusiness/2026/12/26/%d8%b5%d8%b1%d8%a7%d8%b9-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d8%a6%d9%82-%d8%a7%d9%84%d8%a5%d9%84%d9%83%d8%aa%d8%b1%d9%88%d9%86%d9%8a%d8%a9-%d9%85%d8%b9%d8%b1%d9%83%d8%a9-%d9%83%d8%b3%d8%b1?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-26T11:00:29Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "صراع الرقائق الإلكترونية.. معركة كسر عظم بين أمريكا والصين",
+      "translation_status": "original_ar"
+    },
     {
       "title": "اختراق بيانات KFC Japan قد يطال 17.45 مليون عضو في التطبيق",
       "url": "https://3arrafni.com/tech-news/kfc-japan-data-breach-17-45-million-members",
@@ -10,16 +140,6 @@
       "published_at": "2026-12-26T10:40:00Z",
       "category": "الأمن السيبراني",
       "title_ar": "اختراق بيانات KFC Japan قد يطال 17.45 مليون عضو في التطبيق",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Ant Group تطلق نموذج Ling-3.3-flash مفتوح الأوزان بسياق مليون رمز",
-      "url": "https://arabhardware.net/news/ant-group-ling-3-3-flash",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-26T10:37:49Z",
-      "category": "أخبار التقنية",
-      "title_ar": "Ant Group تطلق نموذج Ling-3.3-flash مفتوح الأوزان بسياق مليون رمز",
       "translation_status": "original_ar"
     },
     {
@@ -55,13 +175,23 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "إيقاف Gmailify وجلب بريد POP في Gmail خلال يناير 2027",
-      "url": "https://3arrafni.com/tech-news/gmail-gmailify-pop-shutdown-january-2027",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-26T08:50:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "إيقاف Gmailify وجلب بريد POP في Gmail خلال يناير 2027",
+      "title": "أوبن إيه آي تضغط المكابح في سباق الذكاء الاصطناعي.. ما الذي تخشاه؟",
+      "url": "https://www.aljazeera.net/tech/2026/12/26/%d8%a3%d9%88%d8%a8%d9%86-%d8%a5%d9%8a%d9%87-%d8%a2%d9%8a-%d8%aa%d8%b6%d8%ba%d8%b7-%d8%a7%d9%84%d9%85%d9%83%d8%a7%d8%a8%d8%ad-%d9%81%d9%8a-%d8%b3%d8%a8%d8%a7%d9%82-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-26T09:02:01Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "أوبن إيه آي تضغط المكابح في سباق الذكاء الاصطناعي.. ما الذي تخشاه؟",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "هل يرسي الذكاء الاصطناعي أسس \"حضارة\" غير بشرية؟",
+      "url": "https://www.aljazeera.net/tech/2026/12/26/%d9%87%d9%84-%d9%8a%d8%b1%d8%b3%d9%8a-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%a7%d9%84%d8%a3%d8%b3%d8%b3?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-26T08:40:31Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "هل يرسي الذكاء الاصطناعي أسس \"حضارة\" غير بشرية؟",
       "translation_status": "original_ar"
     },
     {
@@ -72,36 +202,6 @@
       "published_at": "2026-12-26T08:28:45Z",
       "category": "الذكاء الاصطناعي",
       "title_ar": "هل نفقد السيطرة على الذكاء الاصطناعي؟ ماسك وغيتس وقادة التقنية يرسمون مستقبلًا منقسمًا",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "الإمارات تضع قواعد لتصوير المناسبات وتمنع تعديلات AI المضللة",
-      "url": "https://3arrafni.com/tech-news/uae-social-event-filming-rules-ai-privacy",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-26T07:55:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "الإمارات تضع قواعد لتصوير المناسبات وتمنع تعديلات AI المضللة",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "الصين تعتزم تسريع إصدار سياسة لبيانات تدريب الذكاء الاصطناعي",
-      "url": "https://arabhardware.net/news/china-nda-ai-training-data-rules",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-26T07:36:59Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "الصين تعتزم تسريع إصدار سياسة لبيانات تدريب الذكاء الاصطناعي",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "عام التكنولوجيا الاستثنائي.. أبرز 10 أحداث في عام 2026",
-      "url": "https://www.aljazeera.net/tech/2026/12/26/%d8%b9%d8%a7%d9%85-%d8%a7%d9%84%d8%aa%d9%83%d9%86%d9%88%d9%84%d9%88%d8%ac%d9%8a%d8%a7-%d8%a7%d9%84%d8%a7%d8%b3%d8%aa%d8%ab%d9%86%d8%a7%d8%a6%d9%8a-%d8%a3%d8%a8%d8%b1%d8%b2-10?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-26T07:12:57Z",
-      "category": "أخبار التقنية",
-      "title_ar": "عام التكنولوجيا الاستثنائي.. أبرز 10 أحداث في عام 2026",
       "translation_status": "original_ar"
     },
     {
@@ -122,66 +222,6 @@
       "published_at": "2026-12-26T07:06:38Z",
       "category": "الذكاء الاصطناعي",
       "title_ar": "تمويل الذكاء الاصطناعي في السعودية لم يعد سباق معالجات فقط.. الكهرباء وشبكات الربط ترسم خريطة المنافسة",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "تخصيص بحث ChatGPT: ما البيانات المستخدمة حتى مع إيقاف الذاكرة؟",
-      "url": "https://3arrafni.com/tech-news/chatgpt-search-personalization-memory-off",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-26T07:00:00Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "تخصيص بحث ChatGPT: ما البيانات المستخدمة حتى مع إيقاف الذاكرة؟",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "الصين تضع شبكات 6G وعناقيد حوسبة الذكاء الاصطناعي ضمن أولويات 2027",
-      "url": "https://arabhardware.net/news/china-miit-2027-6g-ai-computing",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-26T06:06:20Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "الصين تضع شبكات 6G وعناقيد حوسبة الذكاء الاصطناعي ضمن أولويات 2027",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "ساعة آبل تكشف أحاديث المحيطين بك دون علمهم.. كيف يحدث ذلك؟",
-      "url": "https://www.aljazeera.net/tech/2026/12/26/%d8%b3%d8%a7%d8%b9%d8%a9-%d8%a2%d8%a8%d9%84-%d8%aa%d9%83%d8%b4%d9%81-%d8%a3%d8%ad%d8%a7%d8%af%d9%8a%d8%ab-%d8%a7%d9%84%d9%85%d8%ad%d9%8a%d8%b7%d9%8a%d9%86-%d8%a8%d9%83-%d8%af%d9%88%d9%86?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-26T05:57:43Z",
-      "category": "أخبار التقنية",
-      "title_ar": "ساعة آبل تكشف أحاديث المحيطين بك دون علمهم.. كيف يحدث ذلك؟",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "صورة جواز سفرك بوابة للاحتيال الرقمي",
-      "url": "https://www.aljazeera.net/tech/2026/12/26/%d8%b5%d9%88%d8%b1%d8%a9-%d8%ac%d9%88%d8%a7%d8%b2-%d8%b3%d9%81%d8%b1%d9%83-%d8%a8%d9%88%d8%a7%d8%a8%d8%a9-%d9%84%d9%84%d8%a7%d8%ad%d8%aa%d9%8a%d8%a7%d9%84-%d8%a7%d9%84%d8%b1%d9%82%d9%85%d9%8a?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-26T05:35:05Z",
-      "category": "أخبار التقنية",
-      "title_ar": "صورة جواز سفرك بوابة للاحتيال الرقمي",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "إصدار Ruby 4.1.0 | استهلاك أقل للذاكرة وأداء أسرع للمهام المتوازية",
-      "url": "https://arabhardware.net/news/ruby-4-1-0-released",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-26T04:35:41Z",
-      "category": "أخبار التقنية",
-      "title_ar": "إصدار Ruby 4.1.0 | استهلاك أقل للذاكرة وأداء أسرع للمهام المتوازية",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "ماسك: SpaceX تدرب نموذج ذكاء اصطناعي بحجم 3.6T في نحو 20 يومًا",
-      "url": "https://arabhardware.net/news/grok-3-6t-training-20-days",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-26T03:00:22Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "ماسك: SpaceX تدرب نموذج ذكاء اصطناعي بحجم 3.6T في نحو 20 يومًا",
       "translation_status": "original_ar"
     },
     {
@@ -217,39 +257,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "Your next set of power tools may include Bluetooth — here's why",
-      "url": "https://www.engadget.com/2356418/why-set-power-tools-may-include-bluetooth/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-25T21:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "قد تتضمن مجموعتك التالية من الأدوات الكهربائية تقنية البلوتوث — وإليك السبب",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Here's how much AppleCare cost in 2020 vs. 2026",
-      "url": "https://www.engadget.com/2356416/how-much-applecare-cost-2020-vs-2026/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-25T17:45:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "إليك تكلفة AppleCare في عام 2020 مقارنة بعام 2026",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Common reasons your iPhone battery can drain while charging",
-      "url": "https://www.engadget.com/2354480/iphone-battery-drains-while-charging-common-reasons/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-25T15:45:00Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "الأسباب الشائعة التي قد تؤدي إلى استنزاف بطارية جهاز الآيفون أثناء الشحن",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
       "title": "10 مليارات دولار وراء ذاكرة الذكاء الاصطناعي.. ما خطة “إس كي هاينكس”؟",
       "url": "https://techvoicearabia.com/sk-hynix-10-billion-ai-semiconductor-fund/",
       "source": "techvoice",
@@ -260,43 +267,13 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "هواوي تؤكد موعد إطلاق Nova 17 وترقب لأول هاتف بشاشة عريضة ضمن السلسلة",
-      "url": "https://www.tech-wd.com/wd/2026/12/25/%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d8%aa%d8%a4%d9%83%d8%af-%d9%85%d9%88%d8%b9%d8%af-%d8%a5%d8%b7%d9%84%d8%a7%d9%82-nova-17-%d9%88%d8%aa%d8%b1%d9%82%d8%a8-%d9%84%d8%a3%d9%88%d9%84-%d9%87%d8%a7%d8%aa%d9%81/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-25T14:35:28Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "هواوي تؤكد موعد إطلاق Nova 17 وترقب لأول هاتف بشاشة عريضة ضمن السلسلة",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "بثلاثة ألوان وذاكرة 12 جيجابايت.. هواوي تفتح حجز Nova 17 View بالصين",
-      "url": "https://www.tech-wd.com/wd/2026/12/25/%d8%a8%d8%ab%d9%84%d8%a7%d8%ab%d8%a9-%d8%a3%d9%84%d9%88%d8%a7%d9%86-%d9%88%d8%b0%d8%a7%d9%83%d8%b1%d8%a9-12-%d8%ac%d9%8a%d8%ac%d8%a7%d8%a8%d8%a7%d9%8a%d8%aa-%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d8%aa/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-25T14:31:02Z",
+      "title": "عطل في تبريد محطة الفضاء يرسل رائدي فضاء إلى الخارج!",
+      "url": "https://techvoicearabia.com/iss-cooling-pump-spacewalk-ammonia-repair/",
+      "source": "techvoice",
+      "source_name": "تيك فويس عربية",
+      "published_at": "2026-12-25T13:50:37Z",
       "category": "أخبار التقنية",
-      "title_ar": "بثلاثة ألوان وذاكرة 12 جيجابايت.. هواوي تفتح حجز Nova 17 View بالصين",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "هواوي تطلق ساعة ذكية تراقب ضغط الدم على مدار 24 ساعة ببطارية تدوم 6 أيام",
-      "url": "https://www.tech-wd.com/wd/2026/12/25/%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d8%aa%d8%b7%d9%84%d9%82-%d8%b3%d8%a7%d8%b9%d8%a9-%d8%b0%d9%83%d9%8a%d8%a9-%d8%aa%d8%b1%d8%a7%d9%82%d8%a8-%d8%b6%d8%ba%d8%b7-%d8%a7%d9%84%d8%af%d9%85-%d8%b9%d9%84%d9%89/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-25T14:27:30Z",
-      "category": "أخبار التقنية",
-      "title_ar": "هواوي تطلق ساعة ذكية تراقب ضغط الدم على مدار 24 ساعة ببطارية تدوم 6 أيام",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "تويوتا تعتمد أنظمة هواوي لمساعدة السائق لأول مرة في الصين",
-      "url": "https://www.tech-wd.com/wd/2026/12/25/%d8%aa%d9%88%d9%8a%d9%88%d8%aa%d8%a7-%d8%aa%d8%b9%d8%aa%d9%85%d8%af-%d8%a3%d9%86%d8%b8%d9%85%d8%a9-%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d9%84%d9%85%d8%b3%d8%a7%d8%b9%d8%af%d8%a9-%d8%a7%d9%84%d8%b3%d8%a7/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-25T14:24:38Z",
-      "category": "أخبار التقنية",
-      "title_ar": "تويوتا تعتمد أنظمة هواوي لمساعدة السائق لأول مرة في الصين",
+      "title_ar": "عطل في تبريد محطة الفضاء يرسل رائدي فضاء إلى الخارج!",
       "translation_status": "original_ar"
     },
     {
@@ -309,6 +286,26 @@
       "title_ar": "5 طرق تم من خلالها تحديث ميزات إمكانية الوصول من Apple مع نظام التشغيل iOS 27",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
+    },
+    {
+      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-25T13:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "Speechless.. تطبيق يحول حركة الشفاه إلى نص دون استخدام الميكروفون",
+      "url": "https://techvoicearabia.com/speechless-ai-silent-lip-reading-dictation/",
+      "source": "techvoice",
+      "source_name": "تيك فويس عربية",
+      "published_at": "2026-12-25T12:30:04Z",
+      "category": "البرامج والإنترنت",
+      "title_ar": "Speechless.. تطبيق يحول حركة الشفاه إلى نص دون استخدام الميكروفون",
+      "translation_status": "original_ar"
     },
     {
       "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
@@ -388,7 +385,7 @@
       "id": "techwd",
       "name": "عالم التقنية",
       "url": "https://www.tech-wd.com/wd/",
-      "active": true
+      "active": false
     },
     {
       "id": "hardware",
