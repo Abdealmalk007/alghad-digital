@@ -37,6 +37,20 @@ class NewsStreamTest(unittest.TestCase):
             result = edition({"generated_at": "2026-12-20T12:00:00Z", "articles": []}, {}, en)
             self.assertEqual(result, [])
 
+    def test_english_backfill_uses_only_valid_unique_stories(self):
+        stories = [{"title": f"Technology report {i}", "url": f"https://example.com/{i}",
+                    "published_at": "2026-12-04T12:00:00Z"} for i in range(35)]
+        invalid = [dict(stories[0], url="http://example.com/unsafe"),
+                   dict(stories[0], title="خبر محلي", url="https://example.com/local")]
+        def urls(rows):
+            feed = {"topics": {"ai": {"articles": rows}}}
+            return [row["url"] for _, row in edition({}, feed, True)]
+        result = urls(invalid + stories[:1] * 3 + stories)
+        self.assertEqual(len(result), 30)
+        self.assertEqual(len(set(result)), 30)
+        self.assertTrue(set(result) <= {story["url"] for story in stories})
+        self.assertEqual(urls(invalid + stories[:1] * 3), [stories[0]["url"]])
+
     def test_riyadh_day_boundary_and_duplicates(self):
         stories = [
             {"title": "First source", "url": "https://example.com/late", "published_at": "2026-12-04T20:59:59Z"},

@@ -16,6 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 STREAM = ("section", "#latest-news-stream")
 SOURCES = ("section", "global-tech-sources")
 LOCAL = ZoneInfo("Asia/Riyadh")
+MIN_ENGLISH_STORIES = 30
 TOPICS = ("ai", "companies", "cars")
 LINK = '<link rel="stylesheet" href="/assets/news-stream.css?v=1">'
 
@@ -60,8 +61,16 @@ def edition(general, industry, en):
             date = parse_time(row.get("published_at"))
             if date and timedelta(0) <= latest - date < timedelta(days=10) and news_art({"url": url}, en=en):
                 articles = [*articles, {**row, "url": url, "date_only": True}]
+    # Keep every editorial pick. Fill gaps only after filtering and deduplication.
+    selected = len(articles)
+    if en:
+        reserve = [row for key in TOPICS
+                   for row in industry.get("topics", {}).get(key, {}).get("articles", [])[8:]]
+        articles.extend(rank_news(reserve + general.get("articles", [])))
     items = {}
-    for row in articles:
+    for index, row in enumerate(articles):
+        if index >= selected and len(items) >= MIN_ENGLISH_STORIES:
+            break
         title, url, date = row.get("title"), row.get("url"), parse_time(row.get("published_at"))
         if not isinstance(title, str) or not title.strip() or not safe_url(url) or date is None:
             continue
