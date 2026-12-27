@@ -78,3 +78,21 @@ body[data-ui-page="home"]:has(.approved-quick) #news .editorial-news-grid{grid-t
 /* Only the homepage preview is capped. Category pages still include all items. */
 #catalog[data-home-featured] > [data-prerender-product]:nth-of-type(n+11),
 #en-catalog > .en-product-card:nth-of-type(n+11){display:none}
+
+/* ALGHAD_WELCOME_CSS_BEGIN */
+/* Welcome is ordinary page content, never a loading overlay; no JS, timer or animation. */
+.alghad-welcome{
+  box-sizing:border-box;display:flex;align-items:center;gap:.75rem;
+  max-inline-size:100%;margin:.65rem auto .9rem;padding:.65rem .875rem;
+  color:#f4f8ff;background:#101d35;border:1px solid #32465f;border-radius:14px;
+  font-family:inherit;line-height:1.6;text-align:start;
+}
+.alghad-welcome img{inline-size:44px;block-size:44px;flex:none;display:block}
+.alghad-welcome__title{font-weight:700;color:#65e8d5;display:block;font-size:1rem}
+.alghad-welcome__prayer{font-size:.875rem;margin:0;color:#e3edf9;overflow-wrap:anywhere}
+.alghad-welcome__copy{min-inline-size:0}
+@media(max-width:600px){
+  .alghad-welcome{margin:.5rem auto .65rem;gap:.6rem;padding:.6rem .65rem;border-radius:12px}
+  .alghad-welcome img{inline-size:38px;block-size:38px}
+}
+/* ALGHAD_WELCOME_CSS_END */

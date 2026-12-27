@@ -15,6 +15,12 @@ def build_vector_raster(n=512):
     for poly,color in [(G,CYAN),(PIXEL,GOLD)]:
         d.polygon([(round(x*k),round(y*k)) for x,y in poly],fill=color)
     return im.resize((n,n),Image.Resampling.LANCZOS)
+def build_maskable(n=512):
+    # The brand mark stays inside the central 40%-radius Android mask safe area.
+    k=n*4/64; im=Image.new("RGB",(n*4,n*4),NAVY); d=ImageDraw.Draw(im)
+    for poly,color in [(G,CYAN),(PIXEL,GOLD)]:
+        d.polygon([(round((32+(x-32)*.70)*k),round((32+(y-32)*.70)*k)) for x,y in poly],fill=color)
+    return im.resize((n,n),Image.Resampling.LANCZOS)
 def main():
     (ROOT/"favicon.svg").write_text(SVG,encoding="utf8")
     b=ROOT/"assets/brand";b.mkdir(exist_ok=True)
@@ -26,5 +32,8 @@ def main():
     manifest=json.loads((ROOT/"site.webmanifest").read_text(encoding="utf8"));manifest.update(theme_color=NAVY,background_color=NAVY)
     (ROOT/"site.webmanifest").write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+"\n",encoding="utf8")
     icon.save(b/"profile-512.png",optimize=True)
+    for size in (192,512):
+        icon.resize((size,size),Image.Resampling.LANCZOS).save(b/f"pwa-dawn-v8-{size}.png",optimize=True)
+        build_maskable(size).save(b/f"pwa-dawn-v8-{size}-maskable.png",optimize=True)
     print("DAWN_G_ASSETS_PASS")
 if __name__=="__main__":main()

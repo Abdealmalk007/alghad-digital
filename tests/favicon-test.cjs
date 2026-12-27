@@ -45,14 +45,24 @@ assert.match(svg,/#101D35/);
 assert.doesNotMatch(svg,/<script\b|<foreignObject\b|(?:xlink:)?href=|javascript:/i);
 
 const manifest=JSON.parse(text("site.webmanifest"));
-assert.equal(manifest.name,"Alghad Digital");
+assert.equal(manifest.name,"الغد الرقمي | Alghad Digital");
+assert.equal(manifest.short_name,"الغد الرقمي");
+assert.equal(manifest.id,"/");
+assert.equal(manifest.background_color,"#101D35");
 assert.equal(manifest.start_url,"/");
 assert.equal(manifest.scope,"/");
 assert.equal(manifest.theme_color,"#101D35");
-assert.deepEqual(manifest.icons.map(i=>i.sizes),["192x192","512x512"]);
+assert.deepEqual(manifest.icons.map(i=>[i.sizes,i.purpose]),[["192x192","any"],["512x512","any"],["192x192","maskable"],["512x512","maskable"]]);
 for(const icon of manifest.icons){
   assert.equal(icon.type,"image/png");
   assert.ok(fs.existsSync(path.join(root,icon.src.slice(1))));
+  const bytes=load(icon.src.slice(1));
+  const side=Number(icon.sizes.split("x")[0]);
+  assert.ok(bytes.subarray(0,8).equals(pngMagic));
+  assert.equal(bytes.readUInt32BE(16),side);
+  assert.equal(bytes.readUInt32BE(20),side);
+  if(icon.purpose==="maskable")assert.equal(bytes.readUInt8(25),2,"Maskable icon opaque RGB");
+  assert.ok(text("sw.js").includes(icon.src),"Launch icon in offline core");
 }
 const pageNames=["index.html","programs/index.html","news/index.html",
  "free-windows-tools/index.html","ai-news/index.html","tech-companies/index.html","cars/index.html","protech/index.html","about/index.html","security/index.html","privacy/index.html"];

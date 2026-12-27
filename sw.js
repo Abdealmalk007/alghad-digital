@@ -1,6 +1,6 @@
 /* V7: bounded public offline cache; never caches tracking, downloads or credentials. */
-const CACHE="alghad-v7-2", FALLBACK="/offline.html";
-const CORE=[FALLBACK,"/assets/offline.css","/assets/brand/dawn-g.svg","/icon-192.png","/icon-512.png"];
+const CACHE="alghad-v7-3", FALLBACK="/offline.html";
+const CORE=[FALLBACK,"/assets/offline.css","/assets/brand/dawn-g.svg","/icon-192.png","/icon-512.png","/assets/brand/pwa-dawn-v8-192.png","/assets/brand/pwa-dawn-v8-512.png","/assets/brand/pwa-dawn-v8-192-maskable.png","/assets/brand/pwa-dawn-v8-512-maskable.png"];
 const NEWS=new Set(["/assets/news.json","/assets/news-data.js","/assets/industry-news.json","/assets/industry-news-data.js","/assets/top5-news.json"]);
 const canStore=r=>r.ok&&r.type==="basic"&&!/private|no-store/i.test(r.headers.get("cache-control")||"");
 self.addEventListener("install",e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE))));
