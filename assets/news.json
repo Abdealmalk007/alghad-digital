@@ -1,7 +1,27 @@
 {
   "version": 1,
-  "generated_at": "2026-12-27T11:18:59Z",
+  "generated_at": "2026-12-27T11:45:43Z",
   "articles": [
+    {
+      "title": "هواوي تحتفظ بصدارة سوق التابلت رغم هبوط المبيعات في الصين",
+      "url": "https://www.tech-wd.com/wd/2026/12/27/%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d8%aa%d8%ad%d8%aa%d9%81%d8%b8-%d8%a8%d8%b5%d8%af%d8%a7%d8%b1%d8%a9-%d8%b3%d9%88%d9%82-%d8%a7%d9%84%d8%aa%d8%a7%d8%a8%d9%84%d8%aa-%d8%b1%d8%ba%d9%85-%d9%87%d8%a8%d9%88/",
+      "source": "techwd",
+      "source_name": "عالم التقنية",
+      "published_at": "2026-12-27T11:26:28Z",
+      "category": "أخبار التقنية",
+      "title_ar": "هواوي تحتفظ بصدارة سوق التابلت رغم هبوط المبيعات في الصين",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "سامسونج تكشف عن لوحات QD-OLED جديدة لنصوص أوضح ووضوح أعلى",
+      "url": "https://www.tech-wd.com/wd/2026/12/27/%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%d8%ac-%d8%aa%d9%83%d8%b4%d9%81-%d8%b9%d9%86-%d9%84%d9%88%d8%ad%d8%a7%d8%aa-qd-oled-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%84%d9%86%d8%b5%d9%88%d8%b5-%d8%a3%d9%88%d8%b6/",
+      "source": "techwd",
+      "source_name": "عالم التقنية",
+      "published_at": "2026-12-27T11:22:17Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "سامسونج تكشف عن لوحات QD-OLED جديدة لنصوص أوضح ووضوح أعلى",
+      "translation_status": "original_ar"
+    },
     {
       "title": "Vibe Printing Is the Future of Manufacturing",
       "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
@@ -12,6 +32,16 @@
       "title_ar": "الطباعة الاهتزازية هي مستقبل التصنيع",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
+    },
+    {
+      "title": "CES 2027: Samsung Display تكشف عن أول لوحة OLED بمعدل تحديث 1100 هرتز",
+      "url": "https://arabhardware.net/news/samsung-display-1100hz-qd-oled",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-27T10:50:46Z",
+      "category": "أخبار التقنية",
+      "title_ar": "CES 2027: Samsung Display تكشف عن أول لوحة OLED بمعدل تحديث 1100 هرتز",
+      "translation_status": "original_ar"
     },
     {
       "title": "سياسة خصوصية PlayStation تتيح لـ Sony تدريب الذكاء الاصطناعي على بياناتك",
@@ -65,16 +95,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "du وHuawei تضعان الأمن السيبراني الكمي على جدول الأعمال في الإمارات.. ما الذي يجب أن تستعد له الشركات؟",
-      "url": "https://technologyarabia.com/archives/18538/du-huawei-uae-cyber-resilience-post-quantum-readiness/",
-      "source": "technologyarabia",
-      "source_name": "مجلة التقنية العربية",
-      "published_at": "2026-12-27T07:55:02Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "du وHuawei تضعان الأمن السيبراني الكمي على جدول الأعمال في الإمارات.. ما الذي يجب أن تستعد له الشركات؟",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "احتيال FaceStealer يستعين بروبوتات الدردشة لسرقة العملات المشفرة",
       "url": "https://3arrafni.com/tech-news/facestealer-north-korean-ai-chatbot-crypto-scam",
       "source": "arrafni",
@@ -82,16 +102,6 @@
       "published_at": "2026-12-27T07:55:00Z",
       "category": "الذكاء الاصطناعي",
       "title_ar": "احتيال FaceStealer يستعين بروبوتات الدردشة لسرقة العملات المشفرة",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "اتفاق e& وCisco في الإمارات: لماذا تتحول شبكات الاتصالات إلى منصة تشغيل لإنترنت الأشياء؟",
-      "url": "https://technologyarabia.com/archives/18537/etisalat-cisco-uae-iot-programmable-network-enterprise-transformation/",
-      "source": "technologyarabia",
-      "source_name": "مجلة التقنية العربية",
-      "published_at": "2026-12-27T07:54:56Z",
-      "category": "البرامج والإنترنت",
-      "title_ar": "اتفاق e& وCisco في الإمارات: لماذا تتحول شبكات الاتصالات إلى منصة تشغيل لإنترنت الأشياء؟",
       "translation_status": "original_ar"
     },
     {
@@ -122,16 +132,6 @@
       "published_at": "2026-12-27T06:43:16Z",
       "category": "الذكاء الاصطناعي",
       "title_ar": "جيس وفنار وعلّام.. نماذج عربية تنافس عمالقة الذكاء الاصطناعي",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "4 تريليونات دولار التزامات وتدفقات سلبية.. الوجه الآخر لسباق الذكاء الاصطناعي في 2027",
-      "url": "https://www.aljazeera.net/ebusiness/2026/12/27/%d8%a8%d9%8a%d9%86-%d9%81%d9%82%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%aa%d9%82%d9%8a%d9%8a%d9%85%d8%a7%d8%aa-%d9%88%d8%a7%d8%ae%d8%aa%d8%a8%d8%a7%d8%b1-%d8%a7%d9%84%d8%b9%d8%a7%d8%a6%d8%af-%d9%87%d9%84?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-27T05:00:00Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "4 تريليونات دولار التزامات وتدفقات سلبية.. الوجه الآخر لسباق الذكاء الاصطناعي في 2027",
       "translation_status": "original_ar"
     },
     {
@@ -264,16 +264,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "Escape from Tarkov تبدأ موسمها الثاني UNTAR Control دون تأمين للمعدات",
-      "url": "https://arabhardware.net/news/escape-from-tarkov-untar-control",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-26T13:38:56Z",
-      "category": "أخبار التقنية",
-      "title_ar": "Escape from Tarkov تبدأ موسمها الثاني UNTAR Control دون تأمين للمعدات",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
       "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
       "source": "wired",
@@ -306,23 +296,33 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "سوق الأمن السيبراني السعودي يبلغ 16.3 مليار ريال.. كيف تحوّل الشركات الإنفاق إلى قدرة حقيقية على الصمود؟",
-      "url": "https://technologyarabia.com/archives/18531/saudi-cybersecurity-market-16-3-billion-business-resilience/",
-      "source": "technologyarabia",
-      "source_name": "مجلة التقنية العربية",
-      "published_at": "2026-12-26T07:06:45Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "سوق الأمن السيبراني السعودي يبلغ 16.3 مليار ريال.. كيف تحوّل الشركات الإنفاق إلى قدرة حقيقية على الصمود؟",
+      "title": "10 مليارات دولار وراء ذاكرة الذكاء الاصطناعي.. ما خطة “إس كي هاينكس”؟",
+      "url": "https://techvoicearabia.com/sk-hynix-10-billion-ai-semiconductor-fund/",
+      "source": "techvoice",
+      "source_name": "تيك فويس عربية",
+      "published_at": "2026-12-25T14:40:04Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "10 مليارات دولار وراء ذاكرة الذكاء الاصطناعي.. ما خطة “إس كي هاينكس”؟",
       "translation_status": "original_ar"
     },
     {
-      "title": "تمويل الذكاء الاصطناعي في السعودية لم يعد سباق معالجات فقط.. الكهرباء وشبكات الربط ترسم خريطة المنافسة",
-      "url": "https://technologyarabia.com/archives/18530/saudi-ai-infrastructure-financing-power-grid-connectivity-2026/",
-      "source": "technologyarabia",
-      "source_name": "مجلة التقنية العربية",
-      "published_at": "2026-12-26T07:06:38Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "تمويل الذكاء الاصطناعي في السعودية لم يعد سباق معالجات فقط.. الكهرباء وشبكات الربط ترسم خريطة المنافسة",
+      "title": "هواوي تؤكد موعد إطلاق Nova 17 وترقب لأول هاتف بشاشة عريضة ضمن السلسلة",
+      "url": "https://www.tech-wd.com/wd/2026/12/25/%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d8%aa%d8%a4%d9%83%d8%af-%d9%85%d9%88%d8%b9%d8%af-%d8%a5%d8%b7%d9%84%d8%a7%d9%82-nova-17-%d9%88%d8%aa%d8%b1%d9%82%d8%a8-%d9%84%d8%a3%d9%88%d9%84-%d9%87%d8%a7%d8%aa%d9%81/",
+      "source": "techwd",
+      "source_name": "عالم التقنية",
+      "published_at": "2026-12-25T14:35:28Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "هواوي تؤكد موعد إطلاق Nova 17 وترقب لأول هاتف بشاشة عريضة ضمن السلسلة",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "بثلاثة ألوان وذاكرة 12 جيجابايت.. هواوي تفتح حجز Nova 17 View بالصين",
+      "url": "https://www.tech-wd.com/wd/2026/12/25/%d8%a8%d8%ab%d9%84%d8%a7%d8%ab%d8%a9-%d8%a3%d9%84%d9%88%d8%a7%d9%86-%d9%88%d8%b0%d8%a7%d9%83%d8%b1%d8%a9-12-%d8%ac%d9%8a%d8%ac%d8%a7%d8%a8%d8%a7%d9%8a%d8%aa-%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d8%aa/",
+      "source": "techwd",
+      "source_name": "عالم التقنية",
+      "published_at": "2026-12-25T14:31:02Z",
+      "category": "أخبار التقنية",
+      "title_ar": "بثلاثة ألوان وذاكرة 12 جيجابايت.. هواوي تفتح حجز Nova 17 View بالصين",
       "translation_status": "original_ar"
     },
     {
@@ -410,7 +410,7 @@
       "id": "technologyarabia",
       "name": "مجلة التقنية العربية",
       "url": "https://technologyarabia.com/",
-      "active": true
+      "active": false
     },
     {
       "id": "arrafni",
