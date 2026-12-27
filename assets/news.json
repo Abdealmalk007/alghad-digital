@@ -1,7 +1,127 @@
 {
   "version": 1,
-  "generated_at": "2026-12-27T11:45:43Z",
+  "generated_at": "2026-12-27T14:50:48Z",
   "articles": [
+    {
+      "title": "The pros and cons of using Anker headphones",
+      "url": "https://www.engadget.com/2353349/using-anker-headphones-pros-cons/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-27T14:45:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "The effortless way to turn your Google Photos into stickers on Android",
+      "url": "https://www.engadget.com/2353339/turn-google-photos-into-stickers-android/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-27T14:30:00Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "مفاجآت ACER في GITEX 2026: شاشة 1000 هرتز وعودة Packard Bell",
+      "url": "https://arabhardware.net/articles/acer-gitex-dubai-products-highlights",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-27T14:25:28Z",
+      "category": "أخبار التقنية",
+      "title_ar": "مفاجآت ACER في GITEX 2026: شاشة 1000 هرتز وعودة Packard Bell",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "مستقبل الإنتاج: من المصانع الآسيوية إلى الورش المنزلية عبر Vibe Printing",
+      "url": "https://www.tech-wd.com/wd/2026/12/27/%d9%85%d8%b3%d8%aa%d9%82%d8%a8%d9%84-%d8%a7%d9%84%d8%a5%d9%86%d8%aa%d8%a7%d8%ac-%d9%85%d9%86-%d8%a7%d9%84%d9%85%d8%b5%d8%a7%d9%86%d8%b9-%d8%a7%d9%84%d8%a2%d8%b3%d9%8a%d9%88%d9%8a%d8%a9-%d8%a5%d9%84/",
+      "source": "techwd",
+      "source_name": "عالم التقنية",
+      "published_at": "2026-12-27T14:15:53Z",
+      "category": "أخبار التقنية",
+      "title_ar": "مستقبل الإنتاج: من المصانع الآسيوية إلى الورش المنزلية عبر Vibe Printing",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+      "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-27T14:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "Claude Or ChatGPT? Here's why you should actually use both",
+      "url": "https://www.engadget.com/2353314/claude-chatgpt-why-you-should-use-both/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-27T14:00:00Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "سنغافورة: المهاجمون استخدموا الذكاء الاصطناعي في اختراقات البيانات",
+      "url": "https://arabhardware.net/news/singapore-ai-attack-frameworks-data-breaches",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-27T13:51:26Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "سنغافورة: المهاجمون استخدموا الذكاء الاصطناعي في اختراقات البيانات",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Android XR is more than just headsets and glasses",
+      "url": "https://www.engadget.com/2353313/android-xr-glasses-two-different-types-it-matters-which-you-buy/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-27T13:45:00Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": null,
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "هاتف Huawei Nova 17 SE يأتي بمعالج Kirin قديم وفعّال مع بطارية ضخمة",
+      "url": "https://www.tech-wd.com/wd/2026/12/27/%d9%87%d8%a7%d8%aa%d9%81-huawei-nova-17-se-%d9%8a%d8%a3%d8%aa%d9%8a-%d8%a8%d9%85%d8%b9%d8%a7%d9%84%d8%ac-kirin-%d9%82%d8%af%d9%8a%d9%85-%d9%88%d9%81%d8%b9%d9%91%d8%a7%d9%84-%d9%85%d8%b9-%d8%a8%d8%b7/",
+      "source": "techwd",
+      "source_name": "عالم التقنية",
+      "published_at": "2026-12-27T13:36:59Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "هاتف Huawei Nova 17 SE يأتي بمعالج Kirin قديم وفعّال مع بطارية ضخمة",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "تصميم كاميرا خلفية جديد لهاتف Huawei Nova 17",
+      "url": "https://www.tech-wd.com/wd/2026/12/27/%d8%aa%d8%b5%d9%85%d9%8a%d9%85-%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%a7-%d8%ae%d9%84%d9%81%d9%8a%d8%a9-%d8%ac%d8%af%d9%8a%d8%af-%d9%84%d9%87%d8%a7%d8%aa%d9%81-huawei-nova-17/",
+      "source": "techwd",
+      "source_name": "عالم التقنية",
+      "published_at": "2026-12-27T13:31:29Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "تصميم كاميرا خلفية جديد لهاتف Huawei Nova 17",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "اختراق أحد موردي سامسونج يؤدي إلى تسرب 1625 سجلًا من البيانات الشخصية",
+      "url": "https://arabhardware.net/news/samsung-supplier-hack-1625-records",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-27T12:21:07Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "اختراق أحد موردي سامسونج يؤدي إلى تسرب 1625 سجلًا من البيانات الشخصية",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "ألعاب 2027 التي تدعم اللغة العربية | 20 لعبة بالمواعيد ونوع الدعم",
+      "url": "https://arabhardware.net/articles/games-2027-arabic-support",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-27T12:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "ألعاب 2027 التي تدعم اللغة العربية | 20 لعبة بالمواعيد ونوع الدعم",
+      "translation_status": "original_ar"
+    },
     {
       "title": "هواوي تحتفظ بصدارة سوق التابلت رغم هبوط المبيعات في الصين",
       "url": "https://www.tech-wd.com/wd/2026/12/27/%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d8%aa%d8%ad%d8%aa%d9%81%d8%b8-%d8%a8%d8%b5%d8%af%d8%a7%d8%b1%d8%a9-%d8%b3%d9%88%d9%82-%d8%a7%d9%84%d8%aa%d8%a7%d8%a8%d9%84%d8%aa-%d8%b1%d8%ba%d9%85-%d9%87%d8%a8%d9%88/",
@@ -44,6 +164,16 @@
       "translation_status": "original_ar"
     },
     {
+      "title": "كيف وظفت \"كومباس تي في\" الإندونيسية الذكاء الاصطناعي لتحليل نسب المشاهدة؟",
+      "url": "https://www.aljazeera.net/media/2026/12/27/%d9%83%d9%8a%d9%81-%d9%88%d8%b8%d9%81%d8%aa-%d9%83%d9%88%d9%85%d8%a8%d8%a7%d8%b3-%d8%aa%d9%8a-%d9%81%d9%8a-%d8%a7%d9%84%d8%a5%d9%86%d8%af%d9%88%d9%86%d9%8a%d8%b3%d9%8a%d8%a9?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-27T10:41:50Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "كيف وظفت \"كومباس تي في\" الإندونيسية الذكاء الاصطناعي لتحليل نسب المشاهدة؟",
+      "translation_status": "original_ar"
+    },
+    {
       "title": "سياسة خصوصية PlayStation تتيح لـ Sony تدريب الذكاء الاصطناعي على بياناتك",
       "url": "https://3arrafni.com/tech-news/playstation-privacy-policy-sony-ai-training-data",
       "source": "arrafni",
@@ -63,6 +193,16 @@
       "title_ar": "الأمر رسمي الآن. أنا من عشاق الأدوات الآن",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
+    },
+    {
+      "title": "في عصر الذكاء الاصطناعي.. هل يحتاج الكُتّاب إلى إثبات أنهم بشر؟",
+      "url": "https://www.aljazeera.net/tech/2026/12/27/%d9%81%d9%8a-%d8%b9%d8%b5%d8%b1-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%87%d9%84-%d9%8a%d8%ad%d8%aa%d8%a7%d8%ac?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-27T10:11:15Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "في عصر الذكاء الاصطناعي.. هل يحتاج الكُتّاب إلى إثبات أنهم بشر؟",
+      "translation_status": "original_ar"
     },
     {
       "title": "منصة «نبض المسكن» تتيح متابعة بناء المنازل وقروض الإسكان في الإمارات",
@@ -85,16 +225,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "شركة SK hynix تبدأ الإنتاج الكمي لذاكرة HBM4E قبل الموعد المحدد!",
-      "url": "https://arabhardware.net/news/sk-hynix-hbm4e-mass-production",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-27T07:55:31Z",
-      "category": "أخبار التقنية",
-      "title_ar": "شركة SK hynix تبدأ الإنتاج الكمي لذاكرة HBM4E قبل الموعد المحدد!",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "احتيال FaceStealer يستعين بروبوتات الدردشة لسرقة العملات المشفرة",
       "url": "https://3arrafni.com/tech-news/facestealer-north-korean-ai-chatbot-crypto-scam",
       "source": "arrafni",
@@ -102,16 +232,6 @@
       "published_at": "2026-12-27T07:55:00Z",
       "category": "الذكاء الاصطناعي",
       "title_ar": "احتيال FaceStealer يستعين بروبوتات الدردشة لسرقة العملات المشفرة",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "من آيفون الاحتفالي إلى روبوتات المنازل.. ماذا تخبئ التقنية في 2027؟",
-      "url": "https://www.aljazeera.net/tech/2026/12/27/%d9%85%d9%86-%d8%a2%d9%8a%d9%81%d9%88%d9%86-%d8%a7%d9%84%d8%a7%d8%ad%d8%aa%d9%81%d8%a7%d9%84%d9%8a-%d8%a5%d9%84%d9%89-%d8%b1%d9%88%d8%a8%d9%88%d8%aa%d8%a7%d8%aa?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-27T07:15:41Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "من آيفون الاحتفالي إلى روبوتات المنازل.. ماذا تخبئ التقنية في 2027؟",
       "translation_status": "original_ar"
     },
     {
@@ -123,49 +243,6 @@
       "category": "أخبار التقنية",
       "title_ar": "عطل Blackboard العالمي ناجم عن حادث أمني ويعطّل الجامعات",
       "translation_status": "original_ar"
-    },
-    {
-      "title": "جيس وفنار وعلّام.. نماذج عربية تنافس عمالقة الذكاء الاصطناعي",
-      "url": "https://www.aljazeera.net/tech/2026/12/27/%d8%ac%d9%8a%d8%b3-%d9%88%d9%81%d9%86%d8%a7%d8%b1-%d9%88%d8%b9%d9%84%d8%a7%d9%85-%d9%86%d9%85%d8%a7%d8%b0%d8%ac-%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d8%aa%d9%86%d8%a7%d9%81%d8%b3?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-27T06:43:16Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "جيس وفنار وعلّام.. نماذج عربية تنافس عمالقة الذكاء الاصطناعي",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Don't waste your money by making the wrong PC upgrades",
-      "url": "https://www.engadget.com/2353278/wrong-pc-upgrades-dont-waste-money/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-27T01:30:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "لا تُهدر أموالك بإجراء ترقيات خاطئة للكمبيوتر",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "How to block apps from using mobile data on your Android phone",
-      "url": "https://www.engadget.com/2353198/how-to-block-apps-from-mobile-data-use-android-phone/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-27T01:00:00Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "كيفية منع التطبيقات من استخدام بيانات الهاتف المحمول على هاتفك الذي يعمل بنظام التشغيل أندرويد",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Stop using your cheap smart plugs — they could be a security risk",
-      "url": "https://www.engadget.com/2353169/stop-using-cheap-smart-plugs-security-risk/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-27T00:30:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "توقف عن استخدام المقابس الذكية الرخيصة — فقد تشكّل خطرًا على الأمان",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
     },
     {
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
@@ -201,27 +278,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "These older iPad models are less likely to update in 2027",
-      "url": "https://www.engadget.com/2352682/older-ipad-models-less-likely-update-2027/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-26T20:15:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "من غير المرجح أن يتم تحديث طرازات الآيباد الأقدم هذه في عام 2027",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Blackboard توقف نظامها التعليمي عالميًا بسبب حادث أمني",
-      "url": "https://arabhardware.net/news/blackboard-lms-offline-security-incident",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-26T19:28:57Z",
-      "category": "أخبار التقنية",
-      "title_ar": "Blackboard توقف نظامها التعليمي عالميًا بسبب حادث أمني",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "Study finds AI chatbots abandon safe medical advice when users push back",
       "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
       "source": "techcrunch",
@@ -231,26 +287,6 @@
       "title_ar": "وجدت دراسة أن روبوتات الدردشة التي تعمل بالذكاء الاصطناعي تتخلى عن النصائح الطبية الآمنة عندما يعترض المستخدمون",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
-    },
-    {
-      "title": "لعبة UNBEATABLE مجانًا على Epic Games Store حتى 27 ديسمبر",
-      "url": "https://arabhardware.net/news/unbeatable-free-epic-games",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-26T16:26:37Z",
-      "category": "أخبار التقنية",
-      "title_ar": "لعبة UNBEATABLE مجانًا على Epic Games Store حتى 27 ديسمبر",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "تجربة PUBG MOBILE FLASH | ببجي موبايل بأقل من 1 جيجابايت على Android!",
-      "url": "https://arabhardware.net/articles/pubg-mobile-flash-impressions",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-26T16:26:17Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "تجربة PUBG MOBILE FLASH | ببجي موبايل بأقل من 1 جيجابايت على Android!",
-      "translation_status": "original_ar"
     },
     {
       "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
@@ -286,44 +322,14 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "هل نفقد السيطرة على الذكاء الاصطناعي؟ ماسك وغيتس وقادة التقنية يرسمون مستقبلًا منقسمًا",
-      "url": "https://techvoicearabia.com/ai-future-2027-musk-gates-karp-risks/",
-      "source": "techvoice",
-      "source_name": "تيك فويس عربية",
-      "published_at": "2026-12-26T08:28:45Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "هل نفقد السيطرة على الذكاء الاصطناعي؟ ماسك وغيتس وقادة التقنية يرسمون مستقبلًا منقسمًا",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "10 مليارات دولار وراء ذاكرة الذكاء الاصطناعي.. ما خطة “إس كي هاينكس”؟",
-      "url": "https://techvoicearabia.com/sk-hynix-10-billion-ai-semiconductor-fund/",
-      "source": "techvoice",
-      "source_name": "تيك فويس عربية",
-      "published_at": "2026-12-25T14:40:04Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "10 مليارات دولار وراء ذاكرة الذكاء الاصطناعي.. ما خطة “إس كي هاينكس”؟",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "هواوي تؤكد موعد إطلاق Nova 17 وترقب لأول هاتف بشاشة عريضة ضمن السلسلة",
-      "url": "https://www.tech-wd.com/wd/2026/12/25/%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d8%aa%d8%a4%d9%83%d8%af-%d9%85%d9%88%d8%b9%d8%af-%d8%a5%d8%b7%d9%84%d8%a7%d9%82-nova-17-%d9%88%d8%aa%d8%b1%d9%82%d8%a8-%d9%84%d8%a3%d9%88%d9%84-%d9%87%d8%a7%d8%aa%d9%81/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-25T14:35:28Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "هواوي تؤكد موعد إطلاق Nova 17 وترقب لأول هاتف بشاشة عريضة ضمن السلسلة",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "بثلاثة ألوان وذاكرة 12 جيجابايت.. هواوي تفتح حجز Nova 17 View بالصين",
-      "url": "https://www.tech-wd.com/wd/2026/12/25/%d8%a8%d8%ab%d9%84%d8%a7%d8%ab%d8%a9-%d8%a3%d9%84%d9%88%d8%a7%d9%86-%d9%88%d8%b0%d8%a7%d9%83%d8%b1%d8%a9-12-%d8%ac%d9%8a%d8%ac%d8%a7%d8%a8%d8%a7%d9%8a%d8%aa-%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d8%aa/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-25T14:31:02Z",
+      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-25T13:00:00Z",
       "category": "أخبار التقنية",
-      "title_ar": "بثلاثة ألوان وذاكرة 12 جيجابايت.. هواوي تفتح حجز Nova 17 View بالصين",
-      "translation_status": "original_ar"
+      "title_ar": null,
+      "translation_status": "unavailable"
     },
     {
       "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
@@ -355,17 +361,6 @@
       "published_at": "2026-12-23T16:43:29Z",
       "category": "أخبار التقنية",
       "title_ar": "أفادت Cloudflare عن زيادة بنسبة 3000% في مكالمات الاستجابة للهجمات الإلكترونية في ديسمبر مع بدء اختراق الذكاء الاصطناعي",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Meta is glasslighting me on smart glasses privacy",
-      "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-23T12:30:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "ميتا تخدعني بشأن خصوصية النظارات الذكية",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
@@ -404,7 +399,7 @@
       "id": "techvoice",
       "name": "تيك فويس عربية",
       "url": "https://techvoicearabia.com/",
-      "active": true
+      "active": false
     },
     {
       "id": "technologyarabia",
