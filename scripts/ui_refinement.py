@@ -61,8 +61,11 @@ def apply(source, route):
     if en and (home or directory):
         source = accessible_header(source)
     if home or directory:
-        source = re.sub(r'<link rel="stylesheet" href="/assets/home-programs.css\?v=\d+">', '', source)
-        source = source.replace('</head>', '<link rel="stylesheet" href="/assets/home-programs.css?v=2"></head>', 1)
+        # Preserve CSS cascade order when later stages have appended styles.
+        style = '<link rel="stylesheet" href="/assets/home-programs.css?v=2">'
+        source, count = re.subn(r'<link rel="stylesheet" href="/assets/home-programs\.css\?v=\d+">', style, source)
+        if not count:
+            source = source.replace('</head>', style + '</head>', 1)
     if home:
         # Existing generators retain their source markers; the shared style removes
         # repeated program panels from presentation and keyboard navigation.
