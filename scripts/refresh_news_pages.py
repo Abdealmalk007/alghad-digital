@@ -15,6 +15,7 @@ from build_news_stream import SOURCES, STREAM, apply_page
 from editorial_order import rank_news
 from news_fragments import FragmentSpans
 from home_hub import refresh_top
+from home_front_news import apply_front
 
 ROOT = Path(__file__).resolve().parents[1]
 TOPICS = {"ai": "ai-news", "companies": "tech-companies", "cars": "cars"}
@@ -80,9 +81,9 @@ def build():
     if not cards.startswith('<div class="en-news-grid">'):
         cards = '<div class="en-news-grid">' + cards + "</div>"
     outputs[home] = markup[:a] + body[:n] + cards + body[m:] + markup[b:]
-    outputs[home] = refresh_top(outputs[home], True, top)
+    outputs[home] = apply_front(refresh_top(outputs[home], True, top), True, top)
     ar_home=ROOT/"index.html"
-    outputs[ar_home]=refresh_top(ar_home.read_text(encoding="utf8"), False, top)
+    outputs[ar_home]=apply_front(refresh_top(ar_home.read_text(encoding="utf8"), False, top), False, top)
     for path, html in outputs.items():
         path.write_text(html, encoding="utf8", newline="\n")
     print(f"NEWS_PAGE_FRAGMENTS_PASS {len(outputs)}")

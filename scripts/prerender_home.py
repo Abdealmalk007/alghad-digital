@@ -14,6 +14,7 @@ import json
 import re
 import subprocess
 from editorial_order import rank_home_products, rank_news, news_art
+from home_review_cards import release_art
 
 ROOT=Path(__file__).resolve().parents[1]
 PAGE=ROOT/"index.html"
@@ -111,8 +112,8 @@ def product_fragments():
         published=esc(verified["published_at"][:10])
         digest=esc(selected["sha256"])
         release_cards.append(
-          '<article class="pre-release-card" data-prerender-release="'+esc(id)+'">'
-          '<span class="pre-release-status">Beta / Preview</span>'
+          '<article class="pre-release-card" data-prerender-release="'+esc(id)+'">'+
+          release_art(p)+ '<span class="pre-release-status">Beta / Preview</span>'
           '<h3>'+esc(p["title"])+'</h3>'
           f'<p>الإصدار {esc(entry["version"])} · {label} · {size} MB</p>'
           '<div class="pre-release-actions">'+anchor(file["url"],"تحميل مباشر","pre-release-download",True)

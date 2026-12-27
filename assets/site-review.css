@@ -1,0 +1,31 @@
+/* Scoped product actions, using the established light/dark theme tokens. */
+.public-release-access,.masareef-release-access{
+  border:1px solid var(--surface-line,var(--line,#64748b));border-radius:16px;
+  padding:clamp(12px,2vw,20px);margin-block:14px 20px;
+  background:var(--v8-surface,var(--surface,#f1f5f9));color:var(--v8-ink,var(--ink,#172033));
+}
+.public-release-meta{display:grid;gap:5px;margin-block-end:12px;overflow-wrap:anywhere}
+.public-release-meta span{font-size:.88rem;color:var(--v8-muted,var(--ink-muted,#475569))}
+.public-release-access :is(.actions,.en-actions){margin:0;display:flex;flex-wrap:wrap;gap:10px}
+.public-release-access :is(.button,.en-btn),.masareef-release-access .button{min-height:44px;max-width:100%;white-space:normal}
+.public-release-links{display:flex;flex-wrap:wrap;gap:8px 18px;margin-block-start:10px}
+.public-release-links a,.historical-screenshot a{text-decoration:underline;color:var(--v8-primary,var(--primary,#087368));min-height:44px;display:inline-flex;align-items:center}
+.public-release-access a:focus-visible,.masareef-release-access a:focus-visible{outline:3px solid var(--v8-primary,#087368);outline-offset:3px}
+.masareef-brand{max-width:1400px;padding:10px 20px;margin:auto}.masareef-brand a{display:inline-flex;align-items:center;gap:10px;color:var(--v8-ink);font-weight:700;text-decoration:none}
+.masareef-site-header{width:100%;box-sizing:border-box}
+.historical-screenshot{font-size:.9rem;overflow-wrap:anywhere}
+@media(max-width:600px){.public-release-access :is(.actions,.en-actions)>a{flex:1 1 100%;justify-content:center}}
+/* Versioned static release cards retain the real existing concept artwork. */
+#release-showcase .pre-release-card:has(.release-preview-art){display:grid;grid-template-columns:minmax(104px,29%) minmax(0,1fr);grid-template-rows:auto auto auto auto;gap:8px 14px;align-items:start;padding:clamp(12px,2vw,20px)}
+#release-showcase .pre-release-card .release-preview-art{grid-column:1;grid-row:1/4;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;border-radius:10px;border:1px solid var(--v8-line);align-self:center}
+#release-showcase .pre-release-card :is(.pre-release-status,h3,p){grid-column:2}
+#release-showcase .pre-release-card .pre-release-actions{grid-column:1/-1;min-width:0}
+#release-showcase .pre-release-card .pre-release-download{background:var(--v8-primary);color:var(--v8-on);font-weight:700;min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+#release-showcase .pre-release-verified{min-width:0;overflow-wrap:anywhere}
+.en-release-card:has(.release-preview-art){display:grid;grid-template-columns:100px minmax(0,1fr);align-items:center;gap:10px}
+.en-release-card .release-preview-art{grid-column:1;grid-row:1/3;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;border-radius:8px;border:1px solid var(--v8-line)}
+.en-release-card:has(.release-preview-art)>a{grid-column:2;justify-self:start}
+.approved-tool-list .windows-tool-static-art{width:88px;height:50px;object-fit:contain;border-radius:8px}
+@media(max-width:420px){#release-showcase .pre-release-card:has(.release-preview-art){grid-template-columns:88px minmax(0,1fr)}.en-release-card:has(.release-preview-art){grid-template-columns:80px minmax(0,1fr)}}
+
+#free-tools .pre-tools-fallback{grid-column:1/-1;text-align:center;color:var(--v8-primary);text-decoration:underline}

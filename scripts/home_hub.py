@@ -4,6 +4,7 @@ from html import escape
 from urllib.parse import urlsplit
 import json,re
 from editorial_order import timestamp, news_art
+from home_front_news import apply_front
 
 ROOT=Path(__file__).resolve().parents[1]
 TOP_START='<!-- HOME_HUB_TOP5_START -->'
@@ -82,4 +83,4 @@ def add_blocks(text,en):
     spans=FragmentSpans(text,('section','#news')).spans
     if len(spans)!=1:raise ValueError('Expected a single news section')
     a,b=spans[0]
-    return text[:b]+sections+text[b:]
+    return apply_front(text[:b]+sections+text[b:], en, json.loads((ROOT/'assets/top5-news.json').read_text(encoding='utf8')))

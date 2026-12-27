@@ -235,6 +235,7 @@ def apply_home(path,en):
     t=t.replace('>Giming</a>','>الألعاب</a>').replace('>admin@alghad.digital</a>', '>'+('Email ProTech' if en else 'أرسل بريدًا')+'</a>')
     t=re.sub(r'assets/editorial\.js\?v=\d+', 'assets/editorial.js?v=27', t)
     t=order_home(t,en)
+    if not en:t=re.sub(r'(<span id="visible-count">)\d+(</span>)',r'\g<1>6\2',t)
     a,b=span(t,'details','v8-more')
     all_label='All sections' if en else 'كل الأقسام'
     t=t[:a]+f'<details class="v8-more"><summary>{all_label}</summary><div class="v8-more-panel approved-directory-panel">{directory(en)}</div></details>'+t[b:]
@@ -249,7 +250,7 @@ def apply_home(path,en):
     if en: t=english_home_news(order_cards(include_masareef(t,'#en-catalog'),'en-product-card',en=True,home=True))
     else:
         t=re.sub(r'(id="catalog")(?: data-home-featured="[^"]*")?',lambda m:m[1]+' data-home-featured="'+' '.join(HOME_FEATURED_IDS)+'"',t,count=1)
-        t=re.sub(r'src="assets/app\.js(?:\?v=[^"]*)?"','src="assets/app.js?v=featured-2"',t,count=1)
+        t=re.sub(r'src="assets/app\.js(?:\?v=[^"]*)?"','src="assets/app.js?v=featured-3"',t,count=1)
     pre='/en/' if en else '/'
     main_programs='programs' if en else 'products'
     cta=(('View all software','View all news','Windows software','View all Windows apps')
@@ -328,7 +329,7 @@ def apply_home(path,en):
 
 def with_css(t,home=False):
     t=re.sub(r'<link rel="stylesheet" href="/assets/approved-design\.css\?v=\d+">','',t)
-    return t.replace('</head>',(CSS.replace('?v=2','?v=3') if home else CSS)+'</head>',1)
+    return t.replace('</head>',(CSS.replace('?v=2','?v=4') if home else CSS)+'</head>',1)
 
 def main():
     for en in (False,True):
@@ -336,6 +337,8 @@ def main():
         p=prefix/'index.html'
         home=re.sub(r'<link rel="stylesheet" href="/assets/approved-about\.css\?v=[0-9]+">',"",with_css(clean_social(apply_home(p,en),en),home=True)).replace("</head>",ABOUT_CSS+"</head>",1)
         home=add_blocks(home,en)
+        from home_review_cards import apply_home_cards
+        home=apply_home_cards(home,en,read_javascript_data("assets/products.js","AL_GHAD_PRODUCTS"),read_javascript_data("assets/downloads.js","AL_GHAD_DOWNLOADS"),json.loads((ROOT/"assets/tools.json").read_text()))
         p.write_text(home,encoding='utf8',newline='\n')
         catalog=prefix/'programs'/'index.html'
         base=catalog.read_text(encoding='utf8')

@@ -32,13 +32,24 @@ def svg_icon(name):
 
 def esc(s):return html.escape(str(s),quote=True)
 def path(slug,en):return ('/en/' if en else '/')+slug
-def navigation(route,en):
+PRIMARY=('programs/','software/windows/','software/linux/','software/android/','software/gaming/','top-5/','news/')
+def navigation(route,en,other=None):
  idx=2 if en else 1
- def link(x):
-  url=path(x[0],en);cur=' aria-current="page"' if url==route else ''
-  return f'<a class="v8-link" href="{esc(url)}"{cur}>{esc(x[idx])}</a>'
- other=route.removeprefix('/en') if en else '/en'+route
- return '<!-- V8_NAV_BEGIN --><div class="v8-navigation"><button class="v8-mobile-toggle" type="button" aria-controls="v8-nav-list" aria-expanded="false"><span aria-hidden="true">☰</span> '+('Browse sections' if en else 'أقسام الموقع')+'</button><nav id="v8-nav-list" class="v8-nav-list" aria-label="'+('Main sections' if en else 'أقسام الموقع الرئيسية')+'">'+''.join(link(x) for x in ITEMS)+'<details class="v8-more"><summary>'+('More' if en else 'المزيد')+' <span aria-hidden="true">⌄</span></summary><div class="v8-more-panel">'+''.join(link(x) for x in MORE)+'</div></details></nav><div class="v8-utility"><a href="'+esc(other)+'" hreflang="'+('ar' if en else 'en')+'">'+('AR' if en else 'EN')+'</a><button type="button" class="v8-search-button">'+('Search' if en else 'بحث')+' <span aria-hidden="true">⌕</span></button></div></div><!-- V8_NAV_END -->'
+ names={x[0]:x[idx] for x in ITEMS+MORE}
+ names.update({'news/':'News' if en else 'الأخبار','ai-news/':'AI news' if en else 'أخبار الذكاء الاصطناعي','tech-companies/':'Tech companies' if en else 'شركات التقنية','cars/':'Automotive news' if en else 'أخبار السيارات','#faq':'FAQ' if en else 'الأسئلة الشائعة','#approved-categories':'Explore categories' if en else 'استكشف الفئات'})
+ def link(slug):
+  url=path('#approved-english-faq' if en and slug=='#faq' else slug,en)
+  cur=' aria-current="page"' if url==route else ''
+  return f'<a class="v8-link" href="{esc(url)}"{cur}>{esc(names[slug])}</a>'
+ groups=[
+  ('البرامج والتنزيلات','Programs and downloads',('','programs/','protech/','#downloads','windows-office/','software/')),
+  ('الأنظمة والأدوات','Platforms and tools',('software/windows/','software/android/','software/linux/','software/macos/','software/security/','software/gaming/','software/developers/','software/github/','software/ai/')),
+  ('الأخبار والتعلّم','News and learning',('news/','top-5/','ai-news/','tech-companies/','cars/','articles/','software/courses/')),
+  ('المساعدة والموقع','Site and help',('about/','security/','privacy/','#faq','#contact','#approved-categories'))]
+ directory=''.join('<div class="approved-directory-group"><strong>'+esc(b if en else a)+'</strong>'+''.join(link(slug) for slug in slugs)+'</div>' for a,b,slugs in groups)
+ if other is None: other=route.removeprefix('/en') if en else '/en'+route
+ if route=='/programs/masareef/': other='/en/programs/'
+ return '<!-- V8_NAV_BEGIN --><div class="v8-navigation"><button class="v8-mobile-toggle" type="button" aria-controls="v8-nav-list" aria-expanded="false"><span aria-hidden="true">☰</span> '+('Browse sections' if en else 'أقسام الموقع')+'</button><nav id="v8-nav-list" class="v8-nav-list" aria-label="'+('Main sections' if en else 'أقسام الموقع الرئيسية')+'">'+''.join(link(slug) for slug in PRIMARY)+'<details class="v8-more"><summary>'+('All sections' if en else 'كل الأقسام')+'</summary><div class="v8-more-panel approved-directory-panel">'+directory+'</div></details></nav><div class="v8-utility"><a href="'+esc(other)+'" hreflang="'+('ar' if en else 'en')+'" aria-label="'+('العربية' if en else 'English software directory' if route=='/programs/masareef/' else 'English')+'">'+('AR' if en else 'EN')+'</a><button type="button" class="v8-search-button">'+('Search' if en else 'بحث')+' <span aria-hidden="true">⌕</span></button></div></div><!-- V8_NAV_END -->'
 def tiles(en):
  idx=2 if en else 1
  catalog=json.loads((R/'assets/software-hub/catalog.json').read_text(encoding='utf8'))['items']
@@ -63,7 +74,7 @@ def apply(s,route):
  if '</header>' not in s:return refine_search(s,route)
  s=re.sub(r'(/assets/site-search\.js\?v=)[0-9.]+',r'\g<1>8.1',s)
  s=re.sub(r'<article class="hub-card" data-id="([a-z0-9-]+)"',r'<article class="hub-card" id="app-\1" data-id="\1"',s)
- asset='<!-- V8_ASSETS_BEGIN --><link rel="stylesheet" href="/assets/v8.css?v=8.3.0"><link rel="stylesheet" href="/assets/v8-quality.css?v=8.4.0"><link rel="stylesheet" href="/assets/social-links.css?v=1"><script defer src="/assets/v8.js?v=8.3.0"></script>'
+ asset='<!-- V8_ASSETS_BEGIN --><link rel="stylesheet" href="/assets/v8.css?v=8.3.1"><link rel="stylesheet" href="/assets/v8-quality.css?v=8.4.0"><link rel="stylesheet" href="/assets/social-links.css?v=1"><script defer src="/assets/v8.js?v=8.3.0"></script>'
  if ('/software/' in route or '/articles/' in route) and '/assets/site-search.js?' not in s:asset+='<link rel="stylesheet" href="/assets/site-search.css?v=1"><script defer src="/assets/site-search.js?v=8.1"></script>'
  # Normalize legacy share assets and supply them on all new public routes.
  s=re.sub(r'(/assets/share\.(?:css|js)\?v=)[0-9.]+',r'\g<1>2',s)

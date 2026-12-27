@@ -56,7 +56,7 @@
     article.dataset.releaseId = id;
     const art = el("div", "showcase-release-art");
     const preview = el("img");
-    preview.src = /^assets\/previews\/[a-z0-9_-]+\.svg$/.test(product.preview)
+    preview.src = /^assets\/previews\/[a-z0-9_-]+\.(?:svg|png|webp)$/.test(product.preview)
       ? product.preview : "favicon.svg";
     preview.alt = product.previewAlt || product.title;
     preview.loading = "lazy";

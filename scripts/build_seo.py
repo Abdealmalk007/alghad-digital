@@ -372,10 +372,12 @@ def render_product(product: dict, downloads: dict, products: list | None = None)
         app_schema["sameAs"] = repo
     target = PAGES_DIR / slug / "index.html"
     target.parent.mkdir(parents=True, exist_ok=True)
-    target.write_text(page(title=(f"{title} — {intent}" if slug == "protech-music"
+    from site_review_phase12 import arrange_program
+    html=page(title=(f"{title} — {intent}" if slug == "protech-music"
                                   else f"{title} — {intent} | ProTech"),
         description=meta, canonical=canonical, content=content,
-        schema=app_schema, asset_prefix="../../"), encoding="utf-8", newline="\n")
+        schema=app_schema, asset_prefix="../../")
+    target.write_text(arrange_program(html,item,False),encoding="utf-8",newline="\n")
 
 
 def catalog_artwork(product: dict, *, first=False) -> str:

@@ -1,0 +1,3 @@
+.store-download-cta{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 15px;border-radius:9px;background:var(--v8-primary,var(--primary,#087c70));color:var(--v8-on,var(--on-primary,#fff));font-weight:700;text-decoration:none;text-align:center;max-width:100%;white-space:normal;border:1px solid transparent}
+.store-download-cta:focus-visible{outline:3px solid var(--v8-primary,#087c70);outline-offset:3px}
+.store-download-cta:hover{filter:brightness(1.08)}

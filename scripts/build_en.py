@@ -228,6 +228,9 @@ def page(path:str,title:str,description:str,content:str,structured:dict|None=Non
 </body>
 </html>
 """
+    if '<!-- PUBLIC_RELEASE_ACCESS_BEGIN -->' in html_doc:
+        from site_review_phase12 import STYLE
+        html_doc=html_doc.replace('</head>',STYLE+'</head>',1)
     filename.write_text(html_doc,encoding="utf8",newline="\n")
 
 def hero(kicker:str,title:str,summary:str)->str:
@@ -256,13 +259,14 @@ def news_cards(items:list[dict],limit:int=18,heading:str="h3")->str:
 def render_home(products:list[dict],downloads:dict,industry:dict,tools:dict)->None:
     products=rank_products(products,downloads)
     cards=''.join(brand_card(p,downloads) for p in products)
+    from home_review_cards import release_art
     releases=[]
     for p in products:
         slug=p["id"]
         entry=downloads.get(slug,{})
         preferred=next((f for f in entry.get("files",[]) if f.get("recommended") and seo.safe_release(f.get("url",""),entry.get("repository",""))),None)
         if preferred:
-            releases.append(f'<article class="en-release-card"><div><strong>{esc(p["title"])}</strong><p>Preview v{esc(entry.get("version",""))} · {esc(", ".join(p.get("platforms",[])))}</p></div>{external(preferred["url"],"Download preview","en-btn en-btn-primary")}</article>')
+            releases.append(f'<article class="en-release-card">{release_art(p,True)}<div><strong>{esc(p["title"])}</strong><p>Preview v{esc(entry.get("version",""))} · {esc(", ".join(p.get("platforms",[])))}</p></div>{external(preferred["url"],"Download preview","en-btn en-btn-primary")}</article>')
     expected_releases = sum(
         any(f.get("recommended") and seo.safe_release(
             f.get("url", ""), downloads.get(p["id"], {}).get("repository", "")
@@ -395,6 +399,8 @@ def render_product(product:dict,downloads:dict,facts:dict)->None:
         {"@type":"ListItem","position":1,"name":"Alghad Digital","item":DOMAIN+"/en/"},
         {"@type":"ListItem","position":2,"name":"ProTech Software","item":DOMAIN+"/en/programs/"},
         {"@type":"ListItem","position":3,"name":product["title"],"item":DOMAIN+"/en/programs/"+slug+"/"}]}
+    from site_review_phase12 import arrange_program
+    content=arrange_program(content,release,True)
     page("/programs/"+slug+"/",product["title"]+" — "+tagline+" | ProTech",
          ('Portable Windows 11 utility for reviewing and downloading the apps you choose from official sources.' if slug=='windows-ready'
           else f"{'Download ' if preferred else ''}{product['title']}: {summary} Release status, key features and official download links."),content,[schema,breadcrumb])

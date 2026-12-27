@@ -22,6 +22,7 @@ def home_shell(text, english):
   a,b=spans[0];text=text[:a]+'NEWS'+text[b:]
  else:
   text=re.sub(r'<!-- PRE_RENDER_NEWS_START -->.*?<!-- PRE_RENDER_NEWS_END -->','NEWS',text,flags=re.S)
+ text=re.sub(r'<!-- HOME_FRONT_NEWS_START -->.*?<!-- HOME_FRONT_NEWS_END -->','FRONT',text,flags=re.S)
  return re.sub(r'<!-- HOME_HUB_TOP5_START -->.*?<!-- HOME_HUB_TOP5_END -->','TOP5',text,flags=re.S)
 
 def hashes(path):
