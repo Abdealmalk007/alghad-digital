@@ -1,26 +1,94 @@
 {
   "version": 1,
-  "generated_at": "2026-12-27T14:50:48Z",
+  "generated_at": "2026-12-27T17:20:39Z",
   "articles": [
     {
-      "title": "The pros and cons of using Anker headphones",
-      "url": "https://www.engadget.com/2353349/using-anker-headphones-pros-cons/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-27T14:45:00Z",
+      "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+      "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-27T17:18:49Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "تقول فودافون إن الهجوم الإلكتروني أثر على \"معلومات محدودة عن بعض العملاء\"",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
-      "title": "The effortless way to turn your Google Photos into stickers on Android",
-      "url": "https://www.engadget.com/2353339/turn-google-photos-into-stickers-android/",
+      "title": "YouTube's new messaging feature can doxx you if you don't change this one setting",
+      "url": "https://www.engadget.com/2353644/youtube-messaging-feature-doxxing-risk-change-channel-visibility-setting/",
       "source": "engadget",
       "source_name": "Engadget",
-      "published_at": "2026-12-27T14:30:00Z",
+      "published_at": "2026-12-27T17:15:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "قد تكشف ميزة المراسلة الجديدة في YouTube عن هويتك إذا لم تقم بتغيير هذا الإعداد",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "The electronics you can (and can't) clean with isopropyl alcohol",
+      "url": "https://www.engadget.com/2352443/which-electronics-to-clean-with-isopropyl-alcohol/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-27T17:15:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "الأجهزة الإلكترونية التي يمكنك (ولا يمكنك) تنظيفها بالكحول الأيزوبروبيلي",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "5 iOS 27 upgrades for older iPhones that make updating worth it",
+      "url": "https://www.engadget.com/2353403/ios-27-upgrades-for-older-iphones/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-27T17:02:00Z",
       "category": "الهواتف والأجهزة",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "5 تحديثات لنظام التشغيل iOS 27 لأجهزة الآيفون القديمة تجعل التحديث يستحق العناء",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-27T17:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "منطقة آسيا والمحيط الهادئ تنهي عام 2026 في حالة تأهب قصوى من الهجمات الإلكترونية",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Claude may seem a little meaner than ChatGPT, but it's for your own good",
+      "url": "https://www.engadget.com/2353362/claude-meaner-than-chatgpt-for-own-good/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-27T16:15:00Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "قد يبدو كلود أكثر لؤمًا قليلاً من ChatGPT، ولكن هذا لمصلحتك",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Should you update your PC's BIOS? Here's when it's worth the risk",
+      "url": "https://www.engadget.com/2353357/bios-pc-update-should-you-do-it-worth-the-risk/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-27T16:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "هل يجب عليك تحديث نظام الإدخال والإخراج الأساسي (BIOS) لجهاز الكمبيوتر الخاص بك؟ إليك متى يستحق الأمر المخاطرة",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-27T16:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "أفضل 21 شركة ناشئة في مجال المستهلك والتكنولوجيا التعليمية والتأثير الاجتماعي من Disrupt Startup Battlefield",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "مفاجآت ACER في GITEX 2026: شاشة 1000 هرتز وعودة Packard Bell",
@@ -49,18 +117,9 @@
       "source_name": "The Verge",
       "published_at": "2026-12-27T14:00:00Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
-    },
-    {
-      "title": "Claude Or ChatGPT? Here's why you should actually use both",
-      "url": "https://www.engadget.com/2353314/claude-chatgpt-why-you-should-use-both/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-27T14:00:00Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "أحدث جهاز Yoto Mini هو الجهاز المفضل (والوحيد) لطفلي",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "سنغافورة: المهاجمون استخدموا الذكاء الاصطناعي في اختراقات البيانات",
@@ -71,16 +130,6 @@
       "category": "الأمن السيبراني",
       "title_ar": "سنغافورة: المهاجمون استخدموا الذكاء الاصطناعي في اختراقات البيانات",
       "translation_status": "original_ar"
-    },
-    {
-      "title": "Android XR is more than just headsets and glasses",
-      "url": "https://www.engadget.com/2353313/android-xr-glasses-two-different-types-it-matters-which-you-buy/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-27T13:45:00Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": null,
-      "translation_status": "unavailable"
     },
     {
       "title": "هاتف Huawei Nova 17 SE يأتي بمعالج Kirin قديم وفعّال مع بطارية ضخمة",
@@ -164,16 +213,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "كيف وظفت \"كومباس تي في\" الإندونيسية الذكاء الاصطناعي لتحليل نسب المشاهدة؟",
-      "url": "https://www.aljazeera.net/media/2026/12/27/%d9%83%d9%8a%d9%81-%d9%88%d8%b8%d9%81%d8%aa-%d9%83%d9%88%d9%85%d8%a8%d8%a7%d8%b3-%d8%aa%d9%8a-%d9%81%d9%8a-%d8%a7%d9%84%d8%a5%d9%86%d8%af%d9%88%d9%86%d9%8a%d8%b3%d9%8a%d8%a9?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-27T10:41:50Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "كيف وظفت \"كومباس تي في\" الإندونيسية الذكاء الاصطناعي لتحليل نسب المشاهدة؟",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "سياسة خصوصية PlayStation تتيح لـ Sony تدريب الذكاء الاصطناعي على بياناتك",
       "url": "https://3arrafni.com/tech-news/playstation-privacy-policy-sony-ai-training-data",
       "source": "arrafni",
@@ -193,16 +232,6 @@
       "title_ar": "الأمر رسمي الآن. أنا من عشاق الأدوات الآن",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
-    },
-    {
-      "title": "في عصر الذكاء الاصطناعي.. هل يحتاج الكُتّاب إلى إثبات أنهم بشر؟",
-      "url": "https://www.aljazeera.net/tech/2026/12/27/%d9%81%d9%8a-%d8%b9%d8%b5%d8%b1-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%87%d9%84-%d9%8a%d8%ad%d8%aa%d8%a7%d8%ac?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-27T10:11:15Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "في عصر الذكاء الاصطناعي.. هل يحتاج الكُتّاب إلى إثبات أنهم بشر؟",
-      "translation_status": "original_ar"
     },
     {
       "title": "منصة «نبض المسكن» تتيح متابعة بناء المنازل وقروض الإسكان في الإمارات",
@@ -225,6 +254,16 @@
       "translation_status": "original_ar"
     },
     {
+      "title": "du وHuawei تضعان الأمن السيبراني الكمي على جدول الأعمال في الإمارات.. ما الذي يجب أن تستعد له الشركات؟",
+      "url": "https://technologyarabia.com/archives/18538/du-huawei-uae-cyber-resilience-post-quantum-readiness/",
+      "source": "technologyarabia",
+      "source_name": "مجلة التقنية العربية",
+      "published_at": "2026-12-27T07:55:02Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "du وHuawei تضعان الأمن السيبراني الكمي على جدول الأعمال في الإمارات.. ما الذي يجب أن تستعد له الشركات؟",
+      "translation_status": "original_ar"
+    },
+    {
       "title": "احتيال FaceStealer يستعين بروبوتات الدردشة لسرقة العملات المشفرة",
       "url": "https://3arrafni.com/tech-news/facestealer-north-korean-ai-chatbot-crypto-scam",
       "source": "arrafni",
@@ -232,6 +271,16 @@
       "published_at": "2026-12-27T07:55:00Z",
       "category": "الذكاء الاصطناعي",
       "title_ar": "احتيال FaceStealer يستعين بروبوتات الدردشة لسرقة العملات المشفرة",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "اتفاق e& وCisco في الإمارات: لماذا تتحول شبكات الاتصالات إلى منصة تشغيل لإنترنت الأشياء؟",
+      "url": "https://technologyarabia.com/archives/18537/etisalat-cisco-uae-iot-programmable-network-enterprise-transformation/",
+      "source": "technologyarabia",
+      "source_name": "مجلة التقنية العربية",
+      "published_at": "2026-12-27T07:54:56Z",
+      "category": "البرامج والإنترنت",
+      "title_ar": "اتفاق e& وCisco في الإمارات: لماذا تتحول شبكات الاتصالات إلى منصة تشغيل لإنترنت الأشياء؟",
       "translation_status": "original_ar"
     },
     {
@@ -256,28 +305,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "The reason why your PlayStation 5 has so many firmware updates",
-      "url": "https://www.engadget.com/2352744/playstation-5-firmware-updates-reason-why-so-many/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-26T21:30:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "السبب في أن جهاز PlayStation 5 الخاص بك يحتوي على العديد من تحديثات البرامج الثابتة",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "It’s a tough time for influencers",
-      "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-26T20:56:38Z",
-      "category": "أخبار التقنية",
-      "title_ar": "إنه وقت عصيب للمؤثرين",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
       "title": "Study finds AI chatbots abandon safe medical advice when users push back",
       "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
       "source": "techcrunch",
@@ -285,17 +312,6 @@
       "published_at": "2026-12-26T18:25:12Z",
       "category": "أخبار التقنية",
       "title_ar": "وجدت دراسة أن روبوتات الدردشة التي تعمل بالذكاء الاصطناعي تتخلى عن النصائح الطبية الآمنة عندما يعترض المستخدمون",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-      "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-26T16:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "أفضل 17 شركة ناشئة في مجال تكنولوجيا السيارات والنقل والفضاء والدفاع من Disrupt Startup Battlefield",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
@@ -322,14 +338,14 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-25T13:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title": "هل نفقد السيطرة على الذكاء الاصطناعي؟ ماسك وغيتس وقادة التقنية يرسمون مستقبلًا منقسمًا",
+      "url": "https://techvoicearabia.com/ai-future-2027-musk-gates-karp-risks/",
+      "source": "techvoice",
+      "source_name": "تيك فويس عربية",
+      "published_at": "2026-12-26T08:28:45Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "هل نفقد السيطرة على الذكاء الاصطناعي؟ ماسك وغيتس وقادة التقنية يرسمون مستقبلًا منقسمًا",
+      "translation_status": "original_ar"
     },
     {
       "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
@@ -350,17 +366,6 @@
       "published_at": "2026-12-23T17:20:38Z",
       "category": "أخبار التقنية",
       "title_ar": "توصي الشاشة الرئيسية لـ Roku بتطبيقات Fox بعد الاستحواذ",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-23T16:43:29Z",
-      "category": "أخبار التقنية",
-      "title_ar": "أفادت Cloudflare عن زيادة بنسبة 3000% في مكالمات الاستجابة للهجمات الإلكترونية في ديسمبر مع بدء اختراق الذكاء الاصطناعي",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
@@ -399,13 +404,13 @@
       "id": "techvoice",
       "name": "تيك فويس عربية",
       "url": "https://techvoicearabia.com/",
-      "active": false
+      "active": true
     },
     {
       "id": "technologyarabia",
       "name": "مجلة التقنية العربية",
       "url": "https://technologyarabia.com/",
-      "active": false
+      "active": true
     },
     {
       "id": "arrafni",
@@ -423,7 +428,7 @@
       "id": "aljazeera",
       "name": "الجزيرة نت",
       "url": "https://www.aljazeera.net/",
-      "active": true
+      "active": false
     },
     {
       "id": "bbc",
