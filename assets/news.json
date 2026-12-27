@@ -1,39 +1,256 @@
 {
   "version": 1,
-  "generated_at": "2026-12-26T16:49:33Z",
+  "generated_at": "2026-12-27T11:18:59Z",
   "articles": [
     {
-      "title": "The meaning of the briefcase icon on your Android phone",
-      "url": "https://www.engadget.com/2342221/briefcase-icon-on-android-phone-meaning/",
+      "title": "Vibe Printing Is the Future of Manufacturing",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+      "source": "wired",
+      "source_name": "WIRED",
+      "published_at": "2026-12-27T11:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "الطباعة الاهتزازية هي مستقبل التصنيع",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "سياسة خصوصية PlayStation تتيح لـ Sony تدريب الذكاء الاصطناعي على بياناتك",
+      "url": "https://3arrafni.com/tech-news/playstation-privacy-policy-sony-ai-training-data",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-27T10:40:00Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "سياسة خصوصية PlayStation تتيح لـ Sony تدريب الذكاء الاصطناعي على بياناتك",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "It’s Official. I’m a Widget Guy Now",
+      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+      "source": "wired",
+      "source_name": "WIRED",
+      "published_at": "2026-12-27T10:30:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "الأمر رسمي الآن. أنا من عشاق الأدوات الآن",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "منصة «نبض المسكن» تتيح متابعة بناء المنازل وقروض الإسكان في الإمارات",
+      "url": "https://3arrafni.com/tech-news/uae-housing-pulse-platform",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-27T09:45:00Z",
+      "category": "البرامج والإنترنت",
+      "title_ar": "منصة «نبض المسكن» تتيح متابعة بناء المنازل وقروض الإسكان في الإمارات",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "خلفية Bliss الجديدة من Microsoft لـ Windows 11 متاحة بدقة 5K مجاناً",
+      "url": "https://3arrafni.com/tech-news/windows-11-bliss-wallpaper-5k-download",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-27T08:50:00Z",
+      "category": "البرامج والإنترنت",
+      "title_ar": "خلفية Bliss الجديدة من Microsoft لـ Windows 11 متاحة بدقة 5K مجاناً",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "شركة SK hynix تبدأ الإنتاج الكمي لذاكرة HBM4E قبل الموعد المحدد!",
+      "url": "https://arabhardware.net/news/sk-hynix-hbm4e-mass-production",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-27T07:55:31Z",
+      "category": "أخبار التقنية",
+      "title_ar": "شركة SK hynix تبدأ الإنتاج الكمي لذاكرة HBM4E قبل الموعد المحدد!",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "du وHuawei تضعان الأمن السيبراني الكمي على جدول الأعمال في الإمارات.. ما الذي يجب أن تستعد له الشركات؟",
+      "url": "https://technologyarabia.com/archives/18538/du-huawei-uae-cyber-resilience-post-quantum-readiness/",
+      "source": "technologyarabia",
+      "source_name": "مجلة التقنية العربية",
+      "published_at": "2026-12-27T07:55:02Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "du وHuawei تضعان الأمن السيبراني الكمي على جدول الأعمال في الإمارات.. ما الذي يجب أن تستعد له الشركات؟",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "احتيال FaceStealer يستعين بروبوتات الدردشة لسرقة العملات المشفرة",
+      "url": "https://3arrafni.com/tech-news/facestealer-north-korean-ai-chatbot-crypto-scam",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-27T07:55:00Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "احتيال FaceStealer يستعين بروبوتات الدردشة لسرقة العملات المشفرة",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "اتفاق e& وCisco في الإمارات: لماذا تتحول شبكات الاتصالات إلى منصة تشغيل لإنترنت الأشياء؟",
+      "url": "https://technologyarabia.com/archives/18537/etisalat-cisco-uae-iot-programmable-network-enterprise-transformation/",
+      "source": "technologyarabia",
+      "source_name": "مجلة التقنية العربية",
+      "published_at": "2026-12-27T07:54:56Z",
+      "category": "البرامج والإنترنت",
+      "title_ar": "اتفاق e& وCisco في الإمارات: لماذا تتحول شبكات الاتصالات إلى منصة تشغيل لإنترنت الأشياء؟",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "من آيفون الاحتفالي إلى روبوتات المنازل.. ماذا تخبئ التقنية في 2027؟",
+      "url": "https://www.aljazeera.net/tech/2026/12/27/%d9%85%d9%86-%d8%a2%d9%8a%d9%81%d9%88%d9%86-%d8%a7%d9%84%d8%a7%d8%ad%d8%aa%d9%81%d8%a7%d9%84%d9%8a-%d8%a5%d9%84%d9%89-%d8%b1%d9%88%d8%a8%d9%88%d8%aa%d8%a7%d8%aa?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-27T07:15:41Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "من آيفون الاحتفالي إلى روبوتات المنازل.. ماذا تخبئ التقنية في 2027؟",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "عطل Blackboard العالمي ناجم عن حادث أمني ويعطّل الجامعات",
+      "url": "https://3arrafni.com/tech-news/blackboard-outage-security-incident",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-27T07:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "عطل Blackboard العالمي ناجم عن حادث أمني ويعطّل الجامعات",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "جيس وفنار وعلّام.. نماذج عربية تنافس عمالقة الذكاء الاصطناعي",
+      "url": "https://www.aljazeera.net/tech/2026/12/27/%d8%ac%d9%8a%d8%b3-%d9%88%d9%81%d9%86%d8%a7%d8%b1-%d9%88%d8%b9%d9%84%d8%a7%d9%85-%d9%86%d9%85%d8%a7%d8%b0%d8%ac-%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d8%aa%d9%86%d8%a7%d9%81%d8%b3?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-27T06:43:16Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "جيس وفنار وعلّام.. نماذج عربية تنافس عمالقة الذكاء الاصطناعي",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "4 تريليونات دولار التزامات وتدفقات سلبية.. الوجه الآخر لسباق الذكاء الاصطناعي في 2027",
+      "url": "https://www.aljazeera.net/ebusiness/2026/12/27/%d8%a8%d9%8a%d9%86-%d9%81%d9%82%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%aa%d9%82%d9%8a%d9%8a%d9%85%d8%a7%d8%aa-%d9%88%d8%a7%d8%ae%d8%aa%d8%a8%d8%a7%d8%b1-%d8%a7%d9%84%d8%b9%d8%a7%d8%a6%d8%af-%d9%87%d9%84?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-27T05:00:00Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "4 تريليونات دولار التزامات وتدفقات سلبية.. الوجه الآخر لسباق الذكاء الاصطناعي في 2027",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Don't waste your money by making the wrong PC upgrades",
+      "url": "https://www.engadget.com/2353278/wrong-pc-upgrades-dont-waste-money/",
       "source": "engadget",
       "source_name": "Engadget",
-      "published_at": "2026-12-26T16:45:00Z",
+      "published_at": "2026-12-27T01:30:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "لا تُهدر أموالك بإجراء ترقيات خاطئة للكمبيوتر",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "How to block apps from using mobile data on your Android phone",
+      "url": "https://www.engadget.com/2353198/how-to-block-apps-from-mobile-data-use-android-phone/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-27T01:00:00Z",
       "category": "الهواتف والأجهزة",
-      "title_ar": "معنى أيقونة الحقيبة على هاتفك الذي يعمل بنظام التشغيل Android",
+      "title_ar": "كيفية منع التطبيقات من استخدام بيانات الهاتف المحمول على هاتفك الذي يعمل بنظام التشغيل أندرويد",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
     {
-      "title": "Avoid this costly mistake when buying an external SSD",
-      "url": "https://www.engadget.com/2342318/avoid-costly-mistake-when-buying-external-ssd-write-speed-metric/",
+      "title": "Stop using your cheap smart plugs — they could be a security risk",
+      "url": "https://www.engadget.com/2353169/stop-using-cheap-smart-plugs-security-risk/",
       "source": "engadget",
       "source_name": "Engadget",
-      "published_at": "2026-12-26T16:30:00Z",
+      "published_at": "2026-12-27T00:30:00Z",
       "category": "أخبار التقنية",
-      "title_ar": "تجنب هذا الخطأ المكلف عند شراء محرك أقراص SSD خارجي",
+      "title_ar": "توقف عن استخدام المقابس الذكية الرخيصة — فقد تشكّل خطرًا على الأمان",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
     {
-      "title": "Your Wear OS smartwatch can use your phone to save battery when finding your location",
-      "url": "https://www.engadget.com/2352582/wear-os-watches-save-battery-using-phone-gps/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-26T16:15:00Z",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-26T21:30:32Z",
       "category": "أخبار التقنية",
-      "title_ar": "يمكن لساعتك الذكية التي تعمل بنظام التشغيل Wear OS استخدام هاتفك لتوفير طاقة البطارية عند تحديد موقعك",
+      "title_ar": "أفادت التقارير أن عمليات اختراق العملات المشفرة في كوريا الشمالية مدعومة بالذكاء الاصطناعي والهندسة الاجتماعية",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
+    },
+    {
+      "title": "The reason why your PlayStation 5 has so many firmware updates",
+      "url": "https://www.engadget.com/2352744/playstation-5-firmware-updates-reason-why-so-many/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-26T21:30:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "السبب في أن جهاز PlayStation 5 الخاص بك يحتوي على العديد من تحديثات البرامج الثابتة",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "It’s a tough time for influencers",
+      "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-26T20:56:38Z",
+      "category": "أخبار التقنية",
+      "title_ar": "إنه وقت عصيب للمؤثرين",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "These older iPad models are less likely to update in 2027",
+      "url": "https://www.engadget.com/2352682/older-ipad-models-less-likely-update-2027/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-26T20:15:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "من غير المرجح أن يتم تحديث طرازات الآيباد الأقدم هذه في عام 2027",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Blackboard توقف نظامها التعليمي عالميًا بسبب حادث أمني",
+      "url": "https://arabhardware.net/news/blackboard-lms-offline-security-incident",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-26T19:28:57Z",
+      "category": "أخبار التقنية",
+      "title_ar": "Blackboard توقف نظامها التعليمي عالميًا بسبب حادث أمني",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-26T18:25:12Z",
+      "category": "أخبار التقنية",
+      "title_ar": "وجدت دراسة أن روبوتات الدردشة التي تعمل بالذكاء الاصطناعي تتخلى عن النصائح الطبية الآمنة عندما يعترض المستخدمون",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "لعبة UNBEATABLE مجانًا على Epic Games Store حتى 27 ديسمبر",
+      "url": "https://arabhardware.net/news/unbeatable-free-epic-games",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-26T16:26:37Z",
+      "category": "أخبار التقنية",
+      "title_ar": "لعبة UNBEATABLE مجانًا على Epic Games Store حتى 27 ديسمبر",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "تجربة PUBG MOBILE FLASH | ببجي موبايل بأقل من 1 جيجابايت على Android!",
+      "url": "https://arabhardware.net/articles/pubg-mobile-flash-impressions",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-26T16:26:17Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "تجربة PUBG MOBILE FLASH | ببجي موبايل بأقل من 1 جيجابايت على Android!",
+      "translation_status": "original_ar"
     },
     {
       "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
@@ -47,48 +264,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "The most helpful updates in Windows 11's December patch",
-      "url": "https://www.engadget.com/2352550/most-helpful-updates-windows-11-december-patch/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-26T15:15:00Z",
-      "category": "البرامج والإنترنت",
-      "title_ar": "التحديثات الأكثر فائدة في تحديث شهر ديسمبر لنظام التشغيل ويندوز 11",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "برمجية خبيثة تستهدف Vimm's Lair وأربعة مواقع تنزيل أخرى",
-      "url": "https://3arrafni.com/tech-news/vimms-lair-malware-download-sites",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-26T15:15:00Z",
-      "category": "البرامج والإنترنت",
-      "title_ar": "برمجية خبيثة تستهدف Vimm's Lair وأربعة مواقع تنزيل أخرى",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
-      "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-26T15:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "أفضل 18 شركة ناشئة في مجال الزراعة والغذاء والطاقة والتقنيات النظيفة من Disrupt Startup Battlefield",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Apple تحذر من واقيات شاشة iPhone Duo الداخلية: قد تتلف الشاشة",
-      "url": "https://3arrafni.com/tech-news/iphone-duo-inner-screen-protector-warning",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-26T14:20:00Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "Apple تحذر من واقيات شاشة iPhone Duo الداخلية: قد تتلف الشاشة",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "Escape from Tarkov تبدأ موسمها الثاني UNTAR Control دون تأمين للمعدات",
       "url": "https://arabhardware.net/news/escape-from-tarkov-untar-control",
       "source": "hardware",
@@ -96,96 +271,6 @@
       "published_at": "2026-12-26T13:38:56Z",
       "category": "أخبار التقنية",
       "title_ar": "Escape from Tarkov تبدأ موسمها الثاني UNTAR Control دون تأمين للمعدات",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "سلسلة Redmi Note 18 تصل ببطارية 10,080mAh في Pro Max",
-      "url": "https://3arrafni.com/tech-news/redmi-note-18-series-prices-specs-pro-max-battery",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-26T13:25:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "سلسلة Redmi Note 18 تصل ببطارية 10,080mAh في Pro Max",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "ملخص الأسبوع | عطل خوادم Xbox، هواتف أوبو جديدة، والمزيد",
-      "url": "https://arabhardware.net/articles/weekly-news-4-december-2026",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-26T12:59:37Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "ملخص الأسبوع | عطل خوادم Xbox، هواتف أوبو جديدة، والمزيد",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "جواسيس وشركات وهمية ومهربون.. هكذا تطارد الصين الرقائق التايوانية؟",
-      "url": "https://www.aljazeera.net/politics/2026/12/26/%d8%ac%d9%88%d8%a7%d8%b3%d9%8a%d8%b3-%d9%88%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d9%88%d9%87%d9%85%d9%8a%d8%a9-%d9%88%d9%85%d9%87%d8%b1%d8%a8%d9%88%d9%86-%d9%87%d9%83%d8%b0%d8%a7?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-26T12:48:30Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "جواسيس وشركات وهمية ومهربون.. هكذا تطارد الصين الرقائق التايوانية؟",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "أسعار ومواصفات Huawei Pura X Max في السعودية والإمارات",
-      "url": "https://3arrafni.com/tech-news/huawei-pura-x-max-uae-saudi-price-specs",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-26T12:30:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "أسعار ومواصفات Huawei Pura X Max في السعودية والإمارات",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "تعديل جديد يقلل وقت تحميل GTA 6 بنسبة 67% ويشغلها خلال 12.5 ثانية",
-      "url": "https://arabhardware.net/news/gta-6-pc-mod-slashes-load-times-by-67-from-38-3-to-12-5-seconds",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-26T12:25:42Z",
-      "category": "أخبار التقنية",
-      "title_ar": "تعديل جديد يقلل وقت تحميل GTA 6 بنسبة 67% ويشغلها خلال 12.5 ثانية",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "هواوي تكشف عن شريحة Hi3322V بمعمارية RISC-V للساعات الذكية",
-      "url": "https://arabhardware.net/news/hisilicon-hi3322v-risc-v-chip",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-26T12:08:28Z",
-      "category": "أخبار التقنية",
-      "title_ar": "هواوي تكشف عن شريحة Hi3322V بمعمارية RISC-V للساعات الذكية",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "متطلبات تشغيل أبرز ألعاب 2027 على الكمبيوتر | أي كارت شاشة يكفيك؟",
-      "url": "https://arabhardware.net/articles/pc-requirements-2027-games",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-26T12:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "متطلبات تشغيل أبرز ألعاب 2027 على الكمبيوتر | أي كارت شاشة يكفيك؟",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "تايوان و\"درع السيليكون\".. هل يستطيع العالم الاستغناء عن رقائقها؟",
-      "url": "https://www.aljazeera.net/video/%d8%ae%d8%b1%d8%a7%d8%a6%d8%b7-%d8%ac%d8%af%d9%8a%d8%af%d8%a9/2026/12/26/%d8%aa%d8%a7%d9%8a%d9%88%d8%a7%d9%86-%d9%88%d8%af%d8%b1%d8%b9-%d8%a7%d9%84%d8%b3%d9%8a%d9%84%d9%8a%d9%83%d9%88%d9%86-%d9%87%d9%84-%d9%8a%d8%b3%d8%aa%d8%b7%d9%8a%d8%b9?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-26T11:46:08Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "تايوان و\"درع السيليكون\".. هل يستطيع العالم الاستغناء عن رقائقها؟",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "اختراق Coinbase في عيد الميلاد يستنزف نحو 80 مليون دولار",
-      "url": "https://3arrafni.com/tech-news/coinbase-christmas-deposit-bug-hack",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-26T11:35:00Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "اختراق Coinbase في عيد الميلاد يستنزف نحو 80 مليون دولار",
       "translation_status": "original_ar"
     },
     {
@@ -239,89 +324,6 @@
       "category": "الذكاء الاصطناعي",
       "title_ar": "تمويل الذكاء الاصطناعي في السعودية لم يعد سباق معالجات فقط.. الكهرباء وشبكات الربط ترسم خريطة المنافسة",
       "translation_status": "original_ar"
-    },
-    {
-      "title": "الصين تحذر من فوضى اقتصادية عالمية بسبب قانون أمريكي للرقائق الإلكترونية",
-      "url": "https://www.bbc.com/arabic/articles/cwm22l6gp1zdo?at_medium=RSS&at_campaign=rss",
-      "source": "bbc",
-      "source_name": "BBC عربي",
-      "published_at": "2026-12-26T01:01:57Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "الصين تحذر من فوضى اقتصادية عالمية بسبب قانون أمريكي للرقائق الإلكترونية",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "A look back at the European unicorns of 2026",
-      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-25T23:45:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "نظرة إلى الوراء على الشركات الأوروبية الناشئة ذات القيمة السوقية العالية لعام 2026",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-25T23:25:29Z",
-      "category": "أخبار التقنية",
-      "title_ar": "كان عام 2026 هو العام الذي أصبح فيه التوقف عن مواكبة الذكاء الاصطناعي أمرًا شائعًا",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "10 مليارات دولار وراء ذاكرة الذكاء الاصطناعي.. ما خطة “إس كي هاينكس”؟",
-      "url": "https://techvoicearabia.com/sk-hynix-10-billion-ai-semiconductor-fund/",
-      "source": "techvoice",
-      "source_name": "تيك فويس عربية",
-      "published_at": "2026-12-25T14:40:04Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "10 مليارات دولار وراء ذاكرة الذكاء الاصطناعي.. ما خطة “إس كي هاينكس”؟",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "هواوي تؤكد موعد إطلاق Nova 17 وترقب لأول هاتف بشاشة عريضة ضمن السلسلة",
-      "url": "https://www.tech-wd.com/wd/2026/12/25/%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d8%aa%d8%a4%d9%83%d8%af-%d9%85%d9%88%d8%b9%d8%af-%d8%a5%d8%b7%d9%84%d8%a7%d9%82-nova-17-%d9%88%d8%aa%d8%b1%d9%82%d8%a8-%d9%84%d8%a3%d9%88%d9%84-%d9%87%d8%a7%d8%aa%d9%81/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-25T14:35:28Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "هواوي تؤكد موعد إطلاق Nova 17 وترقب لأول هاتف بشاشة عريضة ضمن السلسلة",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "بثلاثة ألوان وذاكرة 12 جيجابايت.. هواوي تفتح حجز Nova 17 View بالصين",
-      "url": "https://www.tech-wd.com/wd/2026/12/25/%d8%a8%d8%ab%d9%84%d8%a7%d8%ab%d8%a9-%d8%a3%d9%84%d9%88%d8%a7%d9%86-%d9%88%d8%b0%d8%a7%d9%83%d8%b1%d8%a9-12-%d8%ac%d9%8a%d8%ac%d8%a7%d8%a8%d8%a7%d9%8a%d8%aa-%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d8%aa/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-25T14:31:02Z",
-      "category": "أخبار التقنية",
-      "title_ar": "بثلاثة ألوان وذاكرة 12 جيجابايت.. هواوي تفتح حجز Nova 17 View بالصين",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "هواوي تطلق ساعة ذكية تراقب ضغط الدم على مدار 24 ساعة ببطارية تدوم 6 أيام",
-      "url": "https://www.tech-wd.com/wd/2026/12/25/%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d8%aa%d8%b7%d9%84%d9%82-%d8%b3%d8%a7%d8%b9%d8%a9-%d8%b0%d9%83%d9%8a%d8%a9-%d8%aa%d8%b1%d8%a7%d9%82%d8%a8-%d8%b6%d8%ba%d8%b7-%d8%a7%d9%84%d8%af%d9%85-%d8%b9%d9%84%d9%89/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-25T14:27:30Z",
-      "category": "أخبار التقنية",
-      "title_ar": "هواوي تطلق ساعة ذكية تراقب ضغط الدم على مدار 24 ساعة ببطارية تدوم 6 أيام",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "5 ways Apple's accessibility features have updated with iOS 27",
-      "url": "https://www.engadget.com/2356414/apple-accessibility-features-updated-with-ios-27/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-25T13:15:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "5 طرق تم من خلالها تحديث ميزات إمكانية الوصول من Apple مع نظام التشغيل iOS 27",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
     },
     {
       "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
