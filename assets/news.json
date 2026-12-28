@@ -1,7 +1,247 @@
 {
   "version": 1,
-  "generated_at": "2026-12-28T08:09:52Z",
+  "generated_at": "2026-12-28T13:31:10Z",
   "articles": [
+    {
+      "title": "The features that will make you want to keep your older Samsung Galaxy phones",
+      "url": "https://www.engadget.com/2347926/samsung-feature-make-want-to-keep-older-galaxy-phones/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-28T13:15:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "الميزات التي ستجعلك ترغب في الاحتفاظ بهواتف سامسونج جالكسي القديمة الخاصة بك",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "2026 was the year that AI changed security forever",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "source": "arstechnica",
+      "source_name": "Ars Technica",
+      "published_at": "2026-12-28T13:00:38Z",
+      "category": "أخبار التقنية",
+      "title_ar": "كان عام 2026 هو العام الذي غيّر فيه الذكاء الاصطناعي الأمن إلى الأبد",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "I’m ready to hand my inbox over to AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-28T13:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "أنا مستعد لتسليم صندوق بريدي الوارد إلى الذكاء الاصطناعي",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "In 2026 social media companies really started losing in court",
+      "url": "https://www.engadget.com/2355696/in-2026-social-media-companies-really-started-losing-in-court/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-28T13:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "في عام 2026، بدأت شركات وسائل التواصل الاجتماعي تخسر بالفعل في المحاكم",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "The year AI broke our faith in the written world",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-28T12:30:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "العام الذي هزّ فيه الذكاء الاصطناعي ثقتنا في العالم المكتوب",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "TV Technica: Our picks for best 2026 shows",
+      "url": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
+      "source": "arstechnica",
+      "source_name": "Ars Technica",
+      "published_at": "2026-12-28T12:00:05Z",
+      "category": "أخبار التقنية",
+      "title_ar": "TV Technica: اختياراتنا لأفضل عروض عام 2026",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "سامسونج Galaxy S27 | كل ما نعرفه عن الموعد والمواصفات والسعر",
+      "url": "https://arabhardware.net/articles/samsung-galaxy-s27-everything-we-know",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-28T12:00:00Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "سامسونج Galaxy S27 | كل ما نعرفه عن الموعد والمواصفات والسعر",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "The Pixel Tag is almost the best Android tracker around",
+      "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-28T12:00:00Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "يُعدّ جهاز Pixel Tag أفضل جهاز تتبع يعمل بنظام التشغيل أندرويد تقريبًا",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "The AI race to where?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-28T12:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "سباق الذكاء الاصطناعي إلى أين؟",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "الصين تطالب أمريكا بعدم تنفيذ مشروع قيود الرقائق وتتعهد بالرد",
+      "url": "https://arabhardware.net/news/china-response-chip-bill-law",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-28T11:42:13Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "الصين تطالب أمريكا بعدم تنفيذ مشروع قيود الرقائق وتتعهد بالرد",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Math Drama Is Officially the Sexiest Drama",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+      "source": "wired",
+      "source_name": "WIRED",
+      "published_at": "2026-12-28T11:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "مسلسل الرياضيات هو رسميًا المسلسل الأكثر إثارة",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "سامسونج تكشف عن مستشعر ISOCELL HPU بدقة 200 ميجابكسل وبكسلات أكبر",
+      "url": "https://arabhardware.net/news/samsung-isocell-hpu-200mp-sensor",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-28T10:41:40Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "سامسونج تكشف عن مستشعر ISOCELL HPU بدقة 200 ميجابكسل وبكسلات أكبر",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "اختراق Vodafone UK يكشف بيانات مصرفية لأقل من 25 ألف عميل",
+      "url": "https://3arrafni.com/tech-news/vodafone-uk-data-breach-bank-details",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-28T10:40:00Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "اختراق Vodafone UK يكشف بيانات مصرفية لأقل من 25 ألف عميل",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "تطبيقات تحمي خصوصيتك.. لكنها تتاجر ببياناتك",
+      "url": "https://www.aljazeera.net/tech/2026/12/28/%d8%aa%d8%b7%d8%a8%d9%8a%d9%82%d8%a7%d8%aa-%d8%aa%d8%ad%d9%85%d9%8a-%d8%ae%d8%b5%d9%88%d8%b5%d9%8a%d8%aa%d9%83-%d9%84%d9%83%d9%86%d9%87%d8%a7-%d8%aa%d8%aa%d8%a7%d8%ac%d8%b1?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-28T10:08:27Z",
+      "category": "البرامج والإنترنت",
+      "title_ar": "تطبيقات تحمي خصوصيتك.. لكنها تتاجر ببياناتك",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "The Most Dangerous People on the Internet in 2026",
+      "url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
+      "source": "wired",
+      "source_name": "WIRED",
+      "published_at": "2026-12-28T10:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "أخطر الأشخاص على الإنترنت في عام 2026",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "BYD تضيف الملاحة داخل المدن إلى God's Eye C مجاناً لـ3 ملايين سيارة",
+      "url": "https://3arrafni.com/tech-news/byd-gods-eye-c-city-navigation-update",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-28T09:45:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "BYD تضيف الملاحة داخل المدن إلى God's Eye C مجاناً لـ3 ملايين سيارة",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "\"لن أوقعه\".. ترمب يسمح بتمرير قانون تقييد صادرات الرقائق للصين",
+      "url": "https://www.aljazeera.net/ebusiness/2026/12/28/%d9%84%d9%86-%d8%a3%d9%88%d9%82%d8%b9%d9%87-%d8%aa%d8%b1%d9%85%d8%a8-%d9%8a%d8%b3%d9%85%d8%ad-%d8%a8%d8%aa%d9%85%d8%b1%d9%8a%d8%b1-%d9%82%d8%a7%d9%86%d9%88%d9%86-%d8%aa%d9%82%d9%8a%d9%8a%d8%af?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-28T09:21:14Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "\"لن أوقعه\".. ترمب يسمح بتمرير قانون تقييد صادرات الرقائق للصين",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "مشروع رقمنة حكومي في الكويت يضع إدارة الوثائق والبيانات في قلب التحول الرقمي",
+      "url": "https://technologyarabia.com/archives/18548/kuwait-iron-mountain-impulse-government-digital-content-management/",
+      "source": "technologyarabia",
+      "source_name": "مجلة التقنية العربية",
+      "published_at": "2026-12-28T09:19:25Z",
+      "category": "أخبار التقنية",
+      "title_ar": "مشروع رقمنة حكومي في الكويت يضع إدارة الوثائق والبيانات في قلب التحول الرقمي",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "بنك الكويت الوطني وOoredoo يفتحان مرحلة جديدة للذكاء الاصطناعي المصرفي عبر حوسبة NVIDIA المحلية",
+      "url": "https://technologyarabia.com/archives/18547/nbk-ooredoo-kuwait-nvidia-ai-banking-computing-2026/",
+      "source": "technologyarabia",
+      "source_name": "مجلة التقنية العربية",
+      "published_at": "2026-12-28T09:19:19Z",
+      "category": "أخبار التقنية",
+      "title_ar": "بنك الكويت الوطني وOoredoo يفتحان مرحلة جديدة للذكاء الاصطناعي المصرفي عبر حوسبة NVIDIA المحلية",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "قيود الرقائق الأميركية على الصين تقترب.. وبكين تعد قانونًا للذكاء الاصطناعي",
+      "url": "https://techvoicearabia.com/us-china-ai-chip-export-controls-ai-law/",
+      "source": "techvoice",
+      "source_name": "تيك فويس عربية",
+      "published_at": "2026-12-28T09:11:39Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "قيود الرقائق الأميركية على الصين تقترب.. وبكين تعد قانونًا للذكاء الاصطناعي",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "إصلاح مضخة تبريد ISS: تركيب مضخة احتياطية وسير فضائي أخير 29 ديسمبر",
+      "url": "https://3arrafni.com/tech-news/iss-cooling-pump-repair-spare-pump-installed",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-28T08:50:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "إصلاح مضخة تبريد ISS: تركيب مضخة احتياطية وسير فضائي أخير 29 ديسمبر",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "أبحاث وهمية ومراجع مزيفة.. هل يفسد الذكاء الاصطناعي العلم؟",
+      "url": "https://www.aljazeera.net/tech/2026/12/28/%d8%a3%d8%a8%d8%ad%d8%a7%d8%ab-%d9%88%d9%87%d9%85%d9%8a%d8%a9-%d9%88%d9%85%d8%b1%d8%a7%d8%ac%d8%b9-%d9%85%d8%b2%d9%8a%d9%81%d8%a9-%d9%87%d9%84-%d9%8a%d9%81%d8%b3%d8%af?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-28T08:30:00Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "أبحاث وهمية ومراجع مزيفة.. هل يفسد الذكاء الاصطناعي العلم؟",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "الصين تحذر من برمجية خبيثة تستهدف بيئات تطوير الذكاء الاصطناعي على ويندوز",
+      "url": "https://arabhardware.net/news/china-cverc-ai-dev-trojan",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-28T08:08:59Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "الصين تحذر من برمجية خبيثة تستهدف بيئات تطوير الذكاء الاصطناعي على ويندوز",
+      "translation_status": "original_ar"
+    },
     {
       "title": "Google تضيف قيوداً في Gemini لمنع المساعدة على كسر التشفير",
       "url": "https://3arrafni.com/tech-news/google-gemini-cryptography-safeguards",
@@ -43,63 +283,13 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "دبي تختبر Auto Check 360 لفحص المركبات بالذكاء الاصطناعي أسرع حتى 50%",
-      "url": "https://3arrafni.com/tech-news/dubai-auto-check-360-ai-car-inspection-trial",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-28T06:05:00Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "دبي تختبر Auto Check 360 لفحص المركبات بالذكاء الاصطناعي أسرع حتى 50%",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "توقف تحديثات أمان Galaxy S22 مطلع 2027: هواتف Samsung المتأثرة",
-      "url": "https://3arrafni.com/tech-news/galaxy-s22-security-updates-ending-2027",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-28T05:10:00Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "توقف تحديثات أمان Galaxy S22 مطلع 2027: هواتف Samsung المتأثرة",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "مشروع قانون الذكاء الاصطناعي في الصين يدخل مرحلة المراجعة الأولى",
-      "url": "https://arabhardware.net/news/china-draft-ai-law",
+      "title": "شركة Winbond تكشف عن اختراق بعض أنظمتها | احتمال تسرب البيانات قيد التحقيق",
+      "url": "https://arabhardware.net/news/winbond-cyber-incident",
       "source": "hardware",
       "source_name": "عرب هاردوير",
-      "published_at": "2026-12-28T05:08:46Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "مشروع قانون الذكاء الاصطناعي في الصين يدخل مرحلة المراجعة الأولى",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "ديب سيك تقتحم عالم البحث البصري وتختبر نفوذ غوغل",
-      "url": "https://www.aljazeera.net/tech/2026/12/28/%d8%af%d9%8a%d8%a8-%d8%b3%d9%8a%d9%83-%d8%aa%d9%82%d8%aa%d8%ad%d9%85-%d8%b9%d8%a7%d9%84%d9%85-%d8%a7%d9%84%d8%a8%d8%ad%d8%ab-%d8%a7%d9%84%d8%a8%d8%b5%d8%b1%d9%8a-%d9%88%d8%aa%d8%ae%d8%aa%d8%a8%d8%b1?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-28T04:51:57Z",
-      "category": "البرامج والإنترنت",
-      "title_ar": "ديب سيك تقتحم عالم البحث البصري وتختبر نفوذ غوغل",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "البريد المصري يطلق منصة \"بريدي\" رسميًا | بديل رقمي للبريد المسجل",
-      "url": "https://arabhardware.net/news/bareedi-egypt-bahrain-registered-email",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-28T03:44:05Z",
-      "category": "البرامج والإنترنت",
-      "title_ar": "البريد المصري يطلق منصة \"بريدي\" رسميًا | بديل رقمي للبريد المسجل",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "بين الرصاص والبيانات الأممية.. ما الذي يختبره مجلس الأمن بشأن حدود السودان الشرقية؟",
-      "url": "https://www.aljazeera.net/politics/2026/12/28/%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d8%b1%d8%b5%d8%a7%d8%b5-%d9%88%d8%a7%d9%84%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-%d8%a7%d9%84%d8%a3%d9%85%d9%85%d9%8a%d8%a9-%d9%85%d8%a7-%d8%a7%d9%84%d8%b0%d9%8a?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-28T02:20:34Z",
-      "category": "أخبار التقنية",
-      "title_ar": "بين الرصاص والبيانات الأممية.. ما الذي يختبره مجلس الأمن بشأن حدود السودان الشرقية؟",
+      "published_at": "2026-12-28T06:38:28Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "شركة Winbond تكشف عن اختراق بعض أنظمتها | احتمال تسرب البيانات قيد التحقيق",
       "translation_status": "original_ar"
     },
     {
@@ -112,48 +302,6 @@
       "title_ar": "ما وظيفة زر النقاط الأربع الملونة في جهاز التحكم عن بُعد من سامسونج؟",
       "translation_status": "machine",
       "translation_provider": "Alghad Digital"
-    },
-    {
-      "title": "ترامب يتراجع ولن يوقع مشروع قيود تصدير الرقائق لكنه سيسمح بمروره!",
-      "url": "https://arabhardware.net/news/trump-chip-bill-no-signature",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-28T02:14:24Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "ترامب يتراجع ولن يوقع مشروع قيود تصدير الرقائق لكنه سيسمح بمروره!",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "The One UI 9 features missing from the Samsung Galaxy S24 Ultra",
-      "url": "https://www.engadget.com/2354146/one-ui-9-features-missing-samsung-galaxy-s24-ultra/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-28T01:30:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "ميزات One UI 9 غير المتوفرة في هاتف Samsung Galaxy S24 Ultra",
-      "translation_status": "machine",
-      "translation_provider": "Alghad Digital"
-    },
-    {
-      "title": "The sound system setup mistakes you do not want to make",
-      "url": "https://www.engadget.com/2354144/sound-system-setup-mistakes/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-28T01:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "أخطاء إعداد النظام الصوتي التي ينبغي تجنبها",
-      "translation_status": "machine",
-      "translation_provider": "Alghad Digital"
-    },
-    {
-      "title": "فودافون تؤكد اختراق بيانات عملاء في بريطانيا، وإشعار يذكر حسابات بنكية",
-      "url": "https://arabhardware.net/news/vodafone-uk-data-breach",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-28T00:51:16Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "فودافون تؤكد اختراق بيانات عملاء في بريطانيا، وإشعار يذكر حسابات بنكية",
-      "translation_status": "original_ar"
     },
     {
       "title": "5 creative ways to use iOS Shortcuts on your iPhone",
@@ -176,26 +324,6 @@
       "title_ar": "يمكن أن تنبهك سماعات Apple AirPods إذا نسيتها في مكان ما، وإليك الطريقة",
       "translation_status": "machine",
       "translation_provider": "Alghad Digital"
-    },
-    {
-      "title": "جيديا السعودية تعلن عودة أجهزة نقاط البيع التابعة لها للعمل بعد عطل تقني",
-      "url": "https://arabhardware.net/news/geidea-pos-outage-saudi-arabia",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-27T23:21:15Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "جيديا السعودية تعلن عودة أجهزة نقاط البيع التابعة لها للعمل بعد عطل تقني",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "عطل في X يمنع تحميل الخلاصات لدى مستخدمين في دول عدة",
-      "url": "https://3arrafni.com/tech-news/x-outage-december-27-feeds-not-loading",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-27T22:40:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "عطل في X يمنع تحميل الخلاصات لدى مستخدمين في دول عدة",
-      "translation_status": "original_ar"
     },
     {
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -231,111 +359,6 @@
       "translation_provider": "Alghad Digital"
     },
     {
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-27T19:32:22Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "جوجل تقول إنها تضيف ضوابط لمنع Gemini من إضعاف التشفير",
-      "translation_status": "machine",
-      "translation_provider": "Alghad Digital"
-    },
-    {
-      "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
-      "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-27T17:18:49Z",
-      "category": "أخبار التقنية",
-      "title_ar": "تقول فودافون إن الهجوم الإلكتروني أثر على \"معلومات محدودة عن بعض العملاء\"",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "مستقبل الإنتاج: من المصانع الآسيوية إلى الورش المنزلية عبر Vibe Printing",
-      "url": "https://www.tech-wd.com/wd/2026/12/27/%d9%85%d8%b3%d8%aa%d9%82%d8%a8%d9%84-%d8%a7%d9%84%d8%a5%d9%86%d8%aa%d8%a7%d8%ac-%d9%85%d9%86-%d8%a7%d9%84%d9%85%d8%b5%d8%a7%d9%86%d8%b9-%d8%a7%d9%84%d8%a2%d8%b3%d9%8a%d9%88%d9%8a%d8%a9-%d8%a5%d9%84/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-27T14:15:53Z",
-      "category": "أخبار التقنية",
-      "title_ar": "مستقبل الإنتاج: من المصانع الآسيوية إلى الورش المنزلية عبر Vibe Printing",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
-      "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-27T14:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "أحدث جهاز Yoto Mini هو الجهاز المفضل (والوحيد) لطفلي",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "هاتف Huawei Nova 17 SE يأتي بمعالج Kirin قديم وفعّال مع بطارية ضخمة",
-      "url": "https://www.tech-wd.com/wd/2026/12/27/%d9%87%d8%a7%d8%aa%d9%81-huawei-nova-17-se-%d9%8a%d8%a3%d8%aa%d9%8a-%d8%a8%d9%85%d8%b9%d8%a7%d9%84%d8%ac-kirin-%d9%82%d8%af%d9%8a%d9%85-%d9%88%d9%81%d8%b9%d9%91%d8%a7%d9%84-%d9%85%d8%b9-%d8%a8%d8%b7/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-27T13:36:59Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "هاتف Huawei Nova 17 SE يأتي بمعالج Kirin قديم وفعّال مع بطارية ضخمة",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "تصميم كاميرا خلفية جديد لهاتف Huawei Nova 17",
-      "url": "https://www.tech-wd.com/wd/2026/12/27/%d8%aa%d8%b5%d9%85%d9%8a%d9%85-%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%a7-%d8%ae%d9%84%d9%81%d9%8a%d8%a9-%d8%ac%d8%af%d9%8a%d8%af-%d9%84%d9%87%d8%a7%d8%aa%d9%81-huawei-nova-17/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-27T13:31:29Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "تصميم كاميرا خلفية جديد لهاتف Huawei Nova 17",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "هواوي تحتفظ بصدارة سوق التابلت رغم هبوط المبيعات في الصين",
-      "url": "https://www.tech-wd.com/wd/2026/12/27/%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d8%aa%d8%ad%d8%aa%d9%81%d8%b8-%d8%a8%d8%b5%d8%af%d8%a7%d8%b1%d8%a9-%d8%b3%d9%88%d9%82-%d8%a7%d9%84%d8%aa%d8%a7%d8%a8%d9%84%d8%aa-%d8%b1%d8%ba%d9%85-%d9%87%d8%a8%d9%88/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-27T11:26:28Z",
-      "category": "أخبار التقنية",
-      "title_ar": "هواوي تحتفظ بصدارة سوق التابلت رغم هبوط المبيعات في الصين",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "سامسونج تكشف عن لوحات QD-OLED جديدة لنصوص أوضح ووضوح أعلى",
-      "url": "https://www.tech-wd.com/wd/2026/12/27/%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%d8%ac-%d8%aa%d9%83%d8%b4%d9%81-%d8%b9%d9%86-%d9%84%d9%88%d8%ad%d8%a7%d8%aa-qd-oled-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%84%d9%86%d8%b5%d9%88%d8%b5-%d8%a3%d9%88%d8%b6/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-27T11:22:17Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "سامسونج تكشف عن لوحات QD-OLED جديدة لنصوص أوضح ووضوح أعلى",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Vibe Printing Is the Future of Manufacturing",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
-      "source": "wired",
-      "source_name": "WIRED",
-      "published_at": "2026-12-27T11:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "الطباعة الاهتزازية هي مستقبل التصنيع",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-      "source": "wired",
-      "source_name": "WIRED",
-      "published_at": "2026-12-26T10:30:00Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "أدوات Gemini AI Gems من Google أصبحت مهارات—وهي مجانية للاستخدام للجميع",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
       "title": "You’ll Need to Update Your Phone More Often Now",
       "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
       "source": "wired",
@@ -347,17 +370,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-24T13:08:03Z",
-      "category": "أخبار التقنية",
-      "title_ar": "كان موظفو ميتا يعلمون أن إجابات الذكاء الاصطناعي قد \"تبعد حركة المرور عن الناشرين\"",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
       "title": "Roku's home screen is recommending Fox apps following acquisition",
       "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
       "source": "arstechnica",
@@ -365,17 +377,6 @@
       "published_at": "2026-12-23T17:20:38Z",
       "category": "أخبار التقنية",
       "title_ar": "توصي الشاشة الرئيسية لـ Roku بتطبيقات Fox بعد الاستحواذ",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
-      "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
-      "source": "arstechnica",
-      "source_name": "Ars Technica",
-      "published_at": "2026-12-23T12:00:55Z",
-      "category": "أخبار التقنية",
-      "title_ar": "تستشهد إدارة ترامب بقانون BAAJA لرفض دعوى قضائية تتعلق بمقابر قبيلة واشنطن",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     }
