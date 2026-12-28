@@ -1,10 +1,22 @@
 {
   "version": 1,
-  "generated_at": "2026-12-27T17:20:41Z",
+  "generated_at": "2026-12-28T08:09:55Z",
   "topics": {
     "ai": {
       "title": "الذكاء الاصطناعي",
       "articles": [
+        {
+          "title": "[Editorial] Reimagining Television in the Age of Agentic AI",
+          "url": "https://news.samsung.com/global/reimagining-television-in-the-age-of-agentic-ai",
+          "source": "samsung",
+          "source_name": "Samsung",
+          "published_at": "2026-12-28T08:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": null,
+          "translation_status": "unavailable"
+        },
         {
           "title": "[Infographic] From Smart TV to AI Screens: Samsung Opens a New Chapter for Television",
           "url": "https://news.samsung.com/global/infographic-from-smart-tv-to-ai-screens-samsung-opens-a-new-chapter-for-television",
@@ -162,19 +174,6 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "[Editorial] Trust: The Foundation of a True AI Companion",
-          "url": "https://news.samsung.com/global/editorial-trust-the-foundation-of-a-true-ai-companion",
-          "source": "samsung",
-          "source_name": "Samsung",
-          "published_at": "2026-12-22T08:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "[مقال افتتاحي] الثقة: أساس الرفيق الحقيقي للذكاء الاصطناعي",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
           "title": "Opening an OpenAI Office in Canada",
           "url": "https://openai.com/index/opening-an-openai-office-in-canada",
           "source": "openai",
@@ -244,6 +243,30 @@
     "companies": {
       "title": "الشركات التقنية الكبرى",
       "articles": [
+        {
+          "title": "Samsung To Showcase Diverse HVAC Solutions at CES 2027",
+          "url": "https://news.samsung.com/global/samsung-to-showcase-diverse-hvac-solutions-at-ces-2027",
+          "source": "samsung",
+          "source_name": "Samsung",
+          "published_at": "2026-12-28T08:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": null,
+          "translation_status": "unavailable"
+        },
+        {
+          "title": "[Editorial] Reimagining Television in the Age of Agentic AI",
+          "url": "https://news.samsung.com/global/reimagining-television-in-the-age-of-agentic-ai",
+          "source": "samsung",
+          "source_name": "Samsung",
+          "published_at": "2026-12-28T08:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": null,
+          "translation_status": "unavailable"
+        },
         {
           "title": "Samsung TV Plus Brings ‘The Nutcracker’ and ‘NANTA’ to 30 Countries",
           "url": "https://news.samsung.com/global/samsung-tv-plus-brings-the-nutcracker-and-nanta-to-30-countries",
@@ -332,32 +355,6 @@
           "official": true,
           "topic": "companies",
           "title_ar": "توفير الإشراف الأمني في الوقت الفعلي للوكلاء العاملين بالذكاء الاصطناعي",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "[Video] [CES 2027] Samsung To Unveil the Next Chapter of Bespoke AI at The First Look 2027",
-          "url": "https://news.samsung.com/global/video-ces-2027-samsung-to-unveil-the-next-chapter-of-bespoke-ai-at-the-first-look-2027",
-          "source": "samsung",
-          "source_name": "Samsung",
-          "published_at": "2026-12-22T11:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "[فيديو] [CES 2027] سامسونج ستكشف عن الفصل التالي من Bespoke AI في The First Look 2027",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "[CES Innovation Awards® 2027 Honoree] LPDDR5X SOCAMM2: A Compact AI Server Module Powered by Low-Power Mobile Memory",
-          "url": "https://news.samsung.com/global/ces-innovation-awards-2027-honoree-lpddr5x-socamm2-a-compact-ai-server-module-powered-by-low-power-mobile-memory",
-          "source": "samsung",
-          "source_name": "Samsung",
-          "published_at": "2026-12-22T10:48:29Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "[الفائز بجائزة CES Innovation Awards® 2027] LPDDR5X SOCAMM2: وحدة خادم ذكاء اصطناعي مدمجة مدعومة بذاكرة محمولة منخفضة الطاقة",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
