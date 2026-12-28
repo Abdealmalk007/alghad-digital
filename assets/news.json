@@ -1,7 +1,61 @@
 {
   "version": 1,
-  "generated_at": "2026-12-28T13:31:10Z",
+  "generated_at": "2026-12-28T14:11:22Z",
   "articles": [
+    {
+      "title": "ترامب يتراجع عن توقيع مشروع تقييد صادرات الرقاقات إلى الصين.. وبكين تلوّح بالرد",
+      "url": "https://aitnews.com/2026/12/28/%d8%aa%d8%b1%d8%a7%d8%ac%d8%b9-%d8%aa%d8%b1%d8%a7%d9%85%d8%a8-%d8%a8%d8%b4%d8%a3%d9%86-%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d9%8a%d9%86/",
+      "source": "aitnews",
+      "source_name": "البوابة التقنية",
+      "published_at": "2026-12-28T14:05:32Z",
+      "category": "أخبار التقنية",
+      "title_ar": "ترامب يتراجع عن توقيع مشروع تقييد صادرات الرقاقات إلى الصين.. وبكين تلوّح بالرد",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Energy storage had a big 2026. Its future looks even brighter.",
+      "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-28T14:04:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "شهد تخزين الطاقة عامًا رائعًا في عام 2026. ويبدو مستقبلها أكثر إشراقًا.",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
+      "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
+      "source": "arstechnica",
+      "source_name": "Ars Technica",
+      "published_at": "2026-12-28T14:00:34Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تُظهر الحمامات المزودة بأجهزة التقاط الحركة كيف ينتشر الانتباه عند تنبيهات الحيوانات المفترسة",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+      "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-28T14:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "مع جهاز Echo Show 16، وضعت أمازون أخيرًا جهاز كمبيوتر في مطبخي",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "You don't need a Kindle to read Amazon ebooks",
+      "url": "https://www.engadget.com/2354281/amazon-ebooks-without-kindle/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-28T13:45:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "لست بحاجة إلى جهاز Kindle لقراءة الكتب الإلكترونية من أمازون",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
     {
       "title": "The features that will make you want to keep your older Samsung Galaxy phones",
       "url": "https://www.engadget.com/2347926/samsung-feature-make-want-to-keep-older-galaxy-phones/",
@@ -263,47 +317,6 @@
       "translation_status": "original_ar"
     },
     {
-      "title": "هجوم بالذكاء الاصطناعي يستهدف أكثر من 50 شركة دفع في الصين",
-      "url": "https://techvoicearabia.com/china-ai-cyberattack-payment-firms/",
-      "source": "techvoice",
-      "source_name": "تيك فويس عربية",
-      "published_at": "2026-12-28T07:37:05Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "هجوم بالذكاء الاصطناعي يستهدف أكثر من 50 شركة دفع في الصين",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Samsung تكشف لوحة QD-OLED بتردد 1100 هرتز وشاشات 5K لـ CES 2027",
-      "url": "https://3arrafni.com/tech-news/samsung-1100hz-qd-oled-5k-ces-2027",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-28T07:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "Samsung تكشف لوحة QD-OLED بتردد 1100 هرتز وشاشات 5K لـ CES 2027",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "شركة Winbond تكشف عن اختراق بعض أنظمتها | احتمال تسرب البيانات قيد التحقيق",
-      "url": "https://arabhardware.net/news/winbond-cyber-incident",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-28T06:38:28Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "شركة Winbond تكشف عن اختراق بعض أنظمتها | احتمال تسرب البيانات قيد التحقيق",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "The purpose of the four colored dots button on your Samsung remote",
-      "url": "https://www.engadget.com/2353332/samsung-remote-four-colored-dots-button-purpose/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-28T02:15:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "ما وظيفة زر النقاط الأربع الملونة في جهاز التحكم عن بُعد من سامسونج؟",
-      "translation_status": "machine",
-      "translation_provider": "Alghad Digital"
-    },
-    {
       "title": "5 creative ways to use iOS Shortcuts on your iPhone",
       "url": "https://www.engadget.com/2354141/creative-ways-to-use-ios-shortcuts-iphone/",
       "source": "engadget",
@@ -348,17 +361,6 @@
       "translation_provider": "Alghad Digital"
     },
     {
-      "title": "Elizabeth Holmes has a new legal team",
-      "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-27T20:46:37Z",
-      "category": "أخبار التقنية",
-      "title_ar": "إليزابيث هولمز تستعين بفريق قانوني جديد",
-      "translation_status": "machine",
-      "translation_provider": "Alghad Digital"
-    },
-    {
       "title": "You’ll Need to Update Your Phone More Often Now",
       "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
       "source": "wired",
@@ -386,7 +388,7 @@
       "id": "aitnews",
       "name": "البوابة التقنية",
       "url": "https://aitnews.com/",
-      "active": false
+      "active": true
     },
     {
       "id": "techwd",
