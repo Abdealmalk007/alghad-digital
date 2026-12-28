@@ -1,15 +1,224 @@
 {
   "version": 1,
-  "generated_at": "2026-12-28T14:11:22Z",
+  "generated_at": "2026-12-28T18:13:32Z",
   "articles": [
     {
-      "title": "ترامب يتراجع عن توقيع مشروع تقييد صادرات الرقاقات إلى الصين.. وبكين تلوّح بالرد",
-      "url": "https://aitnews.com/2026/12/28/%d8%aa%d8%b1%d8%a7%d8%ac%d8%b9-%d8%aa%d8%b1%d8%a7%d9%85%d8%a8-%d8%a8%d8%b4%d8%a3%d9%86-%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d9%8a%d9%86/",
+      "title": "Samsung تكشف مستشعر ISOCELL HPU بدقة 200 ميجابكسل وببكسلات أكبر",
+      "url": "https://3arrafni.com/tech-news/samsung-isocell-hpu-200mp-camera-sensor",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-28T18:05:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "Samsung تكشف مستشعر ISOCELL HPU بدقة 200 ميجابكسل وببكسلات أكبر",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "The clever trick Costco and other retailers use to sell TVs",
+      "url": "https://www.engadget.com/2354293/costco-tv-models-different-than-anywhere-else/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-28T17:45:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "الحيلة الذكية التي تستخدمها كوستكو ومتاجر التجزئة الأخرى لبيع أجهزة التلفزيون",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Samsung is bringing an OLED display to CES with an astounding 1,100Hz refresh rate",
+      "url": "https://www.engadget.com/2357835/samsung-is-bringing-an-oled-display-to-ces-with-an-astounding-1100hz-refresh-rate/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-28T17:24:27Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تقدم سامسونج شاشة OLED إلى معرض الإلكترونيات الاستهلاكية بمعدل تحديث مذهل يبلغ 1100 هرتز",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "How to copy text from photos on your iPhone or Android",
+      "url": "https://www.engadget.com/2354292/copy-text-from-photos-on-iphone-and-android/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-28T17:15:00Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "كيفية نسخ النص من الصور على جهاز iPhone أو Android",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "استمع مجاناً إلى مزيجات Apple Music ليلة رأس السنة دون اشتراك",
+      "url": "https://3arrafni.com/tech-news/apple-music-free-new-years-eve-mixes",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-28T17:10:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "استمع مجاناً إلى مزيجات Apple Music ليلة رأس السنة دون اشتراك",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Why zombie-ant corpses linger longer",
+      "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+      "source": "arstechnica",
+      "source_name": "Ars Technica",
+      "published_at": "2026-12-28T17:05:07Z",
+      "category": "أخبار التقنية",
+      "title_ar": "لماذا تبقى جثث النمل الزومبي لفترة أطول",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "ما علاقة الصين بتراجع ترامب عن توقيع مشروع قانون يشدد القيود على صادرات رقائق الذكاء الاصطناعي؟",
+      "url": "https://www.bbc.com/arabic/articles/cw622e3j41j5o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc",
+      "source_name": "BBC عربي",
+      "published_at": "2026-12-28T16:37:26Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "ما علاقة الصين بتراجع ترامب عن توقيع مشروع قانون يشدد القيود على صادرات رقائق الذكاء الاصطناعي؟",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "لعبة Alien: Isolation مجانًا على Epic Games Store حتى 29 ديسمبر",
+      "url": "https://arabhardware.net/news/alien-isolation-free-epic-games",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-28T16:34:54Z",
+      "category": "أخبار التقنية",
+      "title_ar": "لعبة Alien: Isolation مجانًا على Epic Games Store حتى 29 ديسمبر",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-28T16:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "أفضل 16 شركة ناشئة في مجال التجارة الإلكترونية وتجارة التجزئة والتسويق والإعلان والترفيه والإعلام من Disrupt Startup Battlefield",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+      "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2026-12-28T15:46:39Z",
+      "category": "أخبار التقنية",
+      "title_ar": "كانت مواقع Springer Nature على الإنترنت معطلة لعدة أيام بعد تعرضها لهجوم إلكتروني",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "7 things you can do with your iPhone while it's locked",
+      "url": "https://www.engadget.com/2354287/iphone-locked-screen-features-things-can-do/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-28T15:45:00Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "7 أشياء يمكنك القيام بها باستخدام جهاز الآيفون الخاص بك أثناء قفله",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Insta360 تخطط لأول كاميرا عديمة المرآة بعدسات قابلة للتبديل",
+      "url": "https://arabhardware.net/news/insta360-first-mirrorless-camera",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-28T15:38:25Z",
+      "category": "أخبار التقنية",
+      "title_ar": "Insta360 تخطط لأول كاميرا عديمة المرآة بعدسات قابلة للتبديل",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Big scientific publisher down for five days due to cybersecurity incident",
+      "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+      "source": "arstechnica",
+      "source_name": "Ars Technica",
+      "published_at": "2026-12-28T15:13:05Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تعطل ناشر علمي كبير لمدة خمسة أيام بسبب حادث أمن سيبراني",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-28T15:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "أفضل 20 شركة ناشئة في مجال الأمن السيبراني والحكومة والقانون والتنظيم من Disrupt Startup Battlefield",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "الهند تطالب ميتا بمراجعة الحذف الآلي لمنشورات فيسبوك وإنستاجرام",
+      "url": "https://aitnews.com/2026/12/28/%d8%a7%d9%84%d9%87%d9%86%d8%af-%d9%85%d9%8a%d8%aa%d8%a7-%d8%ad%d8%b0%d9%81-%d8%a7%d9%84%d9%85%d9%86%d8%b4%d9%88%d8%b1%d8%a7%d8%aa/",
       "source": "aitnews",
       "source_name": "البوابة التقنية",
-      "published_at": "2026-12-28T14:05:32Z",
+      "published_at": "2026-12-28T14:25:30Z",
       "category": "أخبار التقنية",
-      "title_ar": "ترامب يتراجع عن توقيع مشروع تقييد صادرات الرقاقات إلى الصين.. وبكين تلوّح بالرد",
+      "title_ar": "الهند تطالب ميتا بمراجعة الحذف الآلي لمنشورات فيسبوك وإنستاجرام",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "بنوك صينية تشدّد الرقابة على تحويلات الشركات بعد سرقات إلكترونية",
+      "url": "https://aitnews.com/2026/12/28/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%aa%d8%ad%d9%88%d9%8a%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b4%d8%b1%d9%83%d8%a7%d8%aa/",
+      "source": "aitnews",
+      "source_name": "البوابة التقنية",
+      "published_at": "2026-12-28T14:25:05Z",
+      "category": "أخبار التقنية",
+      "title_ar": "بنوك صينية تشدّد الرقابة على تحويلات الشركات بعد سرقات إلكترونية",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "سنغافورة تتّهم «ميجاسبيد» بالتآمر لنقل 576 خادمًا برقاقات إنفيديا",
+      "url": "https://aitnews.com/2026/12/28/%d8%b3%d9%86%d8%ba%d8%a7%d9%81%d9%88%d8%b1%d8%a9-%d9%85%d9%8a%d8%ac%d8%a7%d8%b3%d8%a8%d9%8a%d8%af-%d8%ae%d9%88%d8%a7%d8%af%d9%85-%d8%a5%d9%86%d9%81%d9%8a%d8%af%d9%8a%d8%a7/",
+      "source": "aitnews",
+      "source_name": "البوابة التقنية",
+      "published_at": "2026-12-28T14:24:35Z",
+      "category": "أخبار التقنية",
+      "title_ar": "سنغافورة تتّهم «ميجاسبيد» بالتآمر لنقل 576 خادمًا برقاقات إنفيديا",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "الصين تبدأ مراجعة مشروع قانون شامل للذكاء الاصطناعي",
+      "url": "https://aitnews.com/2026/12/28/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d9%82%d8%a7%d9%86%d9%88%d9%86-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a/",
+      "source": "aitnews",
+      "source_name": "البوابة التقنية",
+      "published_at": "2026-12-28T14:24:14Z",
+      "category": "أخبار التقنية",
+      "title_ar": "الصين تبدأ مراجعة مشروع قانون شامل للذكاء الاصطناعي",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "«بلاك بورد» تعود لمعظم المؤسسات.. وخدمتها السحابية تعمل في السعودية",
+      "url": "https://aitnews.com/2026/12/28/%d8%b9%d9%88%d8%af%d8%a9-%d8%a8%d9%84%d8%a7%d9%83-%d8%a8%d9%88%d8%b1%d8%af-%d8%a8%d8%b9%d8%af-%d8%a7%d9%84%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82/",
+      "source": "aitnews",
+      "source_name": "البوابة التقنية",
+      "published_at": "2026-12-28T14:23:48Z",
+      "category": "أخبار التقنية",
+      "title_ar": "«بلاك بورد» تعود لمعظم المؤسسات.. وخدمتها السحابية تعمل في السعودية",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "هجمات الذكاء الاصطناعي تدفع البنوك العالمية لتخصيص ميزانيات للأمن السيبراني",
+      "url": "https://www.aljazeera.net/ebusiness/2026/12/28/%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%aa%d8%af%d9%81%d8%b9-%d8%a7%d9%84%d8%a8%d9%86%d9%88%d9%83?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-28T14:21:57Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "هجمات الذكاء الاصطناعي تدفع البنوك العالمية لتخصيص ميزانيات للأمن السيبراني",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "CES 2027: ASRock تكشف عن 12 لوحة أم بشريحة Intel Z990 تتصدرها Taichi",
+      "url": "https://arabhardware.net/news/asrock-z990-motherboards-ces-2027",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-28T14:08:12Z",
+      "category": "أخبار التقنية",
+      "title_ar": "CES 2027: ASRock تكشف عن 12 لوحة أم بشريحة Intel Z990 تتصدرها Taichi",
       "translation_status": "original_ar"
     },
     {
@@ -46,28 +255,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "You don't need a Kindle to read Amazon ebooks",
-      "url": "https://www.engadget.com/2354281/amazon-ebooks-without-kindle/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-28T13:45:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "لست بحاجة إلى جهاز Kindle لقراءة الكتب الإلكترونية من أمازون",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "The features that will make you want to keep your older Samsung Galaxy phones",
-      "url": "https://www.engadget.com/2347926/samsung-feature-make-want-to-keep-older-galaxy-phones/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-28T13:15:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "الميزات التي ستجعلك ترغب في الاحتفاظ بهواتف سامسونج جالكسي القديمة الخاصة بك",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
       "title": "2026 was the year that AI changed security forever",
       "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
       "source": "arstechnica",
@@ -90,15 +277,14 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "In 2026 social media companies really started losing in court",
-      "url": "https://www.engadget.com/2355696/in-2026-social-media-companies-really-started-losing-in-court/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-28T13:00:00Z",
+      "title": "سنغافورة تتهم Megaspeed بالتآمر لنقل 576 خادمًا بشرائح NVIDIA",
+      "url": "https://arabhardware.net/news/singapore-megaspeed-charges",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-28T12:42:22Z",
       "category": "أخبار التقنية",
-      "title_ar": "في عام 2026، بدأت شركات وسائل التواصل الاجتماعي تخسر بالفعل في المحاكم",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
+      "title_ar": "سنغافورة تتهم Megaspeed بالتآمر لنقل 576 خادمًا بشرائح NVIDIA",
+      "translation_status": "original_ar"
     },
     {
       "title": "The year AI broke our faith in the written world",
@@ -108,17 +294,6 @@
       "published_at": "2026-12-28T12:30:00Z",
       "category": "أخبار التقنية",
       "title_ar": "العام الذي هزّ فيه الذكاء الاصطناعي ثقتنا في العالم المكتوب",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "TV Technica: Our picks for best 2026 shows",
-      "url": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
-      "source": "arstechnica",
-      "source_name": "Ars Technica",
-      "published_at": "2026-12-28T12:00:05Z",
-      "category": "أخبار التقنية",
-      "title_ar": "TV Technica: اختياراتنا لأفضل عروض عام 2026",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
@@ -144,27 +319,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "The AI race to where?",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-28T12:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "سباق الذكاء الاصطناعي إلى أين؟",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "الصين تطالب أمريكا بعدم تنفيذ مشروع قيود الرقائق وتتعهد بالرد",
-      "url": "https://arabhardware.net/news/china-response-chip-bill-law",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-28T11:42:13Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "الصين تطالب أمريكا بعدم تنفيذ مشروع قيود الرقائق وتتعهد بالرد",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "Math Drama Is Officially the Sexiest Drama",
       "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
       "source": "wired",
@@ -176,16 +330,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "سامسونج تكشف عن مستشعر ISOCELL HPU بدقة 200 ميجابكسل وبكسلات أكبر",
-      "url": "https://arabhardware.net/news/samsung-isocell-hpu-200mp-sensor",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-28T10:41:40Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "سامسونج تكشف عن مستشعر ISOCELL HPU بدقة 200 ميجابكسل وبكسلات أكبر",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "اختراق Vodafone UK يكشف بيانات مصرفية لأقل من 25 ألف عميل",
       "url": "https://3arrafni.com/tech-news/vodafone-uk-data-breach-bank-details",
       "source": "arrafni",
@@ -193,127 +337,6 @@
       "published_at": "2026-12-28T10:40:00Z",
       "category": "الأمن السيبراني",
       "title_ar": "اختراق Vodafone UK يكشف بيانات مصرفية لأقل من 25 ألف عميل",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "تطبيقات تحمي خصوصيتك.. لكنها تتاجر ببياناتك",
-      "url": "https://www.aljazeera.net/tech/2026/12/28/%d8%aa%d8%b7%d8%a8%d9%8a%d9%82%d8%a7%d8%aa-%d8%aa%d8%ad%d9%85%d9%8a-%d8%ae%d8%b5%d9%88%d8%b5%d9%8a%d8%aa%d9%83-%d9%84%d9%83%d9%86%d9%87%d8%a7-%d8%aa%d8%aa%d8%a7%d8%ac%d8%b1?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-28T10:08:27Z",
-      "category": "البرامج والإنترنت",
-      "title_ar": "تطبيقات تحمي خصوصيتك.. لكنها تتاجر ببياناتك",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "The Most Dangerous People on the Internet in 2026",
-      "url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
-      "source": "wired",
-      "source_name": "WIRED",
-      "published_at": "2026-12-28T10:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "أخطر الأشخاص على الإنترنت في عام 2026",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "BYD تضيف الملاحة داخل المدن إلى God's Eye C مجاناً لـ3 ملايين سيارة",
-      "url": "https://3arrafni.com/tech-news/byd-gods-eye-c-city-navigation-update",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-28T09:45:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "BYD تضيف الملاحة داخل المدن إلى God's Eye C مجاناً لـ3 ملايين سيارة",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "\"لن أوقعه\".. ترمب يسمح بتمرير قانون تقييد صادرات الرقائق للصين",
-      "url": "https://www.aljazeera.net/ebusiness/2026/12/28/%d9%84%d9%86-%d8%a3%d9%88%d9%82%d8%b9%d9%87-%d8%aa%d8%b1%d9%85%d8%a8-%d9%8a%d8%b3%d9%85%d8%ad-%d8%a8%d8%aa%d9%85%d8%b1%d9%8a%d8%b1-%d9%82%d8%a7%d9%86%d9%88%d9%86-%d8%aa%d9%82%d9%8a%d9%8a%d8%af?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-28T09:21:14Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "\"لن أوقعه\".. ترمب يسمح بتمرير قانون تقييد صادرات الرقائق للصين",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "مشروع رقمنة حكومي في الكويت يضع إدارة الوثائق والبيانات في قلب التحول الرقمي",
-      "url": "https://technologyarabia.com/archives/18548/kuwait-iron-mountain-impulse-government-digital-content-management/",
-      "source": "technologyarabia",
-      "source_name": "مجلة التقنية العربية",
-      "published_at": "2026-12-28T09:19:25Z",
-      "category": "أخبار التقنية",
-      "title_ar": "مشروع رقمنة حكومي في الكويت يضع إدارة الوثائق والبيانات في قلب التحول الرقمي",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "بنك الكويت الوطني وOoredoo يفتحان مرحلة جديدة للذكاء الاصطناعي المصرفي عبر حوسبة NVIDIA المحلية",
-      "url": "https://technologyarabia.com/archives/18547/nbk-ooredoo-kuwait-nvidia-ai-banking-computing-2026/",
-      "source": "technologyarabia",
-      "source_name": "مجلة التقنية العربية",
-      "published_at": "2026-12-28T09:19:19Z",
-      "category": "أخبار التقنية",
-      "title_ar": "بنك الكويت الوطني وOoredoo يفتحان مرحلة جديدة للذكاء الاصطناعي المصرفي عبر حوسبة NVIDIA المحلية",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "قيود الرقائق الأميركية على الصين تقترب.. وبكين تعد قانونًا للذكاء الاصطناعي",
-      "url": "https://techvoicearabia.com/us-china-ai-chip-export-controls-ai-law/",
-      "source": "techvoice",
-      "source_name": "تيك فويس عربية",
-      "published_at": "2026-12-28T09:11:39Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "قيود الرقائق الأميركية على الصين تقترب.. وبكين تعد قانونًا للذكاء الاصطناعي",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "إصلاح مضخة تبريد ISS: تركيب مضخة احتياطية وسير فضائي أخير 29 ديسمبر",
-      "url": "https://3arrafni.com/tech-news/iss-cooling-pump-repair-spare-pump-installed",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-28T08:50:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "إصلاح مضخة تبريد ISS: تركيب مضخة احتياطية وسير فضائي أخير 29 ديسمبر",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "أبحاث وهمية ومراجع مزيفة.. هل يفسد الذكاء الاصطناعي العلم؟",
-      "url": "https://www.aljazeera.net/tech/2026/12/28/%d8%a3%d8%a8%d8%ad%d8%a7%d8%ab-%d9%88%d9%87%d9%85%d9%8a%d8%a9-%d9%88%d9%85%d8%b1%d8%a7%d8%ac%d8%b9-%d9%85%d8%b2%d9%8a%d9%81%d8%a9-%d9%87%d9%84-%d9%8a%d9%81%d8%b3%d8%af?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-28T08:30:00Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "أبحاث وهمية ومراجع مزيفة.. هل يفسد الذكاء الاصطناعي العلم؟",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "الصين تحذر من برمجية خبيثة تستهدف بيئات تطوير الذكاء الاصطناعي على ويندوز",
-      "url": "https://arabhardware.net/news/china-cverc-ai-dev-trojan",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-28T08:08:59Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "الصين تحذر من برمجية خبيثة تستهدف بيئات تطوير الذكاء الاصطناعي على ويندوز",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Google تضيف قيوداً في Gemini لمنع المساعدة على كسر التشفير",
-      "url": "https://3arrafni.com/tech-news/google-gemini-cryptography-safeguards",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-28T07:55:00Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "Google تضيف قيوداً في Gemini لمنع المساعدة على كسر التشفير",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "سياسة «الذكاء الاصطناعي أولًا» من سدايا: شرح مبسط لما يتغير في الجهات الحكومية السعودية",
-      "url": "https://technologyarabia.com/archives/18543/sdaia-ai-first-policy-saudi-government-explained/",
-      "source": "technologyarabia",
-      "source_name": "مجلة التقنية العربية",
-      "published_at": "2026-12-28T07:49:51Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "سياسة «الذكاء الاصطناعي أولًا» من سدايا: شرح مبسط لما يتغير في الجهات الحكومية السعودية",
       "translation_status": "original_ar"
     },
     {
@@ -328,17 +351,6 @@
       "translation_provider": "Alghad Digital"
     },
     {
-      "title": "Your Apple AirPods can warn you when you leave them behind – here's how",
-      "url": "https://www.engadget.com/2354129/apple-airpods-warn-you-before-leaving-them-behind/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-28T00:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "يمكن أن تنبهك سماعات Apple AirPods إذا نسيتها في مكان ما، وإليك الطريقة",
-      "translation_status": "machine",
-      "translation_provider": "Alghad Digital"
-    },
-    {
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
       "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
       "source": "techcrunch",
@@ -346,17 +358,6 @@
       "published_at": "2026-12-27T22:15:00Z",
       "category": "أخبار التقنية",
       "title_ar": "ترامب يحذر الجمهوريين من أن مشروع قانون تصدير الرقائق سيجعل الهجوم على تايوان حتميًا",
-      "translation_status": "machine",
-      "translation_provider": "Alghad Digital"
-    },
-    {
-      "title": "Tired of doomscrolling? Try these apps instead",
-      "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-27T22:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "هل سئمت التمرير المستمر للأخبار السلبية؟ جرّب هذه التطبيقات بدلًا من ذلك",
       "translation_status": "machine",
       "translation_provider": "Alghad Digital"
     },
