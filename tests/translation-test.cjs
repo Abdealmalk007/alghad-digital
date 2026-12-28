@@ -40,7 +40,11 @@ for(const row of records){
     assert.ok(typeof row.title_ar==="string");
     assert.ok((row.title_ar.match(arabic)||[]).length>=4);
     assert.notEqual(row.title_ar,row.title);
-    assert.equal(row.translation_provider,"MyMemory");
+    assert.ok(["MyMemory","Alghad Digital"].includes(row.translation_provider));
+    if(row.translation_provider==="Alghad Digital") {
+      const reviewed=JSON.parse(read("config/news_translation_overrides.json"));
+      assert.equal(reviewed.entries[row.title.trim()],row.title_ar);
+    }
     const key=crypto.createHash("sha256").update(row.title.trim(),"utf8").digest("hex");
     assert.equal(cache.entries[key],row.title_ar);
     assert.ok((row.title.match(english)||[]).length>0);

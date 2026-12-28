@@ -132,6 +132,7 @@ jobs:
           node tests/favicon-test.cjs
           node tests/industry-news-test.cjs
           node tests/translation-test.cjs
+          python tests/test_translation_overrides.py
           node tests/product-first-test.cjs
           node tests/home-redesign-v4-test.cjs
           node tests/hero-adfree-v5-test.cjs
@@ -173,6 +174,7 @@ jobs:
           node tests/news-refresh-reliability-test.cjs
           node tests/industry-news-test.cjs
           node tests/translation-test.cjs
+          python tests/test_translation_overrides.py
           python tests/test_top5.py
       - name: Refresh search data without rewriting catalog pages
         if: ${{ !inputs.full_site }}

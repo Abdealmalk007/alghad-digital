@@ -13,7 +13,7 @@ import re
 import urllib.parse
 import urllib.request
 from pathlib import Path
-from translate_news import same_numeric_facts
+from translate_news import same_numeric_facts, read_overrides, cache_key
 
 ROOT=Path(__file__).resolve().parents[1]
 CACHE=ROOT/"assets/top5-translation-cache.json"
@@ -48,6 +48,14 @@ def translate(raw: str, language: str) -> str | None:
 def enrich(topics: dict[str,list[dict]]) -> dict[str,list[dict]]:
     state=json.loads(CACHE.read_text(encoding="utf8")) if CACHE.is_file() else {"version":1,"pairs":{}}
     saved=state.setdefault("pairs",{})
+    reviewed=read_overrides()
+    for records in topics.values():
+        for a in records:
+            if not AR.search(a["original_title"]):
+                value=reviewed.get(cache_key(a["original_title"]))
+                if value:
+                    a["title_ar"]=value
+                    a["translation_status_ar"]="machine_reviewed"
     needed={}
     for records in topics.values():
         for a in records:

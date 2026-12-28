@@ -26,6 +26,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 CACHE = ROOT / "assets" / "translation-cache.json"
+OVERRIDES = ROOT / "config" / "news_translation_overrides.json"
 TRANSLATION_ENDPOINT = "https://api.mymemory.translated.net/get"
 PUBLIC_CONTACT = "admin@alghad.digital"
 API_TIMEOUT = 14
@@ -116,6 +117,21 @@ def read_cache() -> dict[str, str]:
         return {}
 
 
+def read_overrides() -> dict[str, str]:
+    """AI-assisted editorial translations reviewed against the exact original title."""
+    if not OVERRIDES.exists():
+        return {}
+    try:
+        obj = json.loads(OVERRIDES.read_text(encoding="utf-8"))
+        if obj.get("version") != 1 or not isinstance(obj.get("entries"), dict):
+            return {}
+        return {cache_key(title): translation for title, translation in obj["entries"].items()
+                if isinstance(title, str) and is_english_title(title)
+                and valid_translation(title, translation)}
+    except (OSError, ValueError, TypeError):
+        return {}
+
+
 def read_news() -> tuple[dict, dict]:
     general = json.loads((ROOT / "assets" / "news.json").read_text(encoding="utf-8"))
     industry = json.loads((ROOT / "assets" / "industry-news.json").read_text(encoding="utf-8"))
@@ -175,7 +191,7 @@ def resolve_translations(titles: list[str], cached: dict[str, str]) -> tuple[dic
     return cached, success, len(missing)
 
 
-def decorate_item(item: dict, cached: dict[str, str]) -> str:
+def decorate_item(item: dict, cached: dict[str, str], reviewed: dict[str, str] | None = None) -> str:
     original = item["title"]
     if not is_english_title(original):
         item["title_ar"] = original
@@ -183,11 +199,13 @@ def decorate_item(item: dict, cached: dict[str, str]) -> str:
         item.pop("translation_provider", None)
         return "original_ar"
 
-    translated = cached.get(cache_key(original))
+    key = cache_key(original)
+    reviewed = reviewed or {}
+    translated = reviewed.get(key) or cached.get(key)
     if translated and valid_translation(original, translated):
         item["title_ar"] = translated
         item["translation_status"] = "machine"
-        item["translation_provider"] = "MyMemory"
+        item["translation_provider"] = "Alghad Digital" if key in reviewed else "MyMemory"
         return "machine"
 
     item["title_ar"] = None
@@ -203,7 +221,7 @@ def stage(path: Path, text: str) -> Path:
 
 
 def write_snapshots(general: dict, industry: dict, cached: dict[str, str]) -> None:
-    cache_text = json.dumps({"version": 1, "provider": "MyMemory Translation API",
+    cache_text = json.dumps({"version": 1, "provider": "MyMemory Translation API + Alghad Digital reviewed translations",
                              "language_pair": "en|ar", "entries": cached},
                             ensure_ascii=False, indent=2, sort_keys=True) + "\n"
     summary = ("Machine-translated headlines are for convenience and may be imperfect. "
@@ -234,13 +252,15 @@ def main() -> int:
     general, industry = read_news()
     titles = collect_titles(general, industry)
     cached = read_cache()
+    reviewed = read_overrides()
+    cached.update(reviewed)
     cached, new_success, missing = resolve_translations(titles, cached)
     statuses = {"machine": 0, "original_ar": 0, "unavailable": 0}
     for item in general["articles"]:
-        statuses[decorate_item(item, cached)] += 1
+        statuses[decorate_item(item, cached, reviewed)] += 1
     for section in industry["topics"].values():
         for item in section["articles"]:
-            statuses[decorate_item(item, cached)] += 1
+            statuses[decorate_item(item, cached, reviewed)] += 1
 
     # Keep a bounded cache of current headlines and cached news still in active rotation.
     keys = {cache_key(title) for title in titles}

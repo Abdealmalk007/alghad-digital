@@ -14,8 +14,9 @@
           "language": "en",
           "official": true,
           "topic": "ai",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "[مقال افتتاحي] إعادة تصور التلفزيون في عصر وكلاء الذكاء الاصطناعي",
+          "translation_status": "machine",
+          "translation_provider": "Alghad Digital"
         },
         {
           "title": "[Infographic] From Smart TV to AI Screens: Samsung Opens a New Chapter for Television",
@@ -252,8 +253,9 @@
           "language": "en",
           "official": true,
           "topic": "companies",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "سامسونج تستعرض حلولًا متنوعة للتدفئة والتهوية وتكييف الهواء في CES 2027",
+          "translation_status": "machine",
+          "translation_provider": "Alghad Digital"
         },
         {
           "title": "[Editorial] Reimagining Television in the Age of Agentic AI",
@@ -264,8 +266,9 @@
           "language": "en",
           "official": true,
           "topic": "companies",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "[مقال افتتاحي] إعادة تصور التلفزيون في عصر وكلاء الذكاء الاصطناعي",
+          "translation_status": "machine",
+          "translation_provider": "Alghad Digital"
         },
         {
           "title": "Samsung TV Plus Brings ‘The Nutcracker’ and ‘NANTA’ to 30 Countries",
@@ -593,8 +596,9 @@
           "language": "en",
           "official": true,
           "topic": "cars",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "بورشه تهنئ مانفريد شورتي بعيد ميلاده رقم 85",
+          "translation_status": "machine",
+          "translation_provider": "Alghad Digital"
         },
         {
           "title": "Boxster Christmas Special: the fourth generation",
@@ -709,8 +713,9 @@
           "language": "en",
           "official": true,
           "topic": "cars",
-          "title_ar": null,
-          "translation_status": "unavailable"
+          "title_ar": "هوندا تحتفل بمرور 25 عامًا وبيع أكثر من 2 مليون من مقاعد Magic Seats",
+          "translation_status": "machine",
+          "translation_provider": "Alghad Digital"
         }
       ]
     }
