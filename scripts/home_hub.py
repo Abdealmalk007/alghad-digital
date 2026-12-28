@@ -5,6 +5,7 @@ from urllib.parse import urlsplit
 import json,re
 from editorial_order import timestamp, news_art
 from home_front_news import apply_front
+from arabic_coverage import has_arabic_headline
 
 ROOT=Path(__file__).resolve().parents[1]
 TOP_START='<!-- HOME_HUB_TOP5_START -->'
@@ -26,6 +27,7 @@ def top_markup(en, payload):
     for k,group in payload.get('topics',{}).items():
         if k not in TOP_KEYS:continue
         for item in group:
+            if not en and not has_arabic_headline(item):continue
             url=urlsplit(item['url'])
             if url.scheme!='https' or not url.hostname or url.username or url.password:continue
             if timestamp(item.get('published_at')) < timestamp(payload.get('generated_at'))-7*86400:continue

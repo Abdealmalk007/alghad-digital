@@ -8,6 +8,7 @@ from zoneinfo import ZoneInfo
 
 from editorial_order import timestamp, news_art
 from build_news_stream import safe_url
+from arabic_coverage import has_arabic_headline
 
 START = '<!-- HOME_FRONT_NEWS_START -->'
 END = '<!-- HOME_FRONT_NEWS_END -->'
@@ -37,7 +38,7 @@ def identity(item):
     parsed = urlsplit(item['url'])
     return parsed.hostname, parsed.path.rstrip('/')
 
-def select_stories(payload):
+def select_stories(payload, en=False):
     generated = timestamp(payload.get('generated_at'))
     if not generated:
         return []
@@ -47,6 +48,8 @@ def select_stories(payload):
         valid = []
         for topic in keys:
             for row in groups.get(topic, []):
+                if not en and not has_arabic_headline(row):
+                    continue
                 date = timestamp(row.get('published_at'))
                 if (not date or not 0 <= generated-date <= 48*3600
                         or not safe_url(row.get('url'))
@@ -97,7 +100,7 @@ def render(payload,en=False):
     parts=[f'<section class="{wrapper}" id="home-front-news" aria-labelledby="home-front-news-title">',
            f'<header class="home-front-header"><div><span class="home-front-kicker">{label}</span><h2 id="home-front-news-title">{title}</h2><p class="home-front-updated">{meta}</p></div>',
            f'<div class="home-front-actions"><a class="home-front-all" href="{prefix}news/">{read} <span aria-hidden="true">↗</span></a><a href="{prefix}programs/">{programs}</a></div></header>']
-    stories=select_stories(payload)
+    stories=select_stories(payload,en)
     if not stories:
         parts.append('<p class="home-front-empty">'+('No recent verified headlines available.' if en else 'لا توجد عناوين حديثة متاحة حاليًا.')+'</p>')
     else:

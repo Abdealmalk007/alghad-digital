@@ -267,6 +267,8 @@ def validate(cfg: dict, data: dict) -> None:
 def icon(name: str) -> str:
     path = ICONS.get(name,ICONS["newspaper"])
     return '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+path+'</svg>'
+from arabic_coverage import has_arabic_headline
+
 def render_body(locale: str, cfg: dict, data: dict) -> str:
     ar=locale=="ar"
     cats=[c for c in cfg["categories"] if c.get("enabled", True)]
@@ -275,7 +277,7 @@ def render_body(locale: str, cfg: dict, data: dict) -> str:
     for index,cat in enumerate(cats):
         cid=cat["id"]
         name=cat["ar"] if ar else cat["en"]
-        items=data["topics"][cid]
+        items=[a for a in data["topics"][cid] if not ar or has_arabic_headline(a)]
         label = ("TOP 5 — " if ar else "TOP 5 — ") + name
         tab.append(f'<button class="top5-tab" id="top5-tab-{cid}" type="button" role="tab" '
                    f'aria-controls="top5-panel-{cid}" aria-selected="{"true" if index==0 else "false"}" '

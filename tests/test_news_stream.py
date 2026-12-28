@@ -53,14 +53,14 @@ class NewsStreamTest(unittest.TestCase):
 
     def test_riyadh_day_boundary_and_duplicates(self):
         stories = [
-            {"title": "First source", "url": "https://example.com/late", "published_at": "2026-12-04T20:59:59Z"},
-            {"title": "Second source", "url": "https://example.com/next", "published_at": "2026-12-04T21:00:00Z"},
-            {"title": "Duplicate story", "url": "https://example.com/late", "published_at": "2026-12-03T17:00:00Z"},
-            {"title": "Invalid source", "url": "http://example.com/bad", "published_at": "2026-12-04T22:00:00Z"},
+            {"title": "الخبر الأول", "url": "https://example.com/late", "published_at": "2026-12-04T20:59:59Z"},
+            {"title": "الخبر الثاني", "url": "https://example.com/next", "published_at": "2026-12-04T21:00:00Z"},
+            {"title": "خبر مكرر", "url": "https://example.com/late", "published_at": "2026-12-03T17:00:00Z"},
+            {"title": "مصدر غير صالح", "url": "http://example.com/bad", "published_at": "2026-12-04T22:00:00Z"},
         ]
         rows = edition({"articles": stories}, {}, False)
         self.assertEqual([time.date().isoformat() for time, _ in rows], ["2026-12-05", "2026-12-04"])
-        self.assertEqual([row["title"] for _, row in rows], ["Second source", "First source"])
+        self.assertEqual([row["title"] for _, row in rows], ["الخبر الثاني", "الخبر الأول"])
 
 
 if __name__ == "__main__":

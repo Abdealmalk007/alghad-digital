@@ -54,8 +54,7 @@ for(const row of records){
     assert.equal(row.translation_provider,undefined);
   }
 }
-assert.ok(stats.machine>=1,"At least one machine translation required in initial snapshot");
-assert.ok(stats.original_ar>=1,"Original Arabic news must remain untouched");
+assert.ok(newsroom.articles.filter(row=>row.translation_status!=="unavailable" && (String(row.title_ar||"").match(arabic)||[]).length>=4).length>=5,"At least five valid Arabic headlines are required to publish");
 const source=read("scripts/translate_news.py");
 for(const token of ["api.mymemory.translated.net/get","MAX_DAILY_CHARS","translation_status","unavailable","title_ar","translation-cache.json"]){
   assert.ok(source.includes(token),token);
@@ -66,8 +65,11 @@ assert.ok(workflow.includes("python scripts/translate_news.py"));
 assert.ok(workflow.includes("node tests/translation-test.cjs"));
 assert.ok(workflow.includes("assets/translation-cache.json"));
 const seo=read("ai-news/index.html");
-assert.ok(seo.includes("original-news-title")&&seo.includes('lang="ar"'));
-assert.ok(seo.includes("translation-disclaimer"));
+const aiTranslated=industry.topics.ai.articles.some(row=>row.translation_status==="machine");
+if(aiTranslated){
+ assert.ok(seo.includes("original-news-title")&&seo.includes('lang="ar"'));
+ assert.ok(seo.includes("translation-disclaimer"));
+}
 const newsHtml=read("news/index.html");
 const firstNewsHaveTranslation=newsroom.articles.slice(0,25).some(x=>x.translation_status==="machine");
 if(firstNewsHaveTranslation)assert.ok(newsHtml.includes("translation-disclaimer"),"Original and translated titles must appear in crawlable news pages");

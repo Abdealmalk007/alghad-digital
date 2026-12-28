@@ -15,7 +15,7 @@ assert.equal(cfg.scheduled_target,"07:30");
 assert.equal(data.timezone,"Asia/Riyadh");
 assert.equal(Object.keys(data.topics).length,categories.length);
 const now=Date.now();
-let total=0;
+let total=0, arTotal=0;
 for(const c of categories) {
  assert.ok(c.id.match(/^[a-z0-9-]+$/));
  const records=data.topics[c.id];
@@ -36,6 +36,7 @@ for(const c of categories) {
    assert.ok(!a.title_ar || a.title_ar.length>=5);
  }
  total+=records.length;
+ arTotal+=records.filter(a=>((String(a.title_ar||"").match(/[\u0621-\u064a]/g)||[]).length>=4) || (a.translation_status!=="unavailable" && a.language!=="en" && (String(a.original_title||"").match(/[\u0621-\u064a]/g)||[]).length>=4)).length;
 }
 const arabic=read("top-5/index.html");
 const english=read("en/top-5/index.html");
@@ -44,8 +45,8 @@ for(const [lang,code,url] of [["ar",arabic,"/top-5/"],["en",english,"/en/top-5/"
   assert.ok(code.includes('<link rel="canonical" href="https://alghad.digital'+url+'">'));
   assert.equal((code.match(/class="top5-tab"/g)||[]).length,categories.length);
   assert.equal((code.match(/class="top5-panel"/g)||[]).length,categories.length);
-  assert.equal((code.match(/class="top5-story"/g)||[]).length,total);
-  assert.equal((code.match(/class="top5-read"/g)||[]).length,total);
+  assert.equal((code.match(/class="top5-story"/g)||[]).length,lang==="ar"?arTotal:total);
+  assert.equal((code.match(/class="top5-read"/g)||[]).length,lang==="ar"?arTotal:total);
   assert.ok(code.includes('src="/assets/top5-hub.js?v=1"'));
   assert.ok(code.includes('href="/assets/top5-hub.css?v=1"'));
   assert.ok(code.includes('role="tablist"')&&code.includes('role="tabpanel"'));

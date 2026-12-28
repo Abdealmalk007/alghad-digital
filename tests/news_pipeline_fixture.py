@@ -52,3 +52,23 @@ with patch('urllib.request.urlopen', side_effect=AssertionError('Unexpected netw
         with patch.object(sys, 'argv', [script, *args]):
             runpy.run_path(str(ROOT / 'scripts' / script), run_name='__main__')
 print('OFFLINE_NEWS_PIPELINE_PASS outage preserves snapshots; new fixture published locally')
+
+# Translation outage must never surface untranslated headlines in Arabic sections.
+from html import unescape
+from build_site_search import article_record
+fresh_general=json.loads((ROOT/'assets/news.json').read_text(encoding='utf8'))
+fresh_industry=json.loads((ROOT/'assets/industry-news.json').read_text(encoding='utf8'))
+fresh_top=json.loads((ROOT/'assets/top5-news.json').read_text(encoding='utf8'))
+missing=[(row,'tech') for row in fresh_general['articles'] if row.get('translation_status')=='unavailable']
+for topic,section in fresh_industry['topics'].items():
+    missing.extend((row,topic) for row in section['articles'] if row.get('translation_status')=='unavailable')
+assert missing,'Expected at least one unseen English title after zero translation success'
+raw_only={row['title'] for row,_ in missing}
+raw_only.update(a['original_title'] for rows in fresh_top['topics'].values() for a in rows if not a.get('title_ar') and len(__import__('re').findall(r'[\u0621-\u064a]',a['original_title']))<4)
+for route in ('index.html','news/index.html','ai-news/index.html','tech-companies/index.html','cars/index.html','top-5/index.html'):
+    page=unescape((ROOT/route).read_text(encoding='utf8'))
+    assert not any(title in page for title in raw_only),f'Arabic page leaked untranslated headline: {route}'
+assert all(article_record(row,topic,n)['lang']=='en' for n,(row,topic) in enumerate(missing))
+english='\n'.join(unescape((ROOT/route).read_text(encoding='utf8')) for route in ('en/news/index.html','en/ai-news/index.html','en/tech-companies/index.html','en/cars/index.html','en/top-5/index.html','en/index.html'))
+assert any(title in english for title in raw_only),'English edition lost the untranslated original headlines'
+print(f'ZERO_TRANSLATION_COVERAGE_PASS {len(raw_only)} untranslated headlines excluded from Arabic and English originals preserved')

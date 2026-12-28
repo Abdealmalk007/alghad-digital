@@ -11,6 +11,7 @@ import re
 from editorial_order import approved_news_photos, news_art, rank_news
 from global_tech_editorial import publisher_highlights
 from news_fragments import bounds
+from arabic_coverage import has_arabic_headline
 
 ROOT = Path(__file__).resolve().parents[1]
 STREAM = ("section", "#latest-news-stream")
@@ -73,6 +74,8 @@ def edition(general, industry, en):
             break
         title, url, date = row.get("title"), row.get("url"), parse_time(row.get("published_at"))
         if not isinstance(title, str) or not title.strip() or not safe_url(url) or date is None:
+            continue
+        if not en and not has_arabic_headline(row):
             continue
         if en and (not re.search(r"[A-Za-z]{3}", title) or len(re.findall(r"[\u0621-\u064a]", title)) > 10):
             continue

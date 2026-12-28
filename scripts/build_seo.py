@@ -453,6 +453,8 @@ def render_windows_office() -> None:
         '<link rel="stylesheet" href="/assets/microsoft-direct.css?v=1">\n</head>', 1)
     output.write_text(html,encoding="utf-8",newline="\n")
 
+from arabic_coverage import has_arabic_headline
+
 def translated_article_html(item: dict, url: str) -> str:
     """Use a translated headline when verified; retain original for transparency."""
     original = str(item.get("title", ""))
@@ -482,7 +484,7 @@ def render_news(news: dict) -> None:
     # Show a source-balanced selection before the mixed news stream; no duplicates.
     top_path=Path(__file__).resolve().parents[1]/"assets/top5-news.json"
     topics=json.loads(top_path.read_text(encoding="utf8")).get("topics",{})
-    all_articles = rank_news(news.get("articles", []),news.get("generated_at"),topics)
+    all_articles = rank_news([item for item in news.get("articles", []) if has_arabic_headline(item)],news.get("generated_at"),topics)
     top_five_articles = publisher_highlights(all_articles, each=2)
     priority_urls = {item["url"] for item in top_five_articles}
 
@@ -551,7 +553,7 @@ def render_industry(data: dict, topic: str) -> None:
     canonical=DOMAIN+"/"+slug+"/"
     content_data=data["topics"][topic]
     news=[]
-    for item in content_data["articles"][:18]:
+    for item in [row for row in content_data["articles"] if has_arabic_headline(row)][:18]:
         link=item["url"]
         assert link.startswith("https://") and item["official"] is True
         news.append(

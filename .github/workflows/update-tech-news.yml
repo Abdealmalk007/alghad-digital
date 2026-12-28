@@ -133,6 +133,8 @@ jobs:
           node tests/industry-news-test.cjs
           node tests/translation-test.cjs
           python tests/test_translation_overrides.py
+          python tests/test_arabic_coverage.py
+          node tests/arabic-coverage-client-test.cjs
           node tests/product-first-test.cjs
           node tests/home-redesign-v4-test.cjs
           node tests/hero-adfree-v5-test.cjs
@@ -175,6 +177,8 @@ jobs:
           node tests/industry-news-test.cjs
           node tests/translation-test.cjs
           python tests/test_translation_overrides.py
+          python tests/test_arabic_coverage.py
+          node tests/arabic-coverage-client-test.cjs
           python tests/test_top5.py
       - name: Refresh search data without rewriting catalog pages
         if: ${{ !inputs.full_site }}
@@ -189,6 +193,8 @@ jobs:
           import json
           from pathlib import Path
           data=json.loads(Path("assets/news.json").read_text(encoding="utf-8"))
+          from scripts.arabic_coverage import has_arabic_headline
+          assert sum(has_arabic_headline(a) for a in data["articles"]) >= 5, "Arabic coverage below minimum; keeping last published snapshot"
           assert len(data["articles"]) >= 5
           assert all(a["url"].startswith("https://") for a in data["articles"])
           print("Verified",len(data["articles"]),"attributed headlines")

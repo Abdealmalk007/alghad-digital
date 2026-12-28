@@ -257,7 +257,7 @@
       var tokens=Array.from(new Set(q.split(" ").filter(Boolean))).slice(0,12);
       var groups=tokens.map(alternatives);
       matches=cache.filter(function (item) {
-          return active==="all" || item.kind===active;
+          return (isEn || item.kind!=="news" || item.lang!=="en") && (active==="all" || item.kind===active);
         }).map(function (item) {
           return {item:item,value:score(item,groups,q)};
         }).filter(function (entry) {

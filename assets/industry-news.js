@@ -32,6 +32,8 @@
     const date=new Date(value);
     return Number.isNaN(date.getTime())?"":formatter.format(date);
   };
+  const hasArabicHeadline=a=>((typeof a.title_ar==="string" && (a.title_ar.match(/[\u0621-\u064a]/g)||[]).length>=4) ||
+    (a.translation_status!=="unavailable" && a.language!=="en" && (String(a.title||"").match(/[\u0621-\u064a]/g)||[]).length>=4));
   for(const root of roots){
     const topic=root.dataset.industryTopic;
     const listing=root.querySelector("[data-industry-list]");
@@ -42,7 +44,7 @@
     const info=snap?.topics?.[topic];
     const articles=Array.isArray(info?.articles)?info.articles.filter(x=>
       x&&x.topic===topic&&x.official===true&&typeof x.title==="string"&&
-      x.title.length>=12&&allowed(x.url)&&Number.isFinite(Date.parse(x.published_at))):[];
+      x.title.length>=12&&hasArabicHeadline(x)&&allowed(x.url)&&Number.isFinite(Date.parse(x.published_at))):[];
     let visible=6;
     const createCard=(entry,index)=>{
       const article=elt("article","industry-story");

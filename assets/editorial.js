@@ -39,9 +39,11 @@
     if(e)e.textContent=msg;
   }
 
+  const hasArabicHeadline=a=>((typeof a.title_ar==="string" && (a.title_ar.match(/[\u0621-\u064a]/g)||[]).length>=4) ||
+    (a.translation_status!=="unavailable" && a.language!=="en" && (String(a.title||"").match(/[\u0621-\u064a]/g)||[]).length>=4));
   const newsItems=Array.isArray(newsData?.articles)
     ?newsData.articles.filter(a=>a&&typeof a.title==="string"&&a.title.length>=12&&
-      isAllowed(a.url,NEWS_HOSTS)&&Number.isFinite(Date.parse(a.published_at)))
+      hasArabicHeadline(a)&&isAllowed(a.url,NEWS_HOSTS)&&Number.isFinite(Date.parse(a.published_at)))
     :[];
   let selectedNews="الكل",newsVisible=10;
   function makeStory(item,index){

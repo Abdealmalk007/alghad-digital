@@ -15,6 +15,7 @@ import re
 import subprocess
 from editorial_order import rank_home_products, rank_news, news_art
 from home_review_cards import release_art
+from arabic_coverage import has_arabic_headline
 
 ROOT=Path(__file__).resolve().parents[1]
 PAGE=ROOT/"index.html"
@@ -136,7 +137,7 @@ def safe_news(url):
     except (ValueError,TypeError):return False
 
 top=json.loads((ROOT/"assets"/"top5-news.json").read_text(encoding="utf8"))
-items=[p for p in rank_news(news["articles"],news.get("generated_at"),top.get("topics")) if isinstance(p.get("title"),str)
+items=[p for p in rank_news(news["articles"],news.get("generated_at"),top.get("topics")) if has_arabic_headline(p) and isinstance(p.get("title"),str)
        and safe_news(p.get("url")) and re.fullmatch(r"\d{4}-\d{2}-\d{2}.*",p.get("published_at",""))][:10]
 assert len(items)>=5
 brief=[]

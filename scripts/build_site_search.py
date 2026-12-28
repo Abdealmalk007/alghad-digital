@@ -145,7 +145,7 @@ def enrich_translations_and_guides(records: list[dict]) -> int:
         aliases = [
             sibling["title"],
             sibling["description"],
-            sibling["content"][:3200],
+            "" if item["lang"]=="ar" and base in ("/","/news/","/ai-news/","/tech-companies/","/cars/","/top-5/") else sibling["content"][:3200],
             TOPIC_TERMS.get(base, ""),
         ]
         program = re.fullmatch(r"/programs/([a-z0-9-]+)/", base)
@@ -163,6 +163,8 @@ def enrich_translations_and_guides(records: list[dict]) -> int:
     return indexed_guides
 
 
+from arabic_coverage import has_arabic_headline
+
 def article_record(article: dict, topic: str, index: int) -> dict:
     category = {
         "tech": "أخبار التقنية / Technology news",
@@ -176,7 +178,8 @@ def article_record(article: dict, topic: str, index: int) -> dict:
         "companies": "/tech-companies/",
         "cars": "/cars/",
     }[topic]
-    title = clean(article.get("title_ar") or article.get("title") or "", 270)
+    arabic = has_arabic_headline(article)
+    title = clean((article.get("title_ar") if arabic else None) or article.get("title") or "", 270)
     original = clean(article.get("title") or "", 270)
     source = clean(article.get("source_name") or article.get("source") or "", 130)
     if not title or not source:
@@ -185,11 +188,11 @@ def article_record(article: dict, topic: str, index: int) -> dict:
     return {
         "id": f"news:{topic}:{index}",
         "kind": "news",
-        "lang": "all",
+        "lang": "all" if arabic else "en",
         "title": title,
         "description": original if title != original else source,
         "content": clean(" ".join([original, title, source, str(article.get("category") or "")]), 1100),
-        "url": path,
+        "url": path if arabic else "/en" + path,
         "category": category,
         "source": source,
         "date": date,
