@@ -1,7 +1,221 @@
 {
   "version": 1,
-  "generated_at": "2026-12-28T21:27:33Z",
+  "generated_at": "2026-12-29T08:13:21Z",
   "articles": [
+    {
+      "title": "اختراق بوابة My Number في اليابان يكشف بيانات 300 ألف شخص",
+      "url": "https://3arrafni.com/tech-news/japan-my-number-portal-breach",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-29T07:55:00Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "اختراق بوابة My Number في اليابان يكشف بيانات 300 ألف شخص",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "تسريب: Redmi Turbo 6 قد يأتي بكاميرا 200MP وبطارية 9,000mAh",
+      "url": "https://www.tech-wd.com/wd/2026/12/29/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-redmi-turbo-6-%d9%82%d8%af-%d9%8a%d8%a3%d8%aa%d9%8a-%d8%a8%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%a7-200mp-%d9%88%d8%a8%d8%b7%d8%a7%d8%b1%d9%8a%d8%a9-9000mah/",
+      "source": "techwd",
+      "source_name": "عالم التقنية",
+      "published_at": "2026-12-29T07:06:26Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تسريب: Redmi Turbo 6 قد يأتي بكاميرا 200MP وبطارية 9,000mAh",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "واشنطن ترفع اسم CXMT من قائمة الشركات العسكرية الصينية.. ماذا يعني القرار لصناعة الرقائق؟",
+      "url": "https://techvoicearabia.com/us-removes-cxmt-chinese-military-list/",
+      "source": "techvoice",
+      "source_name": "تيك فويس عربية",
+      "published_at": "2026-12-29T07:05:17Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "واشنطن ترفع اسم CXMT من قائمة الشركات العسكرية الصينية.. ماذا يعني القرار لصناعة الرقائق؟",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Rabbit R1 ينهي ميزات الذكاء الاصطناعي المجانية ويبدأ الاشتراكات",
+      "url": "https://3arrafni.com/tech-news/rabbit-r1-ai-subscription-pricing",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-29T07:00:00Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "Rabbit R1 ينهي ميزات الذكاء الاصطناعي المجانية ويبدأ الاشتراكات",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "دبي تستخدم EventLens بالذكاء الاصطناعي لإدارة زحام ليلة رأس السنة",
+      "url": "https://3arrafni.com/tech-news/dubai-eventlens-new-years-eve-ai-traffic-plan",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-29T06:05:00Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "دبي تستخدم EventLens بالذكاء الاصطناعي لإدارة زحام ليلة رأس السنة",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "vivo تكشف عن هاتف Y700 Pro Max ببطارية 12,300mAh في 5 يناير",
+      "url": "https://www.tech-wd.com/wd/2026/12/29/vivo-%d8%aa%d9%83%d8%b4%d9%81-%d8%b9%d9%86-%d9%87%d8%a7%d8%aa%d9%81-y700-pro-max-%d8%a8%d8%a8%d8%b7%d8%a7%d8%b1%d9%8a%d8%a9-12300mah-%d9%81%d9%8a-5-%d9%8a%d9%86%d8%a7%d9%8a%d8%b1/",
+      "source": "techwd",
+      "source_name": "عالم التقنية",
+      "published_at": "2026-12-29T06:00:57Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "vivo تكشف عن هاتف Y700 Pro Max ببطارية 12,300mAh في 5 يناير",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "تحديثات Google للنظام لشهر ديسمبر 2026 تضيف ميزات جديدة لأندرويد",
+      "url": "https://3arrafni.com/tech-news/google-system-updates-december-2026-android-features",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-29T05:10:00Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "تحديثات Google للنظام لشهر ديسمبر 2026 تضيف ميزات جديدة لأندرويد",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "شركة Moore Threads تكشف عن كارت MTT S180 بذاكرة 96 جيجابايت!",
+      "url": "https://arabhardware.net/news/moore-threads-mtt-s180-96gb",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-29T05:02:28Z",
+      "category": "أخبار التقنية",
+      "title_ar": "شركة Moore Threads تكشف عن كارت MTT S180 بذاكرة 96 جيجابايت!",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "تحديث HyperOS 4 المستقر يصل إلى 48 هاتفاً من Xiaomi خارج الصين",
+      "url": "https://www.tech-wd.com/wd/2026/12/29/%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-hyperos-4-%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d9%82%d8%b1-%d9%8a%d8%b5%d9%84-%d8%a5%d9%84%d9%89-48-%d9%87%d8%a7%d8%aa%d9%81%d8%a7%d9%8b-%d9%85%d9%86-xiaomi-%d8%ae%d8%a7%d8%b1/",
+      "source": "techwd",
+      "source_name": "عالم التقنية",
+      "published_at": "2026-12-29T04:56:44Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "تحديث HyperOS 4 المستقر يصل إلى 48 هاتفاً من Xiaomi خارج الصين",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Moonshot تتيح واجهة Kimi K3.2 Flash البرمجية للمطورين رسميًا",
+      "url": "https://arabhardware.net/news/kimi-k3-2-flash-api",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-29T03:32:06Z",
+      "category": "البرامج والإنترنت",
+      "title_ar": "Moonshot تتيح واجهة Kimi K3.2 Flash البرمجية للمطورين رسميًا",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Pentagon removes Chinese RAM manufacturer CXMT from its blacklist",
+      "url": "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-29T02:51:38Z",
+      "category": "أخبار التقنية",
+      "title_ar": "البنتاغون يحذف شركة CXMT الصينية المصنعة لذواكر الوصول العشوائي من قائمته السوداء",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "هل يحمل 2027 اختراقا في علاج ألزهايمر وباركنسون؟",
+      "url": "https://www.aljazeera.net/health/2026/12/29/%d9%87%d9%84-%d9%8a%d8%ad%d9%85%d9%84-2027-%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82%d8%a7-%d9%81%d9%8a-%d8%b9%d9%84%d8%a7%d8%ac-%d8%a3%d9%84%d8%b2%d9%87%d8%a7%d9%8a%d9%85%d8%b1?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2026-12-29T02:37:00Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "هل يحمل 2027 اختراقا في علاج ألزهايمر وباركنسون؟",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "مطور يرصد خللًا في تحديث AirPods Pro 3 يلتهم مساحة تخزين آيفون",
+      "url": "https://arabhardware.net/news/airpods-pro-3-storage-bug",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-29T02:02:14Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "مطور يرصد خللًا في تحديث AirPods Pro 3 يلتهم مساحة تخزين آيفون",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Here's how much a cell phone plan cost in 2016 vs 2026",
+      "url": "https://www.engadget.com/2354122/how-much-cell-phone-plan-cost-2016-vs-2026/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-29T01:30:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "إليك تكلفة باقة الهاتف المحمول في عام 2016 مقارنة بعام 2026",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "وزارة النقل السعودية تعلن بدء أولى مراحل تجارب تسلا للقيادة الذاتية",
+      "url": "https://arabhardware.net/news/tesla-fsd-saudi-arabia",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-29T00:36:54Z",
+      "category": "أخبار التقنية",
+      "title_ar": "وزارة النقل السعودية تعلن بدء أولى مراحل تجارب تسلا للقيادة الذاتية",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "What actually happens when an EV runs out of battery power while you're driving?",
+      "url": "https://www.engadget.com/2354127/ev-runs-out-of-battery-power-while-driving-what-happens/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-29T00:30:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "ما الذي يحدث بالفعل عندما تنفد طاقة بطارية السيارة الكهربائية أثناء القيادة؟",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "Beeble تخفض تكلفة تعديل الفيديو بنحو 50%",
+      "url": "https://techvoicearabia.com/beeble-seedance-video-price-cut-comparison/",
+      "source": "techvoice",
+      "source_name": "تيك فويس عربية",
+      "published_at": "2026-12-28T23:22:47Z",
+      "category": "أخبار التقنية",
+      "title_ar": "Beeble تخفض تكلفة تعديل الفيديو بنحو 50%",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "OpenAI تتيح معاينة تطبيقات آيفون وآيباد في Codex Cloud دون إعداد Xcode",
+      "url": "https://arabhardware.net/news/openai-codex-cloud-iphone-previews",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2026-12-28T23:07:01Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "OpenAI تتيح معاينة تطبيقات آيفون وآيباد في Codex Cloud دون إعداد Xcode",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "تعطيل فحص خفي في Claude Desktop جمع بيانات عن أجهزة المستخدمين",
+      "url": "https://3arrafni.com/tech-news/claude-desktop-hidden-device-check-disabled",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2026-12-28T22:40:00Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "تعطيل فحص خفي في Claude Desktop جمع بيانات عن أجهزة المستخدمين",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-28T22:30:28Z",
+      "category": "أخبار التقنية",
+      "title_ar": "قد تكون هدية الذكاء الاصطناعي للعاملين في عام 2027 المزيد من الثغرات الأمنية التي يجب إصلاحها",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "SolidCraft.. برنامج مجاني للتصميم الهندسي ثلاثي الأبعاد يتكامل مع وكلاء الذكاء الاصطناعي",
+      "url": "https://techvoicearabia.com/solidcraft-free-ai-parametric-3d-cad-guide/",
+      "source": "techvoice",
+      "source_name": "تيك فويس عربية",
+      "published_at": "2026-12-28T21:56:08Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "SolidCraft.. برنامج مجاني للتصميم الهندسي ثلاثي الأبعاد يتكامل مع وكلاء الذكاء الاصطناعي",
+      "translation_status": "original_ar"
+    },
     {
       "title": "Can a word-guessing game keep AI under control?",
       "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
@@ -47,16 +261,6 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "اختراق بيانات Samsung يكشف أرقام موظفين عبر مفتاح شريك",
-      "url": "https://3arrafni.com/tech-news/samsung-data-breach-partner-key",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-28T20:50:00Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "اختراق بيانات Samsung يكشف أرقام موظفين عبر مفتاح شريك",
-      "translation_status": "original_ar"
-    },
-    {
       "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
       "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
       "source": "techcrunch",
@@ -86,213 +290,6 @@
       "category": "الهواتف والأجهزة",
       "title_ar": "تحديث أمان ديسمبر يصل إلى 32 هاتف Samsung Galaxy",
       "translation_status": "original_ar"
-    },
-    {
-      "title": "تسريب يكشف ألوان Galaxy S27 Ultra الخمسة وشهر الإعلان عنه",
-      "url": "https://www.tech-wd.com/wd/2026/12/28/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-%d9%8a%d9%83%d8%b4%d9%81-%d8%a3%d9%84%d9%88%d8%a7%d9%86-galaxy-s27-ultra-%d8%a7%d9%84%d8%ae%d9%85%d8%b3%d8%a9-%d9%88%d8%b4%d9%87%d8%b1-%d8%a7%d9%84%d8%a5%d8%b9%d9%84/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-28T19:56:10Z",
-      "category": "أخبار التقنية",
-      "title_ar": "تسريب يكشف ألوان Galaxy S27 Ultra الخمسة وشهر الإعلان عنه",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "خدمات الهيئة العامة للغذاء والدواء في توكلنا لفحص أسعار الأدوية",
-      "url": "https://3arrafni.com/tech-news/tawakkalna-sfda-medicine-services-1",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-28T19:55:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "خدمات الهيئة العامة للغذاء والدواء في توكلنا لفحص أسعار الأدوية",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "تسريب: بطارية هاتف Honor العريض القابل للطي تتفوق على iPhone Duo بنسبة 43%",
-      "url": "https://www.tech-wd.com/wd/2026/12/28/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-%d8%a8%d8%b7%d8%a7%d8%b1%d9%8a%d8%a9-%d9%87%d8%a7%d8%aa%d9%81-honor-%d8%a7%d9%84%d8%b9%d8%b1%d9%8a%d8%b6-%d8%a7%d9%84%d9%82%d8%a7%d8%a8%d9%84-%d9%84%d9%84%d8%b7%d9%8a/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-28T19:52:47Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "تسريب: بطارية هاتف Honor العريض القابل للطي تتفوق على iPhone Duo بنسبة 43%",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "هاتف Honor X90 Pro Max ينطلق 4 يناير ببطارية سعتها 13,500mAh",
-      "url": "https://www.tech-wd.com/wd/2026/12/28/%d9%87%d8%a7%d8%aa%d9%81-honor-x90-pro-max-%d9%8a%d9%86%d8%b7%d9%84%d9%82-4-%d9%8a%d9%86%d8%a7%d9%8a%d8%b1-%d8%a8%d8%a8%d8%b7%d8%a7%d8%b1%d9%8a%d8%a9-%d8%b3%d8%b9%d8%aa%d9%87%d8%a7-13500mah/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-28T19:49:06Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "هاتف Honor X90 Pro Max ينطلق 4 يناير ببطارية سعتها 13,500mAh",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "حادث أمني يوقف منصة Ansible Galaxy ولا موعد لعودتها حتى الآن",
-      "url": "https://arabhardware.net/news/ansible-galaxy-security-incident",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-28T19:42:20Z",
-      "category": "البرامج والإنترنت",
-      "title_ar": "حادث أمني يوقف منصة Ansible Galaxy ولا موعد لعودتها حتى الآن",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
-      "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-28T19:41:10Z",
-      "category": "أخبار التقنية",
-      "title_ar": "هل تتحدث بهدوء وترتدي خاتمًا ذكيًا؟ ستة أجهزة إملاء للعام الجديد",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "Scientists turned fish cells into lasers",
-      "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
-      "source": "arstechnica",
-      "source_name": "Ars Technica",
-      "published_at": "2026-12-28T19:35:02Z",
-      "category": "أخبار التقنية",
-      "title_ar": "حوّل العلماء خلايا الأسماك إلى ليزر",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "There's a good reason why USBs have decimal point formats",
-      "url": "https://www.engadget.com/2354156/why-usb-have-decimal-point-formats/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-28T19:30:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "هناك سبب وجيه لوجود تنسيقات الفاصلة العشرية في وحدات التخزين USB",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "هجوم إلكتروني على Springer Nature يعطّل Nature.com وSpringerLink",
-      "url": "https://3arrafni.com/tech-news/springer-nature-cyberattack-nature-springerlink-offline",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-28T19:00:00Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "هجوم إلكتروني على Springer Nature يعطّل Nature.com وSpringerLink",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "The simple way to stop videos from automatically playing in any browser",
-      "url": "https://www.engadget.com/2354192/simple-way-stop-autoplay-video-any-browser/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-28T19:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "الطريقة البسيطة لمنع تشغيل مقاطع الفيديو تلقائيًا في أي متصفح",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "5 disadvantages of using an OLED monitor (other than burn-in)",
-      "url": "https://www.engadget.com/2343353/disadvantages-of-using-oled-monitor/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-28T18:15:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "5 عيوب لاستخدام شاشة OLED (بخلاف الاحتراق)",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "البنتاجون يزيل شركة الذاكرة CXMT من قائمة الشركات العسكرية الصينية",
-      "url": "https://arabhardware.net/news/pentagon-removes-cxmt-1260h-list",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-28T18:05:27Z",
-      "category": "أخبار التقنية",
-      "title_ar": "البنتاجون يزيل شركة الذاكرة CXMT من قائمة الشركات العسكرية الصينية",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Samsung تكشف مستشعر ISOCELL HPU بدقة 200 ميجابكسل وببكسلات أكبر",
-      "url": "https://3arrafni.com/tech-news/samsung-isocell-hpu-200mp-camera-sensor",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-28T18:05:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "Samsung تكشف مستشعر ISOCELL HPU بدقة 200 ميجابكسل وببكسلات أكبر",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "\"ما وراء الخبر\".. ما تداعيات منع تصدير الرقائق الأمريكية إلى الصين؟",
-      "url": "https://www.aljazeera.net/video/behindthenews/2026/12/28/%d9%85%d8%a7-%d9%88%d8%b1%d8%a7%d8%a1-%d8%a7%d9%84%d8%ae%d8%a8%d8%b1-%d9%85%d8%a7-%d8%aa%d8%af%d8%a7%d8%b9%d9%8a%d8%a7%d8%aa-%d9%85%d9%86%d8%b9-%d8%aa%d8%b5%d8%af%d9%8a%d8%b1?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-28T17:53:43Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "\"ما وراء الخبر\".. ما تداعيات منع تصدير الرقائق الأمريكية إلى الصين؟",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "استمع مجاناً إلى مزيجات Apple Music ليلة رأس السنة دون اشتراك",
-      "url": "https://3arrafni.com/tech-news/apple-music-free-new-years-eve-mixes",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-28T17:10:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "استمع مجاناً إلى مزيجات Apple Music ليلة رأس السنة دون اشتراك",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Why zombie-ant corpses linger longer",
-      "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
-      "source": "arstechnica",
-      "source_name": "Ars Technica",
-      "published_at": "2026-12-28T17:05:07Z",
-      "category": "أخبار التقنية",
-      "title_ar": "لماذا تبقى جثث النمل الزومبي لفترة أطول",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "ما علاقة الصين بتراجع ترامب عن توقيع مشروع قانون يشدد القيود على صادرات رقائق الذكاء الاصطناعي؟",
-      "url": "https://www.bbc.com/arabic/articles/cw622e3j41j5o?at_medium=RSS&at_campaign=rss",
-      "source": "bbc",
-      "source_name": "BBC عربي",
-      "published_at": "2026-12-28T16:37:26Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "ما علاقة الصين بتراجع ترامب عن توقيع مشروع قانون يشدد القيود على صادرات رقائق الذكاء الاصطناعي؟",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "لعبة Alien: Isolation مجانًا على Epic Games Store حتى 29 ديسمبر",
-      "url": "https://arabhardware.net/news/alien-isolation-free-epic-games",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-28T16:34:54Z",
-      "category": "أخبار التقنية",
-      "title_ar": "لعبة Alien: Isolation مجانًا على Epic Games Store حتى 29 ديسمبر",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "المعادن النادرة.. سلاح الصين الإستراتيجي في معركة التفوق التكنولوجي",
-      "url": "https://www.aljazeera.net/video/rest-of-the-story/2026/12/28/%d8%a7%d9%84%d9%85%d8%b9%d8%a7%d8%af%d9%86-%d8%a7%d9%84%d9%86%d8%a7%d8%af%d8%b1%d8%a9-%d8%b3%d9%84%d8%a7%d8%ad-%d8%a7%d9%84%d8%b5%d9%8a%d9%86?traffic_source=rss",
-      "source": "aljazeera",
-      "source_name": "الجزيرة نت",
-      "published_at": "2026-12-28T16:08:53Z",
-      "category": "أخبار التقنية",
-      "title_ar": "المعادن النادرة.. سلاح الصين الإستراتيجي في معركة التفوق التكنولوجي",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Springer Nature’s websites have been offline for days after a cyberattack",
-      "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
-      "source": "theverge",
-      "source_name": "The Verge",
-      "published_at": "2026-12-28T15:46:39Z",
-      "category": "أخبار التقنية",
-      "title_ar": "كانت مواقع Springer Nature على الإنترنت معطلة لعدة أيام بعد تعرضها لهجوم إلكتروني",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
     },
     {
       "title": "7 things you can do with your iPhone while it's locked",
@@ -350,13 +347,13 @@
       "translation_provider": "MyMemory"
     },
     {
-      "title": "Math Drama Is Officially the Sexiest Drama",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
       "source": "wired",
       "source_name": "WIRED",
-      "published_at": "2026-12-28T11:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "مسلسل الرياضيات هو رسميًا المسلسل الأكثر إثارة",
+      "published_at": "2026-12-26T10:30:00Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "أدوات Gemini AI Gems من Google أصبحت مهارات—وهي مجانية للجميع لاستخدامها",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
