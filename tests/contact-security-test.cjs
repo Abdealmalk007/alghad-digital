@@ -43,7 +43,8 @@ for(const route of paths){
   const normalized=route.startsWith("/en/")?route.slice(3):route;
   const item=normalized.match(/^\/programs\/([a-z0-9-]+)\/$/);
   if(item){
-    assert.ok(programs.has(item[1]));
+    if (item[1]==="masareef") assert.equal(route, "/programs/masareef/", "Masareef is Arabic-only");
+    else assert.ok(programs.has(item[1]), "Unexpected program in canonical sitemap: "+route);
     programContacts++;
     assert.ok(url.searchParams.get("text").toLowerCase().includes("protech")||url.searchParams.get("text").includes("برنامج"),route);
   }
@@ -59,7 +60,7 @@ for(const route of paths){
   assert.ok(!csp.includes("frame-ancestors"),"Must not pretend frame-ancestors is effective in meta");
   assert.equal((html.match(/<link rel="canonical"/g)||[]).length,1,route);
 }
-assert.equal(programContacts,programs.size*2);
+assert.equal(programContacts,programs.size*2+1, "Every generated bilingual program plus Arabic-only Masareef");
 const css=read("assets/contact-safe.css");
 assert.ok(css.includes("inset-inline-end")&&css.includes("safe-area-inset-bottom"));
 assert.ok(css.includes("body.sitewide-search-open .protech-whatsapp-float"));

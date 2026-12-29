@@ -3,6 +3,8 @@
 from __future__ import annotations
 import os
 import re
+import hashlib
+import base64
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -12,8 +14,13 @@ PRIVACY_RE = re.compile(r"\s*<!-- PROTECH_ANALYTICS_PRIVACY_BEGIN -->.*?<!-- PRO
 CSP_RE = re.compile(r'(<meta\s+http-equiv="Content-Security-Policy"\s+content=")([^"]+)(">)', re.I)
 
 def extend_csp(original: str) -> str:
+    # Local contact hardening may already have authorized the exact V7 theme.
+    # Preserve its known hash in both script directives; never admit arbitrary hashes.
+    known = (ROOT / "assets/v7-theme.js").read_text(encoding="utf-8").strip()
+    theme_hash = " 'sha256-" + base64.b64encode(hashlib.sha256(known.encode("utf-8")).digest()).decode("ascii") + "'"
+    suffix = theme_hash if "script-src 'self'" + theme_hash + ";" in original else ""
     replacements = {
-        "script-src 'self';": "script-src 'self'; script-src-elem 'self' https://www.googletagmanager.com;",
+        "script-src 'self'" + suffix + ";": "script-src 'self'" + suffix + "; script-src-elem 'self'" + suffix + " https://www.googletagmanager.com;",
         "img-src 'self' data:;": "img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com;",
         "connect-src 'self';": "connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com;",
     }

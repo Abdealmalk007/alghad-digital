@@ -6,7 +6,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from build_news_stream import apply_page, edition
+from build_news_stream import apply_page, edition, story_identity
+from arabic_coverage import has_arabic_headline
 
 
 class NewsStreamTest(unittest.TestCase):
@@ -19,7 +20,10 @@ class NewsStreamTest(unittest.TestCase):
                 rows = edition(general, industry, en)
                 count = len(rows)
                 if not en:
-                    self.assertTrue({row["url"] for row in general["articles"]} <= {row["url"] for _, row in rows})
+                    expected = {story_identity(row["url"]) for row in general["articles"]
+                                if has_arabic_headline(row)}
+                    self.assertTrue(expected <= {story_identity(row["url"]) for _, row in rows})
+                    self.assertTrue(all(has_arabic_headline(row) for _, row in rows))
                 self.assertEqual(len(re.findall(r'class="news-stream-row\b', page)), count)
                 self.assertEqual(page.count("news-stream-row news-stream-lead"), 1)
                 self.assertIn('class="global-tech-sources"', page)

@@ -14,6 +14,7 @@ for(const [name,files] of Object.entries(groups)){
 const styles=[...h.matchAll(/<link rel="stylesheet" href="([^"]+)"/g)].map(m=>m[1].split("?")[0].replace(/^\//,""));
 const expected=["home-core.bundle.css","editorial.css","home-secondary.bundle.css","site-search.css","topic-tags.css","program-experience.css","contact-safe.css","home-redesign-v4.css","hero-adfree-v5.css","top5-hub.css","analytics-consent.css","v6.css","fonts/plex.css","v7.css","v8.css","v8-quality.css","social-links.css","approved-design.css","approved-about.css"].map(f=>"assets/"+f);
 if (fs.existsSync(path.join(root,"assets/home-programs.css"))) expected.push("assets/home-programs.css");
+expected.push("assets/home-front-news.css","assets/site-review.css");
 assert.deepEqual([...styles].sort(),[...expected].sort());
 assert.equal(new Set(styles).size,expected.length);
 for(const prefix of ["","en/"])for(const id of ["smart-excel","reports","hr","download"]){

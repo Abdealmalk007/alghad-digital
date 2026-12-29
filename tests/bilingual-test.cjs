@@ -28,8 +28,8 @@ for(const route of routes){
   assert.ok(e.includes('hreflang="x-default" href="'+arUrl+'"'),"x-default Arabic "+route);
   assert.ok(a.includes('<link rel="canonical" href="'+arUrl+'">'),"Arabic canonical "+route);
   assert.ok(e.includes('<link rel="canonical" href="'+enUrl+'">'),"English canonical "+route);
-  assert.ok(e.includes('href="'+arUrl+'" hreflang="ar"'),"AR switch backlink "+route);
-  assert.ok(a.includes('href="'+enUrl+'"'),"EN switch hyperlink "+route);
+  assert.ok(e.includes('href="'+route+'" hreflang="ar"'),"Same-origin AR switch backlink "+route);
+  assert.ok(a.includes('href="/en/'+relative+'"'),"Same-origin EN switch hyperlink "+route);
   assert.ok(e.includes('class="en-lang-switch"'),"Visible AR button "+route);
   assert.ok(a.includes('class="lang-toggle"'),"Visible EN button "+route);
   const heading=(e.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/g)||[]);
@@ -39,7 +39,10 @@ for(const route of routes){
   assert.ok(!/Call Recorder PRO|Kids App Omar|Reem Recipes/.test(e),"Excluded projects stay excluded");
   assert.ok(e.includes('property="og:locale" content="en_US"'));
   assert.ok(e.includes('href="/assets/en.css"'));
-  assert.ok(e.includes('src="/icon-192.png?v=6"'));
+  const revisedHeader = ["/", "/programs/", "/news/"].includes(route);
+  const logo = revisedHeader ? "/assets/brand/dawn-g.svg" : "/icon-192.png?v=6";
+  assert.ok(e.includes('src="'+logo+'"'),"Approved brand logo "+route);
+  assert.ok(fs.statSync(path.join(root,logo.slice(1).split("?")[0])).size>0,"Logo asset exists "+route);
   assert.ok(e.includes('mailto:admin@alghad.digital'));
   english.push(e);
   arabic.push(a);

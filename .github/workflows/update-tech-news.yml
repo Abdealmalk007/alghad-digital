@@ -11,9 +11,10 @@ on:
     # and have been observed starting 7+ hours late. Redundant triggers reduce
     # missed daily snapshots; no individual cron guarantees an exact start time.
     - cron: "30 4 * * *"   # Main target: 07:30 Riyadh
-    - cron: "17 5 * * *"   # Backup: 08:17 Riyadh
-    - cron: "47 7 * * *"   # Backup: 10:47 Riyadh
-    - cron: "13 11 * * *"  # Backup: 14:13 Riyadh
+    - cron: "0 5 * * *"    # Retry at 08:00 Riyadh
+    - cron: "17 5 * * *"   # Preserve original off-the-hour backup: 08:17 Riyadh
+    - cron: "47 7 * * *"   # Existing late fallback: 10:47 Riyadh
+    - cron: "13 11 * * *"  # Existing late fallback: 14:13 Riyadh
 
 permissions:
   contents: write
@@ -24,14 +25,39 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  refresh:
+  plan:
     if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      action: ${{ steps.guard.outputs.action }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main # queued events must inspect the latest daily snapshot
+      - id: guard
+        env:
+          CHECK_SCHEDULE: "1"
+          SCHEDULE_EXPRESSION: ${{ github.event.schedule }}
+        run: python3 scripts/morning.py
+      - name: Retry only the unpublished snapshot
+        if: steps.guard.outputs.action == 'recover'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api --method POST "repos/${{ github.repository }}/pages/builds" --jq '.status'
+          python3 scripts/verify_news_deployment.py
+
+  refresh:
+    needs: plan
+    if: needs.plan.outputs.action == 'refresh'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
       - name: Check out public website
         uses: actions/checkout@v4
         with:
+          ref: main # use current origin, not a queued event SHA
           persist-credentials: true
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -55,6 +81,8 @@ jobs:
         run: python scripts/translate_news.py
       - name: Build bilingual TOP 5 categories from verified headlines
         run: python scripts/build_top5.py
+      - name: Reject incomplete bilingual editions before rendering
+        run: python scripts/morning.py
       - name: Report source freshness and recorded publication dates
         run: python scripts/news_health_report.py
       - name: Prerender software, safe release links, and a short news digest
@@ -168,11 +196,29 @@ jobs:
           python tests/test_search_identity.py
           python tests/test_catalog_courses.py
           node tests/v7-progress-test.cjs
+          python tests/test_morning.py
+          python tests/test_home_front_news.py
+          python tests/test_morning_acceptance.py
+          python tests/test_morning_context.py
+          python tests/test_home_clock.py
+          python tests/test_editorial_review.py
+          node tests/top5-hash-runtime-test.cjs
+          python tests/test_theme_csp.py
+          python tests/test_language_switch.py
       - name: Refresh published news sections only
         if: ${{ !inputs.full_site }}
         run: |
           python scripts/prerender_home.py --news-only
           python scripts/refresh_news_pages.py
+          python tests/test_morning.py
+          python tests/test_home_front_news.py
+          python tests/test_morning_acceptance.py
+          python tests/test_morning_context.py
+          python tests/test_home_clock.py
+          python tests/test_editorial_review.py
+          node tests/top5-hash-runtime-test.cjs
+          python tests/test_theme_csp.py
+          python tests/test_language_switch.py
           node tests/news-refresh-reliability-test.cjs
           node tests/industry-news-test.cjs
           node tests/translation-test.cjs

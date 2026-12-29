@@ -7,9 +7,23 @@ from catalog_platforms import PLATFORMS, ranked
 from build_courses import records,CATS
 from learning_courses import all_courses
 catalog=json.loads((R/'assets/software-hub/catalog.json').read_text(encoding='utf8'))['items']
-lookup={d['id']:d for d in catalog};assert len(lookup)==100
+lookup={d['id']:d for d in catalog}
+# Assert the complete intended inventory from independent editorial inputs, not
+# an obsolete fixed count. Duplicate, missing and extra records all fail.
+legacy=json.loads((R/'assets/tools.json').read_text(encoding='utf8'))['items']
+verified=[]
+for source in ('seed-verified.json','distros-v82.json'):
+ verified.extend(d for d in json.loads((R/'assets/software-hub'/source).read_text(encoding='utf8')) if d.get('source_verified'))
+expected_ids=[d['id'] for d in legacy+verified]
+assert len(expected_ids)==len(set(expected_ids)), 'Duplicate IDs in editorial sources'
+assert len(lookup)==len(catalog) and set(lookup)==set(expected_ids), 'Catalog does not match verified source inventory'
+assert 'dmde' in PLATFORMS['windows'].split(), 'Keep verified DMDE Windows membership'
+assert lookup['dmde']['url']=='https://dmde.com/download.html'
+# For a newly verified seed not explicitly overridden yet, use its declared
+# platforms; audited entries must match the explicit source configuration.
+audited=set().union(*(set(ids.split()) for ids in PLATFORMS.values()))
 for platform,ids in PLATFORMS.items():
- expected=set(ids.split())
+ expected=set(ids.split()) | {d['id'] for d in verified if d['id'] not in audited and platform in d['sections']}
  assert {d['id'] for d in catalog if platform in d['platforms']}==expected
  for lang in ('','en/'):
   s=(R/lang/'software'/platform/'index.html').read_text(encoding='utf8')
@@ -39,4 +53,4 @@ assert len(data)==2*(len(catalog)+len(all_courses())+len(articles()))
 for d in data:
  path,_,anchor=d['url'].partition('#');f=R/path.strip('/')/'index.html';assert f.is_file()
  if anchor:assert 'id="'+anchor+'"' in f.read_text(encoding='utf8')
-print(f'CATALOG_COURSES_PASS platforms=4 courses={len(all_courses())} categories={len(CATS)} search={len(data)} distributions=17')
+print(f'CATALOG_COURSES_PASS inventory={len(lookup)} platforms=4 courses={len(all_courses())} categories={len(CATS)} search={len(data)} distributions=17')

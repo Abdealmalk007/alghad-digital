@@ -249,3 +249,21 @@ html[data-v7-theme] body[data-ui-page="home"] :is(
     ) { contain-intrinsic-block-size: auto 2600px; }
   }
 }
+
+/* Preserve the complete artwork, with the same frame for every platform. */
+html[data-v7-theme] body:is([data-ui-page="programs"],[data-ui-page="home"]) :is(.directory-program-art,.en-product-image,.pre-product-cover,.card-cover) {
+  display:grid!important;place-items:center;box-sizing:border-box;width:100%!important;
+  height:auto!important;min-height:0!important;aspect-ratio:16 / 9;overflow:hidden;
+  border-radius:12px;border:1px solid var(--v8-line);background:var(--quality-tile);padding:0!important
+}
+html[data-v7-theme] body:is([data-ui-page="programs"],[data-ui-page="home"]) :is(.directory-program-art,.en-product-image,.pre-product-cover,.card-cover) img {
+  width:100%!important;height:100%!important;object-fit:contain!important;min-width:0;min-height:0
+}
+
+/* Static toolbar and one-column phone directory, no late reveal. */
+@media (scripting:none){.ui-program-toolbar{display:none!important}}
+.ui-program-toolbar #program-results{min-height:1.7em}
+@media(max-width:600px){
+ html body[data-ui-page="programs"] :is(.directory-grid,.en-grid){grid-template-columns:minmax(0,1fr)!important}
+ html body[data-ui-page="programs"] :is(.directory-card,.en-product-card) p{font-size:1rem!important;line-height:1.75!important;overflow-wrap:anywhere}
+}

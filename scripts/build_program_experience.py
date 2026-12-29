@@ -112,7 +112,20 @@ def email_link(lang:str, product:str|None=None)->str:
             '" aria-label="'+title+'"><span aria-hidden="true">✉</span><span>'+
             title+' <small dir="ltr">'+EMAIL+'</small></span></a>')
 
-def product_experience(slug:str,title:str,lang:str,available:bool)->str:
+def source_benefits(product:dict):
+    # For newly catalogued products, use only approved source descriptions and
+    # explicit localized catalog data; do not infer or invent capabilities.
+    from build_en import CATALOG
+    _,summary,features=CATALOG[product["id"]]
+    return [
+        ("وصف البرنامج",product["description"],"Published description",summary),
+        ("المنصات"," / ".join(product.get("platforms",[])),"Platforms"," / ".join(product.get("platforms",[]))),
+        ("مراجعة الوظائف","راجع قائمة الوظائف المبينة في هذه الصفحة.","Review features","Review the listed features on this page."),
+        ("حالة الإصدار","راجع حالة الإصدار ومتطلباته.","Release information","Review the published release status and requirements."),
+    ]
+
+
+def product_experience(slug:str,title:str,lang:str,available:bool,product:dict)->str:
     is_en=lang=="en"
     headline=("What will you gain from "+title+"?" if is_en else "كيف سيفيدك "+title+"؟")
     intro=("Four practical reasons to explore this software. Actual availability depends on the published release and limitations."
@@ -121,8 +134,10 @@ def product_experience(slug:str,title:str,lang:str,available:bool)->str:
             else "قيد التطوير — فوائد مستهدفة" if slug=="kitchen"
             else "Preview release — test before production" if is_en
             else "إصدار تجريبي — اختبر قبل الاعتماد")
+    if slug not in BENEFITS:
+        status="Review the published release status" if is_en else "راجع حالة الإصدار المنشورة"
     cards=[]
-    for index,(ar_name,ar_text,en_name,en_text) in enumerate(BENEFITS[slug],1):
+    for index,(ar_name,ar_text,en_name,en_text) in enumerate(BENEFITS[slug] if slug in BENEFITS else source_benefits(product),1):
         name=en_name if is_en else ar_name
         text=en_text if is_en else ar_text
         cards.append('<article class="protech-benefit-card"><span class="protech-benefit-index" aria-hidden="true">'+
@@ -134,6 +149,8 @@ def product_experience(slug:str,title:str,lang:str,available:bool)->str:
       '</strong><p>'+("This is a Beta/Preview or an in-development project, not a final certified release. For orders or enquiries, contact us via WhatsApp or email."
                      if is_en else "هذه البرامج تجريبية أو قيد التطوير وليست إصدارات نهائية معتمدة؛ للطلب أو الاستفسار تواصل معنا عبر واتساب أو البريد الإلكتروني.")+
       '</p></div>'+email_link(lang,title)+'</div>')
+    if slug not in BENEFITS:
+        call_to_action='<div class="protech-benefit-contact"><div><strong>'+("Developer enquiries" if is_en else "استفسارات المطور")+'</strong><p>'+("Review release requirements and contact the developer for questions." if is_en else "راجع متطلبات الإصدار وتواصل مع المطور للاستفسار.")+'</p></div>'+email_link(lang,title)+'</div>'
     return (START+'<section class="protech-program-experience" aria-label="'+
       ("Benefits of this program" if is_en else "مميزات وفوائد البرنامج")+
       '"><div class="protech-benefit-head"><div><span class="protech-benefit-kicker">'+
@@ -147,7 +164,7 @@ def load_catalog()->list[dict]:
     m=re.search(r"window\.AL_GHAD_PRODUCTS\s*=\s*(\[[\s\S]*?\]);",s)
     if not m:raise RuntimeError("Missing product source")
     records=[p for p in json.loads(m.group(1)) if p["id"]!="masareef"]
-    assert len(records)==len(BENEFITS) and {p["id"] for p in records}==set(BENEFITS)
+    if len(records)!=len({p["id"] for p in records}):raise ValueError("Duplicate product identifier")
     return records
 
 def update_one(relative:str,lang:str,product:dict|None):
@@ -160,7 +177,7 @@ def update_one(relative:str,lang:str,product:dict|None):
         if s.count("</head>")!=1:raise ValueError("Invalid head in "+relative)
         s=s.replace("</head>",CSS+"\n</head>",1)
     if product:
-        block=product_experience(product["id"],product["title"],lang,product["status"]=="public")
+        block=product_experience(product["id"],product["title"],lang,product["status"]=="public",product)
         if lang=="ar":
             # After the real description, before the technical features/use-case list.
             marker=re.search(r'<p class="long-description">.*?</p>',s,flags=re.S)
@@ -172,6 +189,9 @@ def update_one(relative:str,lang:str,product:dict|None):
             pos=marker.end()
         s=s[:pos]+"\n"+block+"\n"+s[pos:]
         # Existing feature and use-case lists remain unchanged, providing factual detail and accessibility.
+    if relative=="programs/masareef/index.html" and 'href="mailto:'+EMAIL not in s:
+        if s.count("</main>")!=1:raise ValueError("Missing Masareef main")
+        s=s.replace("</main>",email_link(lang)+"</main>",1)
     if s.count("</body>")!=1:raise ValueError("Body marker invalid: "+relative)
     filepath.write_text(s,encoding="utf-8",newline="\n")
     print("ENHANCED",relative,"PRODUCT",product["id"] if product else "-",flush=True)
@@ -183,7 +203,9 @@ def main():
         product_urls["/programs/"+p["id"]+"/"]=p
     sitemap=(ROOT/"sitemap.xml").read_text(encoding="utf-8")
     urls=re.findall(r"<loc>https://alghad\.digital(/[^<]*)</loc>",sitemap)
-    assert len(urls)==len(set(urls))==2*(13+len(BENEFITS))+1  # + Arabic-only Masareef Plus
+    expected_products=set(product_urls)|{"/en"+url for url in product_urls}
+    assert len(urls)==len(set(urls))==2*(13+len(records))+1  # + Arabic-only Masareef Plus
+    assert expected_products.issubset(urls)
     for url in urls:
         lang="en" if url.startswith("/en/") else "ar"
         normalized=url[3:] if lang=="en" else url

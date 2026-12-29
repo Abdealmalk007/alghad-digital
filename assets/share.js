@@ -144,6 +144,7 @@
       button.setAttribute("aria-expanded","false");
       if(after){button.classList.add("alghad-page-share");target.after(button)}else target.append(button);
     }
+    if(button.hasAttribute("data-static-share"))button.disabled=false;
     if(button.dataset.shareUrl!==details.url||button.dataset.shareTitle!==details.title){
       button.dataset.shareUrl=details.url;button.dataset.shareTitle=details.title;
       button.setAttribute("aria-label",details.label+": "+details.title);

@@ -22,7 +22,10 @@
         const url = new URL(location.href);
         url.hash = "category-" + id;
         history.replaceState(null, "", url.pathname + url.search + url.hash);
-      } catch (_) { /* Categorized stories work without History API. */ }
+      } catch (_) {
+        // Selection succeeded; replacing the URL is optional in restricted browsers.
+        return true;
+      }
     }
     return true;
   };
@@ -52,9 +55,19 @@
   if (top) top.addEventListener("click", () => window.scrollTo({
     top: 0, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth"
   }));
-  const hash = decodeURIComponent(location.hash.replace(/^#category-/, ""));
-  select(hash && hash !== location.hash ? hash : tabs[0].dataset.top5Id);
+  const categoryFromHash = () => {
+    if (!location.hash.startsWith("#category-")) return null;
+    try {
+      const id = decodeURIComponent(location.hash.slice(10));
+      return /^[a-z0-9-]+$/.test(id) ? id : null;
+    } catch (_) {
+      // Malformed or incomplete percent escapes in a shared URL are untrusted input.
+      return null;
+    }
+  };
+  if (!select(categoryFromHash())) select(tabs[0].dataset.top5Id);
   window.addEventListener("hashchange", () => {
-    if (location.hash.startsWith("#category-")) select(location.hash.slice(10));
+    const id = categoryFromHash();
+    if (id) select(id);
   });
 })();

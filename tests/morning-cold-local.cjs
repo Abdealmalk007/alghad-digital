@@ -1,0 +1,16 @@
+const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
+const base='http://127.0.0.1:8766';
+(async()=>{let b=await chromium.launch({channel:'chrome'}), results=[];try{
+for(const route of ['/','/en/','/programs/','/en/programs/','/news/','/en/news/'])for(const width of [400,662,1440])for(const colorScheme of ['light','dark']){
+let ctx=await b.newContext({viewport:{width,height:950},colorScheme,serviceWorkers:'block'}),p=await ctx.newPage();
+let errors=[];p.on('pageerror',e=>errors.push(String(e)));p.on('response',r=>{if(r.status()>=400&&r.url().startsWith(base))errors.push(r.status()+' '+r.url())});
+try{await ctx.route('**/*',r=>new URL(r.request().url()).origin===base?r.continue():r.abort());
+await p.addInitScript(()=>{window.shifts=[];new PerformanceObserver(l=>{for(const e of l.getEntries())if(!e.hadRecentInput)window.shifts.push([e.startTime,e.value])}).observe({type:'layout-shift',buffered:true})});
+await p.goto(base+route,{waitUntil:'load',timeout:25000});await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(850);
+const data=await p.evaluate(()=>{let max=0,sum=0,start=0,last=0;for(const [t,v] of window.shifts){if(!sum||t-last>=1000||t-start>=5000){sum=v;start=t}else sum+=v;last=t;max=Math.max(max,sum)}
+const vis=e=>e&&e.getClientRects().length&&getComputedStyle(e).visibility==='visible';return {cls:+max.toFixed(4),ready:!!document.querySelector('header .v8-ready'),search:!!document.querySelector('#sitewide-search-trigger'),lang:[...document.querySelectorAll('header a[hreflang]')].filter(vis).length,overflow:document.documentElement.scrollWidth-innerWidth,grid:document.querySelector('main .directory-grid,main .en-grid')?getComputedStyle(document.querySelector('main .directory-grid,main .en-grid')).gridTemplateColumns:null,cardFont:document.querySelector('main .directory-card p,main .en-product-card p')?getComputedStyle(document.querySelector('main .directory-card p,main .en-product-card p')).fontSize:null}});
+const pass=data.cls<=0.1&&data.ready&&data.search&&data.lang===1&&data.overflow<=1&&!errors.length&&(!(width===400&&route.includes('programs'))||(data.grid?.trim().split(/\s+/).length===1&&parseFloat(data.cardFont)>=16)); results.push({route,width,colorScheme,...data,errors,pass});console.log(JSON.stringify(results.at(-1)));
+if((route==='/'&&width===662&&colorScheme==='dark')||(route==='/en/programs/'&&width===400&&colorScheme==='light')||(route==='/'&&width===1440&&colorScheme==='light')||(route==='/en/'&&width===1440&&colorScheme==='dark')){const decline=p.locator('.protech-analytics-choice.decline').first();if(await decline.isVisible())await decline.click();await p.screenshot({path:'../../outputs/omar-review-'+(route.replaceAll('/','')||'home')+'-'+width+'-'+colorScheme+'.png'});}
+}catch(e){results.push({route,width,colorScheme,pass:false,error:String(e),errors});console.log(JSON.stringify(results.at(-1)))}finally{await ctx.close()}
+}
+}finally{await b.close()}console.log('COLD_SUMMARY',JSON.stringify({total:results.length,passed:results.filter(x=>x.pass).length,maxCLS:Math.max(...results.map(x=>x.cls||0)),failed:results.filter(x=>!x.pass)}));if(results.some(x=>!x.pass))process.exitCode=1})().catch(e=>{console.error(e);process.exitCode=2});

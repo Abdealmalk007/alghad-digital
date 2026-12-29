@@ -15,7 +15,7 @@ from build_news_stream import SOURCES, STREAM, apply_page
 from editorial_order import rank_news
 from news_fragments import FragmentSpans
 from home_hub import refresh_top
-from home_front_news import apply_front
+from home_front_news import apply_front, edition_payload
 
 ROOT = Path(__file__).resolve().parents[1]
 TOPICS = {"ai": "ai-news", "companies": "tech-companies", "cars": "cars"}
@@ -32,6 +32,7 @@ def build():
         **{slug: (("p", "updated"), ("div", "news-grid")) for slug in TOPICS.values()},
         **{"en/" + slug: (("div", "en-news-grid"),) * 2 for slug in TOPICS.values()},
     }
+    top = edition_payload(top, general)
     outputs = {}
     with TemporaryDirectory() as temp:
         tmp = Path(temp)
@@ -84,8 +85,9 @@ def build():
     outputs[home] = apply_front(refresh_top(outputs[home], True, top), True, top)
     ar_home=ROOT/"index.html"
     outputs[ar_home]=apply_front(refresh_top(ar_home.read_text(encoding="utf8"), False, top), False, top)
+    from language_links import normalize_language_links
     for path, html in outputs.items():
-        path.write_text(html, encoding="utf8", newline="\n")
+        path.write_text(normalize_language_links(html), encoding="utf8", newline="\n")
     print(f"NEWS_PAGE_FRAGMENTS_PASS {len(outputs)}")
 
 

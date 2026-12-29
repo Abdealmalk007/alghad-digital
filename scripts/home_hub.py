@@ -1,10 +1,10 @@
 """Independent home sections: editorial rendering never reads the software catalog."""
 from pathlib import Path
 from html import escape
-from urllib.parse import urlsplit
+from build_news_stream import safe_url
 import json,re
 from editorial_order import timestamp, news_art
-from home_front_news import apply_front
+from home_front_news import apply_front, identity, select_stories, edition_payload
 from arabic_coverage import has_arabic_headline
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -22,16 +22,18 @@ def block(title,href,labels,items,cls,en,tag='div'):
     wrap='en-shell' if en else 'shell'
     return f'<section class="{wrap} home-hub-block" aria-label="{esc(title)}"><div class="home-hub-head"><h2>{esc(title)}</h2><a href="{esc(href)}">{esc(labels)}</a></div><{tag} class="{cls}">{items}</{tag}></section>'
 
-def top_markup(en, payload):
+def top_markup(en, payload, *, below_front=False):
+    featured = {identity(row) for _, row in select_stories(payload, en)} if below_front else set()
     stories=[]
     for k,group in payload.get('topics',{}).items():
         if k not in TOP_KEYS:continue
         for item in group:
             if not en and not has_arabic_headline(item):continue
-            url=urlsplit(item['url'])
-            if url.scheme!='https' or not url.hostname or url.username or url.password:continue
-            if timestamp(item.get('published_at')) < timestamp(payload.get('generated_at'))-7*86400:continue
-            stories.append((k,item,(url.hostname,url.path)))
+            if not safe_url(item.get('url')):continue
+            if not 0 <= timestamp(payload.get('generated_at'))-timestamp(item.get('published_at')) <= 7*86400:continue
+            u=identity(item)
+            if u in featured:continue
+            stories.append((k,item,u))
     def rank(row):
         i=row[1]; return (-int(timestamp(i.get('published_at'))//86400),-float(i.get('ranking_score',0)),i.get('rank',99),row[2])
     ordered=sorted(stories,key=rank)
@@ -53,7 +55,7 @@ def top_markup(en, payload):
 def refresh_top(text,en,payload):
     p=re.compile(re.escape(TOP_START)+'.*?'+re.escape(TOP_END),re.S)
     if not p.search(text):return text
-    return p.sub(lambda _:TOP_START+top_markup(en,payload)+TOP_END,text,count=1)
+    return p.sub(lambda _:TOP_START+top_markup(en,payload,below_front=True)+TOP_END,text,count=1)
 
 def add_blocks(text,en):
     base='/en/' if en else '/'
@@ -75,14 +77,16 @@ def add_blocks(text,en):
     lang='en' if en else 'ar'
     reads=''.join(f'<article><small>{esc(a[lang]["category"])}</small><h3><a href="{base}articles/{esc(a["slug"])}/">{esc(a[lang]["title"])}</a></h3><p>{esc(a[lang]["description"])}</p></article>' for a in articles[:8])
     more='View all' if en else 'عرض الكل'
+    top=edition_payload(json.loads((ROOT/'assets/top5-news.json').read_text(encoding='utf8')),
+                        json.loads((ROOT/'assets/news.json').read_text(encoding='utf8')))
     sections=(
         '<!-- HOME_HUB_TOOLS_START -->'+block('10 Windows essentials' if en else 'أهم برامج ويندوز',base+'software/windows/',more,''.join(tools),'home-hub-tools',en)+'<!-- HOME_HUB_TOOLS_END -->'+
         '<!-- HOME_HUB_ARTICLES_START -->'+block('Technology articles' if en else 'المقالات التقنية',base+'articles/',more,reads,'home-hub-articles',en)+'<!-- HOME_HUB_ARTICLES_END -->'+
-        TOP_START+top_markup(en,json.loads((ROOT/'assets/top5-news.json').read_text(encoding='utf8')))+TOP_END)
+        TOP_START+top_markup(en,top,below_front=True)+TOP_END)
     anchor='<!-- APPROVED_NEXT_BEGIN -->'
     if text.count(anchor)!=1:raise ValueError('Expected a single home hub anchor')
     from news_fragments import FragmentSpans
     spans=FragmentSpans(text,('section','#news')).spans
     if len(spans)!=1:raise ValueError('Expected a single news section')
     a,b=spans[0]
-    return apply_front(text[:b]+sections+text[b:], en, json.loads((ROOT/'assets/top5-news.json').read_text(encoding='utf8')))
+    return apply_front(text[:b]+sections+text[b:], en, top)
