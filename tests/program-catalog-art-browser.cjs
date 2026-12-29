@@ -17,22 +17,38 @@ const pause=ms=>new Promise(r=>setTimeout(r,ms));
 
 
 
-  // The new directory deliberately uses a 160px-wide-screen media slot.
-  // Keep checking 16:9 on the legacy layout and contain/no clipping on both.
-  const route='/programs/';
-  await call('Page.navigate',{url:base+route});
-  for(let i=0;i<100;i++){await pause(100);if(await ev('document.readyState==="complete" && !!document.querySelector(".directory-program-art")'))break}
-  const count=await ev('document.querySelectorAll(".directory-program-art").length');
-  assert.equal(count,productCount);
-  for(const width of [1440,768,390])for(const theme of ['light','dark']){
-   await call('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:width===390});
-   await ev('window.AlghadTheme.set('+JSON.stringify(theme)+')');
-   const rows=await ev('(async()=>{const a=[...document.querySelectorAll(".directory-program-art")];for(const x of a){const im=x.querySelector("img");im.loading="eager";await im.decode()}return a.map(x=>{const im=x.querySelector("img"),r=im.getBoundingClientRect();const frame=x.getBoundingClientRect();return {compact:document.body.dataset.uiPage==="programs",fw:frame.width,fh:frame.height,src:im.getAttribute("src"),w:r.width,h:r.height,natural:im.naturalWidth,fit:getComputedStyle(im).objectFit,link:x.getAttribute("href"),visible:r.width>0&&r.height>0}})})()');
-   for(const r of rows){assert.ok(r.visible&&r.natural>0&&r.fit==='contain'&&r.link.endsWith('/'),JSON.stringify(r));if(r.compact){assert.ok(Math.abs(r.h-160)<1&&Math.abs(r.h-r.fh)<1&&Math.abs(r.w-r.fw)<1,JSON.stringify(r))}else{assert.ok(Math.abs(r.w/r.h-16/9)<.06,JSON.stringify(r))}}
-   console.log('CATALOG_BROWSER_PASS',width,theme,rows.length)
+  // Approved catalog uses a proportional 16:9 cover frame at every viewport.
+  // Test actual geometry, image availability, containment and complete inventory
+  // in both languages. The retired 160px fixed-height media slot is not the spec.
+  let verified=0;
+  for(const [route,selector] of [['/programs/','.directory-program-art'],['/en/programs/','.en-product-image']]){
+   await call('Page.navigate',{url:base+route});
+   for(let i=0;i<100;i++){await pause(100);if(await ev('document.readyState==="complete" && !!document.querySelector('+JSON.stringify(selector)+')'))break}
+   const count=await ev('document.querySelectorAll('+JSON.stringify(selector)+').length');
+   assert.equal(count,productCount,route+' complete catalog cover inventory');
+   for(const width of [1440,768,540,390])for(const theme of ['light','dark']){
+    await call('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:width<=600});
+    await ev('window.AlghadTheme.set('+JSON.stringify(theme)+')');
+    const rows=await ev('(async()=>{const a=[...document.querySelectorAll('+JSON.stringify(selector)+')];for(const x of a){const im=x.querySelector("img");im.loading="eager";await im.decode()}return a.map(x=>{const im=x.querySelector("img"),r=im.getBoundingClientRect(),frame=x.getBoundingClientRect(),style=getComputedStyle(x);return {fw:frame.width,fh:frame.height,w:r.width,h:r.height,x:r.left,y:r.top,fx:frame.left,fy:frame.top,bL:parseFloat(style.borderLeftWidth),bR:parseFloat(style.borderRightWidth),bT:parseFloat(style.borderTopWidth),bB:parseFloat(style.borderBottomWidth),src:im.getAttribute("src"),natural:im.naturalWidth,naturalHeight:im.naturalHeight,fit:getComputedStyle(im).objectFit,link:x.getAttribute("href"),visible:r.width>0&&r.height>0}})})()');
+    assert.equal(rows.length,productCount,route+' image count');
+    for(const r of rows){
+     const context=JSON.stringify({route,width,theme,...r});
+     assert.ok(r.visible&&r.natural>0&&r.naturalHeight>0&&r.fit==='contain'&&r.link.endsWith('/'),context);
+     assert.ok(Math.abs(r.fw/r.fh-16/9)<.06,context+' proportional 16:9 frame');
+     assert.ok(Math.abs(r.w-(r.fw-r.bL-r.bR))<1&&Math.abs(r.h-(r.fh-r.bT-r.bB))<1,context+' image fills frame interior');
+     assert.ok(Math.abs(r.x-r.fx-r.bL)<1&&Math.abs(r.y-r.fy-r.bT)<1,context+' image inside frame, no clipping');
+    }
+    if(width<=600){
+     const columns=await ev('getComputedStyle(document.querySelector(".directory-grid,.en-grid")).gridTemplateColumns.trim().split(/\\s+/).length');
+     assert.equal(columns,1,route+' one column on narrow viewport '+width);
+    }
+    verified+=rows.length;
+    console.log('CATALOG_BROWSER_PASS',route,width,theme,rows.length)
+   }
+   const urls=await ev('[...document.querySelectorAll('+JSON.stringify(selector+' img')+')].map(i=>i.getAttribute("src"))');
+   for(const u of urls)assert.equal((await fetch(base+u)).status,200,u);
   }
-  const urls=await ev('[...document.querySelectorAll(".directory-program-art img")].map(i=>i.getAttribute("src"))');
-  for(const u of urls)assert.equal((await fetch(base+u)).status,200,u);
-  console.log('PROGRAM_ART_BROWSER_PASS '+(productCount*6)+' images');
- }finally{if(ws)ws.close();browser.kill();server.close();await pause(400);try{fs.rmSync(profile,{recursive:true,force:true})}catch{}}
+  assert.equal(verified,productCount*16);
+  console.log('PROGRAM_ART_BROWSER_PASS '+verified+' images, 16 bilingual layouts');
+ }finally{if(ws)ws.close();browser.kill();server.close();await pause(400);try{const target=path.resolve(profile);assert.ok(target.startsWith(root+path.sep+"qa-hub-browser-"));fs.rmSync(target,{recursive:true,force:true})}catch{}}
 })().catch(e=>{console.error(e);process.exitCode=1;server.close()});
