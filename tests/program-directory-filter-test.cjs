@@ -8,6 +8,15 @@ const element = () => ({value: '', checked: false, hidden: true, listeners: {},
   focus() { this.focused = true; }});
 const controls = Object.fromEntries(['query', 'downloadable', 'platform', 'reset', 'results', 'empty'].map(id => ['program-' + id, element()]));
 const toolbar = element();
+// These are the real form controls in the static toolbar; results/empty are paragraphs.
+const interactiveIds = ['program-query', 'program-downloadable', 'program-platform', 'program-reset'];
+const interactive = interactiveIds.map(id => controls[id]);
+interactive.forEach(el => { el.disabled = true; });
+toolbar.querySelectorAll = selector => {
+  assert.equal(selector, 'input:disabled,button:disabled,select:disabled');
+  return interactive.filter(el => el.disabled);
+};
+assert.ok(interactive.every(el => el.disabled), 'Static controls start disabled until listeners are installed');
 const cards = [
   ['أداة أندرويد', 'android', true],
   ['Reports Windows Android', 'windows android', true],
@@ -27,6 +36,8 @@ const change = (id, value, event = 'change') => {
   controls['program-' + id].listeners[event]();
 };
 assert.equal(toolbar.hidden, false);
+assert.ok(interactive.every(el => el.disabled === false), 'Controller enables all real form controls');
+assert.equal(toolbar.querySelectorAll('input:disabled,button:disabled,select:disabled').length, 0);
 assert.deepEqual(visible(), [0, 1, 2]);
 change('platform', 'windows'); assert.deepEqual(visible(), [1, 2]);
 controls['program-downloadable'].checked = true;

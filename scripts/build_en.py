@@ -150,6 +150,8 @@ def page(path:str,title:str,description:str,content:str,structured:dict|None=Non
     relative=path.lstrip("/")
     en_url=DOMAIN+"/en/"+relative
     ar_url=DOMAIN+path
+    # Preserve the reviewed header mark on the three redesigned English routes.
+    brand_logo = "/assets/brand/dawn-g.svg" if path in ("/", "/programs/", "/news/") else "/icon-192.png?v=6"
     filename=EN/relative/"index.html" if relative else EN/"index.html"
     filename.parent.mkdir(parents=True,exist_ok=True)
     schema_json=""
@@ -210,7 +212,7 @@ def page(path:str,title:str,description:str,content:str,structured:dict|None=Non
   <header class="en-header">
     <div class="en-shell en-topbar">
       <a href="/en/" class="en-brand" aria-label="Alghad Digital English home">
-        <img src="/icon-192.png?v=6" width="46" height="46" alt="">
+        <img src="{esc(brand_logo)}" width="46" height="46" alt="">
         <span>ALGHAD <em>DIGITAL</em><small>PROTECH SOFTWARE</small></span>
       </a>
       <nav class="en-nav" aria-label="Primary navigation">{nav}</nav>
