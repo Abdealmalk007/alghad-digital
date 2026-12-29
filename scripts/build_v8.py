@@ -37,6 +37,9 @@ def navigation(route,en,other=None):
  idx=2 if en else 1
  names={x[0]:x[idx] for x in ITEMS+MORE}
  names.update({'news/':'News' if en else 'الأخبار','ai-news/':'AI news' if en else 'أخبار الذكاء الاصطناعي','tech-companies/':'Tech companies' if en else 'شركات التقنية','cars/':'Automotive news' if en else 'أخبار السيارات','#faq':'FAQ' if en else 'الأسئلة الشائعة','#approved-categories':'Explore categories' if en else 'استكشف الفئات'})
+ quick = ''
+ if route in ('/', '/en/', '/programs/', '/en/programs/', '/news/', '/en/news/'):
+  quick = f'<a class="quick-contact" href="{path("#contact",en)}">{names["#contact"]}</a>'
  def link(slug):
   url=path('#approved-english-faq' if en and slug=='#faq' else slug,en)
   cur=' aria-current="page"' if url==route else ''
@@ -49,7 +52,7 @@ def navigation(route,en,other=None):
  directory=''.join('<div class="approved-directory-group"><strong>'+esc(b if en else a)+'</strong>'+''.join(link(slug) for slug in slugs)+'</div>' for a,b,slugs in groups)
  if other is None: other=route.removeprefix('/en') if en else '/en'+route
  if route=='/programs/masareef/': other='/en/programs/'
- return '<!-- V8_NAV_BEGIN --><div class="v8-navigation"><button class="v8-mobile-toggle" type="button" aria-controls="v8-nav-list" aria-expanded="false"><span aria-hidden="true">☰</span> '+('Browse sections' if en else 'أقسام الموقع')+'</button><nav id="v8-nav-list" class="v8-nav-list" aria-label="'+('Main sections' if en else 'أقسام الموقع الرئيسية')+'">'+''.join(link(slug) for slug in PRIMARY)+'<details class="v8-more"><summary>'+('All sections' if en else 'كل الأقسام')+'</summary><div class="v8-more-panel approved-directory-panel">'+directory+'</div></details></nav><div class="v8-utility"><a href="'+esc(other)+'" hreflang="'+('ar' if en else 'en')+'" aria-label="'+('العربية' if en else 'English software directory' if route=='/programs/masareef/' else 'English')+'">'+('AR' if en else 'EN')+'</a><button type="button" class="v8-search-button">'+('Search' if en else 'بحث')+' <span aria-hidden="true">⌕</span></button></div></div><!-- V8_NAV_END -->'
+ return '<!-- V8_NAV_BEGIN --><div class="v8-navigation"><button class="v8-mobile-toggle" type="button" aria-controls="v8-nav-list" aria-expanded="false"><span aria-hidden="true">☰</span> '+('Browse sections' if en else 'أقسام الموقع')+'</button>'+quick+'<nav id="v8-nav-list" class="v8-nav-list" aria-label="'+('Main sections' if en else 'أقسام الموقع الرئيسية')+'">'+''.join(link(slug) for slug in PRIMARY)+'<details class="v8-more"><summary>'+('All sections' if en else 'كل الأقسام')+'</summary><div class="v8-more-panel approved-directory-panel">'+directory+'</div></details></nav><div class="v8-utility"><a href="'+esc(other)+'" hreflang="'+('ar' if en else 'en')+'" aria-label="'+('العربية' if en else 'English software directory' if route=='/programs/masareef/' else 'English')+'">'+('AR' if en else 'EN')+'</a><button type="button" class="v8-search-button">'+('Search' if en else 'بحث')+' <span aria-hidden="true">⌕</span></button></div></div><!-- V8_NAV_END -->'
 def tiles(en):
  idx=2 if en else 1
  catalog=json.loads((R/'assets/software-hub/catalog.json').read_text(encoding='utf8'))['items']
@@ -84,6 +87,9 @@ def apply(s,route):
   asset+='<script defer src="/assets/share.js?v=2"></script>'
  asset+='<!-- V8_ASSETS_END -->'
  s=s.replace('</head>',asset+'</head>',1)
+ if route in ('/', '/en/', '/programs/', '/en/programs/', '/news/', '/en/news/'):
+  from static_controls import shell_controls
+  s=shell_controls(s,en)
  s=s.replace('</header>',navigation(route,en)+'</header>',1)
  icons={path(x[0],en):x[3] for x in ITEMS+MORE}
  def hub_icon(m):
@@ -117,7 +123,13 @@ def apply(s,route):
  if footer:s=s[:footer.start()]+social+s[footer.start():]
  else:s=s.replace('</body>',social+'</body>',1)
  from ui_refinement import apply as refine_ui
- return refine_search(refine_ui(s,route),route)
+ s=refine_search(refine_ui(s,route),route)
+ from language_links import normalize_language_links
+ s=normalize_language_links(s)
+ if route in ('/', '/en/', '/programs/', '/en/programs/', '/news/', '/en/news/'):
+  from static_controls import page_share
+  s=page_share(s,en)
+ return s
 def main(routes=None):
  from search_identity import SITEMAPS, write_sitemaps
  if routes is None:write_sitemaps(R)

@@ -117,3 +117,90 @@ html body :is(.directory-card, .en-product-card, .hub-card) p {
 @media (scripting: enabled) and (max-width: 1320px) {
   .v8-navigation:not(.v8-ready):not(:focus-within) .v8-nav-list { display: none; }
 }
+
+/* Shared navigation and reading contrast for the morning edition. */
+/* A duplicate locale switch is not needed when the topbar already has one.
+   Keep the generated utility button on pages without a topbar switch. */
+header:has(.quick-contact):has(.header-actions .lang-toggle,.en-topbar > .en-lang-switch) .v8-utility>a[hreflang] {display:none!important}
+/* Morning pages have a persistent Contact control. Keep WhatsApp in normal
+   document flow from first paint; no floating overlap with cards or dialogs. */
+body:has(.quick-contact) .protech-whatsapp-float {
+  position:static!important;display:flex;width:fit-content!important;height:auto!important;
+  min-height:44px;max-width:90%;padding:10px 16px!important;margin:16px auto!important;
+  border-radius:999px;gap:9px;transform:none!important
+}
+body:has(.quick-contact) .protech-whatsapp-label {display:inline!important}
+
+html[data-v7-theme] body:has(.quick-contact) .alghad-page-share {
+  color:#fff!important;background:#075f59!important;border:1px solid #075f59!important;
+  font:700 1rem/1.5 "IBM Plex Sans Arabic",Arial,sans-serif;min-height:46px;opacity:1!important
+}
+html[data-v7-theme=dark] body:has(.quick-contact) .alghad-page-share {
+  color:#082433!important;background:#8bf0da!important;border-color:#8bf0da!important
+}
+html[data-v7-theme] body:has(.quick-contact) .alghad-page-share:hover {text-decoration:underline;text-underline-offset:4px}
+html[data-v7-theme] body:has(.quick-contact) :is(a,button,summary,input):focus-visible {
+  outline:3px solid var(--quality-focus)!important;outline-offset:3px;box-shadow:0 0 0 3px var(--quality-panel)!important
+}
+html[data-v7-theme] body:has(.quick-contact) :is(.home-front-source,.home-front-updated,.home-front-note,.home-front-category,.home-front-rank,.news-stream-meta,.news-stream-time,.translation-disclaimer,.release-facts,.en-product-meta) {
+  font-size:.92rem!important;line-height:1.6
+}
+html[data-v7-theme] body:has(.quick-contact) :is(.home-front-card:not(.home-front-lead) .home-front-source,.home-front-updated,.home-front-note,.news-stream-meta,.news-stream-time,.translation-disclaimer,.release-facts,.en-product-meta) {color:var(--quality-muted)!important}
+html[data-v7-theme] body:has(.quick-contact) :is(.news-stream-headline,.home-front-card:not(.home-front-lead) h3,.directory-card h2,.en-product-card h3,.product-card h3,.pre-product-card h3) {
+  font-size:clamp(1.1rem,1.36vw,1.3rem)!important;line-height:1.55!important
+}
+html[data-v7-theme] body:has(.quick-contact) :is(.directory-card,.en-product-card,.product-card,.pre-product-card) p {
+  font-size:1rem!important;color:var(--quality-text)!important;line-height:1.75!important
+}
+html[data-v7-theme] header:has(.quick-contact) :is(.en-topbar,.header-inner) {
+  display:flex!important;flex-wrap:nowrap!important;align-items:center;gap:8px!important;
+  max-width:1440px;width:100%!important;padding:8px clamp(12px,2vw,28px)!important;
+  margin:auto;min-height:64px;box-sizing:border-box;justify-content:flex-start!important
+}
+html[data-v7-theme] header:has(.quick-contact) :is(.brand,.logo,.en-brand) {
+  display:flex;align-items:center;gap:10px;margin-inline-end:auto!important;color:var(--quality-text);flex:none
+}
+html[data-v7-theme] header:has(.quick-contact) :is(.brand,.logo,.en-brand) img {width:40px;height:40px;object-fit:contain}
+html[data-v7-theme] header:has(.quick-contact) :is(.brand,.logo,.en-brand) small {font-size:.68rem;color:var(--quality-muted)}
+html[data-v7-theme] .v8-navigation .quick-contact {
+  display:inline-flex!important;align-items:center;justify-content:center;min-height:44px;
+  border-radius:10px;padding-inline:14px;background:#075f59;color:white!important;
+  text-decoration:none;font-size:1rem;white-space:nowrap;order:2
+}
+html[data-v7-theme] .quick-contact:hover{text-decoration:underline}
+html[data-v7-theme] .v8-navigation:has(.quick-contact) {min-height:54px}
+html[data-v7-theme] .v8-navigation:has(.quick-contact) .v8-mobile-toggle {margin-inline-end:auto}
+@media(min-width:1321px){
+  html[data-v7-theme] header:has(.quick-contact) .v8-nav-list {order:0}
+  html[data-v7-theme] header:has(.quick-contact) .v8-utility {order:1}
+  html[data-v7-theme] header:has(.header-cta) .quick-contact {display:none!important}
+}
+@media(max-width:1320px) and (scripting:enabled){
+  header:has(.quick-contact) .v8-navigation:not(.v8-open) #v8-nav-list {display:none!important}
+}
+@media(max-width:760px){
+  html[data-v7-theme] header:has(.quick-contact) :is(.en-topbar,.header-inner) {gap:5px!important;padding:8px 12px!important}
+  html[data-v7-theme] header:has(.quick-contact) :is(.brand,.logo,.en-brand) {gap:6px;min-width:0;flex-shrink:1;font-size:.9rem}
+  html[data-v7-theme] header:has(.quick-contact) :is(.brand,.logo,.en-brand) img {width:34px;height:34px}
+  html[data-v7-theme] header:has(.quick-contact) :is(.lang-toggle,.en-lang-switch,.v6-theme,.v7-header-search,.theme-toggle) {
+    display:inline-flex;justify-content:center;align-items:center;box-sizing:border-box;
+    padding:0!important;margin:0!important;flex:0 0 44px!important;width:44px!important;
+    min-width:44px!important;height:44px!important;min-height:44px!important
+  }
+  html[data-v7-theme] header:has(.quick-contact) .en-lang-switch span {display:none}
+  html[data-v7-theme] header.en-header:has(.quick-contact) .v6-theme {font-size:0!important}
+  header.en-header:has(.quick-contact) .v6-theme:before {content:"☾";font:24px Arial}
+  html[data-v7-theme=dark] header.en-header:has(.quick-contact) .v6-theme:before {content:"☀"}
+  html[data-v7-theme] header:has(.quick-contact) .v8-navigation {gap:5px}
+  html[data-v7-theme] header:has(.quick-contact) .quick-contact {padding-inline:9px;font-size:.91rem}
+}
+@media(max-width:360px){
+  html[data-v7-theme] header.en-header:has(.quick-contact) .en-brand span {font-size:11px}
+  html[data-v7-theme] header.en-header:has(.quick-contact) .en-brand small {font-size:9px}
+}
+
+/* Keep generated theme control geometry identical before and after setup. */
+header:has(.quick-contact) .v7-static-theme{flex:0 0 112px;min-width:112px;width:112px;height:44px;min-height:44px;white-space:nowrap}
+@media(max-width:1120px){header:has(.quick-contact) .v7-static-theme{flex:0 0 44px!important;width:44px!important;min-width:44px!important;font-size:0!important;padding:0!important}
+header:has(.quick-contact) .v7-static-theme:before{content:"☀";font:22px Arial}
+html[data-v7-theme=light] header:has(.quick-contact) .v7-static-theme:before{content:"☾"}}

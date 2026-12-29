@@ -6,8 +6,9 @@ const root=path.resolve(__dirname,"..");
 const read=p=>fs.readFileSync(path.join(root,p),"utf8");
 const workflow=read(".github/workflows/update-tech-news.yml");
 const schedule=[...workflow.matchAll(/^\s*- cron: "([0-9* ,/]+)"\s*(?:#.*)?$/gm)].map(m=>m[1]);
-assert.deepEqual(schedule,["30 4 * * *","17 5 * * *","47 7 * * *","13 11 * * *"]);
+assert.deepEqual(schedule,["30 4 * * *","0 5 * * *","17 5 * * *","47 7 * * *","13 11 * * *"]);
 assert.ok(workflow.includes("workflow_dispatch:"));
+assert.equal((workflow.match(/^\s+ref: main\b/gm)||[]).length,2,"Guard and refresh must checkout current main even for queued events");
 assert.ok(workflow.includes("cancel-in-progress: false"),"Preserve serialized updates");
 const steps=[
  "scripts/update_news.py",
@@ -38,4 +39,4 @@ assert.equal(new Set(Object.keys(industry.topics)).size,3);
 assert.ok(general.generated_at && industry.generated_at);
 assert.ok(read("scripts/news_health_report.py").includes("GITHUB_STEP_SUMMARY"));
 assert.ok(read("scripts/news_health_report.py").includes("published_at"));
-console.log("NEWS_REFRESH_RELIABILITY_PASS",JSON.stringify({scheduleCount:schedule.length,main:"07:30 Asia/Riyadh",backup:["08:17","10:47","14:13"],articleCount:general.articles.length}));
+console.log("NEWS_REFRESH_RELIABILITY_PASS",JSON.stringify({scheduleCount:schedule.length,main:"07:30 Asia/Riyadh",backup:["08:00","08:17","10:47","14:13"],articleCount:general.articles.length}));

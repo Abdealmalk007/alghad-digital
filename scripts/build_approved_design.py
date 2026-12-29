@@ -228,6 +228,11 @@ def english_faq():
 
 def apply_home(path,en):
     t=path.read_text(encoding='utf8')
+    title='Welcome to Alghad Digital' if en else 'أهلًا بكم في الغد الرقمي'
+    welcome='<!-- ALGHAD_WELCOME_BEGIN --><section class="alghad-welcome shell" aria-label="'+escape(title)+'"><img src="/assets/brand/dawn-g.svg" width="44" height="44" alt="" decoding="async"><div class="alghad-welcome__copy"><strong class="alghad-welcome__title">'+escape(title)+'</strong></div></section><!-- ALGHAD_WELCOME_END -->'
+    t=re.sub(r'<!-- ALGHAD_WELCOME_BEGIN -->.*?<!-- ALGHAD_WELCOME_END -->','',t,flags=re.S)
+    t,count=re.subn(r'<main\b[^>]*>',lambda m:m[0]+welcome,t,count=1)
+    if count!=1: raise ValueError('Missing home main element: '+str(path))
     t=re.sub(r'<!-- APPROVED_NEXT_BEGIN -->.*?<!-- APPROVED_NEXT_END -->','',t,flags=re.S)
     t=re.sub(r'<!-- APPROVED_CATEGORIES_BEGIN -->.*?<!-- APPROVED_CATEGORIES_END -->','',t,flags=re.S)
     t=re.sub(r'<!-- V8_PORTAL_BEGIN -->.*?<!-- V8_PORTAL_END -->',lambda _:quick_panel(en),t,count=1,flags=re.S)
@@ -328,8 +333,8 @@ def apply_home(path,en):
     return re.sub(r'(?m)^[ \t]+$', '', t)
 
 def with_css(t,home=False):
-    t=re.sub(r'<link rel="stylesheet" href="/assets/approved-design\.css\?v=\d+">','',t)
-    return t.replace('</head>',(CSS.replace('?v=2','?v=4') if home else CSS)+'</head>',1)
+    t=re.sub(r'<link rel="stylesheet" href="/assets/approved-design\.css(?:\?v=[^"]+)?">','',t)
+    return t.replace('</head>',(CSS.replace('?v=2','?v=4-welcome1') if home else CSS)+'</head>',1)
 
 def main():
     for en in (False,True):
@@ -349,5 +354,7 @@ def main():
             page.write_text(with_css(clean_social(page.read_text(encoding='utf8'),en)),encoding='utf8',newline='\n')
     from build_news_stream import apply as apply_news_stream
     apply_news_stream(ROOT)
+    from store_release_links import main as apply_store_links
+    apply_store_links()
     print('APPROVED_DESIGN_APPLIED')
 if __name__=='__main__': main()

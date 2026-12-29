@@ -10,6 +10,7 @@ from urllib.parse import urlparse
 import json
 import re
 import sys
+import unicodedata
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -244,6 +245,11 @@ def main() -> None:
     }
     json_payload = json.dumps(manifest, ensure_ascii=False, separators=(",", ":"))
     json_payload = json_payload.replace("<", "\\u003c").replace(">", "\\u003e").replace("\u2028", "\\u2028")
+    # Escape formatting controls rather than deleting them: retain the original
+    # publisher text after JSON parsing, but make invisible characters auditable
+    # in the generated JavaScript. Escape both JavaScript line separators.
+    controls = {ch for ch in json_payload if unicodedata.category(ch) == "Cf" or ch in "\u2028\u2029"}
+    json_payload = json_payload.translate({ord(ch): json.dumps(ch, ensure_ascii=True)[1:-1] for ch in controls})
     # A JavaScript payload allows loading on demand without weakening CSP connect-src 'none'.
     index_path = ASSETS / "site-search-index.js"
     index_path.write_text("window.AL_GHAD_SITE_SEARCH = " + json_payload + ";\n", encoding="utf-8", newline="\n")

@@ -99,3 +99,30 @@ body[data-ui-page="home"] #home-front-news ~ #home .hero-layout {max-width:min(1
  .home-front-card{transition:border-color .16s ease}
  .home-front-card:hover{border-color:var(--v8-primary,#0b766c)}
 }
+
+/* Morning edition */
+#home-front-news{max-width:1280px;margin-inline:auto;padding-inline:clamp(14px,3vw,36px);box-sizing:border-box}
+#home-front-news .home-front-grid{gap:14px}
+.morning-security{--scene:url(morning-security.svg)}
+.morning-tech{--scene:url(morning-tech.svg)}
+.morning-ai{--scene:url(morning-ai.svg)}
+.morning-software{--scene:url(morning-software.svg)}
+#home-front-news .home-front-lead{isolation:isolate;overflow:hidden;background:#06162c;border-radius:22px;border-color:#20506a}
+.home-front-lead::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--scene) center left/cover no-repeat;transform:translateX(-34%)}
+[dir=ltr] .home-front-lead::before{transform:translateX(34%)}
+.home-front-lead::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,transparent 13%,#06162cd9 36%,#06162c 70%)}
+[dir=ltr] .home-front-lead::after{transform:scaleX(-1)}
+#home-front-news .home-front-lead .home-front-card-copy{width:74%}
+#home-front-news .home-front-lead h3{font-size:clamp(1.35rem,2vw,1.85rem);line-height:1.5;margin-bottom:9px;text-wrap:balance}
+.home-front-source a{color:inherit;text-underline-offset:4px}
+.morning-brief{color:#daebf7;font-size:1rem;line-height:1.75;margin:14px 0}
+#home-front-news .morning-read{display:inline-flex;align-items:center;min-height:44px;padding-inline:20px;border-radius:12px;background:#91f6df;color:#062539;font-weight:800;text-decoration:none}
+#home-front-news .morning-read:hover{background:white}
+@media(max-width:940px){
+ #home-front-news .home-front-grid{grid-template-columns:1fr}
+ #home-front-news .home-front-lead .home-front-card-copy{width:100%}
+ #home-front-news .home-front-lead{padding:18px}
+ #home-front-news .home-front-lead::before{transform:none;background-position:center -82px;background-size:400px auto}
+ #home-front-news .home-front-lead::after{background:linear-gradient(transparent 90px,#06162c 167px)}
+ #home-front-news .home-front-lead .home-front-card-top{margin-top:132px}
+}

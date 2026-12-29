@@ -11,6 +11,8 @@ from html import escape
 from urllib.parse import quote
 import json
 import re
+import base64
+import hashlib
 
 ROOT = Path(__file__).resolve().parents[1]
 PHONE = "966503276927"
@@ -99,24 +101,41 @@ def accessible_meta(text: str, lang: str) -> str:
     return text
 
 
+def authorize_theme_bootstrap(text: str, csp_meta: str = CSP_META) -> str:
+    """Authorize only the checked-in V7 bootstrap, never arbitrary inline HTML."""
+    scripts = re.findall(r'<script id="v7-theme-bootstrap">([\s\S]*?)</script>', text)
+    if not scripts:
+        return csp_meta
+    known = (ROOT / "assets/v7-theme.js").read_text(encoding="utf-8").strip()
+    if len(scripts) != 1 or scripts[0] != known or "</script" in known.lower():
+        raise ValueError("Unexpected inline theme bootstrap; refusing CSP authorization")
+    source = "'sha256-" + base64.b64encode(hashlib.sha256(known.encode("utf-8")).digest()).decode("ascii") + "'"
+    for directive in ("script-src", "script-src-elem"):
+        prefix = directive + " 'self'"
+        if prefix in csp_meta and prefix + " " + source not in csp_meta:
+            csp_meta = csp_meta.replace(prefix, prefix + " " + source, 1)
+    return csp_meta
+
+
 def patch(route: str, products: dict[str,str]) -> None:
     relative = route.lstrip("/") + "index.html"
     page = ROOT / relative
     if not page.is_file():
         raise FileNotFoundError(page)
     text = page.read_text(encoding="utf-8")
+    csp_meta = authorize_theme_bootstrap(text)
     count = len(CSP_RE.findall(text))
     if count > 1:
         raise ValueError(f"Duplicate CSP meta in {relative}: {count}")
     if count == 1:
-        text = CSP_RE.sub(CSP_META, text, count=1)
+        text = CSP_RE.sub(csp_meta, text, count=1)
     else:
         # Some generated catalog pages lacked CSP entirely; add it at the
         # beginning of <head> so it applies before later resource loading.
         head = re.search(r"<head(?:\\s[^>]*)?>", text, flags=re.I)
         if not head:
             raise ValueError(f"Missing HTML head in {relative}")
-        text = text[:head.end()] + "\n" + CSP_META + text[head.end():]
+        text = text[:head.end()] + "\n" + csp_meta + text[head.end():]
     existing_contacts = list(re.finditer(re.escape(START) + r"[\s\S]*?" + re.escape(END), text))
     if len(existing_contacts) > 1:
         raise ValueError(f"Multiple WhatsApp contact blocks in {relative}")
@@ -138,7 +157,7 @@ def patch(route: str, products: dict[str,str]) -> None:
         text = text.replace("</body>", marker + "\n</body>", 1)
     text = accessible_meta(text, lang)
     assert text.count(START) == text.count(END) == 1
-    assert text.count(CSP_META) == 1
+    assert text.count(csp_meta) == 1
     page.write_text(text, encoding="utf-8", newline="\n")
 
 def main() -> None:

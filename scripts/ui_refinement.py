@@ -30,11 +30,13 @@ def annotate_platforms(source):
         english = 'class="en-product-card"' in card
         facts = [] if english else [part.title()
                                     for part in re.findall(r'android(?: 8\+)?|windows', platforms[ident[1]])]
-        if releases[ident[1]].get('channel') == 'preview':
+        if releases.get(ident[1],{}).get('channel') == 'preview':
             facts.append('Preview download' if english else '\u062a\u0646\u0632\u064a\u0644 \u062a\u062c\u0631\u064a\u0628\u064a')
         if facts:
             badges = ''.join(f'<bdi>{escape(fact)}</bdi>' for fact in facts)
             card = re.sub(r'</h[23]>', lambda m: m[0] + '<div class="release-facts">' + badges + '</div>', card, count=1)
+        from static_controls import card_share
+        card=card_share(card,english)
         return card.replace('<article ', '<article data-platforms="' + escape(platforms[ident[1]], quote=True) + '" ', 1)
 
     annotated = re.sub(r'<article\b[^>]*class="(?:directory-card|en-product-card)"[^>]*>.*?</article>', annotate, source, flags=re.DOTALL)
@@ -82,9 +84,9 @@ def apply(source, route):
         grid = '<div class="en-grid">' if en else '<div class="directory-grid">'
         if grid not in source:
             raise ValueError('Missing program directory grid')
-        toolbar = f'''<div class="ui-program-toolbar" hidden><label for="program-query">{'Search our programs' if en else 'ابحث في برامجنا'}</label><div class="ui-program-search"><input id="program-query" type="search" placeholder="{'Name or task…' if en else 'اسم البرنامج أو المهمة…'}"><button id="program-reset" type="button">{'Clear' if en else 'مسح'}</button></div><label class="ui-program-availability"><input id="program-downloadable" type="checkbox">{'Available downloads only' if en else 'البرامج المتاحة للتنزيل فقط'}</label><p id="program-results" role="status" aria-live="polite"></p><p id="program-empty" hidden>{'No matches. Try another word or clear the filters.' if en else 'لا توجد نتائج. جرّب كلمة أخرى أو امسح المرشحات.'}</p></div><script defer src="/assets/program-directory.js?v=1"></script>'''
+        toolbar = f'''<div class="ui-program-toolbar"><label for="program-query">{'Search our programs' if en else 'ابحث في برامجنا'}</label><div class="ui-program-search"><input id="program-query" type="search" disabled placeholder="{'Name or task…' if en else 'اسم البرنامج أو المهمة…'}"><button id="program-reset" type="button" disabled>{'Clear' if en else 'مسح'}</button></div><label class="ui-program-availability"><input id="program-downloadable" type="checkbox" disabled>{'Available downloads only' if en else 'البرامج المتاحة للتنزيل فقط'}</label><p id="program-results" role="status" aria-live="polite"></p><p id="program-empty" hidden>{'No matches. Try another word or clear the filters.' if en else 'لا توجد نتائج. جرّب كلمة أخرى أو امسح المرشحات.'}</p></div><script defer src="/assets/program-directory.js?v=1"></script>'''
         platform_filter = (f'<div class="ui-program-platform"><label for="program-platform">'
-                           f'{"Platform" if en else "النظام"}</label><select id="program-platform">'
+                           f'{"Platform" if en else "النظام"}</label><select id="program-platform" disabled>'
                            f'<option value="all">{"All platforms" if en else "كل الأنظمة"}</option>'
                            f'<option value="windows">{"Windows" if en else "ويندوز"}</option>'
                            f'<option value="android">{"Android" if en else "أندرويد"}</option></select></div>')
@@ -92,6 +94,8 @@ def apply(source, route):
         toolbar = toolbar.replace('program-directory.js?v=1', 'program-directory.js?v=2')
         if en:
             toolbar += '<h2 class="directory-list-heading">ProTech programs</h2>'
+        count=len(re.findall(r'class="(?:directory-card|en-product-card)"',source))
+        toolbar=toolbar.replace('aria-live="polite"></p>',f'aria-live="polite">{count} / {count}</p>')
         source = source.replace(grid, '<!-- UI_REFINEMENT_BEGIN -->' + toolbar + '<!-- UI_REFINEMENT_END -->' + grid, 1)
         source = annotate_platforms(source)
     if brand:

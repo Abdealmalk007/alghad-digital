@@ -2,7 +2,7 @@
 from datetime import datetime, timezone, timedelta
 from itertools import groupby
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import parse_qsl, urlsplit
 from zoneinfo import ZoneInfo
 import html
 import json
@@ -44,16 +44,29 @@ def safe_url(value):
         return False
 
 
+def story_identity(value):
+    """Ignore tracking and fragments, retain meaningful query parameters."""
+    parsed = urlsplit(value)
+    query = tuple(sorted((k, v) for k, v in parse_qsl(parsed.query, keep_blank_values=True)
+                         if not k.lower().startswith("utm_")
+                         and k.lower() not in {"fbclid", "gclid", "msclkid"}))
+    return parsed.hostname, parsed.path.rstrip("/"), query
+
+
 def edition(general, industry, en):
     articles = general.get("articles", [])
+    latest = parse_time(general.get("generated_at"))
     if en:
-        featured = publisher_highlights(articles, each=2)
+        featured = publisher_highlights(articles, each=2, now=latest)
+        # Keep unavailable translations discoverable in the English edition;
+        # the 30-story reserve limit must not hide them in both languages.
+        official = [row for key in TOPICS for row in industry.get("topics", {}).get(key, {}).get("articles", [])]
+        english_only = [row for row in articles + official if row.get("translation_status") == "unavailable"]
         articles = rank_news(featured) + rank_news([
             row for key in TOPICS for row in industry.get("topics", {}).get(key, {}).get("articles", [])[:8]
-        ])
+        ]) + rank_news(english_only)
     # A small, optional selection of original publisher reports with cleared art.
     # It never modifies the fetched news feed or its reported update time.
-    latest = parse_time(general.get("generated_at"))
     if latest:
         for url, photo in approved_news_photos().items():
             row = photo.get("editorial_article") if isinstance(photo, dict) else None
@@ -79,11 +92,12 @@ def edition(general, industry, en):
             continue
         if en and (not re.search(r"[A-Za-z]{3}", title) or len(re.findall(r"[\u0621-\u064a]", title)) > 10):
             continue
-        items.setdefault(url, (date, row))
+        items.setdefault(story_identity(url), (date, row))
     return sorted(items.values(), key=lambda pair: (-pair[0].timestamp(), pair[1]["url"]))
 
 
 def report(general, industry, en):
+    from static_controls import share_button
     path = "/en/" if en else "/"
     links = [
         ("top-5/", "TOP 5", "أفضل 5 أخبار"),
@@ -103,6 +117,12 @@ def report(general, industry, en):
     if en:
         parts.append('<p class="news-stream-intro">Top stories from global technology publishers and official newsrooms, in publication order.</p>')
     rows = edition(general, industry, en)
+    priority = {a["url"] for a in rank_news(
+        [row for _, row in rows], general.get("generated_at"))[:3]}
+    updated = parse_time(general.get("generated_at"))
+    if updated:
+        label = "Last successful refresh" if en else "آخر تحديث ناجح"
+        parts.append(f'<p class="stream-stamp">{label} · <time dir="ltr" datetime="{updated.isoformat()}">{updated:%Y-%m-%d %H:%M}</time></p>')
     lead = True
     for date, group in groupby(rows, key=lambda pair: pair[0].date()):
         day = date.isoformat()
@@ -111,31 +131,28 @@ def report(general, industry, en):
                       '<ol class="news-stream-list">'])
         for date_time, article in group:
             original = article["title"]
-            translated = not en and article.get("translation_status") == "machine" and isinstance(article.get("title_ar"), str) and len(article["title_ar"]) >= 4
-            language = "ar" if translated else "en" if en or article.get("language") == "en" else "ar"
-            editorial_ar = not en and article.get("date_only") and article.get("title_ar")
-            if editorial_ar:
-                language = "ar"
-            headline = article["title_ar"] if translated or editorial_ar else original
+            translated = not en and article.get("title_ar") and has_arabic_headline(
+                {"title_ar": article["title_ar"]})
+            language = "en" if en else "ar"
+            headline = article["title_ar"] if translated else original
             category = ({"ai": "AI", "companies": "Tech companies", "cars": "Automotive"}.get(article.get("topic"), "Technology")
                         if en else article.get("category", "التقنية"))
+            if article["url"] in priority:
+                category = ("In focus · " if en else "في الواجهة · ") + category
             source = article.get("source_name") or ("Original publisher" if en else "الناشر الأصلي")
             stamp = date_time.isoformat()
             clock = (f'<span class="news-stream-time" aria-hidden="true"></span>' if article.get("date_only")
                      else f'<time class="news-stream-time" datetime="{stamp}">{date_time:%H:%M}</time>')
             detail = ""
-            if translated:
-                detail = (f'<p class="news-stream-original original-news-title" lang="en" dir="ltr">{esc(original)}</p>'
-                          '<p class="translation-disclaimer">ترجمة آلية · العنوان الأصلي أعلاه</p>')
-            elif not en and article.get("translation_status") == "unavailable":
-                detail = '<p class="translation-disclaimer">العنوان الأصلي · الترجمة غير متاحة</p>'
+            if translated and article.get("translation_status") == "machine":
+                detail = '<p class="translation-disclaimer">ترجمة آلية</p>'
             lead_class = " news-stream-lead" if lead else ""
             lead = False
             parts.append(
                 f'<li><article class="news-stream-row{lead_class}">{clock}'
                 f'<div class="news-stream-copy"><p class="news-stream-meta"><span>{esc(source)}</span><span>{esc(category)}</span></p>'
                 f'<h4 class="news-stream-headline"><a href="{esc(article["url"])}" lang="{language}" dir="auto" target="_blank" rel="noopener noreferrer">{esc(headline)}</a></h4>'
-                f'{detail}{news_art(article, en=en)}</div></article></li>')
+                f'{detail}{news_art(article, en=en)}</div>{share_button(en, news=True)}</article></li>')
         parts.append('</ol></section>')
     if not rows:
         parts.append('<p>No verified headlines are available yet.</p>' if en else '<p>لا تتوفر عناوين موثقة حاليًا.</p>')

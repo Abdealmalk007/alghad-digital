@@ -214,7 +214,7 @@ def page(path:str,title:str,description:str,content:str,structured:dict|None=Non
         <span>ALGHAD <em>DIGITAL</em><small>PROTECH SOFTWARE</small></span>
       </a>
       <nav class="en-nav" aria-label="Primary navigation">{nav}</nav>
-      <a class="en-lang-switch" href="{esc(ar_url)}" hreflang="ar" lang="ar" dir="rtl" aria-label="العربية - switch to Arabic">AR <span aria-hidden="true">🌐</span></a>
+      <a class="en-lang-switch" href="{esc(ar_url.removeprefix(DOMAIN))}" hreflang="ar" lang="ar" dir="rtl" aria-label="العربية - switch to Arabic">AR <span aria-hidden="true">🌐</span></a>
     </div>
   </header>
   <main class="en-shell en-main" id="content">{content}</main>

@@ -60,5 +60,6 @@
     query.focus();
   });
   toolbar.hidden = false;
+  toolbar.querySelectorAll("input:disabled,button:disabled,select:disabled").forEach(el=>el.disabled=false);
   render();
 })();

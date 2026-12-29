@@ -40,7 +40,9 @@ for(const url of urls){
   const scripts=[...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
   for(const match of scripts){
     const data=JSON.parse(match[1]);
-    assert.equal(data["@context"],"https://schema.org","Schema JSON: "+file);
+    const entities=Array.isArray(data)?data:[data];
+    assert.ok(entities.length>0,"Nonempty schema JSON: "+file);
+    for(const entity of entities)assert.equal(entity["@context"],"https://schema.org","Schema JSON: "+file);
     schemas++;
   }
   pages++;

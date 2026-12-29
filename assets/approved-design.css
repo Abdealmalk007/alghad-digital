@@ -89,7 +89,7 @@ body[data-ui-page="home"]:has(.approved-quick) #news .editorial-news-grid{grid-t
 }
 .alghad-welcome img{inline-size:44px;block-size:44px;flex:none;display:block}
 .alghad-welcome__title{font-weight:700;color:#65e8d5;display:block;font-size:1rem}
-.alghad-welcome__prayer{font-size:.875rem;margin:0;color:#e3edf9;overflow-wrap:anywhere}
+
 .alghad-welcome__copy{min-inline-size:0}
 @media(max-width:600px){
   .alghad-welcome{margin:.5rem auto .65rem;gap:.6rem;padding:.6rem .65rem;border-radius:12px}

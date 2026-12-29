@@ -9,8 +9,9 @@ P=seo.read_javascript_data("assets/products.js","AL_GHAD_PRODUCTS")
 D=seo.read_javascript_data("assets/downloads.js","AL_GHAD_DOWNLOADS")
 F=json.loads((ROOT/"assets/release-facts.json").read_text(encoding="utf8"))["releases"]
 priority=["smart-excel","reports","hr","download"]
-assert [p["id"] for p in P[:4]]==priority
 by={p["id"]:p for p in P}
+# Editorial featured order stays fixed regardless of catalog source ordering.
+assert set(priority).issubset(by), "Featured product configuration references a missing item"
 def e(x):return html.escape(str(x),quote=True)
 descs={"smart-excel":("تحليل جداول Excel والتقارير","Excel analysis and reporting"),"reports":("تقارير العمل اليومية المرنة","Flexible daily work reports"),"hr":("الموظفون والحضور والرواتب","Employees, attendance and payroll"),"download":("إدارة تنزيل وتشغيل الوسائط","Media downloads and playback")}
 steps={

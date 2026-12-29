@@ -18,6 +18,8 @@ def stage(ident):
     from build_v8 import apply
     from build_contact_security import patch
     from news_fragments import replace_fragment
+    from ui_refinement import annotate_platforms
+    from store_release_links import apply as apply_store, validate as validate_store, release_map
     from validate_content import main as validate
     validate()
     products=ar.read_javascript_data('assets/products.js','AL_GHAD_PRODUCTS')
@@ -46,12 +48,18 @@ def stage(ident):
         new=next((m[0] for m in re.finditer(pattern,generated,re.S) if collection(m)),None)
         if new:
             updated=re.sub(pattern,lambda m:new if collection(m) else m[0],updated,flags=re.S)
-        target.write_text(updated,encoding='utf8',newline='\n')
+        target.write_text(annotate_platforms(updated),encoding='utf8',newline='\n')
     for prefix in ('','en/'):
         route='/'+prefix+'programs/'+ident+'/'
         target=ROOT/route.strip('/')/'index.html'
         target.write_text(apply(target.read_text(encoding='utf8'),route),encoding='utf8',newline='\n')
         patch(route,{'/programs/'+ident+'/':product['title']})
+    store_entries=validate_store(json.loads((ROOT/'config/microsoft-store-releases.json').read_text(encoding='utf8')))
+    store_mapping=release_map(store_entries,downloads)
+    for relative in ('programs/index.html','en/programs/index.html',f'programs/{ident}/index.html',f'en/programs/{ident}/index.html'):
+        p=ROOT/relative
+        p.write_text(apply_store(p.read_text(encoding='utf8'),store_entries,downloads,relative.startswith('en/')),encoding='utf8',newline='\n')
+    (ROOT/'assets/store-listings-data.js').write_text('window.AL_GHAD_STORE_LINKS = '+json.dumps(store_mapping,ensure_ascii=False,sort_keys=True)+';\n',encoding='utf8',newline='\n')
     sitemap=ROOT/'sitemap.xml'
     ns='http://www.sitemaps.org/schemas/sitemap/0.9'
     ET.register_namespace('',ns)
@@ -81,7 +89,7 @@ def main():
         work=Path(directory)/'site'
         shutil.copytree(ROOT,work,ignore=shutil.ignore_patterns('.git','node_modules','__pycache__','.pytest_cache','qa-*','QA'))
         subprocess.run([sys.executable,'scripts/add_product.py',args.id,'--stage'],cwd=work,check=True)
-        outputs=['programs/index.html','en/programs/index.html','sitemap.xml',
+        outputs=['programs/index.html','en/programs/index.html','sitemap.xml','assets/store-listings-data.js',
                  f'programs/{args.id}/index.html',f'en/programs/{args.id}/index.html',
                  f'docs/programs/{args.id}/README.md']
         prepared={name:(work/name).read_bytes() for name in outputs}

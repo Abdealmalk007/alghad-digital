@@ -28,17 +28,21 @@
       source: "المصدر", programLabel: "برنامج", newsLabel: "خبر", pageLabel: "صفحة"
     };
 
-    var trigger = document.createElement("button");
+    // Keep the generated morning navigation button in place from first paint.
+    var staticTrigger = document.querySelector("header .v8-navigation:has(.quick-contact) .v8-utility .v8-search-button");
+    var trigger = staticTrigger || document.createElement("button");
     trigger.type = "button";
     trigger.id = "sitewide-search-trigger";
-    trigger.className = "sitewide-search-trigger";
+    if (!staticTrigger) trigger.className = "sitewide-search-trigger";
     trigger.setAttribute("aria-label", L.open);
     trigger.setAttribute("aria-haspopup", "dialog");
     trigger.setAttribute("aria-expanded", "false");
     trigger.setAttribute("aria-controls", "sitewide-search-dialog");
     trigger.setAttribute("aria-keyshortcuts", "Control+K Meta+K");
-    trigger.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m16.5 16.5 4 4"></path></svg>';
-    trigger.append(document.createTextNode(L.open));
+    if (!staticTrigger) {
+      trigger.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m16.5 16.5 4 4"></path></svg>';
+      trigger.append(document.createTextNode(L.open));
+    }
 
     var layer = document.createElement("div");
     layer.className = "sitewide-search-layer";
@@ -342,7 +346,8 @@
         else if (!e.shiftKey && document.activeElement===last) {e.preventDefault();first.focus();}
       }
     });
-    document.body.append(trigger,layer);
+    if (staticTrigger) document.body.append(layer);
+    else document.body.append(trigger,layer);
   }
   if (document.readyState==="loading") document.addEventListener("DOMContentLoaded",mount,{once:true});
   else mount();
