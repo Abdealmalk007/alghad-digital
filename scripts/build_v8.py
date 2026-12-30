@@ -130,7 +130,7 @@ def apply(s,route):
  s=refine_search(refine_ui(s,route),route)
  from language_links import normalize_language_links
  s=normalize_language_links(s)
- if stable_controls(route):
+ if stable_controls(route) or route in ('/software/windows/', '/en/software/windows/'):
   from static_controls import page_share
   s=page_share(s,en)
  return s

@@ -15,3 +15,9 @@ for path in Path('.').rglob('index.html'):
         assert current.count(marker)==first.count(marker)==1,route
     count+=1
 print('CONTROLS_BUILD_TWICE_PASS',count)
+for route in ("/software/windows/", "/en/software/windows/"):
+    page = (Path(route.strip("/")) / "index.html").read_text(encoding="utf8")
+    rendered = build_v8.apply(page, route)
+    assert rendered == build_v8.apply(rendered, route), route
+    assert page.count("MORNING_PAGE_SHARE_BEGIN") == rendered.count("MORNING_PAGE_SHARE_BEGIN") == 1
+print("WINDOWS_SHARE_TWO_PASSES_OK")
