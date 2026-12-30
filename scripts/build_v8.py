@@ -33,12 +33,16 @@ def svg_icon(name):
 def esc(s):return html.escape(str(s),quote=True)
 def path(slug,en):return ('/en/' if en else '/')+slug
 PRIMARY=('programs/','software/windows/','software/linux/','software/android/','software/gaming/','top-5/','news/')
+def stable_controls(route):
+ return bool(re.fullmatch(r"/(?:en/)?(?:(?:programs(?:/[a-z0-9-]+)?|news|about|windows-office|security|privacy|protech)/)?", route))
+
+
 def navigation(route,en,other=None):
  idx=2 if en else 1
  names={x[0]:x[idx] for x in ITEMS+MORE}
  names.update({'news/':'News' if en else 'الأخبار','ai-news/':'AI news' if en else 'أخبار الذكاء الاصطناعي','tech-companies/':'Tech companies' if en else 'شركات التقنية','cars/':'Automotive news' if en else 'أخبار السيارات','#faq':'FAQ' if en else 'الأسئلة الشائعة','#approved-categories':'Explore categories' if en else 'استكشف الفئات'})
  quick = ''
- if route in ('/', '/en/', '/programs/', '/en/programs/', '/news/', '/en/news/'):
+ if stable_controls(route):
   quick = f'<a class="quick-contact" href="{path("#contact",en)}">{names["#contact"]}</a>'
  def link(slug):
   url=path('#approved-english-faq' if en and slug=='#faq' else slug,en)
@@ -87,7 +91,7 @@ def apply(s,route):
   asset+='<script defer src="/assets/share.js?v=2"></script>'
  asset+='<!-- V8_ASSETS_END -->'
  s=s.replace('</head>',asset+'</head>',1)
- if route in ('/', '/en/', '/programs/', '/en/programs/', '/news/', '/en/news/'):
+ if stable_controls(route):
   from static_controls import shell_controls
   s=shell_controls(s,en)
  s=s.replace('</header>',navigation(route,en)+'</header>',1)
@@ -126,7 +130,7 @@ def apply(s,route):
  s=refine_search(refine_ui(s,route),route)
  from language_links import normalize_language_links
  s=normalize_language_links(s)
- if route in ('/', '/en/', '/programs/', '/en/programs/', '/news/', '/en/news/'):
+ if stable_controls(route):
   from static_controls import page_share
   s=page_share(s,en)
  return s

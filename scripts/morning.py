@@ -51,7 +51,7 @@ def plan(event, stamp, now):
     if now.astimezone(LOCAL).time() < time(7, 30):
         return "skip"
     try:
-        verify(attempts=1)
+        verify(attempts=2, delay=4)
     except RuntimeError as error:
         print(error)
         return "recover"
@@ -68,6 +68,15 @@ if __name__ == "__main__":
               "cron="+os.getenv("SCHEDULE_EXPRESSION", ""),
               "riyadh="+datetime.now(LOCAL).isoformat(),
               "snapshot="+general["generated_at"], "action="+action)
+        summary = os.getenv("GITHUB_STEP_SUMMARY")
+        if summary:
+            now = datetime.now(LOCAL)
+            cutoff = datetime.combine(now.date(), time(7, 30), LOCAL)
+            with open(summary, "a", encoding="utf8") as out:
+                print("### Riyadh edition check", file=out)
+                print(now.isoformat(), "·", action, "· committed edition", general["generated_at"], file=out)
+                if action == "refresh" and now >= cutoff:
+                    print("Minutes after 07:30 target:", int((now-cutoff).total_seconds() // 60), file=out)
         print(action)
     else:
         validate(general, load("top5-news"), load("industry-news"))

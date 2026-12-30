@@ -126,3 +126,12 @@ body[data-ui-page="home"] #home-front-news ~ #home .hero-layout {max-width:min(1
  #home-front-news .home-front-lead::after{background:linear-gradient(transparent 90px,#06162c 167px)}
  #home-front-news .home-front-lead .home-front-card-top{margin-top:132px}
 }
+
+.morning-display{--scene:url(morning-display.svg)}
+@media(min-width:941px){
+  #home-front-news .morning-display::before{background-size:76% auto;background-position:center;transform:translateX(-35%)}
+  [dir=ltr] #home-front-news .morning-display::before{transform:translateX(35%)}
+}
+@media(max-width:940px){
+  #home-front-news .morning-display::before{background-position:center -55px;background-size:390px auto}
+}

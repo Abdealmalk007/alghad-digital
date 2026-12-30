@@ -41,6 +41,13 @@ def impact(item):
 
 # Source-reviewed notes (2026-12-29), exact identity required.
 REVIEWED = {
+    "https://news.samsung.com/global/samsung-to-showcase-new-odyssey-gaming-monitor-lineup-at-ces-2027": [
+        "Samsung To Showcase New Odyssey Gaming Monitor Lineup at CES 2027",
+        "Samsung", "2026-12-30T08:00:00Z", "tech",
+        "سامسونج تستعد لعرض ست شاشات ألعاب من سلسلة Odyssey في CES 2027",
+        "تضم التشكيلة شاشة Neo G9 بعرض فائق بنسبة 32 إلى 9 وقياس 57 بوصة، وشاشات OLED يصل معدل التحديث في بعضها إلى 720 هرتز.",
+        "The range includes a 57-inch Neo G9 with a 32:9 aspect ratio. Select OLED models reach refresh rates of up to 720 Hz.",
+    ],
     "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/": [
         "Can a word-guessing game keep AI under control?",
         "TechCrunch",
@@ -97,15 +104,15 @@ def brief(item, name, en):
     if checked:
         return checked[6 if en else 5]
     if re.search("zero.day", title, re.I):
-        return ("A zero-day can be exploited before a fix is available. The report covers the affected systems."
-                if en else "قد تُستغل ثغرة اليوم الصفري قبل توفر إصلاح لها. يوضح التقرير الأنظمة المعنية.")
+        return ("A zero-day can be exploited before a fix is available. Check the original advisory for affected systems."
+                if en else "قد تُستغل ثغرة اليوم الصفري قبل توفر إصلاح لها. راجع التنبيه الأصلي لمعرفة الأنظمة المتأثرة.")
     if re.search("television", title, re.I) and re.search(r"\bagents?\b", title, re.I) and name == "ai":
         return ("The publisher explores how AI agents could change the way viewers interact with their TVs."
                 if en else "يستعرض المقال كيف يمكن لوكلاء الذكاء الاصطناعي تغيير طريقة تفاعل المشاهد مع التلفزيون.")
     if re.search("end of support", title, re.I):
         return ("End of support can affect future updates for users of older versions."
                 if en else "قد يؤثر انتهاء الدعم على حصول مستخدمي الإصدارات القديمة على التحديثات المقبلة.")
-    products = re.findall(r"(?:Windows 1[01]|Android|iPhone|Galaxy|Chrome|ChatGPT|Gemini|Copilot|Linux|macOS|iOS|OpenAI|Microsoft|Samsung|Google|Apple|Nvidia)", title, re.I)
+    products = re.findall(r"\b(?:Windows 1[01]|Android|iPhone|Galaxy|Chrome|ChatGPT|Gemini|Copilot|Linux|macOS|iOS|OpenAI|Microsoft|Samsung|Google|Apple|Nvidia)\b", title, re.I)
     subject = " / ".join(dict.fromkeys(products[:2])) or GROUPS[name][int(en)]
     source = item.get("source_name") or ("The publisher" if en else "المصدر")
     if re.search(r"security update|patch|vulnerability|breach", title, re.I):
@@ -241,6 +248,8 @@ def render(payload,en=False):
             url = esc(item["url"])
             if idx == 0:
                 lead += " morning-" + name
+                if re.search(r"\b(?:gaming monitors?|OLED displays?)\b", item.get("title_en") or item.get("original_title") or "", re.I):
+                    lead += " morning-display"
                 action = "Read story" if en else "اقرأ الخبر"
                 note = ("Reviewed summary" if en else "ملخص مراجع") if checked else ("Headline-based reading context" if en else "سياق للقراءة مستند إلى العنوان")
                 extra = (f'<p class="morning-brief"><strong>{note}:</strong> {esc(brief(item,name,en))}</p>'

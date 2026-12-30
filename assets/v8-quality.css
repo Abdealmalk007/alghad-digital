@@ -124,12 +124,12 @@ html body :is(.directory-card, .en-product-card, .hub-card) p {
 header:has(.quick-contact):has(.header-actions .lang-toggle,.en-topbar > .en-lang-switch) .v8-utility>a[hreflang] {display:none!important}
 /* Morning pages have a persistent Contact control. Keep WhatsApp in normal
    document flow from first paint; no floating overlap with cards or dialogs. */
-body:has(.quick-contact) .protech-whatsapp-float {
+body .protech-whatsapp-float {
   position:static!important;display:flex;width:fit-content!important;height:auto!important;
   min-height:44px;max-width:90%;padding:10px 16px!important;margin:16px auto!important;
   border-radius:999px;gap:9px;transform:none!important
 }
-body:has(.quick-contact) .protech-whatsapp-label {display:inline!important}
+body .protech-whatsapp-label {display:inline!important}
 
 html[data-v7-theme] body:has(.quick-contact) .alghad-page-share {
   color:#fff!important;background:#075f59!important;border:1px solid #075f59!important;
@@ -204,3 +204,50 @@ header:has(.quick-contact) .v7-static-theme{flex:0 0 112px;min-width:112px;width
 @media(max-width:1120px){header:has(.quick-contact) .v7-static-theme{flex:0 0 44px!important;width:44px!important;min-width:44px!important;font-size:0!important;padding:0!important}
 header:has(.quick-contact) .v7-static-theme:before{content:"☀";font:22px Arial}
 html[data-v7-theme=light] header:has(.quick-contact) .v7-static-theme:before{content:"☾"}}
+
+/* Fixed navy footers need their own palette in both themes. */
+html[data-v7-theme] body footer.site-footer {
+  background:#081826!important;
+  color:#eef7ff!important;
+}
+html[data-v7-theme] body footer.site-footer .shell > :is(strong,p) {
+  color:#eef7ff!important;
+  line-height:1.8;
+}
+html[data-v7-theme] body footer.site-footer .shell > a {
+  color:#91f6df!important;
+  text-underline-offset:.23em;
+  text-decoration:underline;
+}
+html[data-v7-theme=light] body #free-tools a.windows-tool-button[target] {
+  color:#07544d!important;
+  background:#dfeeec!important;
+}
+html[data-v7-theme] body :is(.directory-card,.en-product-card,.home-front-card,.sitewide-search-card):focus-within {
+  outline:3px solid var(--v8-primary);
+  outline-offset:3px;
+}
+html[data-v7-theme] body :is(.directory-card,.en-product-card) img[src*="/previews/"] {
+  aspect-ratio:16/9;
+  object-fit:contain;
+}
+html[data-v7-theme] :is(.home-front-updated,.home-front-source) time {
+  direction:ltr;
+  unicode-bidi:isolate;
+  display:inline-block;
+  font-variant-numeric:tabular-nums;
+}
+
+html[data-v7-theme=light] body :is(.search-use-cases .features,.en-features) > li {
+  color:#132438!important;
+  background:#eaf3f6!important;
+}
+html[data-v7-theme=dark] body :is(.search-use-cases .features,.en-features) > li {
+  color:#eaf3f6!important;
+  background:#112c39!important;
+}
+
+html[data-v7-theme=light] body .public-release-access .actions a.button:not(.secondary) {
+  background:#075f59!important;
+  color:#fff!important;
+}
