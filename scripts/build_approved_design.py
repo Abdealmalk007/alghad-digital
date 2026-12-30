@@ -344,6 +344,8 @@ def main():
         home=add_blocks(home,en)
         from home_review_cards import apply_home_cards
         home=apply_home_cards(home,en,read_javascript_data("assets/products.js","AL_GHAD_PRODUCTS"),read_javascript_data("assets/downloads.js","AL_GHAD_DOWNLOADS"),json.loads((ROOT/"assets/tools.json").read_text()))
+        # Reordering homepage styles can expose a newline after the V8 pass.
+        home=re.sub(r'[ \t\r\n]+(?=<link rel="stylesheet" href="/assets/analytics-consent\.css\?v=\d+">)', '', home)
         p.write_text(home,encoding='utf8',newline='\n')
         catalog=prefix/'programs'/'index.html'
         base=catalog.read_text(encoding='utf8')

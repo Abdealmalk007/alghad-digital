@@ -130,6 +130,8 @@ def apply(s,route):
  s=refine_search(refine_ui(s,route),route)
  from language_links import normalize_language_links
  s=normalize_language_links(s)
+ # Relocating the V6/V8 assets can leave a variable gap before consent CSS.
+ s=re.sub(r'[ \t\r\n]+(?=<link rel="stylesheet" href="/assets/analytics-consent\.css\?v=\d+">)', '', s)
  if stable_controls(route) or route in ('/software/windows/', '/en/software/windows/'):
   from static_controls import page_share
   s=page_share(s,en)
