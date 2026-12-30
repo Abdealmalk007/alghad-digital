@@ -1,10 +1,36 @@
 {
   "version": 1,
-  "generated_at": "2026-12-29T08:13:23Z",
+  "generated_at": "2026-12-30T08:15:44Z",
   "topics": {
     "ai": {
       "title": "الذكاء الاصطناعي",
       "articles": [
+        {
+          "title": "60 of our biggest announcements in 2026",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+          "source": "googleai",
+          "source_name": "Google AI · Gemini",
+          "published_at": "2026-12-29T15:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": "60 من أهم إعلاناتنا في عام 2026",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "The latest AI news we announced in December 2026",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+          "source": "googleai",
+          "source_name": "Google AI · Gemini",
+          "published_at": "2026-12-29T15:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "ai",
+          "title_ar": "أحدث أخبار الذكاء الاصطناعي التي أعلناها في ديسمبر 2026",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
         {
           "title": "6 ways to stick to your 2027 resolutions with Search",
           "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
@@ -212,38 +238,64 @@
           "title_ar": "70 من أكثر نصائحنا وإرشاداتنا فائدة لعام 2026",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-          "source": "googleai",
-          "source_name": "Google AI · Gemini",
-          "published_at": "2026-12-18T16:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "استعراض Google لعام 2026: إنجازات بحثية لعصر الوكلاء",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Introducing Gemini Helium",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-          "source": "google",
-          "source_name": "Google",
-          "published_at": "2026-12-18T16:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "ai",
-          "title_ar": "نقدم لكم Gemini Helium",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
         }
       ]
     },
     "companies": {
       "title": "الشركات التقنية الكبرى",
       "articles": [
+        {
+          "title": "Samsung To Showcase New Odyssey Gaming Monitor Lineup at CES 2027",
+          "url": "https://news.samsung.com/global/samsung-to-showcase-new-odyssey-gaming-monitor-lineup-at-ces-2027",
+          "source": "samsung",
+          "source_name": "Samsung",
+          "published_at": "2026-12-30T08:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": "سامسونج ستعرض تشكيلة شاشات الألعاب أوديسي الجديدة في معرض الإلكترونيات الاستهلاكية 2027",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "60 of our biggest announcements in 2026",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+          "source": "google",
+          "source_name": "Google",
+          "published_at": "2026-12-29T15:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": "60 من أهم إعلاناتنا في عام 2026",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "The latest AI news we announced in December 2026",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+          "source": "google",
+          "source_name": "Google",
+          "published_at": "2026-12-29T15:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": "أحدث أخبار الذكاء الاصطناعي التي أعلناها في ديسمبر 2026",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Unauthorized exfiltration from a testing environment",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "source": "google",
+          "source_name": "Google",
+          "published_at": "2026-12-29T14:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "companies",
+          "title_ar": "التسريب غير المصرح به من بيئة الاختبار",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
         {
           "title": "Samsung To Showcase C-Lab Startups at CES 2027",
           "url": "https://news.samsung.com/global/samsung-to-showcase-c-lab-startups-at-ces-2027",
@@ -310,19 +362,6 @@
           "translation_provider": "MyMemory"
         },
         {
-          "title": "[Infographic] From Smart TV to AI Screens: Samsung Opens a New Chapter for Television",
-          "url": "https://news.samsung.com/global/infographic-from-smart-tv-to-ai-screens-samsung-opens-a-new-chapter-for-television",
-          "source": "samsung",
-          "source_name": "Samsung",
-          "published_at": "2026-12-23T08:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "[إنفوجرافيك] من التلفزيون الذكي إلى شاشات الذكاء الاصطناعي: سامسونج تفتح فصلًا جديدًا للتلفزيون",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
           "title": "How we’re partnering with Japan’s creative community to build AI responsibly",
           "url": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026/",
           "source": "google",
@@ -332,45 +371,6 @@
           "official": true,
           "topic": "companies",
           "title_ar": "كيف نتعاون مع المجتمع الإبداعي في اليابان لبناء الذكاء الاصطناعي بمسؤولية",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "How we got Gemini back to the frontier",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-          "source": "google",
-          "source_name": "Google",
-          "published_at": "2026-12-22T19:20:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "كيف أعِدنا Gemini إلى الحدود",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "GM is building its new in-car OnStar assistant with Google Cloud and Gemini",
-          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
-          "source": "google",
-          "source_name": "Google",
-          "published_at": "2026-12-22T16:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "تعمل جنرال موتورز على تطوير مساعدها الجديد OnStar داخل السيارة باستخدام Google Cloud وGemini",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Bringing real-time security oversight to AI agents",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
-          "source": "google",
-          "source_name": "Google",
-          "published_at": "2026-12-22T14:30:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "companies",
-          "title_ar": "توفير الإشراف الأمني في الوقت الفعلي للوكلاء العاملين بالذكاء الاصطناعي",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
@@ -536,6 +536,19 @@
           "translation_provider": "MyMemory"
         },
         {
+          "title": "Community involvement: Porsche looks back on two international initiatives",
+          "url": "https://newsroom.porsche.com/en/2026/sustainability/porsche-join-the-porsche-ride-training-recruitment-center-philippines--44052.html",
+          "source": "porsche",
+          "source_name": "Porsche",
+          "published_at": "2026-12-23T08:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "المشاركة المجتمعية: تستذكر بورشه مبادرتين دوليتين",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
           "title": "Toyota Announces Full-Scale Renovation of Motomachi Plant",
           "url": "https://global.toyota/en/newsroom/corporate/45103686.html",
           "source": "toyotaglobal",
@@ -562,6 +575,45 @@
           "translation_provider": "MyMemory"
         },
         {
+          "title": "Sports car DNA on runners: the Porsche 911 meets its on-snow match",
+          "url": "https://newsroom.porsche.com/en/2026/scene-passion/porsche-911-carrera-4-gts-sledge-morerod-43976.html",
+          "source": "porsche",
+          "source_name": "Porsche",
+          "published_at": "2026-12-22T08:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "الحمض النووي للسيارات الرياضية على الزلاجات: سيارة بورشه 911 تلتقي بنظيرتها على الثلج",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Porsche congratulates Manfred Schurti on his 85th birthday",
+          "url": "https://newsroom.porsche.com/en/2026/history/porsche-manfred-schurti-85th-birthday-44043.html",
+          "source": "porsche",
+          "source_name": "Porsche",
+          "published_at": "2026-12-21T08:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "بورشه تهنئ مانفريد شورتي بعيد ميلاده رقم 85",
+          "translation_status": "machine",
+          "translation_provider": "Alghad Digital"
+        },
+        {
+          "title": "Boxster Christmas Special: the fourth generation",
+          "url": "https://newsroom.porsche.com/en/2026/history/porsche-boxster-christmas-special-982-44021.html",
+          "source": "porsche",
+          "source_name": "Porsche",
+          "published_at": "2026-12-20T08:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "عرض عيد الميلاد الخاص لسيارة بوكستر: الجيل الرابع",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
           "title": "Driving Possibilities Across Southern Nevada: Serving Up Healthy Hearts and Minds",
           "url": "https://pressroom.toyota.com/driving-possibilities-across-southern-nevada-serving-up-healthy-hearts-and-minds/",
           "source": "toyota",
@@ -584,6 +636,19 @@
           "official": true,
           "topic": "cars",
           "title_ar": "أسعار المجموعة الكاملة من تويوتا",
+          "translation_status": "machine",
+          "translation_provider": "MyMemory"
+        },
+        {
+          "title": "Sunday Drives: a Porsche 356 Christmas vacation",
+          "url": "https://newsroom.porsche.com/en/2026/scene-passion/porsche-sunday-drives-florida-mark-pribanic-43965.html",
+          "source": "porsche",
+          "source_name": "Porsche",
+          "published_at": "2026-12-18T08:00:00Z",
+          "language": "en",
+          "official": true,
+          "topic": "cars",
+          "title_ar": "جولات يوم الأحد: عطلة عيد الميلاد مع سيارة بورشه 356",
           "translation_status": "machine",
           "translation_provider": "MyMemory"
         },
@@ -651,71 +716,6 @@
           "title_ar": "هوندا تحتفل بمرور 25 عامًا وبيع أكثر من 2 مليون من مقاعد Magic Seats",
           "translation_status": "machine",
           "translation_provider": "Alghad Digital"
-        },
-        {
-          "title": "2027 SUBARU Motorsport Activities",
-          "url": "https://www.subaru.co.jp/news-en/2026_12_06_195055/",
-          "source": "subaru",
-          "source_name": "Subaru",
-          "published_at": "2026-12-06T08:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": "أنشطة سباقات السيارات لشركة SUBARU لعام 2027",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Notice Regarding the Status of Share Repurchase",
-          "url": "https://www.subaru.co.jp/news-en/2026_12_01_151829/",
-          "source": "subaru",
-          "source_name": "Subaru",
-          "published_at": "2026-12-01T06:30:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": "إشعار بشأن حالة إعادة شراء الأسهم",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Subaru Corporation Announces Production, Japan Sales and Export Results for October 2026",
-          "url": "https://www.subaru.co.jp/news-en/2026_11_27_134928/",
-          "source": "subaru",
-          "source_name": "Subaru",
-          "published_at": "2026-11-27T06:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": "تعلن شركة سوبارو عن نتائج الإنتاج والمبيعات في اليابان والصادرات لشهر أكتوبر 2026",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Porsche 911 GT3 R wins championships and races worldwide in 2026",
-          "url": "https://newsroom.porsche.com/en/2026/motorsports/porsche-gt3-r-season-2026-successes-43827.html",
-          "source": "porsche",
-          "source_name": "Porsche",
-          "published_at": "2026-11-25T08:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": "بورشه 911 جي تي 3 آر تفوز بالبطولات والسباقات في جميع أنحاء العالم في عام 2026",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
-        },
-        {
-          "title": "Development of first all-electric 718 Boxster reaches the home straight",
-          "url": "https://newsroom.porsche.com/en/2026/products/porsche-all-electric-718-boxster-development-43799.html",
-          "source": "porsche",
-          "source_name": "Porsche",
-          "published_at": "2026-11-24T15:00:00Z",
-          "language": "en",
-          "official": true,
-          "topic": "cars",
-          "title_ar": "اقتراب تطوير أول سيارة 718 بوكستر كهربائية بالكامل من خط النهاية",
-          "translation_status": "machine",
-          "translation_provider": "MyMemory"
         }
       ]
     }
