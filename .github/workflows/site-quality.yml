@@ -21,6 +21,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - run: python tests/test_stable_controls.py
+      - run: python tests/test_deployment_health.py
+      - run: python tests/test_editorial_review.py
       - run: python tests/test_v83.py
       - run: python tests/test_windows10_hub_rows.py
       - run: node --check assets/win10-pro-download.js

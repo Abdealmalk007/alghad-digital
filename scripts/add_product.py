@@ -96,6 +96,9 @@ def main():
         for name,data in prepared.items():
             target=ROOT/name
             target.parent.mkdir(parents=True,exist_ok=True)
+            if name == 'assets/store-listings-data.js' and target.exists():
+                if target.read_bytes().replace(b'\r\n', b'\n') == data:
+                    continue
             target.write_bytes(data)
     print('PRODUCT_ADD_PASS',args.id,len(outputs),'outputs; news and homepages untouched')
 

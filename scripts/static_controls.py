@@ -21,7 +21,7 @@ def shell_controls(source,en):
    if not anchor: raise ValueError("Missing English topbar language control")
    head=head[:anchor.end()]+button+head[anchor.end():]
   else:
-   anchor=re.search(r'</nav>',head)
+   anchor=re.search(r'</div>' if 'masareef-brand' in head else r'</nav>',head)
    if not anchor: raise ValueError("Missing Arabic topbar")
    head=head[:anchor.start()]+button+head[anchor.start():]
   source=source[:match.start()]+head+source[match.end():]

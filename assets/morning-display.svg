@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+  <defs>
+    <radialGradient id="sky"><stop stop-color="#165778"/><stop offset="1" stop-color="#06162c"/></radialGradient>
+    <linearGradient id="panel" x2=".82" y2="1"><stop stop-color="#0b1833"/><stop offset=".46" stop-color="#4930a1"/><stop offset=".72" stop-color="#058fa6"/><stop offset="1" stop-color="#00172f"/></linearGradient>
+    <linearGradient id="light"><stop stop-color="#ad97ff"/><stop offset=".55" stop-color="#f6f7ff"/><stop offset="1" stop-color="#49ffdd"/></linearGradient>
+    <path id="wave" d="M215 278 Q308 209 382 254 T585 216" fill="none" stroke="url(#light)" stroke-width="3"/>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h800v520H0z"/>
+  <g fill="none" stroke="#73daff" opacity=".25">
+    <ellipse cx="400" cy="359" rx="215" ry="24"/><ellipse cx="400" cy="359" rx="305" ry="44"/>
+    <path d="M0 258h800M0 264h800M0 273h800M0 288h800M0 309h800"/>
+  </g>
+  <path fill="#10304a" stroke="#72b9d5" stroke-width="4" d="M389 300v38l-86 20 96-11 98 11-86-20v-38z"/>
+  <path fill="url(#panel)" stroke="url(#light)" stroke-width="5" d="M206 149 Q400 182 594 149v145q-194 48-388 0Z"/>
+  <use href="#wave"/><use href="#wave" y="-9" opacity=".8"/><use href="#wave" y="-20" opacity=".6"/><use href="#wave" y="-33" opacity=".4"/><use href="#wave" y="-48" opacity=".25"/>
+</svg>

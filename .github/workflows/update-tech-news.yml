@@ -17,8 +17,7 @@ on:
     - cron: "13 11 * * *"  # Existing late fallback: 14:13 Riyadh
 
 permissions:
-  contents: write
-  pages: write
+  contents: read
 
 concurrency:
   group: refresh-arabic-tech-news
@@ -31,24 +30,44 @@ jobs:
     timeout-minutes: 5
     outputs:
       action: ${{ steps.guard.outputs.action }}
+      base: ${{ steps.checkout.outputs.commit }}
     steps:
-      - uses: actions/checkout@v4
+      - id: checkout
+        uses: actions/checkout@v4
         with:
+          persist-credentials: false
           ref: main # queued events must inspect the latest daily snapshot
       - id: guard
         env:
           CHECK_SCHEDULE: "1"
           SCHEDULE_EXPRESSION: ${{ github.event.schedule }}
         run: python3 scripts/morning.py
+
+  recover:
+    needs: plan
+    if: needs.plan.outputs.action == 'recover'
+    permissions:
+      contents: read
+      pages: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.plan.outputs.base }}
+          persist-credentials: false
       - name: Retry only the unpublished snapshot
-        if: steps.guard.outputs.action == 'recover'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          test "$(gh api "repos/${{ github.repository }}/commits/main" --jq .sha)" = "$(git rev-parse HEAD)"
           gh api --method POST "repos/${{ github.repository }}/pages/builds" --jq '.status'
           python3 scripts/verify_news_deployment.py
 
   refresh:
+    permissions:
+      contents: write
+      pages: write
     needs: plan
     if: needs.plan.outputs.action == 'refresh'
     runs-on: ubuntu-latest
@@ -59,6 +78,10 @@ jobs:
         with:
           ref: main # use current origin, not a queued event SHA
           persist-credentials: true
+      - name: Reject concurrent changes after planning
+        env:
+          PLANNED: ${{ needs.plan.outputs.base }}
+        run: test "$(git rev-parse HEAD)" = "$PLANNED"
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
@@ -228,7 +251,6 @@ jobs:
           python tests/test_top5.py
       - name: Refresh search data without rewriting catalog pages
         if: ${{ !inputs.full_site }}
-        continue-on-error: true
         run: python scripts/build_site_search.py --index-only
       - name: Check priority SEO and structured data
         if: ${{ inputs.full_site }}
@@ -267,7 +289,8 @@ jobs:
             exit 0
           fi
           git commit -m "content: refresh secondary news and primary software landing pages"
-          git pull --rebase origin main
+          git fetch origin main
+          test "$(git rev-parse HEAD^)" = "$(git rev-parse FETCH_HEAD)"
           git push origin HEAD:main
 
       - name: Commit only news data and page fragments
@@ -289,13 +312,15 @@ jobs:
           fi
           if ! git diff --cached --quiet; then
             git commit -m "content: refresh Arabic and English technology news"
-            git pull --rebase origin main
+            git fetch origin main
+            test "$(git rev-parse HEAD^)" = "$(git rev-parse FETCH_HEAD)"
             git push origin HEAD:main
           fi
       - name: Request production Pages rebuild
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          test "$(gh api "repos/${{ github.repository }}/commits/main" --jq .sha)" = "$(git rev-parse HEAD)"
           gh api --method POST "repos/${{ github.repository }}/pages/builds" --jq '.status'
       - name: Verify actual public news snapshot after Pages rebuild
         run: python scripts/verify_news_deployment.py
