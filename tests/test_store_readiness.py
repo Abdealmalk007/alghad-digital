@@ -10,7 +10,11 @@ if not public_current:
         s=p.read_text();assert 'class="store-download-cta"' not in s
 else:
     for slug,url in public_map(public_current).items():
-        assert url in (ROOT/'programs'/slug/'index.html').read_text()
+        for path in (f'programs/{slug}/index.html',f'en/programs/{slug}/index.html'):
+            assert url in (ROOT/path).read_text()
+        if slug=='smart-excel':
+            for path in ('index.html','en/index.html','programs/index.html','en/programs/index.html','protech/index.html','en/protech/index.html'):
+                assert url in (ROOT/path).read_text(),path
 fixture={"schema":1,"published":{"smart-excel":{"store_id":"9TESTONLY123","verified_date":"2026-12-27","visibility":"public","listing_title":"Synthetic test only"}}}
 active=validate(fixture)
 assert public_map(active)=={'smart-excel':'https://apps.microsoft.com/detail/9TESTONLY123'}
@@ -21,6 +25,7 @@ assert updated.count('https://apps.microsoft.com/detail/9TESTONLY123')==1
 assert 'GitHub download' in updated and updated.index('store-download-cta')<updated.index('GitHub download')
 assert apply(updated,active,downloads,False)==updated
 assert apply(updated,{},downloads,False)==html
+assert apply('<html><head></head><body>Unrelated</body></html>',active,downloads,False)=='<html><head></head><body>Unrelated</body></html>'
 from unittest import TestCase
 reject = TestCase().assertRaises
 for value in ['https://evil.example','ABC<script>','9TESTONLY123?foo']:

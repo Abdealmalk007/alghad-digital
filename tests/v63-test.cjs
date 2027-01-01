@@ -15,6 +15,14 @@ const styles=[...h.matchAll(/<link rel="stylesheet" href="([^"]+)"/g)].map(m=>m[
 const expected=["home-core.bundle.css","editorial.css","home-secondary.bundle.css","site-search.css","topic-tags.css","program-experience.css","contact-safe.css","home-redesign-v4.css","hero-adfree-v5.css","top5-hub.css","analytics-consent.css","v6.css","fonts/plex.css","v7.css","v8.css","v8-quality.css","social-links.css","approved-design.css","approved-about.css"].map(f=>"assets/"+f);
 if (fs.existsSync(path.join(root,"assets/home-programs.css"))) expected.push("assets/home-programs.css");
 expected.push("assets/home-front-news.css","assets/site-review.css");
+const store=JSON.parse(read("config/microsoft-store-releases.json"));
+const publishedStore=Object.entries(store.published).filter(([slug,item])=>item.visibility==="public"&&/^[A-Z0-9]{12}$/.test(item.store_id));
+if(publishedStore.length){
+ expected.push("assets/store-downloads.css");
+ assert.ok(h.includes('/assets/store-listings-data.js?v=1'));
+ assert.ok(h.includes('/assets/store-downloads.js?v=1'));
+ for(const [,item] of publishedStore)assert.ok(h.includes("https://apps.microsoft.com/detail/"+item.store_id));
+}
 assert.deepEqual([...styles].sort(),[...expected].sort());
 assert.equal(new Set(styles).size,expected.length);
 for(const prefix of ["","en/"])for(const id of ["smart-excel","reports","hr","download"]){
