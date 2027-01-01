@@ -49,6 +49,7 @@ def apply(html,entries,downloads,en=False):
         button=f'<a class="store-download-cta" href="{escape(url,quote=True)}" target="_blank" rel="noopener noreferrer">{label}</a>'
         return LINK_START+button+LINK_END+m[0]
     result=re.sub(r'<a\b[^>]*\bhref="([^"]+)"[^>]*>.*?</a>',insert,html,flags=re.S)
+    if result==html:return html
     # The home catalog renders cards dynamically: this local script re-applies exactly the same mapping.
     return result.replace('</head>',ASSETS+'</head>',1)
 
@@ -58,7 +59,7 @@ def main():
     downloads=read_javascript_data('assets/downloads.js','AL_GHAD_DOWNLOADS')
     mapping=release_map(entries,downloads)
     (ROOT/'assets/store-listings-data.js').write_text('window.AL_GHAD_STORE_LINKS = '+json.dumps(mapping,ensure_ascii=False,sort_keys=True)+';\n')
-    targets=['index.html','en/index.html','programs/index.html','en/programs/index.html']
+    targets=['index.html','en/index.html','programs/index.html','en/programs/index.html','protech/index.html','en/protech/index.html']
     targets += [p.relative_to(ROOT).as_posix() for base in ('programs','en/programs') for p in (ROOT/base).glob('*/index.html') if p.parent.name!='porcelain']
     for relative in targets:
         p=ROOT/relative;src=p.read_text();result=apply(src,entries,downloads,relative.startswith('en/'))

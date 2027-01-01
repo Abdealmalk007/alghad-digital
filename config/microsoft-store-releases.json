@@ -1,4 +1,11 @@
 {
   "schema": 1,
-  "published": {}
+  "published": {
+    "smart-excel": {
+      "store_id": "9PC9H46K25RV",
+      "verified_date": "2027-01-01",
+      "visibility": "public",
+      "listing_title": "SmartExcelAnalyzer"
+    }
+  }
 }

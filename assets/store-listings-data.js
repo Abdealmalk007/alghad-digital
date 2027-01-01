@@ -1,1 +1,1 @@
-window.AL_GHAD_STORE_LINKS = {};
+window.AL_GHAD_STORE_LINKS = {"https://github.com/Abdealmalk007/SmartExcelAnalyzer-30.7/releases/download/v30.7.11/SmartExcelAnalyzer_30.7.11_Setup.exe": "https://apps.microsoft.com/detail/9PC9H46K25RV"};
