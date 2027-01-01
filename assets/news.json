@@ -1,76 +1,314 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T12:35:26Z",
+  "generated_at": "2027-01-01T13:01:27Z",
   "articles": [
     {
-      "title": "The best cars Ars Technica drove in 2026",
-      "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
-      "source": "arstechnica",
-      "source_name": "Ars Technica",
-      "published_at": "2026-12-31T12:00:03Z",
-      "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
-    },
-    {
-      "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
-      "url": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
+      "title": "Meet the new tech laws of 2027",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
       "source": "theverge",
       "source_name": "The Verge",
-      "published_at": "2026-12-31T12:00:00Z",
+      "published_at": "2027-01-01T13:00:00Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "تعرّف على قوانين التكنولوجيا الجديدة لعام 2027",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
-      "title": "Google, Meta and TikTok fail to block California social media law intended to protect kids",
-      "url": "https://www.engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-31T11:38:47Z",
+      "title": "What to expect at CES 2027",
+      "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+      "source": "theverge",
+      "source_name": "The Verge",
+      "published_at": "2027-01-01T13:00:00Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "ما الذي يمكن توقعه في معرض الإلكترونيات الاستهلاكية 2027",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
-      "title": "تحديث أمني حرج لـ UniFi OS يسد ثغرة لتجاوز تسجيل الدخول",
-      "url": "https://3arrafni.com/tech-news/unifi-os-security-update-login-bypass-fix",
+      "title": "قنبلة GBU-39 تضرب هافانا.. كيف تعمل الذخيرة التي حملتها إف-35 لكوبا؟",
+      "url": "https://techvoicearabia.com/gbu-39-small-diameter-bomb-us-cuba-strike/",
+      "source": "techvoice",
+      "source_name": "تيك فويس عربية",
+      "published_at": "2027-01-01T12:35:35Z",
+      "category": "أخبار التقنية",
+      "title_ar": "قنبلة GBU-39 تضرب هافانا.. كيف تعمل الذخيرة التي حملتها إف-35 لكوبا؟",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "source": "arstechnica",
+      "source_name": "Ars Technica",
+      "published_at": "2027-01-01T12:00:59Z",
+      "category": "أخبار التقنية",
+      "title_ar": "جاء العام الكبير للذكاء الاصطناعي المادي مع علامات تحذير من تباطؤ محتمل",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "اليونان تبدأ حظر وسائل التواصل الاجتماعي لمن هم دون 15 عاماً",
+      "url": "https://3arrafni.com/tech-news/greece-under-15-social-media-ban",
       "source": "arrafni",
       "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-31T11:35:00Z",
+      "published_at": "2027-01-01T11:35:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "اليونان تبدأ حظر وسائل التواصل الاجتماعي لمن هم دون 15 عاماً",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "الصين تُلزم طرازات السيارات الجديدة بمقابض أبواب ميكانيكية",
+      "url": "https://arabhardware.net/news/china-car-door-handle-standard",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2027-01-01T11:17:41Z",
+      "category": "أخبار التقنية",
+      "title_ar": "الصين تُلزم طرازات السيارات الجديدة بمقابض أبواب ميكانيكية",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "اختراق France Titres يعطل خدمات بطاقات الهوية وجوازات السفر",
+      "url": "https://3arrafni.com/tech-news/france-titres-data-breach",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2027-01-01T10:40:00Z",
       "category": "الأمن السيبراني",
-      "title_ar": "تحديث أمني حرج لـ UniFi OS يسد ثغرة لتجاوز تسجيل الدخول",
+      "title_ar": "اختراق France Titres يعطل خدمات بطاقات الهوية وجوازات السفر",
       "translation_status": "original_ar"
     },
     {
-      "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
-      "url": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
-      "source": "wired",
-      "source_name": "WIRED",
-      "published_at": "2026-12-31T11:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
-    },
-    {
-      "title": "US lists which cybersecurity standards are most at risk from AI cracking",
-      "url": "https://www.engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-31T10:42:58Z",
-      "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
-    },
-    {
-      "title": "تقرير موجز عبر أبشر: كيفية التحقق من سجل السيارات المستعملة",
-      "url": "https://3arrafni.com/tech-news/absher-mojaz-used-car-history-report",
+      "title": "ملخص الأسبوع الأول يناير ٢٠٢٧: أبرز أخبار التقنية والأمن السيبراني",
+      "url": "https://3arrafni.com/tech-news/weekly-recap-2026-w53",
       "source": "arrafni",
       "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-31T10:40:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "تقرير موجز عبر أبشر: كيفية التحقق من سجل السيارات المستعملة",
+      "published_at": "2027-01-01T10:30:13Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "ملخص الأسبوع الأول يناير ٢٠٢٧: أبرز أخبار التقنية والأمن السيبراني",
       "translation_status": "original_ar"
+    },
+    {
+      "title": "هيئة TDRA الإماراتية تصبح الهيئة الوطنية للاتصالات وتنظم مراكز البيانات",
+      "url": "https://arabhardware.net/news/uae-national-communications-authority",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2027-01-01T09:54:29Z",
+      "category": "أخبار التقنية",
+      "title_ar": "هيئة TDRA الإماراتية تصبح الهيئة الوطنية للاتصالات وتنظم مراكز البيانات",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "أبشر يتيح طلب لوحات المركبات واختيار الحروف والأرقام مقابل 172.5 ريال",
+      "url": "https://3arrafni.com/absher-request-vehicle-plate",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2027-01-01T09:45:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "أبشر يتيح طلب لوحات المركبات واختيار الحروف والأرقام مقابل 172.5 ريال",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "حواسيب على عجلات.. سيارتك الذكية تعرف عنك أكثر مما ينبغي",
+      "url": "https://www.aljazeera.net/tech/2027/1/1/%d8%ad%d9%88%d8%a7%d8%b3%d9%8a%d8%a8-%d8%b9%d9%84%d9%89-%d8%b9%d8%ac%d9%84%d8%a7%d8%aa-%d8%b3%d9%8a%d8%a7%d8%b1%d8%aa%d9%83-%d8%a7%d9%84%d8%b0%d9%83%d9%8a%d8%a9-%d8%aa%d8%b9%d8%b1%d9%81?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2027-01-01T09:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "حواسيب على عجلات.. سيارتك الذكية تعرف عنك أكثر مما ينبغي",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "OpenAI تزعم إثبات فرضية ريمان الكبرى ضمن 55 ورقة بحثية جديدة!",
+      "url": "https://arabhardware.net/news/openai-grand-riemann-claim",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2027-01-01T08:54:29Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "OpenAI تزعم إثبات فرضية ريمان الكبرى ضمن 55 ورقة بحثية جديدة!",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "المحررون يطورون البرمجيات والقراء يفحصون الأدلة.. كيف تتغير الصحافة عام 2027؟",
+      "url": "https://www.aljazeera.net/media/2027/1/1/%d9%85%d8%ad%d8%b1%d8%b1%d9%88%d9%86-%d9%8a%d8%b7%d9%88%d8%b1%d9%88%d9%86-%d8%a7%d9%84%d8%a8%d8%b1%d9%85%d8%ac%d9%8a%d8%a7%d8%aa-%d9%88%d9%82%d8%b1%d8%a7%d8%a1-%d9%8a%d9%81%d8%ad%d8%b5%d9%88%d9%86?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2027-01-01T08:50:13Z",
+      "category": "البرامج والإنترنت",
+      "title_ar": "المحررون يطورون البرمجيات والقراء يفحصون الأدلة.. كيف تتغير الصحافة عام 2027؟",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "متصفح Ladybird يصل إلى Windows بنسخة Alpha مبكرة",
+      "url": "https://3arrafni.com/tech-news/ladybird-browser-windows-alpha",
+      "source": "arrafni",
+      "source_name": "عرفني دوت كوم",
+      "published_at": "2027-01-01T08:50:00Z",
+      "category": "البرامج والإنترنت",
+      "title_ar": "متصفح Ladybird يصل إلى Windows بنسخة Alpha مبكرة",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "الذكاء الاصطناعي يرفع صادرات كوريا الجنوبية إلى أعلى مستوى منذ نصف قرن",
+      "url": "https://www.aljazeera.net/ebusiness/2027/1/1/%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%8a%d8%b1%d9%81%d8%b9-%d8%b5%d8%a7%d8%af%d8%b1%d8%a7%d8%aa-%d9%83%d9%88%d8%b1%d9%8a%d8%a7?traffic_source=rss",
+      "source": "aljazeera",
+      "source_name": "الجزيرة نت",
+      "published_at": "2027-01-01T08:01:59Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "الذكاء الاصطناعي يرفع صادرات كوريا الجنوبية إلى أعلى مستوى منذ نصف قرن",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "CISA تؤكد استغلال ثغرة في HaloPSA | التحديث وحده لا يكفي",
+      "url": "https://arabhardware.net/news/halopsa-halo2shell-cisa-kev",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2027-01-01T07:54:08Z",
+      "category": "الأمن السيبراني",
+      "title_ar": "CISA تؤكد استغلال ثغرة في HaloPSA | التحديث وحده لا يكفي",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "الفوترة الإلكترونية في الإمارات تبدأ إلزاميًا في 2027: من تشملهم المرحلة الأولى وكم تبلغ الغرامات؟",
+      "url": "https://technologyarabia.com/archives/18615/uae-e-invoicing-mandatory-january-2027-guide/",
+      "source": "technologyarabia",
+      "source_name": "مجلة التقنية العربية",
+      "published_at": "2027-01-01T07:53:19Z",
+      "category": "أخبار التقنية",
+      "title_ar": "الفوترة الإلكترونية في الإمارات تبدأ إلزاميًا في 2027: من تشملهم المرحلة الأولى وكم تبلغ الغرامات؟",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "River AI تطلق نموذج River-1-Base مفتوح الأوزان بـ 2.66 تريليون معلمة",
+      "url": "https://arabhardware.net/news/river-1-base-open-weight-model",
+      "source": "hardware",
+      "source_name": "عرب هاردوير",
+      "published_at": "2027-01-01T06:37:17Z",
+      "category": "أخبار التقنية",
+      "title_ar": "River AI تطلق نموذج River-1-Base مفتوح الأوزان بـ 2.66 تريليون معلمة",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "FCC grants second approval for an orbital AI data center",
+      "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2027-01-01T03:39:33Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تمنح لجنة الاتصالات الفيدرالية الموافقة الثانية لمركز بيانات الذكاء الاصطناعي المداري",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "The government squeezes in one more startup stake before 2027",
+      "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2027-01-01T00:27:13Z",
+      "category": "أخبار التقنية",
+      "title_ar": "تحصل الحكومة على حصة في شركة ناشئة أخرى قبل عام 2027",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "«ريفر» تتيح نموذجًا بـ2.66 تريليون معامل طوّره أربعة أشخاص في نحو شهرين",
+      "url": "https://aitnews.com/2027/01/01/%d8%b1%d9%8a%d9%81%d8%b1-%d9%86%d9%85%d9%88%d8%b0%d8%ac-%d9%85%d9%81%d8%aa%d9%88%d8%ad-%d8%a7%d9%84%d8%a3%d9%88%d8%b2%d8%a7%d9%86/",
+      "source": "aitnews",
+      "source_name": "البوابة التقنية",
+      "published_at": "2026-12-31T21:45:50Z",
+      "category": "أخبار التقنية",
+      "title_ar": "«ريفر» تتيح نموذجًا بـ2.66 تريليون معامل طوّره أربعة أشخاص في نحو شهرين",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "واشنطن ترخّص لـ«ستار كلاود» بنشر ما يصل إلى 88 ألف قمر للحوسبة الفضائية",
+      "url": "https://aitnews.com/2027/01/01/%d8%b3%d8%aa%d8%a7%d8%b1-%d9%83%d9%84%d8%a7%d9%88%d8%af-%d8%a7%d9%84%d8%ad%d9%88%d8%b3%d8%a8%d8%a9-%d8%a7%d9%84%d9%81%d8%b6%d8%a7%d8%a6%d9%8a%d8%a9/",
+      "source": "aitnews",
+      "source_name": "البوابة التقنية",
+      "published_at": "2026-12-31T21:30:15Z",
+      "category": "أخبار التقنية",
+      "title_ar": "واشنطن ترخّص لـ«ستار كلاود» بنشر ما يصل إلى 88 ألف قمر للحوسبة الفضائية",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "فرجينيا خامس ولاية أمريكية تعلن الطوارئ في ديسمبر بسبب الهجمات الإلكترونية",
+      "url": "https://aitnews.com/2027/01/01/%d9%81%d8%b1%d8%ac%d9%8a%d9%86%d9%8a%d8%a7-%d8%b7%d9%88%d8%a7%d8%b1%d8%a6-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%a5%d9%84%d9%83%d8%aa%d8%b1%d9%88%d9%86%d9%8a%d8%a9/",
+      "source": "aitnews",
+      "source_name": "البوابة التقنية",
+      "published_at": "2026-12-31T21:15:29Z",
+      "category": "أخبار التقنية",
+      "title_ar": "فرجينيا خامس ولاية أمريكية تعلن الطوارئ في ديسمبر بسبب الهجمات الإلكترونية",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Are Googlebooks powerful enough to replace your daily laptop?",
+      "url": "https://www.engadget.com/2356529/are-googlebooks-powerful-enough-replace-daily-laptop/",
+      "source": "engadget",
+      "source_name": "Engadget",
+      "published_at": "2026-12-31T21:00:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "هل أجهزة Chromebook قوية بما يكفي لتحل محل جهاز الكمبيوتر المحمول الذي تستخدمه يوميًا؟",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "خلل في «كودكس» أرسل تعديلات برمجية إلى OpenAI رغم تعطيل التحليلات",
+      "url": "https://aitnews.com/2027/01/01/%d8%ae%d9%84%d9%84-%d9%83%d9%88%d8%af%d9%83%d8%b3-%d8%a5%d8%b1%d8%b3%d8%a7%d9%84-%d8%a7%d9%84%d8%b4%d9%8a%d9%81%d8%b1%d8%a9/",
+      "source": "aitnews",
+      "source_name": "البوابة التقنية",
+      "published_at": "2026-12-31T20:59:40Z",
+      "category": "الذكاء الاصطناعي",
+      "title_ar": "خلل في «كودكس» أرسل تعديلات برمجية إلى OpenAI رغم تعطيل التحليلات",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "سعر Honor Magic9 Pro Max في السعودية ومواصفاته: هل يستحق الشراء؟",
+      "url": "https://www.tech-wd.com/wd/2026/12/31/%d8%b3%d8%b9%d8%b1-honor-magic9-pro-max-%d9%81%d9%8a-%d8%a7%d9%84%d8%b3%d8%b9%d9%88%d8%af%d9%8a%d8%a9-%d9%88%d9%85%d9%88%d8%a7%d8%b5%d9%81%d8%a7%d8%aa%d9%87-%d9%87%d9%84-%d9%8a%d8%b3%d8%aa%d8%ad/",
+      "source": "techwd",
+      "source_name": "عالم التقنية",
+      "published_at": "2026-12-31T20:32:06Z",
+      "category": "أخبار التقنية",
+      "title_ar": "سعر Honor Magic9 Pro Max في السعودية ومواصفاته: هل يستحق الشراء؟",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "Google تحذف ميزة Camera Coach من هواتف Pixel 10 وPixel 11 في 31 يناير",
+      "url": "https://www.tech-wd.com/wd/2026/12/31/google-%d8%aa%d8%ad%d8%b0%d9%81-%d9%85%d9%8a%d8%b2%d8%a9-camera-coach-%d9%85%d9%86-%d9%87%d9%88%d8%a7%d8%aa%d9%81-pixel-10-%d9%88pixel-11-%d9%81%d9%8a-31-%d9%8a%d9%86%d8%a7%d9%8a%d8%b1/",
+      "source": "techwd",
+      "source_name": "عالم التقنية",
+      "published_at": "2026-12-31T20:08:33Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "Google تحذف ميزة Camera Coach من هواتف Pixel 10 وPixel 11 في 31 يناير",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "هاتف Motorola Moto One يظهر في TENAA ببطارية 7,370mAh",
+      "url": "https://www.tech-wd.com/wd/2026/12/31/%d9%87%d8%a7%d8%aa%d9%81-motorola-moto-one-%d9%8a%d8%b8%d9%87%d8%b1-%d9%81%d9%8a-tenaa-%d8%a8%d8%a8%d8%b7%d8%a7%d8%b1%d9%8a%d8%a9-7370mah/",
+      "source": "techwd",
+      "source_name": "عالم التقنية",
+      "published_at": "2026-12-31T20:05:40Z",
+      "category": "الهواتف والأجهزة",
+      "title_ar": "هاتف Motorola Moto One يظهر في TENAA ببطارية 7,370mAh",
+      "translation_status": "original_ar"
+    },
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-31T19:27:58Z",
+      "category": "أخبار التقنية",
+      "title_ar": "يبتكر الذكاء الاصطناعي معادلات رياضية يجدها حتى الخبراء غريبة",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
+    },
+    {
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-31T18:30:00Z",
+      "category": "أخبار التقنية",
+      "title_ar": "مقبرة الذكاء الاصطناعي: قائمة مستمرة بالمشاريع والشركات الناشئة التي لم تنجح",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
@@ -79,138 +317,9 @@
       "source_name": "WIRED",
       "published_at": "2026-12-31T10:30:00Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
-    },
-    {
-      "title": "Firefox يكسب أكثر من 8 ملايين مستخدم بفضل شاشة اختيار المتصفح الأوروبية",
-      "url": "https://3arrafni.com/tech-news/firefox-gains-users-eu-browser-choice-screen",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-31T09:45:00Z",
-      "category": "البرامج والإنترنت",
-      "title_ar": "Firefox يكسب أكثر من 8 ملايين مستخدم بفضل شاشة اختيار المتصفح الأوروبية",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "متصفح Ladybird المستقل يصل إلى ويندوز بنسخة ألفا!",
-      "url": "https://arabhardware.net/news/ladybird-browser-windows-alpha",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-31T09:42:41Z",
-      "category": "البرامج والإنترنت",
-      "title_ar": "متصفح Ladybird المستقل يصل إلى ويندوز بنسخة ألفا!",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "برمجية AmcaStealer تستهدف كلمات مرور Chrome على Windows",
-      "url": "https://3arrafni.com/tech-news/amcastealer-windows-malware-chrome-passwords",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-31T08:50:00Z",
-      "category": "البرامج والإنترنت",
-      "title_ar": "برمجية AmcaStealer تستهدف كلمات مرور Chrome على Windows",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "شركات المحمول تتيح تطبيقات بنوك مصرية في الخارج دون رسوم تجوال",
-      "url": "https://arabhardware.net/news/egypt-bank-apps-free-roaming",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-31T08:12:10Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "شركات المحمول تتيح تطبيقات بنوك مصرية في الخارج دون رسوم تجوال",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "ثغرة AirDrop بلا نقرة في iPhone تستدعي التحديث إلى iOS 27.3.1",
-      "url": "https://3arrafni.com/tech-news/iphone-airdrop-zero-click-ios-27-3-1",
-      "source": "arrafni",
-      "source_name": "عرفني دوت كوم",
-      "published_at": "2026-12-31T07:55:00Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "ثغرة AirDrop بلا نقرة في iPhone تستدعي التحديث إلى iOS 27.3.1",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "إسرائيل تؤسس قوة عسكرية للروبوتات",
-      "url": "https://techvoicearabia.com/israel-robotics-autonomous-systems-military/",
-      "source": "techvoice",
-      "source_name": "تيك فويس عربية",
-      "published_at": "2026-12-31T06:30:19Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "إسرائيل تؤسس قوة عسكرية للروبوتات",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "مستخدم يعيد تفعيل الأنوية المعطلة في نسخة TU106 من كارت GTX 1650!",
-      "url": "https://arabhardware.net/news/gtx-1650-tu106-disabled-cores-unlock",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-31T06:19:27Z",
-      "category": "أخبار التقنية",
-      "title_ar": "مستخدم يعيد تفعيل الأنوية المعطلة في نسخة TU106 من كارت GTX 1650!",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "سرقة شيفرة جيميناي تثير القلق.. هل يستطيع المهاجمون بناء نموذجهم الخاص؟",
-      "url": "https://techvoicearabia.com/gemini-source-code-breach-anthropic-mistral/",
-      "source": "techvoice",
-      "source_name": "تيك فويس عربية",
-      "published_at": "2026-12-31T05:18:08Z",
-      "category": "أخبار التقنية",
-      "title_ar": "سرقة شيفرة جيميناي تثير القلق.. هل يستطيع المهاجمون بناء نموذجهم الخاص؟",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Trump signs Death Bets Act banning prediction market wagers on wars and death",
-      "url": "https://www.engadget.com/2360764/trump-signs-death-bets-act/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-31T05:06:20Z",
-      "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
-    },
-    {
-      "title": "تقرير: كود مرتبط باختراق آيفون داخل أكثر من 2000 موقع | حدّث هاتفك الآن!",
-      "url": "https://arabhardware.net/news/iphone-darksword-infected-websites",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-31T04:49:05Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "تقرير: كود مرتبط باختراق آيفون داخل أكثر من 2000 موقع | حدّث هاتفك الآن!",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "CISA تؤكد استغلال ثغرة في VMware vCenter: إليك إصدارات الإصلاح",
-      "url": "https://arabhardware.net/news/vmware-vcenter-exploited-cve-2026-149566",
-      "source": "hardware",
-      "source_name": "عرب هاردوير",
-      "published_at": "2026-12-31T03:17:53Z",
-      "category": "الأمن السيبراني",
-      "title_ar": "CISA تؤكد استغلال ثغرة في VMware vCenter: إليك إصدارات الإصلاح",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "مصطفى سليمان يرسم ملامح الذكاء الاصطناعي في 2027.. 15 توقعاً بين الذكاء الفائق ومخاطر فقدان السيطرة",
-      "url": "https://techvoicearabia.com/mustafa-suleyman-15-ai-predictions-2027/",
-      "source": "techvoice",
-      "source_name": "تيك فويس عربية",
-      "published_at": "2026-12-31T01:24:20Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "مصطفى سليمان يرسم ملامح الذكاء الاصطناعي في 2027.. 15 توقعاً بين الذكاء الفائق ومخاطر فقدان السيطرة",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "من الشبكات العصبية إلى الوكلاء الذكيين.. 542 درساً مجانياً لتعلم هندسة الذكاء الاصطناعي",
-      "url": "https://techvoicearabia.com/ai-engineering-from-scratch-free-course/",
-      "source": "techvoice",
-      "source_name": "تيك فويس عربية",
-      "published_at": "2026-12-30T23:26:27Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "من الشبكات العصبية إلى الوكلاء الذكيين.. 542 درساً مجانياً لتعلم هندسة الذكاء الاصطناعي",
-      "translation_status": "original_ar"
+      "title_ar": "أنا ممرضة. وهذا ما أتمنى أن يعرفه المرضى عن مساعدي التوثيق الطبي بالذكاء الاصطناعي",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "The TVs from CES 2027 that have been announced so far",
@@ -219,88 +328,9 @@
       "source_name": "Engadget",
       "published_at": "2026-12-30T23:04:48Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
-    },
-    {
-      "title": "شركة SpaceX استخدمت نماذج Anthropic سراً لتدريب Grok",
-      "url": "https://www.tech-wd.com/wd/2026/12/31/%d8%b4%d8%b1%d9%83%d8%a9-spacex-%d8%a7%d8%b3%d8%aa%d8%ae%d8%af%d9%85%d8%aa-%d9%86%d9%85%d8%a7%d8%b0%d8%ac-anthropic-%d8%b3%d8%b1%d8%a7%d9%8b-%d9%84%d8%aa%d8%af%d8%b1%d9%8a%d8%a8-grok/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-30T22:10:43Z",
-      "category": "أخبار التقنية",
-      "title_ar": "شركة SpaceX استخدمت نماذج Anthropic سراً لتدريب Grok",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Gordon.. أداة لاختبار مخاطر التسوق والمدفوعات التي ينفذها وكلاء الذكاء الاصطناعي",
-      "url": "https://techvoicearabia.com/gordon-agentic-commerce-ai-payment-security/",
-      "source": "techvoice",
-      "source_name": "تيك فويس عربية",
-      "published_at": "2026-12-30T21:46:52Z",
-      "category": "الذكاء الاصطناعي",
-      "title_ar": "Gordon.. أداة لاختبار مخاطر التسوق والمدفوعات التي ينفذها وكلاء الذكاء الاصطناعي",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "تسريب: Xiaomi 18 Max قد يأتي بكاميرتين بدقة 200MP",
-      "url": "https://www.tech-wd.com/wd/2026/12/31/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-xiaomi-18-max-%d9%82%d8%af-%d9%8a%d8%a3%d8%aa%d9%8a-%d8%a8%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%aa%d9%8a%d9%86-%d8%a8%d8%af%d9%82%d8%a9-200mp/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-30T21:31:41Z",
-      "category": "أخبار التقنية",
-      "title_ar": "تسريب: Xiaomi 18 Max قد يأتي بكاميرتين بدقة 200MP",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "تسريب: Galaxy S28 Ultra قد يكون أول هاتف Samsung بتقريب 200MP",
-      "url": "https://www.tech-wd.com/wd/2026/12/31/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-galaxy-s28-ultra-%d9%82%d8%af-%d9%8a%d9%83%d9%88%d9%86-%d8%a3%d9%88%d9%84-%d9%87%d8%a7%d8%aa%d9%81-samsung-%d8%a8%d8%aa%d9%82%d8%b1%d9%8a%d8%a8-200mp/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-30T21:19:00Z",
-      "category": "الهواتف والأجهزة",
-      "title_ar": "تسريب: Galaxy S28 Ultra قد يكون أول هاتف Samsung بتقريب 200MP",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "تسريب: vivo X500 Ultra يأتي بكاميرا تقريب بدقة 200MP وفتحة f/2.6",
-      "url": "https://www.tech-wd.com/wd/2026/12/31/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-vivo-x500-ultra-%d9%8a%d8%a3%d8%aa%d9%8a-%d8%a8%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%a7-%d8%aa%d9%82%d8%b1%d9%8a%d8%a8-%d8%a8%d8%af%d9%82%d8%a9-200mp-%d9%88%d9%81%d8%aa/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-30T21:15:13Z",
-      "category": "أخبار التقنية",
-      "title_ar": "تسريب: vivo X500 Ultra يأتي بكاميرا تقريب بدقة 200MP وفتحة f/2.6",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
-      "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
-      "source": "arstechnica",
-      "source_name": "Ars Technica",
-      "published_at": "2026-12-30T21:07:58Z",
-      "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
-    },
-    {
-      "title": "تحديث جديد يشغّل كل تطبيقات iQOO 16 بتردد 165Hz ودقة 2K",
-      "url": "https://www.tech-wd.com/wd/2026/12/31/%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-%d8%ac%d8%af%d9%8a%d8%af-%d9%8a%d8%b4%d8%ba%d9%91%d9%84-%d9%83%d9%84-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82%d8%a7%d8%aa-iqoo-16-%d8%a8%d8%aa%d8%b1%d8%af%d8%af-165hz-%d9%88%d8%af/",
-      "source": "techwd",
-      "source_name": "عالم التقنية",
-      "published_at": "2026-12-30T21:03:31Z",
-      "category": "البرامج والإنترنت",
-      "title_ar": "تحديث جديد يشغّل كل تطبيقات iQOO 16 بتردد 165Hz ودقة 2K",
-      "translation_status": "original_ar"
-    },
-    {
-      "title": "Why wind power isn't as practical as solar for home use",
-      "url": "https://www.engadget.com/2356477/why-wind-power-isnt-practical-as-solar-home-use/",
-      "source": "engadget",
-      "source_name": "Engadget",
-      "published_at": "2026-12-30T21:00:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "أجهزة التلفزيون من معرض الإلكترونيات الاستهلاكية 2027 التي تم الإعلان عنها حتى الآن",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "Google’s Gemini AI code breach is being investigated by the FBI",
@@ -309,8 +339,9 @@
       "source_name": "The Verge",
       "published_at": "2026-12-30T14:28:47Z",
       "category": "الذكاء الاصطناعي",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "مكتب التحقيقات الفيدرالي يحقق في خرق رمز الذكاء الاصطناعي \"جيميناي\" من جوجل",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
@@ -319,8 +350,9 @@
       "source_name": "The Verge",
       "published_at": "2026-12-30T11:00:48Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
+      "title_ar": "تسحب غوغل ميزة أخرى من ميزات الذكاء الاصطناعي في هاتف بيكسل التي روجت لها عند الإطلاق",
+      "translation_status": "machine",
+      "translation_provider": "MyMemory"
     },
     {
       "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
@@ -329,28 +361,7 @@
       "source_name": "WIRED",
       "published_at": "2026-12-30T11:00:00Z",
       "category": "أخبار التقنية",
-      "title_ar": null,
-      "translation_status": "unavailable"
-    },
-    {
-      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-30T00:02:26Z",
-      "category": "أخبار التقنية",
-      "title_ar": "كانت ميتا تروّج لقصة وردية عن الذكاء الاصطناعي، ولكن في الخفاء، رسم رئيس قسم الذكاء الاصطناعي لديها صورة مختلفة",
-      "translation_status": "machine",
-      "translation_provider": "MyMemory"
-    },
-    {
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "source": "techcrunch",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-29T20:15:00Z",
-      "category": "أخبار التقنية",
-      "title_ar": "الرئيس التنفيذي لشركة \"إكس بينغ\" يقول إن الروبوتات البشرية قد تصبح أكثر ربحية من سياراتها",
+      "title_ar": "تقوم وكالات الذكاء الاصطناعي بتدمير الخصوصية عبر الإنترنت بطرق جديدة تمامًا",
       "translation_status": "machine",
       "translation_provider": "MyMemory"
     },
@@ -371,7 +382,7 @@
       "id": "aitnews",
       "name": "البوابة التقنية",
       "url": "https://aitnews.com/",
-      "active": false
+      "active": true
     },
     {
       "id": "techwd",
@@ -395,7 +406,7 @@
       "id": "technologyarabia",
       "name": "مجلة التقنية العربية",
       "url": "https://technologyarabia.com/",
-      "active": false
+      "active": true
     },
     {
       "id": "arrafni",
@@ -413,7 +424,7 @@
       "id": "aljazeera",
       "name": "الجزيرة نت",
       "url": "https://www.aljazeera.net/",
-      "active": false
+      "active": true
     },
     {
       "id": "bbc",
